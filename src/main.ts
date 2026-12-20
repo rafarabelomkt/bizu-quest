@@ -10,6 +10,7 @@ import { gerarContas } from './contas';
 import { frasesFimDeRonda, type ResultadoRonda } from './frases';
 import { ic } from './icones';
 import { rosca, legenda, colunas, linha, minilinha, COR, type Fatia, type DiaCol } from './graficos';
+import { nuvemLigada, ultimoBackupNuvem, ligarNuvem, desligarNuvem, salvarNaNuvem, restaurarDaNuvem, aparelhoVazio } from './nuvem';
 import { BARALHOS, paraHoje, responderCartao, resumo, jaViu, type Baralho, type Cartao } from './cartoes';
 
 const app = document.getElementById('app')!;
@@ -305,6 +306,7 @@ interface Tarefa { icone: string; cor: string; fundo: string; titulo: string; su
 async function tarefasPendentes(): Promise<Tarefa[]> {
   const out: Tarefa[] = [];
   const d = diaLocal();
+  if (!nuvemLigada()) out.push({ icone: 'cloud', cor: '#0a84ff', fundo: '#e3f0ff', titulo: 'Ligue o backup automático', sub: 'uma vez só, 2 minutos', abrir: ligarBackup });
   if (!(await kvGet<SemanaPlano | null>('semana:' + semanaAlvo(), null)))
     out.push({ icone: 'calendar-week', cor: '#2563eb', fundo: '#e3edff', titulo: 'Conte como vai ser sua semana', sub: 'leva 1 minuto', abrir: telaSemana });
   const erros = await contarErros();
@@ -535,6 +537,7 @@ async function fimDeRonda(estados: EstadoCard[]) {
   const hj = await hoje();
   const frases = await frasesFimDeRonda(res, hj, await sequencia());
   await atualizarProntidaoHoje();
+  salvarNaNuvem(true);
   emRonda = false;
   const total = Math.max(1, Math.ceil(hj.alvo / 5));
   const feitas = Math.min(total, Math.floor(hj.feitas / 5));
@@ -926,6 +929,7 @@ async function telaRedacao() {
   c.append(corpo);
   const salvar = async (dados: { foto?: string; texto?: string }) => {
     await db.redacoes.add({ at: Date.now(), dia: diaLocal(), tema, ...dados });
+    salvarNaNuvem(true);
     toast('Guardei sua redação. A correção pela IA entra na próxima etapa.');
     telaRedacao();
   };
@@ -1048,6 +1052,7 @@ async function abrirBaralho(b: Baralho, todos = false) {
     }
     if (i >= fila.length) {
       const r = await resumo(b);
+      salvarNaNuvem(true);
       cq.innerHTML = `<div class="mc2" style="text-align:center;padding:30px 22px"><h3>${acertos} de ${fila.length} ${acertos === 1 ? 'certa' : 'certas'}.</h3><p class="s2">Os que você errou voltam amanhã. Os certos voltam daqui a alguns dias, na hora de quase esquecer.</p></div>
         <h3 class="st" style="font-size:19px">Este baralho.</h3><div class="grp" style="padding:16px"><div style="display:flex;height:8px;border-radius:4px;overflow:hidden;gap:2px">${r.firmes ? `<i style="flex:${r.firmes};background:#34c759"></i>` : ''}${r.aprendendo ? `<i style="flex:${r.aprendendo};background:#FF8A50"></i>` : ''}${r.novos ? `<i style="flex:${r.novos};background:#e5e5ea"></i>` : ''}</div>
         <div style="display:flex;justify-content:space-between;font-size:13px;color:#6e6e73;margin-top:8px"><span>Firmes ${r.firmes}</span><span>Aprendendo ${r.aprendendo}</span><span>Novos ${r.novos}</span></div><p class="nota-peq" style="margin-top:8px">Firme = acertou várias vezes, em dias diferentes.</p></div>`;
@@ -1129,12 +1134,28 @@ async function telaAjustes() {
       <button class="gi t-cont"><div class="gt"><b>Dias para a prova no topo</b></div><span class="sw ${contador ? 'on' : ''}"></span></button>
       <button class="gi t-aq"><div class="gt"><b>Aquecimento antes da missão</b><span>uma conta rápida ou uma questão fácil-difícil</span></div><span class="sw ${!semAq ? 'on' : ''}"></span></button>
     </div>
-    <h3 class="st">Backup.</h3>
-    <p class="sub">Os dados ficam só neste iPhone. Faça um backup por semana e salve no app Arquivos ou no iCloud Drive.${ultimoBackup ? ` Último: ${new Date(ultimoBackup).toLocaleDateString('pt-BR')}.` : ' Nenhum backup ainda.'}</p>
-    <div style="display:flex;gap:10px;margin-top:14px"><button class="ghost press exp">Salvar backup</button><label class="ghost press" style="cursor:pointer">Restaurar<input type="file" accept="application/json,.json" hidden></label></div>
+    <h3 class="st">Backup automático.</h3>
+    ${nuvemLigada()
+      ? `<p class="sub">Ligado. O app guarda seu progresso sozinho numa cópia secreta no seu GitHub, ao fim de cada missão.${ultimoBackupNuvem() ? ` Último: ${quando(ultimoBackupNuvem()!)}.` : ''}</p>
+         <div style="display:flex;gap:10px;margin-top:14px"><button class="ghost press n-agora">Salvar agora</button><button class="ghost press n-rest">Trazer da nuvem</button></div>
+         <button class="link n-desl" style="margin-top:12px">Desligar neste aparelho</button>`
+      : `<p class="sub">Desligado. Ligue uma vez e o app guarda tudo sozinho.</p><button class="bbtn press n-ligar" style="margin-top:14px">Ligar backup automático</button>`}
+    <details class="mais" style="margin-top:18px"><summary>Backup em arquivo (opcional)</summary>
+      <p>${ultimoBackup ? `Último arquivo: ${new Date(ultimoBackup).toLocaleDateString('pt-BR')}.` : 'Nenhum arquivo salvo.'}</p>
+      <div style="display:flex;gap:10px;margin-top:10px"><button class="ghost press exp">Salvar arquivo</button><label class="ghost press" style="cursor:pointer">Restaurar<input type="file" accept="application/json,.json" hidden></label></div></details>
     <h3 class="st">Sobre.</h3>
     <p class="sub">Bizu Quest · ${QUESTOES.length} questões no banco · prova em ${new Date(DATA_PROVA + 'T12:00').toLocaleDateString('pt-BR')}.</p>`;
   c.append(corpo);
+  corpo.querySelector<HTMLElement>('.n-ligar')?.addEventListener('click', ligarBackup);
+  corpo.querySelector<HTMLElement>('.n-agora')?.addEventListener('click', async () => { toast('Salvando…'); await salvarNaNuvem(true); toast(ultimoBackupNuvem() ? 'Salvo na nuvem.' : 'Sem internet agora. Tento de novo depois.'); telaAjustes(); });
+  corpo.querySelector<HTMLElement>('.n-rest')?.addEventListener('click', async () => {
+    if (!confirm('Trazer o backup da nuvem? Os dados deste aparelho serão substituídos pelos da nuvem.')) return;
+    try { await restaurarDaNuvem(); toast('Progresso restaurado.'); telaInicio(); } catch (e) { toast((e as Error).message); }
+  });
+  corpo.querySelector<HTMLElement>('.n-desl')?.addEventListener('click', () => {
+    if (!confirm('Desligar o backup automático neste aparelho? O que já está na nuvem continua lá.')) return;
+    desligarNuvem(); telaAjustes();
+  });
   const alternar = (sel: string, salvar: (on: boolean) => Promise<void>) => {
     $(corpo, sel).onclick = async () => { const sw = $(corpo, `${sel} .sw`); const on = !sw.classList.contains('on'); sw.classList.toggle('on', on); await salvar(on); };
   };
@@ -1162,6 +1183,50 @@ async function telaAjustes() {
   tela(c);
 }
 
+function quando(iso: string) {
+  const d = new Date(iso);
+  const hora = d.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+  return diaLocal(d) === diaLocal() ? `hoje, ${hora}` : `${d.toLocaleDateString('pt-BR')}, ${hora}`;
+}
+
+const LINK_CHAVE = 'https://github.com/settings/tokens/new?scopes=gist&description=Bizu%20Quest%20backup';
+
+/** Passo a passo de uma vez só para ligar o backup automático. */
+function ligarBackup() {
+  const f = folha(`<div class="shh">Backup automático</div>
+    <p style="font-size:15px;line-height:1.45;margin:4px 6px 0">O app guarda seu progresso sozinho numa <b>cópia secreta no seu GitHub</b>. Só você vê. Você faz isso <b>uma vez</b>.</p>
+    <div class="grp" style="background:#f5f5f7;margin-top:14px">
+      <div class="gi"><span class="gic" style="background:#1d1d1f;color:#fff;font-weight:700">1</span><div class="gt"><b>Toque em "Abrir o GitHub"</b><span>se pedir, entre na sua conta</span></div></div>
+      <div class="gi"><span class="gic" style="background:#1d1d1f;color:#fff;font-weight:700">2</span><div class="gt"><b>Em Validade (Expiration), escolha "No expiration"</b><span>a opção "gist" (em português aparece "essência") já vem marcada; não marque mais nada</span></div></div>
+      <div class="gi"><span class="gic" style="background:#1d1d1f;color:#fff;font-weight:700">3</span><div class="gt"><b>Toque em "Gerar token" lá embaixo</b><span>copie a chave que começa com ghp_ e volte aqui</span></div></div>
+    </div>
+    <a class="ghost press" style="margin-top:12px;text-decoration:none;color:inherit" href="${LINK_CHAVE}" target="_blank" rel="noopener">${ic('arrow-up')}Abrir o GitHub</a>
+    <input class="inp chave" style="width:100%;margin-top:12px;height:48px;border-radius:14px;padding:0 14px;background:#f5f5f7;text-align:left" placeholder="Cole a chave aqui" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <button class="bbtn press ligar" style="margin-top:12px">Ligar</button>
+    <button class="ghost press" style="margin-top:8px;background:#f2f2f7" data-fechar>Agora não</button>`);
+  const btn = $<HTMLButtonElement>(f.el, '.ligar');
+  btn.onclick = async () => {
+    const chave = $<HTMLInputElement>(f.el, '.chave').value.trim();
+    if (!chave) return toast('Cole a chave primeiro.');
+    btn.disabled = true; btn.textContent = 'Conferindo…';
+    try {
+      const temNaNuvem = await ligarNuvem(chave);
+      f.fechar();
+      if (temNaNuvem && (await aparelhoVazio()) && confirm('Achei um backup seu na nuvem. Trazer seu progresso para este aparelho?')) {
+        await restaurarDaNuvem();
+        toast('Progresso restaurado. Backup automático ligado.');
+      } else {
+        await salvarNaNuvem(true);
+        toast('Backup automático ligado.');
+      }
+      if (abaAtual === 'inicio') telaInicio(); else if (document.querySelector('.n-ligar')) telaAjustes();
+    } catch (e) {
+      toast((e as Error).message);
+      btn.disabled = false; btn.textContent = 'Ligar';
+    }
+  };
+}
+
 // ───────────────────────── Início do app ─────────────────────────
 
 async function iniciar() {
@@ -1184,8 +1249,10 @@ async function iniciar() {
   }
   abertura();
   await telaInicio();
+  salvarNaNuvem();
   document.addEventListener('visibilitychange', () => {
-    if (!document.hidden && abaAtual === 'inicio' && !emRonda && document.querySelector('.topo')) telaInicio();
+    if (document.hidden) { salvarNaNuvem(); return; }
+    if (!document.hidden && abaAtual === 'inicio' && !emRonda && document.querySelector('.topo') && !document.querySelector('.shbg')) telaInicio();
   });
 }
 iniciar();
