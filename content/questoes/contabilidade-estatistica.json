@@ -1,0 +1,1160 @@
+{
+  "arquivo": "contabilidade-estatistica",
+  "descricao": "Contabilidade Geral e Estatística – questões oficiais Cebraspe (PC-MA 2026, gabarito preliminar) e inéditas no estilo Cebraspe",
+  "questoes": [
+    {
+      "id": "cont-01",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.1",
+      "topico": "Objeto da contabilidade",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Assinale a opção que indica corretamente o objeto de estudo da contabilidade.",
+      "alternativas": [
+        "o fluxo de caixa das entidades, exclusivamente",
+        "o patrimônio das entidades",
+        "a apuração de tributos devidos ao fisco",
+        "o lucro das entidades, exclusivamente",
+        "a gestão de pessoas das entidades"
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "O objeto da contabilidade é o patrimônio: o conjunto de bens, direitos e obrigações de uma entidade.",
+        "raciocinio": "A contabilidade é como um álbum de fotos do patrimônio: ela registra tudo o que a entidade tem (bens e direitos) e tudo o que deve (obrigações), e como isso muda ao longo do tempo.",
+        "pegadinha": "Caixa, lucro e tributos são partes ou consequências do patrimônio, não o objeto inteiro. O \"exclusivamente\" já denuncia o erro."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "cont-02",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.1",
+      "topico": "Finalidade da contabilidade",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Acerca dos objetivos e das finalidades da contabilidade, assinale a opção correta.",
+      "alternativas": [
+        "A contabilidade destina-se exclusivamente aos usuários internos, como sócios e administradores.",
+        "A principal finalidade da contabilidade é calcular os tributos devidos pela entidade.",
+        "A contabilidade tem como finalidade fornecer informações sobre o patrimônio e suas variações, úteis à tomada de decisão de usuários internos e externos.",
+        "A contabilidade registra apenas os fatos que envolvem entrada ou saída de dinheiro.",
+        "As informações contábeis interessam apenas ao governo, para fins de fiscalização."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "A finalidade da contabilidade é gerar informação útil sobre o patrimônio para quem decide: sócios, gestores, bancos, fornecedores, governo.",
+        "raciocinio": "Um banco quer saber se a empresa paga o empréstimo; o sócio quer saber se dá lucro; o fisco quer conferir tributos. Todos usam a mesma contabilidade, por isso há usuários internos e externos.",
+        "pegadinha": "Calcular tributos é só um dos usos. E fatos sem dinheiro (compra a prazo, depreciação) também são registrados."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "cont-03",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.2",
+      "topico": "Equação fundamental do patrimônio",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-MA", "ano": 2026, "cargo": "Oficial Investigador de Polícia", "numero": 29, "gabarito": "preliminar" },
+      "enunciado": "Assinale a opção em que a equação apresentada expressa corretamente, de acordo com a equação fundamental do patrimônio, o enunciado \"as aplicações de recursos pela entidade têm como contrapartida as fontes de recursos obtidas com capitais próprios e de terceiros\".",
+      "alternativas": [
+        "ativo = passivo = patrimônio líquido",
+        "passivo − patrimônio líquido = ativo",
+        "passivo = patrimônio líquido + ativo",
+        "ativo + passivo = patrimônio líquido",
+        "ativo = passivo + patrimônio líquido"
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Aplicações = Origens: Ativo = Passivo (capital de terceiros) + Patrimônio Líquido (capital próprio).",
+        "raciocinio": "Pense em comprar um carro: o carro é o ativo (onde o dinheiro foi aplicado). O dinheiro veio em parte do banco (passivo, capital de terceiros) e em parte do seu bolso (PL, capital próprio). Os dois lados sempre fecham.",
+        "pegadinha": "PL = A − P é a mesma equação reescrita; as outras opções misturam os lados e não fecham a conta."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "cont-04",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.2",
+      "topico": "Situação líquida patrimonial",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Em 31/12, determinada empresa apresentava bens no valor de R$ 300.000, direitos no valor de R$ 100.000 e obrigações com terceiros no valor de R$ 450.000. Com base nessas informações, assinale a opção correta acerca da situação líquida dessa empresa.",
+      "alternativas": [
+        "A situação líquida é positiva, de R$ 50.000.",
+        "A situação líquida é nula, pois o ativo é igual ao passivo.",
+        "A situação líquida é negativa, de R$ 50.000, configurando passivo a descoberto.",
+        "A situação líquida é positiva, de R$ 850.000.",
+        "A situação líquida é negativa, de R$ 150.000, configurando passivo a descoberto."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "PL (situação líquida) = Ativo − Passivo. Se o passivo supera o ativo, o PL é negativo: passivo a descoberto.",
+        "raciocinio": "Ativo = bens + direitos = 300.000 + 100.000 = 400.000. PL = 400.000 − 450.000 = −50.000. É como alguém que tem R$ 400 mil em coisas, mas deve R$ 450 mil: mesmo vendendo tudo, ainda ficaria devendo.",
+        "pegadinha": "Os −150.000 surgem de esquecer os direitos no ativo (300.000 − 450.000). Direitos (ex.: valores a receber) também são ativo."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "cont-05",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.2",
+      "topico": "Cálculo do patrimônio líquido",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Uma empresa apresentava os seguintes saldos, em reais: caixa, 20.000; estoques de mercadorias, 50.000; clientes (duplicatas a receber), 30.000; veículos, 80.000; fornecedores, 40.000; empréstimos bancários, 60.000; salários a pagar, 10.000. O patrimônio líquido dessa empresa é igual a",
+      "alternativas": [
+        "R$ 70.000.",
+        "R$ 180.000.",
+        "R$ 110.000.",
+        "R$ 290.000.",
+        "R$ 50.000."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "PL = Ativo − Passivo. Ativo: o que a empresa tem ou vai receber. Passivo: o que ela deve.",
+        "raciocinio": "Ativo = 20 + 50 + 30 + 80 = 180 mil. Passivo = fornecedores 40 + empréstimos 60 + salários a pagar 10 = 110 mil. PL = 180 − 110 = 70 mil.",
+        "pegadinha": "180 mil é só o ativo e 110 mil só o passivo. \"Clientes\" é direito (ativo); \"a pagar\" indica obrigação (passivo)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "cont-06",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.3",
+      "topico": "Ato x fato administrativo",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-MA", "ano": 2026, "cargo": "Oficial Investigador de Polícia", "numero": 30, "gabarito": "preliminar" },
+      "enunciado": "A direção de uma entidade assinou contrato no qual são previstas receitas de milhões de reais para a entidade, com considerável margem de lucro, e cuja execução, prevista para o início do próximo exercício social, envolve prestação de serviços com potencial impacto negativo sobre o meio ambiente.\nNessa situação hipotética, o evento descrito expressa um",
+      "alternativas": [
+        "fato administrativo misto.",
+        "ato administrativo.",
+        "fato administrativo modificativo aumentativo.",
+        "fato administrativo modificativo diminutivo.",
+        "fato administrativo permutativo."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Ato administrativo não altera o patrimônio agora (ex.: assinar contrato). Fato administrativo altera o patrimônio e é contabilizado.",
+        "raciocinio": "Assinar o contrato é só uma promessa: ainda não entrou dinheiro, não se prestou serviço, nenhum bem ou dívida mudou. O patrimônio só muda quando o serviço for prestado, no próximo exercício.",
+        "pegadinha": "Os \"milhões de reais\" e a \"margem de lucro\" tentam fazer você pensar em fato aumentativo, mas a receita ainda não aconteceu."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "cont-07",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.3",
+      "topico": "Fato permutativo",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Assinale a opção que apresenta um fato administrativo permutativo.",
+      "alternativas": [
+        "pagamento do aluguel do mês da loja",
+        "recebimento de receita de serviços prestados no mês",
+        "compra de mercadorias para revenda, com pagamento à vista",
+        "pagamento de duplicata a fornecedor com juros de mora",
+        "pagamento dos salários do mês aos empregados"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Permutativo: troca entre contas patrimoniais sem mudar o PL. Modificativo: muda o PL (receita ou despesa). Misto: as duas coisas juntas.",
+        "raciocinio": "Comprar mercadoria à vista: sai dinheiro do caixa e entra estoque do mesmo valor. Você só trocou uma coisa por outra; sua riqueza (PL) não mudou. Lançamento: D Mercadorias / C Caixa.",
+        "pegadinha": "Aluguel e salários do mês são despesas (modificativos diminutivos). Pagar fornecedor com juros é misto: troca (dívida × caixa) mais despesa de juros."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "cont-08",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.3",
+      "topico": "Fato misto aumentativo",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Uma empresa recebeu de um cliente, com atraso, uma duplicata de R$ 5.000, acrescida de R$ 200 de juros de mora. Esse evento constitui fato administrativo",
+      "alternativas": [
+        "permutativo.",
+        "modificativo aumentativo.",
+        "modificativo diminutivo.",
+        "misto aumentativo.",
+        "misto diminutivo."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Misto = parte permutativa + parte modificativa. Se a parte modificativa é receita, é misto aumentativo; se é despesa, misto diminutivo.",
+        "raciocinio": "Entram R$ 5.200 no caixa. R$ 5.000 apenas trocam de lugar (sai o direito \"duplicatas a receber\", entra dinheiro): parte permutativa. Os R$ 200 de juros são receita nova, que aumenta o PL. D Caixa 5.200 / C Duplicatas a receber 5.000 / C Receita de juros 200.",
+        "pegadinha": "Não é modificativo puro, porque a maior parte (R$ 5.000) é só troca de direito por dinheiro, sem efeito no PL."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "cont-09",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.4",
+      "topico": "Conceito de conta",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-MA", "ano": 2026, "cargo": "Oficial Investigador de Polícia", "numero": 31, "gabarito": "preliminar" },
+      "enunciado": "Assinale a opção em que é corretamente citada a denominação dada ao instrumento de registro contábil cuja função é reunir fatos contábeis da mesma natureza.",
+      "alternativas": [
+        "conta",
+        "balancete",
+        "balanço",
+        "partida de diário",
+        "lançamento"
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Conta é o nome que agrupa fatos da mesma natureza (Caixa, Fornecedores, Salários). Cada conta é uma \"gaveta\".",
+        "raciocinio": "Todo pagamento e recebimento em dinheiro vai para a gaveta \"Caixa\"; toda dívida com fornecedor, para \"Fornecedores\". Assim você sabe o saldo de cada coisa a qualquer momento.",
+        "pegadinha": "Lançamento (ou partida de diário) é o registro de um fato isolado; balancete e balanço são relatórios que juntam os saldos de todas as contas."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "cont-10",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.4",
+      "topico": "Natureza do saldo das contas",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Assinale a opção que apresenta uma conta cujo saldo normal é credor.",
+      "alternativas": [
+        "Caixa",
+        "Despesas com salários",
+        "Estoque de mercadorias",
+        "Fornecedores",
+        "Clientes"
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Saldo devedor: ativo e despesas. Saldo credor: passivo, patrimônio líquido e receitas.",
+        "raciocinio": "Débito = para onde o recurso foi (aplicação); crédito = de onde o recurso veio (origem). Fornecedores é uma origem: o fornecedor \"financiou\" sua compra. Por isso a conta nasce e vive com saldo credor.",
+        "pegadinha": "Esqueça o sentido do dia a dia (\"crédito = dinheiro entrando\"). Caixa é ativo (devedor) e despesa também tem saldo devedor."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "cont-11",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.4",
+      "topico": "Débito e crédito em lançamento",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Uma empresa comprou um veículo para uso próprio por R$ 80.000, pagando 25% de entrada em dinheiro e financiando o restante. O lançamento contábil correto dessa operação é",
+      "alternativas": [
+        "D Caixa 20.000; D Financiamentos 60.000; C Veículos 80.000.",
+        "D Veículos 80.000; C Caixa 80.000.",
+        "D Veículos 80.000; C Caixa 20.000; C Financiamentos 60.000.",
+        "D Veículos 20.000; D Financiamentos 60.000; C Caixa 80.000.",
+        "D Veículos 60.000; C Financiamentos 60.000."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Debita-se para onde o recurso foi (veículo); credita-se de onde ele veio (caixa e banco). Total de débitos = total de créditos.",
+        "raciocinio": "O dinheiro foi aplicado em um veículo de 80 mil: D Veículos 80.000. Ele veio de duas fontes: 20 mil do caixa (C Caixa) e 60 mil do financiamento, uma dívida nova (C Financiamentos). Um débito e dois créditos: 2ª fórmula.",
+        "pegadinha": "A opção A inverte tudo. A opção E esquece a entrada: o veículo entra pelo valor total, 80 mil, não só pela parte financiada."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "cont-12",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.5",
+      "topico": "Contas retificadoras",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "No plano de contas de uma empresa, a conta Depreciação Acumulada classifica-se como conta",
+      "alternativas": [
+        "de resultado, de natureza devedora.",
+        "do passivo não circulante, de natureza credora.",
+        "retificadora do ativo, de natureza credora.",
+        "do patrimônio líquido, de natureza credora.",
+        "do ativo imobilizado, de natureza devedora."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Conta retificadora tem natureza oposta ao grupo que reduz. Depreciação acumulada reduz o imobilizado, logo tem saldo credor.",
+        "raciocinio": "Um carro de 80 mil vai perdendo valor com o uso. Em vez de apagar o custo original, o plano de contas cria uma conta \"redutora\" que acumula esse desgaste: Veículos 80.000 (−) Depreciação acumulada 16.000 = 64.000.",
+        "pegadinha": "Despesa de depreciação (resultado, devedora) é outra conta: registra o desgaste do período. Depreciação acumulada não é dívida, então não é passivo."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "cont-13",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.6",
+      "topico": "Fórmulas de lançamento",
+      "fonte": { "tipo": "adaptada", "banca": "Cebraspe", "orgao": "PC-MA", "ano": 2026, "cargo": "Oficial Investigador de Polícia", "numero": 32, "gabarito": "preliminar" },
+      "enunciado": "Determinado ente contábil realizou a venda de um item de seu estoque por R$ 3 mil. O comprador pagou 50% no ato da compra e pagará o restante em 30 dias. Na operação, não foi embutido nenhum tipo de encargo financeiro, mas sobre ela incidiram tributos. Essa transação gerou dois lançamentos contábeis, um de baixa do estoque e outro de registro da venda.\nNessa situação hipotética, o lançamento de baixa do estoque e o de registro da venda são classificados, respectivamente, como",
+      "alternativas": [
+        "de primeira fórmula e de quarta fórmula.",
+        "de primeira fórmula e de segunda fórmula.",
+        "de segunda fórmula e de terceira fórmula.",
+        "de terceira fórmula e de quarta fórmula.",
+        "de quarta fórmula e de primeira fórmula."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "1ª fórmula: 1 débito e 1 crédito. 2ª: 1 débito e vários créditos. 3ª: vários débitos e 1 crédito. 4ª: vários débitos e vários créditos.",
+        "raciocinio": "Baixa do estoque: D CMV / C Estoque (1ª). Venda: D Caixa 1.500 e D Clientes 1.500, D Tributos sobre vendas / C Receita de vendas e C Tributos a recolher. Vários débitos e vários créditos: 4ª fórmula.",
+        "pegadinha": "Sem os tributos a venda seria 3ª fórmula (dois débitos, um crédito). O \"incidiram tributos\" acrescenta débito e crédito extras.",
+        "maisDetalhes": "Adaptação: no caderno original, as opções C e E eram idênticas (\"de segunda fórmula e de terceira fórmula\"). A opção E foi trocada para evitar a repetição. Gabarito preliminar: A."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "cont-14",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.6",
+      "topico": "Regime de competência x caixa",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Em dezembro, uma empresa: prestou serviços de R$ 50.000, dos quais recebeu R$ 30.000 em dezembro e receberá o restante em janeiro; pagou R$ 6.000 de aluguel referente aos meses de janeiro a março do ano seguinte; incorreu em salários de dezembro de R$ 15.000, a serem pagos em 5 de janeiro; e recebeu R$ 8.000 de adiantamento de cliente por serviço a ser prestado em fevereiro. Pelo regime de competência, o resultado de dezembro foi de",
+      "alternativas": [
+        "R$ 35.000.",
+        "R$ 32.000.",
+        "R$ 29.000.",
+        "R$ 43.000.",
+        "R$ 38.000."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Competência: receita entra quando é ganha e despesa quando é incorrida, não importa quando o dinheiro entra ou sai.",
+        "raciocinio": "Ganhou em dezembro: serviços de 50.000. Incorreu em dezembro: salários de 15.000. Resultado = 35.000. O aluguel pago é do ano seguinte (despesa antecipada, ativo) e o adiantamento é serviço ainda não prestado (passivo).",
+        "pegadinha": "32.000 é o regime de caixa (30.000 + 8.000 − 6.000). 29.000 lança o aluguel antecipado como despesa de dezembro."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "cont-15",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.6",
+      "topico": "Livros Diário e Razão",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "O livro de escrituração em que os lançamentos são agrupados por conta, permitindo acompanhar a movimentação e o saldo de cada conta individualmente, é o livro",
+      "alternativas": [
+        "Diário.",
+        "Razão.",
+        "Caixa.",
+        "de Inventário.",
+        "de Atas."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Diário: todos os fatos em ordem cronológica (dia a dia). Razão: os mesmos fatos separados por conta.",
+        "raciocinio": "O Diário é como o extrato completo do mês, linha após linha. O Razão pega esse extrato e separa por gaveta: tudo de Caixa junto, tudo de Fornecedores junto, mostrando o saldo de cada uma.",
+        "pegadinha": "O Diário é o livro obrigatório pelo Código Civil, mas organiza por data, não por conta. O livro Caixa só controla o dinheiro.",
+        "base": "Código Civil, arts. 1.180 e 1.184 (Diário: lançamentos por ordem cronológica)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "cont-16",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.7",
+      "topico": "Depreciação linear",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Em 1º/7/X1, uma empresa adquiriu uma máquina por R$ 120.000, com vida útil estimada de 10 anos e valor residual de R$ 20.000. Adotando-se o método linear, o valor contábil da máquina em 31/12/X1 é de",
+      "alternativas": [
+        "R$ 115.000.",
+        "R$ 110.000.",
+        "R$ 108.000.",
+        "R$ 114.000.",
+        "R$ 100.000."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Depreciação anual linear = (custo − valor residual) ÷ vida útil, proporcional aos meses de uso. Valor contábil = custo − depreciação acumulada.",
+        "raciocinio": "Valor depreciável = 120.000 − 20.000 = 100.000. Por ano: 10.000. De julho a dezembro são 6 meses: 5.000. Valor contábil = 120.000 − 5.000 = 115.000. Lançamento: D Despesa de depreciação / C Depreciação acumulada.",
+        "pegadinha": "110.000 considera o ano inteiro; 114.000 esquece o valor residual (12.000 × 6/12). O residual não é depreciado."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "cont-17",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.7",
+      "topico": "Pagamento com juros de mora",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Uma empresa pagou em dinheiro, com atraso, uma duplicata de R$ 10.000 devida a um fornecedor, acrescida de R$ 500 de juros de mora. O lançamento correto dessa operação é",
+      "alternativas": [
+        "D Fornecedores 10.500; C Caixa 10.500.",
+        "D Fornecedores 10.000; D Despesa de juros 500; C Caixa 10.500.",
+        "D Caixa 10.500; C Fornecedores 10.000; C Receita de juros 500.",
+        "D Fornecedores 10.000; C Caixa 10.000; C Despesa de juros 500.",
+        "D Despesa de juros 10.500; C Caixa 10.500."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Juros pagos por atraso são despesa financeira. A dívida original baixa pelo valor que estava registrado.",
+        "raciocinio": "Saem 10.500 do caixa (C Caixa). Para onde foram? 10.000 quitaram a dívida (D Fornecedores) e 500 viraram despesa de juros (D Despesa de juros). É fato misto diminutivo e lançamento de 3ª fórmula.",
+        "pegadinha": "Debitar Fornecedores por 10.500 baixaria uma dívida maior do que a existente. Despesa aumenta a débito, nunca a crédito."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "cont-18",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.7",
+      "topico": "ICMS recuperável na compra",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Uma empresa comercial, contribuinte do ICMS, comprou mercadorias para revenda por R$ 10.000, com ICMS de 18% incluso no preço, sendo o imposto recuperável. O valor a ser registrado em estoques é de",
+      "alternativas": [
+        "R$ 10.000.",
+        "R$ 11.800.",
+        "R$ 8.200.",
+        "R$ 1.800.",
+        "R$ 8.474."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Imposto recuperável não é custo: sai do estoque e vai para \"ICMS a recuperar\" (ativo).",
+        "raciocinio": "O ICMS é \"por dentro\": já está nos 10.000. ICMS = 18% × 10.000 = 1.800, que a empresa vai abater do ICMS das vendas. Estoque = 10.000 − 1.800 = 8.200. D Mercadorias 8.200 / D ICMS a recuperar 1.800 / C Fornecedores ou Caixa 10.000.",
+        "pegadinha": "11.800 soma o imposto como se fosse \"por fora\". 8.474 divide por 1,18, mas o ICMS incluso é calculado direto sobre o preço."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "cont-19",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.7",
+      "topico": "Variação cambial passiva",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Uma empresa obteve empréstimo de US$ 10.000 quando a taxa de câmbio era de R$ 5,00 por dólar. Na data do balanço, a taxa passou a R$ 5,40 por dólar. Acerca do ajuste a ser feito nessa data, assinale a opção correta.",
+      "alternativas": [
+        "Não há ajuste: o empréstimo permanece registrado por R$ 50.000 até a liquidação.",
+        "Reconhece-se receita de variação cambial de R$ 4.000, com débito em Empréstimos.",
+        "Reconhece-se despesa de variação cambial de R$ 4.000, com crédito em Empréstimos.",
+        "Reconhece-se despesa de variação cambial de R$ 54.000, com crédito em Caixa.",
+        "Reconhece-se despesa de variação cambial de R$ 4.000, com crédito em Caixa."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Dívida em moeda estrangeira é atualizada pelo câmbio da data do balanço. Se o dólar sobe, a dívida em reais cresce: variação cambial passiva (despesa).",
+        "raciocinio": "A dívida era 10.000 × 5,00 = 50.000; agora é 10.000 × 5,40 = 54.000. Ela aumentou 4.000 sem nenhum pagamento. D Variação cambial passiva (despesa) 4.000 / C Empréstimos 4.000.",
+        "pegadinha": "Nenhum dinheiro saiu ainda, então não se credita Caixa. E dólar alto é ruim para quem deve em dólar: despesa, não receita."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "cont-20",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.7",
+      "topico": "Provisões e contingências",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Uma empresa responde a uma reclamação trabalhista. Os advogados avaliam que a perda é provável e estimam com confiabilidade o valor de R$ 40.000. De acordo com as normas contábeis, a empresa deve",
+      "alternativas": [
+        "apenas divulgar o fato em nota explicativa, sem reconhecimento contábil.",
+        "não reconhecer nem divulgar nada até a sentença definitiva.",
+        "reconhecer um ativo contingente de R$ 40.000.",
+        "reconhecer uma provisão no passivo, com débito em despesa, de R$ 40.000.",
+        "reconhecer uma redução direta do capital social de R$ 40.000."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Provisão é passivo de prazo ou valor incerto. Perda provável + valor estimável = reconhece a provisão. Possível = só nota explicativa. Remota = nada.",
+        "raciocinio": "A obrigação já existe (o fato trabalhista ocorreu) e o pagamento é provável, então a despesa pertence a este período. D Despesa com provisão para contingências / C Provisão para contingências (passivo) 40.000.",
+        "pegadinha": "Divulgar só em nota é o tratamento da perda possível. Ativo contingente seria o caso de a empresa esperar receber algo.",
+        "base": "NBC TG 25 (CPC 25) – Provisões, Passivos Contingentes e Ativos Contingentes."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "cont-21",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.8",
+      "topico": "Erros não detectados no balancete",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "O balancete de verificação NÃO é capaz de revelar o erro consistente em",
+      "alternativas": [
+        "registrar um lançamento apenas a débito, sem o crédito correspondente.",
+        "lançar um débito de R$ 1.000 e o crédito correspondente de R$ 100.",
+        "debitar a conta Móveis e Utensílios, pelo valor correto, quando deveria ter sido debitada a conta Veículos.",
+        "transcrever para o balancete o saldo devedor de Caixa de R$ 5.000 como R$ 500.",
+        "transcrever o saldo devedor de uma conta na coluna de saldos credores."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "O balancete só confere se soma dos débitos = soma dos créditos. Erros que mantêm essa igualdade passam despercebidos.",
+        "raciocinio": "Debitar a conta errada pelo valor certo continua com débito = crédito, então o balancete \"fecha\". É como uma balança: ela mostra se os pratos estão iguais, não se você pôs o peso no prato certo.",
+        "pegadinha": "Todas as outras opções criam diferença entre o total devedor e o credor, e por isso o balancete acusa o erro."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "cont-22",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.8",
+      "topico": "Fechamento do balancete",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "O balancete de verificação de uma empresa apresentava os seguintes saldos, em milhares de reais: caixa, 15; clientes, 25; estoques, 40; móveis e utensílios, 50; despesas gerais, 30; fornecedores, 35; empréstimos, 20; receitas de vendas, 45; e capital social, X. Para que o balancete esteja fechado, X deve ser igual a",
+      "alternativas": [
+        "60.",
+        "45.",
+        "100.",
+        "160.",
+        "30."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "No balancete, total dos saldos devedores = total dos saldos credores. Devedores: ativo e despesas. Credores: passivo, PL e receitas.",
+        "raciocinio": "Devedores: 15 + 25 + 40 + 50 + 30 = 160. Credores: 35 + 20 + 45 + X = 100 + X. Igualando: X = 60.",
+        "pegadinha": "Se você esquecer de pôr a despesa entre os devedores, chega a 130 − 100 = 30. Despesa tem saldo devedor, como o ativo."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "cont-23",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.9",
+      "topico": "Ativo circulante",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-MA", "ano": 2026, "cargo": "Oficial Investigador de Polícia", "numero": 33, "gabarito": "preliminar" },
+      "enunciado": "No balanço patrimonial, direitos com realização prevista para até doze meses da data de encerramento desse balanço compõem o ativo",
+      "alternativas": [
+        "imobilizado.",
+        "circulante.",
+        "intangível.",
+        "realizável a longo prazo.",
+        "investimentos."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Circulante = realiza (vira dinheiro) ou vence até 12 meses após o balanço. Depois disso: não circulante.",
+        "raciocinio": "Pense no ativo como uma fila por rapidez de virar dinheiro: primeiro o circulante (caixa, clientes, estoques), depois o realizável a longo prazo, os investimentos, o imobilizado e o intangível.",
+        "pegadinha": "Realizável a longo prazo é justamente o que se realiza após o fim do exercício seguinte. Imobilizado e intangível são bens de uso, não direitos a receber.",
+        "base": "Lei 6.404/1976, art. 179, I."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "cont-24",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.9",
+      "topico": "Patrimônio líquido no balanço",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Assinale a opção que apresenta conta integrante do patrimônio líquido no balanço patrimonial.",
+      "alternativas": [
+        "dividendos a pagar",
+        "reservas de lucros",
+        "provisão para férias",
+        "depreciação acumulada",
+        "empréstimos de sócios a longo prazo"
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "O PL reúne capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria e prejuízos acumulados.",
+        "raciocinio": "PL é o que pertence aos donos. Reservas de lucros são lucros que os sócios deixaram dentro da empresa, por isso continuam sendo deles.",
+        "pegadinha": "Dividendos já declarados e ainda não pagos viram dívida com os sócios: passivo. Empréstimo de sócio também é dívida, não capital.",
+        "base": "Lei 6.404/1976, art. 178, § 2º, III, e art. 182."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "cont-25",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.10",
+      "topico": "Composição da DRE",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-MA", "ano": 2026, "cargo": "Oficial Investigador de Polícia", "numero": 34, "gabarito": "preliminar" },
+      "enunciado": "Na composição da demonstração do resultado do exercício, é possível encontrar",
+      "alternativas": [
+        "parcelas de reavaliação de ativos intangíveis.",
+        "custo dos produtos, das mercadorias e dos serviços vendidos.",
+        "parcelas de reavaliação de ativos imobilizados.",
+        "ganhos atuariais em planos de pensão com benefício definido.",
+        "perdas atuariais em planos de pensão com benefício definido."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "A DRE mostra receitas, custos e despesas do período: receita líquida − custo das vendas = lucro bruto, e assim por diante.",
+        "raciocinio": "A DRE responde \"quanto ganhei e quanto gastei para ganhar\". O custo do que foi vendido (CMV, CPV, CSP) está no coração dela, logo abaixo da receita líquida.",
+        "pegadinha": "Reavaliação e ganhos ou perdas atuariais não passam pela DRE: vão para outros resultados abrangentes (no PL). Além disso, a lei atual veda novas reavaliações.",
+        "base": "Lei 6.404/1976, art. 187, II."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "cont-26",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.10",
+      "topico": "Lucro bruto na DRE",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Uma empresa apresentou, no exercício, os seguintes dados, em reais: receita bruta de vendas, 200.000; devoluções de vendas, 10.000; ICMS sobre vendas, 30.000; custo das mercadorias vendidas, 90.000; despesas administrativas e de vendas, 40.000. O lucro bruto dessa empresa foi de",
+      "alternativas": [
+        "R$ 70.000.",
+        "R$ 110.000.",
+        "R$ 30.000.",
+        "R$ 80.000.",
+        "R$ 100.000."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Receita bruta − deduções (devoluções, abatimentos, tributos sobre vendas) = receita líquida. Receita líquida − CMV = lucro bruto.",
+        "raciocinio": "Receita líquida = 200.000 − 10.000 − 30.000 = 160.000. Lucro bruto = 160.000 − 90.000 = 70.000. As despesas administrativas e de vendas só entram depois, para chegar ao resultado operacional (30.000).",
+        "pegadinha": "30.000 é o resultado depois das despesas operacionais, não o lucro bruto. 110.000 esquece as deduções da receita.",
+        "base": "Lei 6.404/1976, art. 187, I a III."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "cont-27",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.11",
+      "topico": "Características qualitativas fundamentais",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "De acordo com a Estrutura Conceitual para Relatório Financeiro adotada pelas Normas Brasileiras de Contabilidade, são características qualitativas fundamentais da informação contábil útil",
+      "alternativas": [
+        "a comparabilidade e a verificabilidade.",
+        "a tempestividade e a compreensibilidade.",
+        "a relevância e a representação fidedigna.",
+        "a prudência e o conservadorismo.",
+        "a materialidade e o custo."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Fundamentais: relevância e representação fidedigna. De melhoria: comparabilidade, verificabilidade, tempestividade e compreensibilidade.",
+        "raciocinio": "Para ser útil, a informação precisa, antes de tudo, importar para a decisão (relevância) e retratar a realidade como ela é (fidedigna). As de melhoria só tornam melhor uma informação que já é útil.",
+        "pegadinha": "Comparabilidade, verificabilidade, tempestividade e compreensibilidade são reais, mas de melhoria. Materialidade é um aspecto da relevância, e custo é uma restrição.",
+        "base": "NBC TG Estrutura Conceitual (CPC 00 R2), itens 2.5 e 2.23."
+      },
+      "dificuldade": 2
+    },
+
+    {
+      "id": "est-01",
+      "materia": "estatistica",
+      "editalRef": "estatistica.1",
+      "topico": "Média, mediana e moda",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "O número de ocorrências registradas em uma delegacia em nove dias foi: 2, 3, 3, 5, 7, 8, 8, 8, 10. A média, a mediana e a moda desses dados são, respectivamente,",
+      "alternativas": [
+        "6, 7 e 8.",
+        "6, 8 e 7.",
+        "7, 6 e 8.",
+        "6, 7 e 3.",
+        "8, 7 e 6."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Média: soma ÷ quantidade. Mediana: valor do meio com os dados ordenados. Moda: valor que mais se repete.",
+        "raciocinio": "Soma = 54; 54 ÷ 9 = 6. Com 9 valores ordenados, o do meio é o 5º: 7. O 8 aparece três vezes, então a moda é 8.",
+        "pegadinha": "O 3 aparece duas vezes, mas o 8 aparece três. A mediana é a posição central (5º valor), não o valor que aparece no meio da lista sem ordenar."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "est-02",
+      "materia": "estatistica",
+      "editalRef": "estatistica.1",
+      "topico": "Variância amostral",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Uma amostra aleatória de cinco processos apresentou os seguintes tempos de tramitação, em meses: 4, 6, 8, 10 e 12. A variância amostral desses dados é igual a",
+      "alternativas": [
+        "10.",
+        "8.",
+        "40.",
+        "√10.",
+        "2√2."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Variância amostral: soma dos quadrados dos desvios em relação à média, dividida por (n − 1).",
+        "raciocinio": "Média = 40 ÷ 5 = 8. Desvios: −4, −2, 0, 2, 4. Quadrados: 16 + 4 + 0 + 4 + 16 = 40. Dividindo por n − 1 = 4: variância = 10. O desvio padrão seria √10 ≈ 3,16.",
+        "pegadinha": "8 é a variância populacional (divide por n = 5). Como o enunciado fala em amostra, divide-se por n − 1. √10 é o desvio padrão, não a variância."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "est-03",
+      "materia": "estatistica",
+      "editalRef": "estatistica.1",
+      "topico": "Propriedades da média e do desvio",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Uma variável X tem média 10 e desvio padrão 4. Se Y = 2X + 3, então a média e o desvio padrão de Y são, respectivamente,",
+      "alternativas": [
+        "23 e 8.",
+        "23 e 11.",
+        "20 e 8.",
+        "23 e 16.",
+        "26 e 8."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Somar constante muda a média, mas não o desvio. Multiplicar por k multiplica a média e o desvio por k (e a variância por k²).",
+        "raciocinio": "Média: 2 × 10 + 3 = 23. Desvio: somar 3 a todos só desloca os dados, sem espalhá-los; multiplicar por 2 dobra a distância entre eles. Desvio = 2 × 4 = 8.",
+        "pegadinha": "11 aplica o +3 também ao desvio. 16 confunde: quem quadruplica é a variância (de 16 para 64), não o desvio padrão."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "est-04",
+      "materia": "estatistica",
+      "editalRef": "estatistica.1",
+      "topico": "Coeficiente de variação",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Em um grupo A, a média de idade é 50 anos, com desvio padrão de 10 anos. Em um grupo B, a média de um índice é 200 pontos, com desvio padrão de 30 pontos. Com base no coeficiente de variação, assinale a opção correta.",
+      "alternativas": [
+        "O grupo A é relativamente mais homogêneo, pois tem menor desvio padrão.",
+        "O grupo B é relativamente mais homogêneo, pois seu coeficiente de variação (15%) é menor que o de A (20%).",
+        "Os dois grupos têm a mesma dispersão relativa.",
+        "Não é possível comparar os grupos, pois as unidades de medida são diferentes.",
+        "O grupo B é relativamente mais disperso, pois seu coeficiente de variação é 6,67."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "CV = desvio padrão ÷ média. É uma medida relativa, sem unidade, que permite comparar a dispersão de grupos diferentes. Menor CV = mais homogêneo.",
+        "raciocinio": "CV(A) = 10 ÷ 50 = 20%. CV(B) = 30 ÷ 200 = 15%. Um desvio de 30 é pequeno perto de uma média de 200; um desvio de 10 é grande perto de 50.",
+        "pegadinha": "Comparar desvios absolutos engana quando as médias são diferentes. Por não ter unidade, o CV serve justamente para comparar unidades diferentes."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "est-05",
+      "materia": "estatistica",
+      "editalRef": "estatistica.1",
+      "topico": "Quartis e valores discrepantes",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Em um conjunto de dados, o primeiro quartil é 20 e o terceiro quartil é 40. Adotando-se o critério usual do diagrama de caixa (boxplot), segundo o qual são discrepantes os valores situados a mais de 1,5 amplitude interquartil abaixo de Q1 ou acima de Q3, assinale a opção que apresenta um valor discrepante.",
+      "alternativas": [
+        "−5",
+        "12",
+        "45",
+        "68",
+        "75"
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Amplitude interquartil (AIQ) = Q3 − Q1. Cercas: Q1 − 1,5·AIQ e Q3 + 1,5·AIQ. Fora delas, valor discrepante (outlier).",
+        "raciocinio": "AIQ = 40 − 20 = 20; 1,5 × 20 = 30. Cerca inferior: 20 − 30 = −10. Cerca superior: 40 + 30 = 70. Só 75 fica fora do intervalo [−10, 70].",
+        "pegadinha": "45 está acima de Q3, mas isso não basta: precisa passar da cerca de 70. O −5 é negativo, mas ainda está acima de −10."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "est-06",
+      "materia": "estatistica",
+      "editalRef": "estatistica.1",
+      "topico": "Assimetria",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Em uma distribuição de salários, a moda é R$ 2.000, a mediana é R$ 2.500 e a média é R$ 3.400, com desvio padrão de R$ 1.000. Acerca dessa distribuição, assinale a opção correta.",
+      "alternativas": [
+        "A distribuição é simétrica.",
+        "A distribuição tem assimetria negativa, com cauda longa à esquerda.",
+        "A distribuição tem assimetria positiva, com cauda longa à direita, e o primeiro coeficiente de Pearson é 1,4.",
+        "A distribuição tem assimetria positiva, e o primeiro coeficiente de Pearson é −1,4.",
+        "Não é possível avaliar a assimetria sem conhecer os quartis."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Média > mediana > moda: assimetria positiva (cauda à direita). Média < mediana < moda: negativa. Pearson: (média − moda) ÷ desvio padrão.",
+        "raciocinio": "Poucos salários muito altos \"puxam\" a média para cima, formando uma cauda longa à direita. Pearson = (3.400 − 2.000) ÷ 1.000 = 1,4, positivo.",
+        "pegadinha": "O sinal do coeficiente acompanha a assimetria: média acima da moda dá valor positivo. Quartis são uma alternativa (Bowley), não uma exigência."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "est-07",
+      "materia": "estatistica",
+      "editalRef": "estatistica.1",
+      "topico": "Curtose",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Em uma distribuição, Q1 = 30, Q3 = 50, P10 = 10 e P90 = 70. Usando o coeficiente percentílico de curtose K = (Q3 − Q1) / [2(P90 − P10)] e o valor de referência 0,263 da curva normal, essa distribuição é classificada como",
+      "alternativas": [
+        "mesocúrtica, pois K ≈ 0,263.",
+        "platicúrtica, pois K ≈ 0,167.",
+        "leptocúrtica, pois K ≈ 0,167.",
+        "platicúrtica, pois K ≈ 0,333.",
+        "leptocúrtica, pois K ≈ 0,333."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Curtose mede o \"achatamento\". Pelo coeficiente percentílico: K = 0,263 mesocúrtica; K < 0,263 leptocúrtica (pontuda); K > 0,263 platicúrtica (achatada).",
+        "raciocinio": "K = (50 − 30) ÷ [2 × (70 − 10)] = 20 ÷ 120 ≈ 0,167. Os 50% centrais estão concentrados num intervalo estreito comparado às caudas: pico alto, distribuição leptocúrtica.",
+        "pegadinha": "A conta está certa em B, mas a classificação inverte: K menor que 0,263 é leptocúrtica. Dica: \"lepto\" = magro, alto; \"plati\" = prato, achatado."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "est-08",
+      "materia": "estatistica",
+      "editalRef": "estatistica.1",
+      "topico": "Escolha do gráfico",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Para representar a distribuição das idades de 500 custodiados, agrupadas em classes de 5 anos (18 a 23, 23 a 28 etc.), o gráfico mais adequado é o",
+      "alternativas": [
+        "gráfico de setores.",
+        "histograma.",
+        "gráfico de dispersão.",
+        "gráfico de linhas (série temporal).",
+        "pictograma."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Histograma: variável quantitativa contínua agrupada em classes, com retângulos encostados cuja área representa a frequência.",
+        "raciocinio": "Idade é número contínuo, e as classes são faixas seguidas (18 a 23, 23 a 28...). Os retângulos colados mostram que não há \"buraco\" entre uma faixa e outra.",
+        "pegadinha": "Setores (pizza) servem para partes de um todo em categorias, como tipos de crime. Dispersão relaciona duas variáveis; linhas mostram evolução no tempo."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "est-09",
+      "materia": "estatistica",
+      "editalRef": "estatistica.1",
+      "topico": "Média de dados agrupados",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "A tabela de frequências do tempo de atendimento (em minutos) de 20 ocorrências é: de 0 a 10, 4 ocorrências; de 10 a 20, 6; de 20 a 30, 8; de 30 a 40, 2. Usando os pontos médios das classes, o tempo médio estimado de atendimento é de",
+      "alternativas": [
+        "19 minutos.",
+        "20 minutos.",
+        "17,5 minutos.",
+        "25 minutos.",
+        "18 minutos."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Em dados agrupados, cada classe é representada pelo seu ponto médio; a média é a soma de (ponto médio × frequência) dividida pelo total.",
+        "raciocinio": "Pontos médios: 5, 15, 25, 35. Produtos: 5×4 = 20; 15×6 = 90; 25×8 = 200; 35×2 = 70. Soma = 380; 380 ÷ 20 = 19.",
+        "pegadinha": "20 é a média simples dos pontos médios (80 ÷ 4), sem ponderar pela frequência. Classes com mais ocorrências pesam mais."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "est-10",
+      "materia": "estatistica",
+      "editalRef": "estatistica.1",
+      "topico": "Tipos de variáveis",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Em um cadastro de investigados, foram registradas diversas variáveis. Assinale a opção em que a variável está corretamente classificada.",
+      "alternativas": [
+        "número de passagens pela polícia: quantitativa contínua",
+        "tipo sanguíneo: qualitativa ordinal",
+        "escolaridade (fundamental, médio, superior): qualitativa ordinal",
+        "peso, em quilogramas: quantitativa discreta",
+        "CEP da residência: quantitativa contínua"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Qualitativa: categorias (nominal sem ordem; ordinal com ordem). Quantitativa: números (discreta = contagem; contínua = medição).",
+        "raciocinio": "Escolaridade tem categorias com ordem natural (fundamental < médio < superior): qualitativa ordinal. Já tipo sanguíneo não tem ordem: nominal.",
+        "pegadinha": "Número de passagens é contagem (discreta); peso é medição (contínua). CEP é número, mas só identifica: não faz sentido somar CEPs, então é qualitativa."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "est-11",
+      "materia": "estatistica",
+      "editalRef": "estatistica.2",
+      "topico": "Esperança de variável discreta",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-MA", "ano": 2026, "cargo": "Oficial Investigador de Polícia", "numero": 35, "gabarito": "preliminar" },
+      "enunciado": "O tempo T, em horas, até o acionamento acidental de um alarme de segurança em determinada instalação segue uma distribuição exponencial com média de 20 horas. Por limitações práticas, no entanto, esse tempo é registrado pelo número de horas completas transcorridas até o acionamento do alarme, sendo representado por uma variável aleatória discreta Y, para y ∈ {0, 1, 2, …}, definida por\nP(Y = y) = P(y ≤ T < y + 1).\nNessa situação hipotética, o valor esperado da variável aleatória Y, em horas, é igual a",
+      "alternativas": [
+        "19.",
+        "20.",
+        "21.",
+        "e^0,05 / (e^0,05 − 1).",
+        "1 / (e^0,05 − 1)."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Para Y inteira e não negativa, E(Y) = soma de P(Y ≥ y), para y = 1, 2, 3… Na exponencial, P(T ≥ t) = e^(−λt), com λ = 1/média.",
+        "raciocinio": "λ = 1/20 = 0,05. P(Y ≥ y) = P(T ≥ y) = e^(−0,05y). Somando a progressão geométrica: e^(−0,05) ÷ (1 − e^(−0,05)) = 1 ÷ (e^0,05 − 1) ≈ 19,5 horas.",
+        "pegadinha": "Arredondar para baixo as horas tira, em média, cerca de meia hora: E(Y) ≈ 19,5, não exatamente 19 nem 20. A opção D vale cerca de 20,5.",
+        "maisDetalhes": "Y é o arredondamento para baixo de T, e tem distribuição geométrica com probabilidade de \"sucesso\" p = 1 − e^(−0,05). Questão mais avançada que o edital da PC-TO detalha (lá aparecem só definições, axiomas, condicional e independência), mas cobrada pelo Cebraspe em prova de investigador em 2026."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "est-12",
+      "materia": "estatistica",
+      "editalRef": "estatistica.2.1",
+      "topico": "União e complemento de eventos",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Em um presídio, 50% dos detentos têm condenação por furto, 40% têm condenação por roubo e 20% têm condenação por ambos os crimes. Escolhendo-se um detento ao acaso, a probabilidade de que ele não tenha condenação nem por furto nem por roubo é de",
+      "alternativas": [
+        "30%.",
+        "10%.",
+        "70%.",
+        "50%.",
+        "20%."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "P(A ou B) = P(A) + P(B) − P(A e B). \"Nenhum dos dois\" é o complemento: 1 − P(A ou B).",
+        "raciocinio": "Furto ou roubo: 50% + 40% − 20% = 70%. Subtrai-se os 20% porque quem tem os dois foi contado duas vezes. Nenhum: 100% − 70% = 30%.",
+        "pegadinha": "10% vem de somar 50% + 40% = 90% sem descontar a interseção, contando duas vezes quem tem as duas condenações."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "est-13",
+      "materia": "estatistica",
+      "editalRef": "estatistica.2.1",
+      "topico": "Probabilidade pelo complementar",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Lançando-se dois dados comuns, honestos, de seis faces, a probabilidade de se obter pelo menos um número 6 é igual a",
+      "alternativas": [
+        "1/3.",
+        "11/36.",
+        "1/36.",
+        "25/36.",
+        "1/6."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "\"Pelo menos um\" costuma sair mais fácil pelo complementar: 1 − P(nenhum).",
+        "raciocinio": "Nenhum 6 em um dado: 5/6. Em dois dados independentes: 5/6 × 5/6 = 25/36. Pelo menos um 6: 1 − 25/36 = 11/36.",
+        "pegadinha": "1/3 = 1/6 + 1/6 conta duas vezes o resultado (6, 6). Dá para conferir contando: são 11 pares com algum 6, dos 36 possíveis."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "est-14",
+      "materia": "estatistica",
+      "editalRef": "estatistica.2.1",
+      "topico": "Axiomas da probabilidade",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Sejam A e B eventos de um mesmo espaço amostral. Assinale a opção que apresenta valores IMPOSSÍVEIS para P(A), P(B) e P(A ∩ B), respectivamente, à luz dos axiomas da probabilidade.",
+      "alternativas": [
+        "0,6; 0,5; 0,3",
+        "0,2; 0,3; 0",
+        "0,7; 0,7; 0,5",
+        "0,6; 0,5; 0,05",
+        "0,9; 0,1; 0,1"
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Toda probabilidade fica entre 0 e 1, inclusive a da união: P(A ∪ B) = P(A) + P(B) − P(A ∩ B) ≤ 1.",
+        "raciocinio": "Na opção D: 0,6 + 0,5 − 0,05 = 1,05. Uma probabilidade maior que 1 viola os axiomas. Nas demais, a união dá 0,8; 0,5; 0,9 e 0,9, e a interseção nunca passa do menor evento.",
+        "pegadinha": "Na opção B, P(A ∩ B) = 0 é permitido: só significa eventos mutuamente exclusivos. Na E, B está todo contido em A, o que também é possível."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "est-15",
+      "materia": "estatistica",
+      "editalRef": "estatistica.2.2",
+      "topico": "Probabilidade condicional",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "De 200 ocorrências registradas em um mês, 120 foram furtos (80 diurnos e 40 noturnos) e 80 foram roubos (30 diurnos e 50 noturnos). Sabendo-se que uma ocorrência escolhida ao acaso foi noturna, a probabilidade de ela ser um roubo é igual a",
+      "alternativas": [
+        "5/8.",
+        "1/4.",
+        "5/9.",
+        "9/20.",
+        "2/5."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "P(A | B) = P(A e B) ÷ P(B). Na prática: \"dado que\" diminui o universo para só os casos de B.",
+        "raciocinio": "O universo agora são só as noturnas: 40 + 50 = 90. Dessas, 50 são roubos. P(roubo | noturna) = 50/90 = 5/9 ≈ 55,6%.",
+        "pegadinha": "5/8 = 50/80 é o contrário: P(noturna | roubo). A ordem importa: o que vem depois da barra é o novo universo."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "est-16",
+      "materia": "estatistica",
+      "editalRef": "estatistica.2.2",
+      "topico": "Teorema de Bayes",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Em uma blitz, 10% dos motoristas abordados estão alcoolizados. O teste usado dá resultado positivo para 90% dos alcoolizados e para 5% dos não alcoolizados. Se o teste de um motorista deu positivo, a probabilidade de que ele esteja de fato alcoolizado é de, aproximadamente,",
+      "alternativas": [
+        "90%.",
+        "66,7%.",
+        "95%.",
+        "13,5%.",
+        "9%."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Bayes: P(alcoolizado | positivo) = verdadeiros positivos ÷ todos os positivos.",
+        "raciocinio": "Pense em 1.000 motoristas: 100 alcoolizados, dos quais 90 dão positivo; 900 sóbrios, dos quais 45 dão positivo (5%). Positivos = 135. Alcoolizados entre eles: 90/135 = 2/3 ≈ 66,7%.",
+        "pegadinha": "90% é P(positivo | alcoolizado), a pergunta invertida. 13,5% é a chance de dar positivo, não a de estar alcoolizado."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "est-17",
+      "materia": "estatistica",
+      "editalRef": "estatistica.2.2",
+      "topico": "Eventos independentes",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Dois peritos analisam, de forma independente, um mesmo vestígio. A probabilidade de o primeiro identificar o autor é de 0,3, e a de o segundo identificá-lo é de 0,4. A probabilidade de pelo menos um deles identificar o autor é igual a",
+      "alternativas": [
+        "0,70.",
+        "0,12.",
+        "0,58.",
+        "0,82.",
+        "0,88."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Independentes: P(A e B) = P(A) × P(B). Pelo menos um: 1 − P(nenhum).",
+        "raciocinio": "Nenhum identifica: 0,7 × 0,6 = 0,42. Pelo menos um: 1 − 0,42 = 0,58. Conferindo pela união: 0,3 + 0,4 − 0,3 × 0,4 = 0,58.",
+        "pegadinha": "0,70 é a soma simples, que conta duas vezes o caso em que ambos identificam (0,12). 0,12 é a chance de ambos acertarem, não de pelo menos um."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "est-18",
+      "materia": "estatistica",
+      "editalRef": "estatistica.2.2",
+      "topico": "Exclusivos x independentes",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Sejam A e B eventos com P(A) = 0,3 e P(B) = 0,5, mutuamente exclusivos. Acerca desses eventos, assinale a opção correta.",
+      "alternativas": [
+        "A e B são independentes, pois a ocorrência de um não tem relação com o outro.",
+        "P(A ∩ B) = 0,15.",
+        "A e B não são independentes, pois P(A ∩ B) = 0 ≠ P(A) × P(B).",
+        "P(A ∪ B) = 0,65.",
+        "P(A | B) = 0,3."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Mutuamente exclusivos (não ocorrem juntos) com probabilidades positivas NUNCA são independentes.",
+        "raciocinio": "Se A ocorreu, B certamente não ocorreu: saber de A muda tudo sobre B, e isso é dependência. Pela conta: P(A ∩ B) = 0, mas P(A) × P(B) = 0,15.",
+        "pegadinha": "\"Exclusivos\" e \"independentes\" soam parecidos, mas são quase opostos. Aqui P(A ∪ B) = 0,8 (sem interseção) e P(A | B) = 0."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "est-19",
+      "materia": "estatistica",
+      "editalRef": "estatistica.3.1",
+      "topico": "Amostragem estratificada ótima",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-MA", "ano": 2026, "cargo": "Oficial Investigador de Polícia", "numero": 38, "gabarito": "preliminar" },
+      "enunciado": "Um órgão de segurança pública pretende realizar um levantamento para estimar a proporção de estabelecimentos comerciais que possuem sistemas de videomonitoramento em determinado município. Para isso, os estabelecimentos foram classificados em três grupos, conforme seu porte econômico. De cada grupo será selecionada uma amostra aleatória simples, cujo tamanho será definido considerando-se tanto a quantidade de estabelecimentos pertencentes ao grupo quanto a variabilidade da característica investigada, de modo a minimizar a variância do estimador, para um tamanho total de amostra fixado e supondo custos unitários de coleta iguais em todos os grupos.\nNessa situação hipotética, o plano amostral descrito corresponde à amostragem",
+      "alternativas": [
+        "sistemática.",
+        "estratificada com alocação proporcional.",
+        "estratificada com alocação ótima de Neyman.",
+        "aleatória simples.",
+        "por conglomerados."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Estratificada: sorteia-se dentro de cada grupo. Proporcional: só pelo tamanho do estrato. Neyman (ótima): tamanho × variabilidade, minimizando a variância.",
+        "raciocinio": "Grupos por porte, com sorteio em cada um: estratificada. Como o tamanho da amostra de cada grupo considera também a variabilidade, buscando a menor variância com custos iguais, é a alocação de Neyman.",
+        "pegadinha": "A proporcional usaria só a quantidade de estabelecimentos de cada grupo. O detalhe \"variabilidade\" é o que aponta para Neyman."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "est-20",
+      "materia": "estatistica",
+      "editalRef": "estatistica.3.1",
+      "topico": "Amostragem sistemática",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "De uma lista numerada de 1.200 inquéritos policiais, deseja-se extrair uma amostra sistemática de 60 inquéritos. Se o ponto de partida sorteado for o inquérito de número 7, o quinto inquérito da amostra será o de número",
+      "alternativas": [
+        "27.",
+        "67.",
+        "87.",
+        "100.",
+        "107."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Sistemática: intervalo k = N ÷ n; sorteia-se o início entre 1 e k e depois pula-se de k em k.",
+        "raciocinio": "k = 1.200 ÷ 60 = 20. Sequência: 7, 27, 47, 67, 87… O 5º elemento é 7 + 4 × 20 = 87.",
+        "pegadinha": "67 é o 4º elemento e 107, o 6º. Do 1º ao 5º elemento há só 4 saltos, não 5."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "est-21",
+      "materia": "estatistica",
+      "editalRef": "estatistica.3.1",
+      "topico": "Amostragem por conglomerados",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Para estimar a sensação de segurança em um bairro, um pesquisador sorteou aleatoriamente 15 quarteirões e entrevistou todos os moradores dos quarteirões sorteados. Esse procedimento caracteriza amostragem",
+      "alternativas": [
+        "aleatória simples.",
+        "estratificada proporcional.",
+        "sistemática.",
+        "por conglomerados.",
+        "por cotas."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Conglomerados: sorteiam-se grupos inteiros (quarteirões, escolas) e pesquisam-se todos ou parte dos seus elementos.",
+        "raciocinio": "A unidade sorteada foi o quarteirão, não o morador. Cada quarteirão é um \"cacho\" de moradores. Isso barateia a coleta, porque o entrevistador não precisa percorrer o bairro todo.",
+        "pegadinha": "Na estratificada, sorteia-se gente DE TODOS os grupos. Aqui, só alguns quarteirões entram, e por inteiro: isso é conglomerado."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "est-22",
+      "materia": "estatistica",
+      "editalRef": "estatistica.3.1",
+      "topico": "Estratificada proporcional",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Uma corregedoria pretende entrevistar 200 servidores lotados em três delegacias, com 600, 300 e 100 servidores, respectivamente, utilizando amostragem estratificada com alocação proporcional. O número de servidores a serem entrevistados em cada delegacia será, respectivamente,",
+      "alternativas": [
+        "67, 67 e 66.",
+        "120, 60 e 20.",
+        "100, 60 e 40.",
+        "60, 30 e 10.",
+        "150, 40 e 10."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Alocação proporcional: cada estrato recebe a mesma fração da amostra que tem na população.",
+        "raciocinio": "Total = 1.000 servidores; a amostra é 200, ou seja, 20% de cada estrato. 20% de 600 = 120; de 300 = 60; de 100 = 20. Soma: 200.",
+        "pegadinha": "67, 67 e 66 é alocação igual (uniforme), não proporcional. 60, 30 e 10 usa 10%, e a soma não chega a 200."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "est-23",
+      "materia": "estatistica",
+      "editalRef": "estatistica.3.2",
+      "topico": "Erro padrão de proporção",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-MA", "ano": 2026, "cargo": "Oficial Investigador de Polícia", "numero": 36, "gabarito": "preliminar" },
+      "enunciado": "Uma pesquisa de opinião sobre o conhecimento da comunidade a respeito dos canais oficiais de atendimento de um órgão público investigou o acesso dos residentes às redes sociais, utilizadas para divulgar informações sobre os serviços prestados pelo órgão. Os resultados mostraram que 20% dos 400 residentes selecionados por amostragem aleatória simples não possuíam acesso a redes sociais.\nConsiderando uma população de tamanho infinito, assinale a opção que apresenta corretamente, em pontos percentuais, o erro padrão estimado do percentual de residentes que não possuíam acesso a redes sociais na situação hipotética apresentada.",
+      "alternativas": [
+        "2",
+        "5",
+        "16",
+        "20",
+        "40"
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Erro padrão de uma proporção: √[p(1 − p) / n]. Ele diminui quando a amostra cresce.",
+        "raciocinio": "p = 0,2, então 1 − p = 0,8. p(1 − p) = 0,16. Dividindo por 400: 0,0004. Raiz: 0,02, ou seja, 2 pontos percentuais.",
+        "pegadinha": "16 é só p(1 − p) em porcentagem, sem dividir por n nem tirar a raiz. 20 é a própria proporção estimada, não o erro."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "est-24",
+      "materia": "estatistica",
+      "editalRef": "estatistica.3.2",
+      "topico": "Tamanho amostral para proporção",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Deseja-se estimar a proporção de cidadãos que confiam na polícia, com margem de erro de 5 pontos percentuais e nível de confiança associado a z = 2, sem nenhuma informação prévia sobre a proporção. Considerando uma população muito grande e a fórmula n = z²·p(1 − p)/E², o tamanho mínimo da amostra é",
+      "alternativas": [
+        "100.",
+        "200.",
+        "400.",
+        "800.",
+        "1.600."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Sem informação prévia, usa-se p = 0,5, que dá o maior p(1 − p) = 0,25 e garante a amostra mais segura.",
+        "raciocinio": "n = 2² × 0,25 ÷ 0,05² = 4 × 0,25 ÷ 0,0025 = 1 ÷ 0,0025 = 400.",
+        "pegadinha": "200 esquece de elevar z ao quadrado. 1.600 esquece o fator p(1 − p) = 0,25."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "est-25",
+      "materia": "estatistica",
+      "editalRef": "estatistica.3.2",
+      "topico": "Erro amostral e tamanho da amostra",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Em uma pesquisa por amostragem aleatória simples, mantidos o nível de confiança e a variabilidade da população (suposta muito grande), deseja-se reduzir à metade a margem de erro. Para isso, o tamanho da amostra deve ser",
+      "alternativas": [
+        "dobrado.",
+        "reduzido à metade.",
+        "mantido, pois a margem de erro não depende do tamanho da amostra.",
+        "quadruplicado.",
+        "aumentado em 50%."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "A margem de erro é proporcional a 1/√n. Logo, n é proporcional a 1/E²: dividir o erro por 2 multiplica n por 4.",
+        "raciocinio": "Na fórmula n = z²·p(1 − p)/E², trocar E por E/2 faz E² virar E²/4. Dividir por um quarto é multiplicar por 4. Precisão custa caro: o dobro de precisão exige o quádruplo de entrevistas.",
+        "pegadinha": "Dobrar a amostra reduz o erro só para cerca de 71% (1/√2), não para a metade. A raiz quadrada é que engana."
+      },
+      "dificuldade": 2
+    }
+  ]
+}

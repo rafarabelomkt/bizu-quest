@@ -1,0 +1,1143 @@
+{
+  "arquivo": "legislacao-especial",
+  "descricao": "Legislação Especial – Lei TO 3.461/2019 (Estatuto da PC-TO), Lei 14.735/2023 (Lei Orgânica Nacional das Polícias Civis) e Lei TO 4.653/2025 (adaptação)",
+  "questoes": [
+    {
+      "id": "leg-01",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Concurso, estabilidade e exoneração",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-MA",
+        "ano": 2026,
+        "cargo": "Oficial Investigador de Polícia",
+        "numero": 65,
+        "gabarito": "preliminar"
+      },
+      "enunciado": "Uma bacharela em direito foi aprovada em concurso público para o cargo de delegada de polícia civil e tomou posse. Dois anos depois, pediu exoneração para assumir outro cargo público. Considerando essa situação hipotética e as disposições da Lei n.º 14.735/2023, assinale a opção correta.",
+      "alternativas": [
+        "A investidura da servidora poderia ter ocorrido em classe intermediária do cargo de delegado, conforme sua classificação final no concurso.",
+        "Para ter sido aprovada ao cargo de delegada, a candidata deve ter tido de comprovar, no momento da inscrição definitiva no concurso, que já tinha três anos de atividade jurídica ou policial.",
+        "A servidora já havia adquirido estabilidade no cargo, pois a estabilidade do policial civil se dá após dois anos de efetivo exercício.",
+        "Cabe à Ordem dos Advogados do Brasil, que deve participar de todas as fases do concurso para o cargo de delegado, definir os requisitos para a classificação de atividade como jurídica.",
+        "A servidora deverá ressarcir ao erário os gastos com sua formação, proporcionalmente ao tempo de serviço, por ter pedido exoneração antes de completar três anos de exercício."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Quem pede exoneração antes de 3 anos de exercício ressarce ao erário os gastos com a formação, proporcionalmente ao tempo de serviço.",
+        "raciocinio": "O Estado pagou sua formação; se você sai cedo, devolve a parte não aproveitada. Gancho: o número 3 domina a lei — 3 anos para estabilidade, 3 anos de atividade jurídica/policial para delegado, 3 anos para não ressarcir.",
+        "pegadinha": "C: estabilidade é após 3 anos, não 2. B: a comprovação ocorre na posse. D: quem define atividade jurídica é o Conselho Superior, não a OAB. A: investidura é na classe inicial.",
+        "base": "Lei 14.735/2023, art. 24, §1º; art. 20, §§3º e 5º; art. 23, parágrafo único; art. 30, §15."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-02",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Direção das polícias civis",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Nos termos da Lei n.º 14.735/2023, as polícias civis são dirigidas por",
+      "alternativas": [
+        "delegado de polícia de qualquer classe, ativo ou aposentado, nomeado pelo governador.",
+        "delegado de polícia em atividade e de classe mais elevada, nomeado pelo secretário de segurança pública.",
+        "delegado de polícia em atividade e de classe mais elevada, nomeado pelo governador do Estado ou do Distrito Federal.",
+        "policial civil de qualquer cargo efetivo da classe mais elevada, eleito pelo Conselho Superior de Polícia Civil.",
+        "delegado de polícia em atividade, escolhido em lista tríplice elaborada pela categoria e nomeado pelo governador."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Chefia da polícia civil: delegado em atividade, da classe mais elevada, nomeado pelo governador.",
+        "raciocinio": "Pense em três filtros: cargo (delegado), situação (em atividade, não aposentado) e topo da carreira (classe mais elevada). Quem nomeia é quem chefia o Executivo: o governador.",
+        "pegadinha": "B troca só quem nomeia (secretário). E inventa uma lista tríplice que a lei não prevê.",
+        "base": "Lei 14.735/2023, art. 1º, caput, e art. 8º, caput."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "leg-03",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Natureza das polícias civis",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "De acordo com o art. 1º da Lei n.º 14.735/2023, as polícias civis são instituições",
+      "alternativas": [
+        "permanentes, com funções exclusivas e típicas de Estado, essenciais à justiça criminal e imprescindíveis à segurança pública e à garantia dos direitos fundamentais no âmbito da investigação criminal.",
+        "permanentes, essenciais à função jurisdicional do Estado, incumbidas da defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis.",
+        "permanentes, organizadas com base na hierarquia e na disciplina, forças auxiliares e reserva do Exército.",
+        "temporárias, com funções concorrentes às da polícia militar, auxiliares do Ministério Público na investigação criminal.",
+        "permanentes, com funções típicas de Estado, subordinadas tecnicamente ao Ministério Público no âmbito da investigação criminal."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Polícia civil: permanente, funções exclusivas e típicas de Estado, essencial à justiça CRIMINAL e imprescindível à segurança pública.",
+        "raciocinio": "Cada instituição tem sua 'assinatura'. 'Essencial à função jurisdicional' é a do Ministério Público; 'forças auxiliares e reserva do Exército' é a das PMs. A polícia civil é essencial à justiça criminal porque abastece o processo penal com a investigação.",
+        "pegadinha": "B é a definição do MP (CF, art. 127). O Cebraspe adora trocar 'justiça criminal' por 'função jurisdicional'.",
+        "base": "Lei 14.735/2023, art. 1º, caput."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-04",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Lei orgânica estadual e competência",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Considerando o que dispõe a Lei n.º 14.735/2023 acerca da lei orgânica da polícia civil de cada Estado, assinale a opção correta.",
+      "alternativas": [
+        "A iniciativa da lei orgânica estadual da polícia civil cabe ao Delegado-Geral de Polícia Civil.",
+        "Os Estados não podem editar leis sobre as matérias disciplinadas na Lei n.º 14.735/2023, nem mesmo de forma suplementar.",
+        "Quanto às matérias não disciplinadas na Lei n.º 14.735/2023, os Estados exercem apenas competência legislativa suplementar.",
+        "A lei orgânica estadual, de iniciativa do governador, deve estabelecer regras específicas sobre o Código de Ética e Disciplina, observadas as normas gerais da lei nacional.",
+        "A definição dos requisitos para investidura em cada cargo é matéria reservada à lei nacional, vedada sua disciplina pela lei estadual."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Lei nacional traz normas gerais; a lei orgânica estadual (iniciativa do governador) traz regras específicas: estrutura, investidura, atribuições, direitos e deveres, Código de Ética e Disciplina, orçamento.",
+        "raciocinio": "É a competência concorrente (CF, art. 24): a União traça o esqueleto e o Estado põe a carne. No que a lei nacional disciplinou, o Estado suplementa; no que ela silenciou, o Estado legisla de forma plena.",
+        "pegadinha": "C inverte: nas matérias NÃO disciplinadas a competência estadual é plena; a suplementar vale para as já disciplinadas.",
+        "base": "Lei 14.735/2023, art. 3º, caput, II, IV e V, e parágrafo único."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-05",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Princípios institucionais básicos",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Entre os princípios institucionais básicos a serem observados pela polícia civil, expressamente previstos no art. 4º da Lei n.º 14.735/2023, inclui-se o(a)",
+      "alternativas": [
+        "busca da verdade formal.",
+        "livre convencimento técnico-jurídico do delegado de polícia.",
+        "publicidade ampla e irrestrita dos atos de investigação.",
+        "uso progressivo da força para a neutralização de suspeitos.",
+        "subordinação da atividade investigativa ao controle prévio do Ministério Público."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "O art. 4º lista, entre outros: verdade REAL, livre convencimento técnico-jurídico do delegado, discrição e sigilo, uso DIFERENCIADO da força para preservar a vida.",
+        "raciocinio": "A investigação busca o que de fato aconteceu (verdade real), e o delegado decide com base técnico-jurídica. Sigilo, e não publicidade, protege a eficácia da investigação e a intimidade das pessoas.",
+        "pegadinha": "D soa familiar, mas a lei fala em uso diferenciado da força para preservação da vida, redução do sofrimento e redução de danos — nada de 'neutralizar'.",
+        "base": "Lei 14.735/2023, art. 4º, II, VII, VIII e X."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "leg-06",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Distribuição do efetivo policial",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Segundo as diretrizes da Lei n.º 14.735/2023, o planejamento e a distribuição do efetivo policial devem ser feitos",
+      "alternativas": [
+        "por decreto do governador, proporcionalmente ao número de eleitores da circunscrição.",
+        "por ato do Delegado-Geral, proporcionalmente apenas aos índices de criminalidade da circunscrição.",
+        "por resolução do Conselho Nacional da Polícia Civil, de modo uniforme em todo o território nacional.",
+        "por portaria do secretário de segurança pública, conforme a disponibilidade orçamentária.",
+        "por resolução do Conselho Superior de Polícia Civil, proporcionalmente ao número de habitantes, à extensão territorial e aos índices de criminalidade da circunscrição."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Efetivo: resolução do Conselho Superior de Polícia Civil, proporcional a habitantes, extensão territorial e índices de criminalidade.",
+        "raciocinio": "Gancho 'PET-C': População, Extensão Territorial e Criminalidade. Mais gente, mais área e mais crime pedem mais policiais. Quem decide é o colegiado interno (Conselho Superior).",
+        "pegadinha": "B usa só um dos três critérios. C confunde o Conselho Superior (de cada polícia) com o Conselho Nacional da Polícia Civil.",
+        "base": "Lei 14.735/2023, art. 5º, I."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-07",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Capacitação profissional continuada",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Conforme as diretrizes previstas na Lei n.º 14.735/2023, a capacitação profissional dos policiais civis deve ser continuada, integrada e isonômica, com os custos sob a responsabilidade",
+      "alternativas": [
+        "do órgão policial.",
+        "do próprio policial, ressarcido posteriormente pelo erário.",
+        "da União, por meio do Sistema Único de Segurança Pública.",
+        "do sindicato ou associação representativa da categoria.",
+        "do policial, quando o curso for de interesse exclusivo de sua progressão na carreira."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Capacitação continuada, integrada e isonômica: quem paga é o órgão policial.",
+        "raciocinio": "Se a instituição exige aperfeiçoamento (buscá-lo é até dever do policial, art. 33, VIII), é lógico que ela banque. A mesma lista de diretrizes prevê avaliação ANUAL de desempenho individual e de produtividade institucional.",
+        "pegadinha": "C parece plausível porque as polícias civis integram o Susp, mas a lei atribui o custo ao próprio órgão policial.",
+        "base": "Lei 14.735/2023, art. 5º, XVIII e XX."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "leg-08",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Competência da polícia civil",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "De acordo com a Lei n.º 14.735/2023, compete à polícia civil executar privativamente as funções de polícia judiciária civil e de apuração de infrações penais,",
+      "alternativas": [
+        "sem qualquer ressalva, materializadas exclusivamente em inquérito policial.",
+        "ressalvadas apenas as infrações penais militares, materializadas exclusivamente em inquérito policial.",
+        "em concorrência com a polícia militar, materializadas em inquérito policial ou termo circunstanciado.",
+        "ressalvadas a competência da União e as infrações penais militares, materializadas em inquérito policial ou em outro procedimento de investigação.",
+        "ressalvada a competência da União, materializadas em inquérito policial ou em procedimento de investigação conduzido pelo Ministério Público."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Privativamente, com duas ressalvas: competência da União e infrações penais militares. Instrumento: inquérito policial OU outro procedimento de investigação.",
+        "raciocinio": "Mesma lógica do art. 144, §4º, da CF: a polícia civil investiga o que sobra depois de tirar o que é federal e o que é militar. 'Privativamente' significa que nenhum outro órgão faz polícia judiciária estadual.",
+        "pegadinha": "B esquece a ressalva da União e restringe ao inquérito. O Cebraspe costuma cortar uma das duas ressalvas.",
+        "base": "Lei 14.735/2023, art. 6º, caput."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-09",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Custódia de presos em delegacias",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Acerca da custódia de presos em unidades da polícia civil, a Lei n.º 14.735/2023 estabelece que",
+      "alternativas": [
+        "é permitida a custódia de preso adulto por até 24 horas, vedada apenas a de adolescente infrator.",
+        "é vedada, sem exceção, a custódia de preso e de adolescente infrator em dependências das polícias civis.",
+        "é vedada a custódia de preso e de adolescente infrator, ainda que em caráter provisório, em dependências de prédios e unidades das polícias civis, salvo interesse fundamentado na investigação policial.",
+        "é permitida a custódia de preso provisório, desde que haja autorização judicial prévia.",
+        "a custódia de preso nas unidades policiais é a regra, cabendo ao sistema prisional apenas os presos definitivos."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Delegacia não é cadeia: vedada a custódia de preso e de adolescente infrator, mesmo provisória, salvo interesse fundamentado na investigação.",
+        "raciocinio": "Policial civil existe para investigar, não para tomar conta de cela. A única brecha é quando a própria investigação justifica, de forma fundamentada. Não confunda com custodiar policial civil preso, que é competência da PC (art. 6º, XIV).",
+        "pegadinha": "B é rígida demais: a lei admite a exceção do interesse fundamentado na investigação. Expressões como 'sem exceção' costumam derrubar a alternativa.",
+        "base": "Lei 14.735/2023, art. 40 (cf. art. 6º, XIV)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-10",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Delegado-Geral e planejamento estratégico",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Nos termos da Lei n.º 14.735/2023, o Delegado-Geral de Polícia Civil deve apresentar planejamento estratégico de gestão, com metas de produtividade e de redução de índices de criminalidade, entre outros conteúdos, até",
+      "alternativas": [
+        "15 dias após sua nomeação.",
+        "30 dias após sua nomeação.",
+        "60 dias após sua posse.",
+        "90 dias após sua nomeação.",
+        "o fim do primeiro ano de gestão."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Delegado-Geral: até 30 dias após a nomeação para apresentar o planejamento estratégico de gestão.",
+        "raciocinio": "Gancho: 'um mês para mostrar o plano'. O prazo é curto de propósito: quem assume a chefia deve chegar com metas, medidas de eficiência, diagnóstico de pessoal e materiais, capacitação e proposta de estrutura.",
+        "pegadinha": "C muda dois elementos (60 dias e 'posse'). O marco é a nomeação.",
+        "base": "Lei 14.735/2023, art. 8º, parágrafo único, I a V."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "leg-11",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Corregedoria e recurso contra demissão",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Conforme a Lei n.º 14.735/2023, nos processos disciplinares em que for aplicada a penalidade de demissão, é garantido o duplo grau de revisão do julgamento, mediante recurso",
+      "alternativas": [
+        "ao Conselho Superior de Polícia Civil e, em última instância, ao Chefe do Poder Executivo.",
+        "ao Delegado-Geral de Polícia Civil e, em última instância, ao secretário de segurança pública.",
+        "ao Conselho Nacional da Polícia Civil e, em última instância, ao Ministro da Justiça.",
+        "à Corregedoria-Geral de Polícia Civil e, em última instância, ao Conselho Superior de Polícia Civil.",
+        "diretamente ao Poder Judiciário, dispensada a instância administrativa."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Demissão: recurso ao Conselho Superior de Polícia Civil e, em última instância, ao Chefe do Poder Executivo.",
+        "raciocinio": "Duplo grau = duas revisões. Primeiro o colegiado da própria instituição; depois quem nomeia e, portanto, quem desfaz o vínculo: o governador.",
+        "pegadinha": "D coloca a Corregedoria como instância recursal, mas é ela quem apura as infrações; não faz sentido revisar o próprio trabalho.",
+        "maisDetalhes": "No mesmo art. 10: a Corregedoria-Geral tem autonomia em suas atividades; o Corregedor-Geral é designado pelo Delegado-Geral dentre delegados da classe mais elevada (§1º); quem foi lotado na Corregedoria tem a faculdade de lotação subsequente em unidade administrativa por, no mínimo, 1 ano (§2º).",
+        "base": "Lei 14.735/2023, art. 10, §3º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-12",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Unidades especializadas com efetivo exclusivo",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "De acordo com a Lei n.º 14.735/2023, deve ser composto exclusivamente de policiais civis o efetivo das unidades especializadas em",
+      "alternativas": [
+        "combate à corrupção e ao crime organizado.",
+        "crimes cibernéticos e crimes ambientais.",
+        "violência doméstica e familiar e crimes contra vulneráveis.",
+        "proteção animal e crimes contra a vida.",
+        "combate à lavagem de dinheiro e interceptação de comunicação telefônica, de informática e telemática."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Efetivo exclusivo de policiais civis: unidades de lavagem de dinheiro e de interceptação telefônica, de informática e telemática.",
+        "raciocinio": "São as áreas com os dados mais sensíveis (movimentação financeira e escutas). Por isso a lei fecha a porta para servidores de fora. Gancho: 'dinheiro e grampo, só gente da casa'.",
+        "pegadinha": "As demais áreas aparecem no §1º apenas como unidades que a polícia PODE criar, sem exigência de efetivo exclusivo.",
+        "base": "Lei 14.735/2023, art. 12, §§1º e 2º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-13",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Cargos do quadro policial",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Segundo a Lei n.º 14.735/2023, o quadro de servidores da polícia civil, cujas atribuições são de nível superior, é integrado pelos cargos de",
+      "alternativas": [
+        "delegado de polícia, agente de polícia e escrivão de polícia.",
+        "delegado de polícia, oficial investigador de polícia e agente de necrotomia.",
+        "delegado de polícia, oficial investigador de polícia e perito oficial criminal, este se o órgão central de perícia oficial de natureza criminal estiver integrado na estrutura da polícia civil.",
+        "delegado de polícia, oficial investigador de polícia e perito oficial criminal, este em qualquer hipótese.",
+        "delegado de polícia e oficial investigador de polícia, apenas."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Três cargos: delegado, oficial investigador de polícia e perito oficial criminal — este só se a perícia estiver integrada à polícia civil.",
+        "raciocinio": "O oficial investigador nasce para unificar os antigos cargos de apoio à investigação em um cargo de nível superior. O perito é condicional porque, em vários Estados, a perícia é órgão autônomo, fora da polícia civil.",
+        "pegadinha": "D tira a condição do perito. A traz cargos antigos que a lei manda transformar, renomear ou aproveitar (art. 38).",
+        "base": "Lei 14.735/2023, art. 19, I a III (cf. art. 38)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "leg-14",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Requisito do oficial investigador",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Para o ingresso no cargo de oficial investigador de polícia, a Lei n.º 14.735/2023 exige diploma de",
+      "alternativas": [
+        "bacharelado em Direito, reconhecido pelo Ministério da Educação.",
+        "ensino médio completo, acrescido de Carteira Nacional de Habilitação.",
+        "ensino superior em área relacionada à segurança pública ou ao direito.",
+        "ensino superior completo, em nível de graduação, em qualquer área, reconhecido pelo Ministério da Educação.",
+        "ensino superior completo e três anos de atividade jurídica ou policial."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Oficial investigador: graduação em QUALQUER área, reconhecida pelo MEC. Direito + 3 anos de atividade jurídica ou policial é exigência só para delegado.",
+        "raciocinio": "Investigação precisa de gente de várias formações (contabilidade, TI, psicologia...). Por isso a lei abre para qualquer graduação. Já o delegado faz análise técnico-jurídica, então precisa ser bacharel em Direito e ter experiência.",
+        "pegadinha": "E mistura o requisito do delegado (3 anos de atividade jurídica ou policial) com o do oficial investigador.",
+        "base": "Lei 14.735/2023, art. 20, §§1º e 3º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "leg-15",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Ajuda de custo no curso de formação",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Nos termos da Lei n.º 14.735/2023, durante o curso de formação profissional, de caráter eliminatório, pode ser concedida ajuda de custo",
+      "alternativas": [
+        "não superior a 50% do valor da remuneração da classe inicial do respectivo cargo.",
+        "não inferior a 50% do valor da remuneração prevista em lei para a classe inicial do respectivo cargo.",
+        "equivalente a 100% da remuneração da classe inicial do respectivo cargo.",
+        "não inferior a 30% do valor da remuneração da classe mais elevada do respectivo cargo.",
+        "equivalente a um salário mínimo, independentemente do cargo."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Ajuda de custo no curso de formação: piso ('não inferior') de 50% da remuneração da classe inicial do cargo.",
+        "raciocinio": "No curso de formação o candidato se dedica em tempo integral e ainda não recebe salário. A lei fixa um mínimo de metade da remuneração inicial para ele se manter. É faculdade ('pode ser concedida'), na forma da lei local.",
+        "pegadinha": "A troca 'não inferior' por 'não superior' — uma palavra inverte o sentido. Estilo clássico do Cebraspe.",
+        "base": "Lei 14.735/2023, art. 22."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-16",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Atribuições do oficial investigador",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "De acordo com a Lei n.º 14.735/2023, o oficial investigador de polícia exerce atribuições apuratórias, cartorárias, procedimentais, de obtenção de dados, de operações de inteligência e de execução de ações investigativas,",
+      "alternativas": [
+        "sob determinação ou coordenação do delegado de polícia, assegurada atuação técnica e científica nos limites de suas atribuições.",
+        "com autonomia funcional plena em relação ao delegado de polícia, inclusive quanto à presidência do inquérito policial.",
+        "sob requisição do Ministério Público, a quem deve encaminhar diretamente o laudo investigativo.",
+        "sob requisição do delegado de polícia, assegurada autonomia técnica, científica e funcional.",
+        "sob coordenação do perito oficial criminal, nas investigações que envolvam prova técnica."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Oficial investigador atua sob DETERMINAÇÃO ou COORDENAÇÃO do delegado, com atuação técnica e científica nos limites de suas atribuições.",
+        "raciocinio": "É o seu futuro cargo: o delegado preside e dirige a investigação (art. 26); o oficial investigador executa diligências, cartório e inteligência. O laudo investigativo que você produzir vai ao delegado para apreciação.",
+        "pegadinha": "D descreve o perito (art. 28): 'sob requisição', com autonomia técnica, científica e FUNCIONAL. Para o oficial investigador, é 'determinação ou coordenação'.",
+        "base": "Lei 14.735/2023, art. 27, caput e parágrafo único (cf. art. 28)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-17",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Delegado, oficial investigador e perito",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Com relação às atribuições dos cargos da polícia civil previstas na Lei n.º 14.735/2023, assinale a opção correta.",
+      "alternativas": [
+        "O laudo investigativo produzido pelo oficial investigador de polícia deve ser encaminhado diretamente ao Ministério Público.",
+        "O perito oficial criminal exerce suas atribuições sob coordenação do oficial investigador de polícia.",
+        "A presidência do inquérito policial pode ser delegada ao oficial investigador de polícia mais antigo da unidade.",
+        "O perito oficial criminal exerce atribuições de perícia oficial de natureza criminal sob requisição do delegado de polícia, assegurada a ele autonomia técnica, científica e funcional.",
+        "Somente o delegado de polícia deve atuar com imparcialidade, objetividade, técnica e cientificidade."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Delegado preside o inquérito; oficial investigador executa sob determinação/coordenação; perito atua sob requisição do delegado, com autonomia técnica, científica e funcional.",
+        "raciocinio": "Gancho do verbo: o delegado DETERMINA ao oficial investigador e REQUISITA ao perito. A diferença existe porque o laudo pericial precisa de independência técnica para valer como prova.",
+        "pegadinha": "E restringe a um cargo o que vale para todos: o art. 29 exige imparcialidade, objetividade, técnica e cientificidade de todos os ocupantes de cargos efetivos.",
+        "base": "Lei 14.735/2023, arts. 26, parágrafo único; 27, parágrafo único; 28; 29."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-18",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Direitos e garantias do policial civil",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Entre os direitos e garantias assegurados aos policiais civis em atividade pela Lei n.º 14.735/2023, está o(a)",
+      "alternativas": [
+        "documento de identidade funcional com validade restrita ao território do respectivo Estado.",
+        "pronta comunicação de sua prisão ao Delegado-Geral de Polícia Civil.",
+        "porte de arma de fogo válido apenas na circunscrição de sua lotação.",
+        "precedência em audiências judiciais quando comparecer como testemunha em qualquer processo.",
+        "recolhimento em unidade prisional da própria instituição, para cumprimento de prisão provisória ou de sentença penal condenatória transitada em julgado."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Art. 30: identidade e porte válidos em TODO o território nacional; prisão comunicada ao CHEFE IMEDIATO; precedência em audiência só como testemunha de fato decorrente do serviço.",
+        "raciocinio": "O policial civil pode diligenciar em todo o país (art. 1º, parágrafo único), então identidade e porte o acompanham. Preso, fica em unidade da própria instituição para não dividir cela com quem ele prendeu.",
+        "pegadinha": "D generaliza: a precedência vale só quando é testemunha de fato decorrente do serviço. B troca o chefe imediato pelo Delegado-Geral.",
+        "base": "Lei 14.735/2023, art. 30, I, II, IV, V e IX."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-19",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Proteção à policial gestante e mãe",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "A Lei n.º 14.735/2023 assegura à policial civil a garantia de retorno e de permanência na mesma lotação, após o retorno da licença-maternidade, durante",
+      "alternativas": [
+        "3 meses.",
+        "4 meses.",
+        "6 meses.",
+        "1 ano.",
+        "2 anos."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Após a licença-maternidade: 6 meses de retorno e permanência garantidos na mesma lotação.",
+        "raciocinio": "Seis meses coincidem com o período de amamentação exclusiva recomendado — a lei evita remover a mãe nessa fase. Na mesma linha, gestante e lactante têm direito a escalas e rotinas compatíveis com sua condição (inciso XIV).",
+        "pegadinha": "D e E soam generosos, mas não estão na lei. O prazo legal é de 6 meses.",
+        "base": "Lei 14.735/2023, art. 30, XIV e XV."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "leg-20",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Pensão por morte em razão da função",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Segundo a Lei n.º 14.735/2023, na forma da lei do respectivo ente federativo, em caso de morte de policial civil decorrente de agressão, de contaminação por moléstia grave, de doença ocupacional ou em razão da função policial, os dependentes farão jus a pensão",
+      "alternativas": [
+        "equivalente à remuneração do cargo ocupado pelo servidor à época do falecimento, temporária para todos os dependentes.",
+        "equivalente a 50% da remuneração do cargo da classe inicial, vitalícia para o cônjuge ou companheiro.",
+        "calculada pela média das contribuições, vitalícia apenas para os filhos inválidos.",
+        "equivalente à remuneração do cargo da classe mais elevada e nível à época do falecimento, vitalícia para o cônjuge ou companheiro.",
+        "equivalente à remuneração do cargo da classe mais elevada, temporária para o cônjuge ou companheiro."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Morte ligada à função: pensão igual à remuneração da classe MAIS ELEVADA, vitalícia para cônjuge ou companheiro.",
+        "raciocinio": "É compensação pelo risco da atividade. Faz par com o §12: em virtude do risco, o policial pode ser promovido de forma póstuma à classe superior, sem depender de vaga. Morreu pela função, 'sobe' na carreira.",
+        "pegadinha": "E troca só 'vitalícia' por 'temporária'. A usa o cargo efetivamente ocupado, e não a classe mais elevada.",
+        "base": "Lei 14.735/2023, art. 30, §§9º e 12."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-21",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Sigilo das técnicas de investigação",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "A Lei n.º 14.735/2023 veda a divulgação, a qualquer tempo e fora da esfera policial, de técnicas de investigação utilizadas pelas polícias civis. Essa vedação",
+      "alternativas": [
+        "aplica-se inclusive aos cursos de formação ministrados exclusivamente aos profissionais das instituições previstas no art. 144 da Constituição Federal.",
+        "não se aplica aos cursos de formação, de aperfeiçoamento, de atualização e outros, exclusivamente ministrados aos profissionais das instituições previstas no art. 144 da Constituição Federal.",
+        "cessa após o arquivamento do inquérito policial.",
+        "gera apenas responsabilidade administrativa ao infrator.",
+        "impede a lei estadual de estabelecer outras vedações ao policial civil."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Vedada a divulgação de técnicas de investigação e de dados obtidos por cautelar judicial; exceção: cursos exclusivos para profissionais da segurança pública (art. 144 da CF).",
+        "raciocinio": "Técnica divulgada é técnica 'queimada': o criminoso aprende a se proteger. Mas é preciso ensinar quem vai usá-la, por isso os cursos internos ficam de fora. Em audiência, o policial deve resguardar ao máximo esse sigilo.",
+        "pegadinha": "D erra: o infrator responde civil, administrativa e criminalmente. C erra: a vedação vale 'a qualquer tempo'. E erra: a lei estadual pode criar outras vedações.",
+        "base": "Lei 14.735/2023, art. 34, caput e §§1º a 3º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-22",
+      "materia": "legislacao",
+      "editalRef": "legislacao.2",
+      "topico": "Dia nacional da polícia civil",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "A Lei n.º 14.735/2023 estabelece como dia nacional da polícia civil a data de",
+      "alternativas": [
+        "5 de abril.",
+        "21 de abril.",
+        "23 de novembro.",
+        "10 de dezembro.",
+        "15 de outubro."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Dia nacional da polícia civil: 5 de abril. No Tocantins, o Estatuto dedica o dia 21 de abril ao policial civil.",
+        "raciocinio": "Par de contraste: nacional = 5/4; Tocantins = 21/4 (feriado de Tiradentes). Gancho: o nacional chega primeiro no calendário.",
+        "pegadinha": "B é a data do Estatuto da PC-TO (Lei 3.461/2019, art. 252), não a nacional. C é a data da própria Lei 14.735.",
+        "base": "Lei 14.735/2023, art. 47; Lei TO 3.461/2019, art. 252."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "leg-23",
+      "materia": "legislacao",
+      "editalRef": "legislacao.1",
+      "topico": "Hierarquia na Polícia Civil do TO",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "De acordo com o Estatuto dos Servidores da Polícia Civil do Estado do Tocantins (Lei n.º 3.461/2019), acerca da hierarquia, é correto afirmar que",
+      "alternativas": [
+        "a hierarquia do cargo prevalece sobre a hierarquia da função.",
+        "entre policiais da mesma categoria, o mais moderno precede o mais antigo.",
+        "a classe superior tem precedência hierárquica sobre a classe inferior, e a hierarquia administrativa não interfere na autonomia funcional prevista em lei.",
+        "a hierarquia administrativa prevalece sobre a autonomia funcional prevista em lei.",
+        "nos serviços policiais em equipe, a autoridade policial competente fica subordinada aos servidores técnico-científicos."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Classe superior precede a inferior; na mesma categoria, o mais antigo precede; a função prevalece sobre o cargo; hierarquia administrativa não interfere na autonomia funcional.",
+        "raciocinio": "Quem chefia a missão (função) manda nela, ainda que outro tenha cargo ou classe maior. A hierarquia organiza o serviço, mas não pode ditar a conclusão técnica de quem tem autonomia funcional.",
+        "pegadinha": "A inverte o §1º: é a hierarquia da FUNÇÃO que prevalece sobre a do cargo. E inverte o §2º: os especializados é que ficam subordinados à autoridade policial.",
+        "base": "Lei TO 3.461/2019, art. 4º, caput e §§1º a 3º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-24",
+      "materia": "legislacao",
+      "editalRef": "legislacao.1",
+      "topico": "Desempate na escolha de vaga",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Conforme a Lei n.º 3.461/2019, a escolha da vaga pelo candidato aprovado obedece ao critério de classificação, em ordem rigorosa, com desempate sucessivo",
+      "alternativas": [
+        "pela maior idade, pelo tempo de serviço público e pelo tempo de serviço público no Estado do Tocantins.",
+        "pela maior nota na prova objetiva, pela maior idade e por sorteio.",
+        "pelo tempo de serviço público, pelo tempo de serviço público no Estado do Tocantins e pela maior idade.",
+        "pelo tempo de serviço policial, pela maior nota no curso de formação e pela maior idade.",
+        "pelo tempo de serviço público no Estado do Tocantins, pelo tempo de serviço público e pela maior idade."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Desempate na escolha de vaga: 1º tempo de serviço público no TO; 2º tempo de serviço público; 3º maior idade.",
+        "raciocinio": "Vai do mais específico ao mais genérico: primeiro quem já serviu ao Tocantins, depois quem serviu ao poder público em geral, por fim o mais velho. Gancho: 'TO → público → idade'.",
+        "pegadinha": "C apenas inverte a ordem dos dois primeiros critérios — mudança pequena, típica de banca.",
+        "base": "Lei TO 3.461/2019, art. 6º, §1º, II, a a c."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-25",
+      "materia": "legislacao",
+      "editalRef": "legislacao.1",
+      "topico": "Prazos de posse e exercício",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Segundo a Lei n.º 3.461/2019, a posse ocorre no prazo de ____, contado da publicação do ato de nomeação, prorrogável por igual período a critério da Administração Pública; e o prazo para o início do exercício é de até ____, contado da data da posse. Assinale a opção que preenche correta e respectivamente as lacunas.",
+      "alternativas": [
+        "15 dias; 30 dias",
+        "30 dias; 15 dias",
+        "30 dias; 30 dias",
+        "60 dias; 15 dias",
+        "30 dias; 10 dias"
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Posse: 30 dias da publicação da nomeação (prorrogável por igual período). Exercício: até 15 dias da posse.",
+        "raciocinio": "Gancho '30 → 15': o prazo cai pela metade a cada etapa. Para tomar posse você reúne documentos e passa pela junta médica; depois de empossado, é só começar a trabalhar.",
+        "pegadinha": "E usa 10 dias, que é o prazo máximo para retomar o exercício após remoção para outro município (art. 19), não o de início do exercício.",
+        "base": "Lei TO 3.461/2019, art. 15, §1º; art. 17, §1º; art. 19."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "leg-26",
+      "materia": "legislacao",
+      "editalRef": "legislacao.1",
+      "topico": "Estágio probatório no Estatuto",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "No que se refere ao estágio probatório disciplinado na Lei n.º 3.461/2019, assinale a opção correta.",
+      "alternativas": [
+        "O estágio probatório tem duração de 2 anos de efetivo exercício no cargo.",
+        "É considerado aprovado o servidor que obtiver, no resultado final, média igual ou superior a 50% dos pontos possíveis.",
+        "As férias suspendem a contagem do prazo do estágio probatório.",
+        "É reprovado o servidor que, independentemente de ter alcançado a média necessária para sua aprovação, contar, no período do estágio, com mais de 45 faltas intercaladas e não justificadas.",
+        "O servidor reprovado no estágio probatório, ainda que estável em cargo anterior, é exonerado, sem possibilidade de recondução."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Estágio: 3 anos; aprovação com média ≥ 70%; mais de 45 faltas intercaladas não justificadas reprovam; férias não suspendem a contagem.",
+        "raciocinio": "Gancho '3-70-45': três anos, setenta por cento, quarenta e cinco faltas. As faltas reprovam mesmo com boa nota porque assiduidade é requisito básico. Férias são direito, por isso não param o relógio.",
+        "pegadinha": "E erra: o reprovado que já era estável é reconduzido ao cargo anterior (§7º). C contraria o §12.",
+        "base": "Lei TO 3.461/2019, art. 21, caput, §§4º, 5º (II, c), 7º e 12."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-27",
+      "materia": "legislacao",
+      "editalRef": "legislacao.1",
+      "topico": "Provimento e vacância",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Nos termos da Lei n.º 3.461/2019, constitui, simultaneamente, forma de provimento e causa de vacância do cargo",
+      "alternativas": [
+        "a readaptação.",
+        "a exoneração.",
+        "a reintegração.",
+        "a demissão.",
+        "o falecimento."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Readaptação aparece nas duas listas do Estatuto: formas de provimento (art. 13) e causas de vacância (art. 35).",
+        "raciocinio": "Quem é readaptado passa a ocupar um cargo compatível com sua limitação (provimento) e, ao mesmo tempo, deixa o antigo vago (vacância). É uma 'troca de cadeira'.",
+        "pegadinha": "C é forma de provimento, mas não consta do rol de vacância. B, D e E são apenas causas de vacância.",
+        "base": "Lei TO 3.461/2019, art. 13, IV, e art. 35, III."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-28",
+      "materia": "legislacao",
+      "editalRef": "legislacao.1",
+      "topico": "Licença por doença na família",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Pela Lei n.º 3.461/2019, a licença por motivo de doença em pessoa da família é concedida",
+      "alternativas": [
+        "sempre com subsídio integral, por prazo indeterminado.",
+        "com subsídio integral por até 6 meses e sem subsídio a partir daí.",
+        "com subsídio integral por até três meses; com dois terços do subsídio quando exceder a três e não ultrapassar doze meses; e com metade do subsídio quando exceder a doze meses.",
+        "com metade do subsídio por até três meses e sem subsídio quando exceder esse prazo.",
+        "com dois terços do subsídio desde o primeiro dia, por até doze meses."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Doença em pessoa da família: até 3 meses, subsídio integral; de 3 a 12 meses, 2/3; acima de 12 meses, metade.",
+        "raciocinio": "A remuneração 'desce a escada' conforme o afastamento se alonga: 100% → 2/3 → 1/2. A licença é para a emergência familiar, não para afastamento permanente. Nova licença com subsídio só depois de 12 meses do término da anterior.",
+        "pegadinha": "B e E inventam percentuais e prazos. Memorize os degraus: 3 meses e 12 meses.",
+        "base": "Lei TO 3.461/2019, art. 67, §§2º a 4º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-29",
+      "materia": "legislacao",
+      "editalRef": "legislacao.1",
+      "topico": "Concessões: ausências sem prejuízo",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Segundo a Lei n.º 3.461/2019, sem qualquer prejuízo, à exceção do disposto em lei, o servidor pode ausentar-se do serviço",
+      "alternativas": [
+        "por dois dias, para doação de sangue.",
+        "por um dia, para se alistar como eleitor.",
+        "por cinco dias consecutivos, em razão de casamento.",
+        "por oito dias consecutivos, para finalização de trabalho de conclusão de curso de graduação.",
+        "por oito dias consecutivos, pelo falecimento de irmão."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Ausências: doação de sangue 1 dia; alistamento eleitoral até 2; casamento, nascimento/adoção (pai) e luto 8 dias consecutivos; TCC até 10.",
+        "raciocinio": "Gancho crescente '1-2-8-10': sangue (1), título de eleitor (2), casamento ou luto (8), TCC (10). Os eventos de família recebem o mesmo prazo de oito dias.",
+        "pegadinha": "A e B trocam os prazos de doação de sangue e alistamento. D usa 8 dias para o TCC, que tem até 10.",
+        "base": "Lei TO 3.461/2019, art. 80, I a IV."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-30",
+      "materia": "legislacao",
+      "editalRef": "legislacao.1",
+      "topico": "Direito de petição",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Acerca do direito de petição previsto na Lei n.º 3.461/2019, assinale a opção correta.",
+      "alternativas": [
+        "O requerimento deve ser despachado em 10 dias e decidido em 60 dias.",
+        "O direito de requerer prescreve em 5 anos quanto aos atos de demissão, de cassação de aposentadoria ou disponibilidade ou que afetem interesse patrimonial e créditos resultantes da relação de trabalho, e em 120 dias nos demais casos.",
+        "O direito de requerer prescreve em 2 anos, em qualquer hipótese.",
+        "Os prazos estabelecidos no capítulo do direito de petição são prorrogáveis a critério da autoridade competente.",
+        "O requerimento deve ser dirigido diretamente ao Chefe do Poder Executivo, qualquer que seja a matéria."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Petição: despacho em 5 dias, decisão em 30. Prescrição: 5 anos (demissão, cassação, interesse patrimonial) e 120 dias (demais casos).",
+        "raciocinio": "Atos mais graves (perder cargo, aposentadoria ou dinheiro) dão mais tempo para reclamar: 5 anos. O resto se resolve rápido: 120 dias. Esses prazos são fatais e improrrogáveis, salvo força maior.",
+        "pegadinha": "D contraria o §5º: prazos fatais e improrrogáveis. E erra: o requerimento vai à autoridade competente para decidir, por intermédio da chefia imediata.",
+        "base": "Lei TO 3.461/2019, art. 84, caput e §§1º, 2º e 5º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-31",
+      "materia": "legislacao",
+      "editalRef": "legislacao.1",
+      "topico": "Abandono de cargo e inassiduidade",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Conforme a Lei n.º 3.461/2019, configuram, respectivamente, abandono de cargo e inassiduidade habitual, ambos puníveis com demissão,",
+      "alternativas": [
+        "a ausência injustificada superior a 15 dias consecutivos; e a falta injustificada por 30 dias, intercaladamente, no período de 12 meses.",
+        "a ausência injustificada superior a 30 dias intercalados; e a falta injustificada por 60 dias consecutivos.",
+        "a ausência injustificada superior a 60 dias consecutivos; e a falta injustificada por 30 dias, intercaladamente, no período de 12 meses.",
+        "a ausência injustificada superior a 30 dias consecutivos; e a falta injustificada por 60 dias, intercaladamente, durante o período de 12 meses.",
+        "a ausência injustificada superior a 30 dias consecutivos; e a falta injustificada por 45 dias, intercaladamente, durante o período de 12 meses."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Abandono: mais de 30 dias CONSECUTIVOS. Inassiduidade habitual: 60 dias INTERCALADOS em 12 meses.",
+        "raciocinio": "Gancho '30 seguidos, 60 picados': quem some de vez cai mais rápido; quem falta aos poucos precisa somar o dobro dentro de um ano. Ambos são apurados em procedimento disciplinar sumário.",
+        "pegadinha": "E usa 45 faltas — número do estágio probatório (mais de 45 faltas intercaladas reprovam), não da inassiduidade.",
+        "base": "Lei TO 3.461/2019, arts. 99, V e VI; 100; 101; 167."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-32",
+      "materia": "legislacao",
+      "editalRef": "legislacao.1",
+      "topico": "Condutas punidas com demissão",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "De acordo com a Lei n.º 3.461/2019, entre as condutas a seguir, a que é punida com demissão é",
+      "alternativas": [
+        "ceder o cartão de identidade funcional a terceiros, quando o fato não tipificar infração mais grave.",
+        "frequentar, salvo em razão de serviço, lugares incompatíveis com o decoro da função de policial.",
+        "prestar serviços de segurança privada ou de investigação particular, valendo-se ou não da condição de policial, mediante qualquer forma de retribuição.",
+        "dar-se ao uso, em serviço, de bebidas alcoólicas ou de substâncias de efeitos análogos.",
+        "praticar usura em qualquer de suas formas."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "'Bico' de segurança privada ou investigação particular remunerada gera demissão, valendo-se ou não da condição de policial.",
+        "raciocinio": "Vender segurança cria conflito de interesse direto com a função pública e abre espaço para usar estrutura e informação do Estado a favor de um cliente. Por isso a lei nem exige que o policial se valha do cargo.",
+        "pegadinha": "A, D e E parecem graves, mas são suspensão de 61 a 90 dias (art. 98, VII); B é suspensão de 16 a 20 dias (art. 98, III, d).",
+        "base": "Lei TO 3.461/2019, art. 99, XIX; art. 98, III, d, e VII, a, c e m."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "leg-33",
+      "materia": "legislacao",
+      "editalRef": "legislacao.1",
+      "topico": "Suspensão e conversão em multa",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Nos termos da Lei n.º 3.461/2019, a penalidade de suspensão",
+      "alternativas": [
+        "não pode exceder 90 dias e, havendo conveniência para o serviço, pode ser convertida em multa, na base de 25% por dia de subsídio, ficando o servidor obrigado a permanecer em serviço.",
+        "não pode exceder 60 dias e pode ser convertida em multa, na base de 50% por dia de subsídio, ficando o servidor dispensado do serviço.",
+        "não pode exceder 120 dias e não admite conversão em multa.",
+        "não pode exceder 90 dias e pode ser convertida em multa, na base de 50% por dia de subsídio, a requerimento do servidor.",
+        "não pode exceder 30 dias, sendo aplicada apenas em caso de reincidência em faltas punidas com advertência."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Suspensão: até 90 dias. Por conveniência do serviço, pode virar multa de 25% do subsídio por dia, e o servidor continua trabalhando.",
+        "raciocinio": "A multa evita desfalcar a delegacia: o Estado mantém o policial trabalhando e ele 'paga' a punição no bolso. O valor vai para o FUMPOL. Contraste: na Lei 8.112/1990 a multa é de 50%; no Estatuto da PC-TO, 25%.",
+        "pegadinha": "D usa 50% (padrão da Lei 8.112) e muda quem decide: a conversão depende da conveniência do serviço, não de pedido do servidor.",
+        "base": "Lei TO 3.461/2019, art. 107, caput e §§1º e 3º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-34",
+      "materia": "legislacao",
+      "editalRef": "legislacao.1",
+      "topico": "Contumácia e demissão",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Segundo a Lei n.º 3.461/2019, a pena de demissão também é aplicada nos casos de contumácia na prática de transgressões disciplinares puníveis com suspensão, entendendo-se por contumácia a prática, no período de",
+      "alternativas": [
+        "2 anos consecutivos, de 2 ou mais transgressões disciplinares, ainda que não punidas.",
+        "3 anos consecutivos, de 3 ou mais transgressões disciplinares efetivamente punidas.",
+        "5 anos consecutivos, de 3 ou mais transgressões disciplinares, ainda que não punidas.",
+        "10 anos, de 5 ou mais transgressões disciplinares efetivamente punidas.",
+        "5 anos consecutivos, contado da data da primeira transgressão, de 4 ou mais transgressões disciplinares pelas quais o servidor tenha sido efetivamente punido."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Contumácia: 4 ou mais transgressões efetivamente punidas em 5 anos consecutivos, contados da primeira transgressão.",
+        "raciocinio": "Gancho '4 em 5': quatro punições em cinco anos mostram que a suspensão não corrigiu o servidor. Exige punição efetiva porque não se demite alguém com base em acusações não comprovadas.",
+        "pegadinha": "C acerta os 5 anos, mas erra o número (3) e dispensa a punição efetiva.",
+        "base": "Lei TO 3.461/2019, art. 108, caput e §1º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-35",
+      "materia": "legislacao",
+      "editalRef": "legislacao.1",
+      "topico": "Cancelamento do registro de penalidades",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Acerca do cancelamento do registro das penalidades disciplinares na Lei n.º 3.461/2019, assinale a opção correta.",
+      "alternativas": [
+        "Os registros de advertência e de suspensão são cancelados de ofício após 2 e 4 anos de efetivo exercício, respectivamente.",
+        "Os registros de advertência e de suspensão são cancelados após 3 e 5 anos de efetivo exercício, respectivamente, se não houver nova infração no período, mediante requerimento escrito do servidor, sem efeitos retroativos.",
+        "O cancelamento da penalidade produz efeitos retroativos à data de sua aplicação.",
+        "O cancelamento independe de requerimento e alcança também a pena de demissão.",
+        "Os registros de advertência e de suspensão são cancelados após 5 e 3 anos de efetivo exercício, respectivamente."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Cancelamento: advertência após 3 anos; suspensão após 5; sem nova infração; depende de requerimento escrito; não retroage.",
+        "raciocinio": "Pena mais grave fica mais tempo na ficha (3 < 5). E o servidor precisa pedir: a Administração não 'limpa' a ficha sozinha. O cancelamento olha para frente, não apaga o passado.",
+        "pegadinha": "A fala em cancelamento 'de ofício', mas o Estatuto do TO exige requerimento escrito do servidor. E inverte os prazos.",
+        "base": "Lei TO 3.461/2019, art. 112, caput e parágrafo único."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-36",
+      "materia": "legislacao",
+      "editalRef": "legislacao.1",
+      "topico": "Competência para aplicar penalidades",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "De acordo com a Lei n.º 3.461/2019, é competente para aplicar a pena de suspensão de 50 dias a servidor da Polícia Civil o(a)",
+      "alternativas": [
+        "Corregedor-Geral de Polícia.",
+        "Delegado-Geral da Polícia Civil.",
+        "Chefe do Poder Executivo.",
+        "Secretário de Estado da Segurança Pública.",
+        "Comissão de Processo Administrativo Disciplinar."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Corregedor-Geral: advertência e suspensão até 40 dias. Secretário da Segurança Pública: suspensão de 41 a 90 dias e destituição de função de confiança. Governador: demissão, destituição de cargo em comissão e cassação.",
+        "raciocinio": "Quanto mais grave a pena, mais alta a autoridade — 'a escada dos 40'. Até 40 dias fica na Corregedoria; passou disso, sobe ao Secretário; perda do vínculo, só o Governador, que nomeia.",
+        "pegadinha": "A seria correta para suspensão de até 40 dias. A Comissão (E) instrui e propõe; quem julga e aplica a pena é a autoridade competente.",
+        "base": "Lei TO 3.461/2019, art. 113, I a III."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-37",
+      "materia": "legislacao",
+      "editalRef": "legislacao.1",
+      "topico": "Prescrição da ação disciplinar",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Nos termos da Lei n.º 3.461/2019, a ação disciplinar prescreve em",
+      "alternativas": [
+        "5 anos, quanto às infrações puníveis com demissão; 2 anos, quanto à suspensão; e 180 dias, quanto à advertência, começando o prazo a correr da data em que o fato se tornou conhecido pela autoridade competente para instaurar o procedimento disciplinar.",
+        "5 anos, quanto às infrações puníveis com demissão; 3 anos, quanto à suspensão; e 1 ano, quanto à advertência, começando o prazo a correr da data do fato.",
+        "2 anos, quanto às infrações puníveis com demissão; 1 ano, quanto à suspensão; e 180 dias, quanto à advertência.",
+        "5 anos, quanto às infrações puníveis com demissão; 2 anos, quanto à suspensão; e 180 dias, quanto à advertência, começando o prazo a correr da data do fato.",
+        "10 anos, quanto às infrações puníveis com demissão; 5 anos, quanto à suspensão; e 2 anos, quanto à advertência."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Prescrição: 5 anos (demissão, cassação, destituição de cargo em comissão), 2 anos (suspensão), 180 dias (advertência), contados de quando a autoridade competente conheceu o fato.",
+        "raciocinio": "Gancho '5-2-180', igual ao da Lei 8.112. O prazo só corre quando a autoridade fica sabendo, porque não se pune a Administração por não apurar o que desconhecia. Sindicância ou PAD interrompem a prescrição.",
+        "pegadinha": "D tem os prazos certos, mas muda o termo inicial para a data do fato. Detalhe de poucas palavras que o Cebraspe adora.",
+        "base": "Lei TO 3.461/2019, art. 118, I a III, e §§1º e 2º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-38",
+      "materia": "legislacao",
+      "editalRef": "legislacao.1",
+      "topico": "Afastamento preventivo no PAD",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Durante o procedimento administrativo disciplinar, o Corregedor-Geral de Polícia pode, por despacho fundamentado, determinar o afastamento preventivo do servidor, nos termos da Lei n.º 3.461/2019,",
+      "alternativas": [
+        "com perda do subsídio, por até 90 dias, improrrogáveis.",
+        "sem prejuízo do subsídio, por até 30 dias, prorrogáveis uma única vez por 15 dias.",
+        "sem prejuízo do subsídio, por até 60 dias, prorrogáveis por igual período.",
+        "com metade do subsídio, por até 60 dias, prorrogáveis por igual período.",
+        "sem prejuízo do subsídio, por prazo indeterminado, até a conclusão do processo, em qualquer caso."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Afastamento preventivo: até 60 dias, prorrogáveis por igual período, sem prejuízo do subsídio. Em corrupção ou malversação de dinheiro público, é obrigatório durante todo o PAD.",
+        "raciocinio": "É medida cautelar, não pena: por isso o subsídio é mantido e o período conta como efetivo exercício. O objetivo é impedir que o servidor influencie a apuração.",
+        "pegadinha": "E generaliza a regra do §4º: o afastamento por todo o processo só é obrigatório em corrupção ativa ou passiva, alcance ou malversação de dinheiro público.",
+        "base": "Lei TO 3.461/2019, art. 122, I, e §§1º e 4º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-39",
+      "materia": "legislacao",
+      "editalRef": "legislacao.1",
+      "topico": "Recursos no procedimento disciplinar",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Acerca dos recursos no procedimento disciplinar regulado pela Lei n.º 3.461/2019, assinale a opção correta.",
+      "alternativas": [
+        "O pedido de reconsideração pode ser dirigido mais de uma vez à mesma autoridade, desde que haja fato novo.",
+        "O pedido de reconsideração suspende o prazo para interposição do recurso ordinário.",
+        "O prazo para interposição do recurso ordinário é de 30 dias, devendo o recurso ser decidido em 60 dias.",
+        "Da revisão do procedimento pode resultar agravamento da sanção, se surgirem novas provas contra o servidor.",
+        "O prazo para interposição do recurso ordinário é de 15 dias, a contar da publicação ou da ciência da decisão recorrida, e o recurso deve ser decidido em 30 dias."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Reconsideração: uma única vez, em 5 dias úteis, decidida em 15 dias, sem suspender o prazo do recurso. Recurso ordinário: 15 dias, decidido em 30. Revisão: nunca agrava.",
+        "raciocinio": "Gancho '5-15 / 15-30': reconsideração em 5 dias úteis e decisão em 15; recurso em 15 e decisão em 30. A revisão serve para inocentar com fato novo, por isso não pode piorar a situação do servidor.",
+        "pegadinha": "B é tentadora, mas o art. 222, §2º, diz que a reconsideração não suspende nem interrompe o prazo do recurso ordinário.",
+        "base": "Lei TO 3.461/2019, art. 222, caput e §§1º e 2º; art. 225; art. 231, parágrafo único."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-40",
+      "materia": "legislacao",
+      "editalRef": "legislacao.1",
+      "topico": "Prerrogativas do policial civil (TO)",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Constitui prerrogativa do policial civil expressamente prevista no Estatuto dos Servidores da Polícia Civil do Estado do Tocantins (Lei n.º 3.461/2019)",
+      "alternativas": [
+        "ingressar em qualquer domicílio, a qualquer hora, independentemente de autorização judicial, em razão do serviço.",
+        "atuar sem revelar sua condição de policial civil, no interesse do serviço, exceto quando tiver que efetuar prisão.",
+        "ser recolhido em cela comum quando preso, após o trânsito em julgado da sentença.",
+        "realizar busca domiciliar sem mandado, quando necessária às atividades de investigação.",
+        "receber gratificações e adicionais acrescidos ao subsídio, em razão do risco da atividade."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Prerrogativas do art. 244: atuar sem se identificar (exceto ao prender), busca pessoal e veicular, custódia especial quando preso, livre ingresso respeitada a inviolabilidade de domicílio.",
+        "raciocinio": "Investigação discreta exige policial 'à paisana'; mas, na hora da prisão, o cidadão tem direito de saber quem o prende. A busca autorizada no Estatuto é a pessoal e a veicular; a domiciliar segue a regra constitucional.",
+        "pegadinha": "A e D atropelam a inviolabilidade de domicílio, que o próprio inciso V ressalva. C contraria o inciso IV (custódia especial antes ou depois do trânsito em julgado).",
+        "base": "Lei TO 3.461/2019, art. 244, IV, V, VII e VIII; art. 39."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-41",
+      "materia": "legislacao",
+      "editalRef": "legislacao.1",
+      "topico": "Dia do policial civil no TO",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Segundo a Lei n.º 3.461/2019, o dia dedicado ao policial civil no Estado do Tocantins é",
+      "alternativas": [
+        "5 de abril.",
+        "1º de janeiro.",
+        "5 de outubro.",
+        "21 de abril.",
+        "25 de abril."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Estatuto da PC-TO: 21 de abril é dedicado ao policial civil. A data nacional (Lei 14.735/2023) é 5 de abril.",
+        "raciocinio": "Par de contraste: 5/4 é a data nacional; 21/4, feriado de Tiradentes, é a do policial civil no Tocantins. Gancho: o nacional vem primeiro no calendário, o estadual depois.",
+        "pegadinha": "A é a data nacional da Lei 14.735/2023. E (25 de abril) é a data da própria Lei 3.461/2019.",
+        "base": "Lei TO 3.461/2019, art. 252; Lei 14.735/2023, art. 47."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "leg-42",
+      "materia": "legislacao",
+      "editalRef": "legislacao.3",
+      "topico": "Cargos da PC-TO após 2025",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Após as alterações promovidas pela Lei estadual n.º 4.653/2025 no art. 2º da Lei n.º 3.461/2019, NÃO figura entre os cargos de provimento efetivo da Polícia Civil do Estado do Tocantins o de",
+      "alternativas": [
+        "oficial investigador de polícia.",
+        "agente de necrotomia.",
+        "papiloscopista.",
+        "perito oficial.",
+        "escrivão de polícia."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Hoje o art. 2º lista: delegado, oficial investigador, agente de necrotomia, papiloscopista, perito oficial e cargos de apoio administrativo policial. Agente de polícia e escrivão foram extintos.",
+        "raciocinio": "A Lei Orgânica Nacional criou o oficial investigador de polícia, e a Lei 4.653/2025 fez a 'fusão' no Tocantins: agente + escrivão = oficial investigador. Necrotomia, papiloscopia e perícia continuaram.",
+        "pegadinha": "Agente de necrotomia parece 'cargo antigo', mas continua existindo. O extinto é o agente DE POLÍCIA (e o escrivão).",
+        "base": "Lei TO 4.653/2025, arts. 1º e 2º, caput (nova redação do art. 2º da Lei TO 3.461/2019)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "leg-43",
+      "materia": "legislacao",
+      "editalRef": "legislacao.3",
+      "topico": "Aproveitamento de agentes e escrivães",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "De acordo com a Lei estadual n.º 4.653/2025, os atuais ocupantes dos cargos extintos de agente de polícia e de escrivão de polícia",
+      "alternativas": [
+        "serão aproveitados no cargo de oficial investigador de polícia, reiniciando na classe inicial da carreira.",
+        "serão aproveitados no cargo de oficial investigador de polícia, mantidas as respectivas classes e referências.",
+        "permanecerão em quadro em extinção, com as atribuições originais e sem alteração de nomenclatura.",
+        "deverão submeter-se a concurso interno para ingresso no cargo de oficial investigador de polícia.",
+        "serão postos em disponibilidade, com subsídio proporcional ao tempo de serviço, até seu adequado aproveitamento."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Agentes e escrivães foram aproveitados como oficiais investigadores de polícia, mantidas as classes e referências.",
+        "raciocinio": "Ninguém perde posição: muda o nome do cargo, não a 'altura' do servidor na carreira. Isso segue o art. 38 da Lei 14.735/2023, que manda transformar, renomear ou aproveitar os cargos existentes, respeitando similitude e equivalência de atribuições.",
+        "pegadinha": "E descreve a regra geral do Estatuto para cargo extinto (art. 33), mas a Lei 4.653 trouxe solução específica: aproveitamento no novo cargo.",
+        "base": "Lei TO 4.653/2025, art. 2º, §1º; Lei 14.735/2023, art. 38."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "leg-44",
+      "materia": "legislacao",
+      "editalRef": "legislacao.3",
+      "topico": "Aposentados dos cargos extintos",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Em relação aos policiais civis aposentados e aos pensionistas vinculados aos cargos extintos de agente de polícia e de escrivão de polícia, a Lei estadual n.º 4.653/2025 estabelece que",
+      "alternativas": [
+        "perderão a paridade, passando a ter os benefícios reajustados pelos índices do Regime Geral de Previdência Social.",
+        "manterão a nomenclatura dos cargos extintos, sem paridade com o novo cargo.",
+        "terão preservados apenas os direitos dos que se aposentaram após a publicação da lei.",
+        "terão preservados os seus direitos previdenciários, assegurada a paridade com o cargo de oficial investigador de polícia, e os aposentados terão a nomenclatura de seus cargos renomeada para oficial investigador de polícia.",
+        "passarão a integrar quadro especial vinculado à Secretaria da Administração, sem nomenclatura definida."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Aposentados e pensionistas dos cargos extintos: direitos previdenciários preservados e paridade com o oficial investigador; os cargos dos aposentados são renomeados para oficial investigador.",
+        "raciocinio": "Paridade significa que o reajuste do ativo chega ao aposentado. Se o cargo sumisse sem renomeação, o aposentado ficaria 'pareado' com um cargo fantasma. Por isso a lei renomeia o cargo do aposentado.",
+        "pegadinha": "B parece lógica (o aposentado saiu antes da mudança), mas a lei renomeia expressamente os cargos dos aposentados e garante a paridade.",
+        "base": "Lei TO 4.653/2025, art. 2º, §§2º e 3º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "leg-45",
+      "materia": "legislacao",
+      "editalRef": "legislacao.3",
+      "topico": "Curso de formação dos aproveitados",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Nos termos da Lei estadual n.º 4.653/2025, o exercício integral das atribuições do cargo de oficial investigador de polícia pelos servidores aproveitados dos cargos extintos fica condicionado à realização de curso de formação, a ser ofertado pelo Estado",
+      "alternativas": [
+        "imediatamente, na data de publicação da lei.",
+        "em até 1 ano, contado da data de publicação da lei, independentemente de disponibilidade orçamentária.",
+        "após 3 anos, contados da data de publicação da lei, observada a disponibilidade orçamentária e financeira.",
+        "após 5 anos, contados da data de publicação da lei.",
+        "a critério do servidor, sendo o curso facultativo."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Aproveitados precisam de curso de formação para exercer integralmente as atribuições de oficial investigador; o curso será ofertado após 3 anos da publicação, conforme o orçamento.",
+        "raciocinio": "O agente não fazia cartório e o escrivão não fazia rua; o curso completa a formação de cada um para o cargo unificado. Gancho: o '3' de novo — como estágio probatório e estabilidade.",
+        "pegadinha": "B inverte a ressalva: a lei condiciona expressamente a oferta à disponibilidade orçamentária e financeira.",
+        "base": "Lei TO 4.653/2025, art. 7º, caput e parágrafo único."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-46",
+      "materia": "legislacao",
+      "editalRef": "legislacao.3",
+      "topico": "Conselho Superior da PC-TO",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Com a redação dada pela Lei estadual n.º 4.653/2025 à Lei n.º 1.650/2005, que dispõe sobre o Conselho Superior da Polícia Civil do Tocantins, os membros eleitos do Conselho, indicados por suas respectivas classes, têm mandato de",
+      "alternativas": [
+        "dois anos, permitida uma recondução, sendo dois delegados de polícia civil (um de 3ª Classe e um de Classe Especial), um oficial investigador de polícia, um papiloscopista, um perito oficial e um agente de necrotomia.",
+        "quatro anos, vedada a recondução, sendo dois delegados de polícia civil, um agente de polícia e um escrivão de polícia.",
+        "dois anos, vedada a recondução, sendo três delegados de polícia civil e dois oficiais investigadores de polícia.",
+        "três anos, permitidas reconduções ilimitadas, sendo um representante de cada cargo efetivo.",
+        "dois anos, permitida uma recondução, sendo dois delegados de polícia civil, um agente de polícia, um escrivão de polícia, um papiloscopista, um perito oficial e um agente de necrotomia."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Membros eleitos: mandato de 2 anos, uma recondução; 2 delegados (3ª Classe e Classe Especial), 1 oficial investigador, 1 papiloscopista, 1 perito oficial e 1 agente de necrotomia.",
+        "raciocinio": "A Lei 4.653 apenas trocou as duas vagas de agente e escrivão por UMA de oficial investigador — coerente com a fusão dos cargos. Total: 6 membros eleitos.",
+        "pegadinha": "E era a composição anterior (redação da Lei 3.195/2017), com agente e escrivão, cargos hoje extintos.",
+        "base": "Lei TO 4.653/2025, art. 3º (nova redação do art. 2º, II, da Lei TO 1.650/2005)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "leg-47",
+      "materia": "legislacao",
+      "editalRef": "legislacao.3",
+      "topico": "Requisitos do oficial investigador (TO)",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Conforme o Anexo I da Lei n.º 1.545/2004, com a redação dada pela Lei estadual n.º 4.653/2025, são requisitos para provimento no cargo de oficial investigador de polícia da Polícia Civil do Tocantins",
+      "alternativas": [
+        "curso de nível superior em Direito e três anos de atividade jurídica ou policial.",
+        "ensino médio completo e Carteira Nacional de Habilitação.",
+        "curso de nível superior em qualquer área, dispensada a Carteira Nacional de Habilitação.",
+        "curso de nível superior e aprovação em exame de proficiência em armamento e tiro.",
+        "curso de nível superior, aprovação no Curso de Formação de Oficial Investigador de Polícia e Carteira Nacional de Habilitação."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Oficial investigador no TO: nível superior + aprovação no Curso de Formação de Oficial Investigador de Polícia + CNH.",
+        "raciocinio": "Faz sentido para o dia a dia do cargo: diligências, rondas, escoltas e chefia de equipe em diligência exigem conduzir viatura — daí a CNH. O curso de formação prepara para a atuação de rua e de cartório.",
+        "pegadinha": "C acerta o nível superior, mas dispensa a CNH, que o Anexo exige expressamente.",
+        "base": "Lei TO 4.653/2025, Anexo I (Anexo I da Lei TO 1.545/2004, cargo Oficial Investigador de Polícia)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "leg-48",
+      "materia": "legislacao",
+      "editalRef": "legislacao.3",
+      "topico": "Atribuições do oficial investigador (TO)",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Entre as atribuições do cargo de oficial investigador de polícia previstas no Anexo I da Lei n.º 1.545/2004, com a redação dada pela Lei estadual n.º 4.653/2025, inclui-se",
+      "alternativas": [
+        "presidir o inquérito policial e decidir sobre o indiciamento.",
+        "realizar escolta intermunicipal e interestadual de presos.",
+        "elaborar laudo de exame de corpo de delito.",
+        "representar diretamente ao juiz por medidas cautelares.",
+        "julgar as sindicâncias instauradas contra servidores da unidade."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "O oficial investigador soma atribuições de agente e escrivão: investigação, busca e apreensão, rondas, prisões, escolta de presos, relatórios, lavrar e subscrever atos e termos.",
+        "raciocinio": "Gancho 'rua + cartório': da rua vêm investigação, vigilância, seguir suspeitos, prisão e escolta; do cartório vêm lavrar termos e fiscalizar o andamento dos procedimentos. Presidir o inquérito e representar ao juiz é do delegado.",
+        "pegadinha": "A e D são atribuições do delegado; C é atribuição pericial. Chefiar equipe em diligência é possível ao oficial investigador, mas mediante designação do delegado.",
+        "base": "Lei TO 4.653/2025, Anexo I (atribuições do cargo Oficial Investigador de Polícia, alíneas a a j)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "leg-49",
+      "materia": "legislacao",
+      "editalRef": "legislacao.3",
+      "topico": "Cargos de natureza policial civil",
+      "fonte": { "tipo": "inedita" },
+      "enunciado": "Com a redação dada pela Lei estadual n.º 4.653/2025 ao art. 3º da Lei n.º 3.461/2019, o exercício de cargo de natureza policial civil é privativo",
+      "alternativas": [
+        "de todos os servidores lotados na Polícia Civil, inclusive os ocupantes dos cargos da atividade de apoio administrativo policial.",
+        "apenas dos delegados de polícia e dos oficiais investigadores de polícia.",
+        "dos delegados de polícia e dos peritos oficiais, apenas.",
+        "dos ocupantes dos cargos de delegado de polícia, oficial investigador de polícia, agente de necrotomia, papiloscopista e perito oficial (incisos I a V do art. 2º), não abrangendo os cargos da atividade de apoio administrativo policial.",
+        "dos ocupantes de cargos em comissão da Secretaria da Segurança Pública."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Natureza policial civil: só os incisos I a V do art. 2º (delegado, oficial investigador, agente de necrotomia, papiloscopista e perito oficial). O apoio administrativo (inciso VI) fica fora.",
+        "raciocinio": "O pessoal administrativo trabalha NA Polícia Civil, mas não é policial: não investiga, não prende. Por isso a lei separa o inciso VI. A Lei 14.735 segue a mesma linha ao reservar as atribuições policiais aos policiais civis em atividade.",
+        "pegadinha": "A confunde trabalhar na polícia com exercer cargo de natureza policial.",
+        "maisDetalhes": "Atenção: a compilação da Lei 3.461/2019 no site da Assembleia Legislativa do Tocantins ainda exibe 'incisos de I a VI' no art. 3º, mas o texto publicado da Lei 4.653/2025 (art. 1º) deu nova redação ao dispositivo: 'incisos de I a V do art. 2º'.",
+        "base": "Lei TO 4.653/2025, art. 1º (nova redação do art. 3º da Lei TO 3.461/2019)."
+      },
+      "dificuldade": 2
+    }
+  ]
+}

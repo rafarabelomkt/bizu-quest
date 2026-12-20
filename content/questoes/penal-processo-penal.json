@@ -1,0 +1,1974 @@
+{
+  "arquivo": "penal-processo-penal",
+  "descricao": "Direito Penal e Processual Penal – questões inéditas no estilo Cebraspe (A–E), legislação conferida em dez/2026",
+  "questoes": [
+    {
+      "id": "pen-01",
+      "materia": "penal",
+      "editalRef": "penal.1",
+      "topico": "Legalidade e medida provisória",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma medida provisória criou novo tipo penal, punindo com detenção quem divulgasse em redes sociais informações sobre operações policiais em andamento. À luz dos princípios básicos do direito penal, essa medida provisória é",
+      "alternativas": [
+        "válida, pois a medida provisória tem força de lei desde a sua edição.",
+        "válida, desde que convertida em lei no prazo constitucional, caso em que alcança os fatos praticados desde a edição.",
+        "inválida, pois a Constituição veda medida provisória sobre direito penal e somente lei em sentido estrito pode criar crime e cominar pena.",
+        "inválida apenas quanto à pena, podendo a medida provisória descrever a conduta proibida.",
+        "válida, porque a pena cominada é de detenção, e não de reclusão."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Crime e pena só podem nascer de lei aprovada pelo Congresso (reserva legal). Medida provisória não pode tratar de direito penal.",
+        "raciocinio": "Punir é a intervenção mais grave do Estado na liberdade. Por isso a CF exige que os representantes do povo debatam e votem a lei; um ato isolado do presidente, com vigência imediata, não serve para criar crime.",
+        "pegadinha": "“Força de lei” não basta: o art. 62, §1º, I, b, da CF proíbe expressamente MP sobre direito penal. A espécie de pena (detenção ou reclusão) é irrelevante.",
+        "maisDetalhes": "O princípio da legalidade se desdobra em reserva legal (só lei em sentido estrito), anterioridade (lei anterior ao fato), taxatividade (descrição clara) e proibição de analogia para prejudicar o réu. O STF já admitiu MP que beneficia o réu, mas nunca MP que cria crime ou agrava pena.",
+        "base": "CF, art. 5º, XXXIX, e art. 62, §1º, I, b; CP, art. 1º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pen-02",
+      "materia": "penal",
+      "editalRef": "penal.1",
+      "topico": "Princípio da insignificância",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo a jurisprudência consolidada do STF, a aplicação do princípio da insignificância, que afasta a tipicidade material da conduta, exige a presença simultânea de",
+      "alternativas": [
+        "primariedade, bons antecedentes, bem de valor inferior a um salário mínimo e reparação do dano.",
+        "valor ínfimo do bem, arrependimento do agente e perdão da vítima.",
+        "mínima ofensividade da conduta, nenhuma periculosidade social da ação, reduzidíssimo grau de reprovabilidade do comportamento e inexpressividade da lesão jurídica provocada.",
+        "crime sem violência ou grave ameaça, pena máxima não superior a dois anos e réu primário.",
+        "ausência de prejuízo à vítima, confissão espontânea e devolução do bem antes da denúncia."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Insignificância exige os quatro vetores do STF: mínima ofensividade, nenhuma periculosidade social, reduzidíssima reprovabilidade e inexpressividade da lesão.",
+        "raciocinio": "O direito penal é o último recurso: não vale mobilizar polícia, juiz e prisão por algo que não fere de verdade ninguém. Os quatro vetores medem se a lesão foi tão pequena que nem merece o rótulo de crime.",
+        "pegadinha": "Primariedade, valor de um salário mínimo e reparação do dano não são os vetores oficiais. A reincidência pode pesar contra, mas é analisada caso a caso.",
+        "maisDetalhes": "Macete: “MARI” — Mínima ofensividade, Ausência de periculosidade social, Reduzidíssima reprovabilidade, Inexpressividade da lesão. A jurisprudência costuma negar insignificância em crimes com violência ou grave ameaça (como roubo) e em tráfico de drogas.",
+        "base": "STF, HC 84.412/SP (vetores reiterados em diversos julgados)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-03",
+      "materia": "penal",
+      "editalRef": "penal.2",
+      "topico": "Crime x contravenção",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "De acordo com o critério adotado pela Lei de Introdução ao Código Penal, a diferença entre crime e contravenção penal reside",
+      "alternativas": [
+        "na gravidade intrínseca do fato, avaliada pelo juiz no caso concreto.",
+        "no elemento subjetivo: crimes são dolosos, e contravenções, culposas.",
+        "na espécie de ação penal: crimes são de ação pública, e contravenções, de ação privada.",
+        "na espécie de pena cominada: reclusão ou detenção para os crimes; prisão simples e/ou multa para as contravenções.",
+        "na pena máxima: até dois anos é contravenção; acima disso, crime."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "O que define é o tipo de pena que a lei prevê: reclusão/detenção = crime; prisão simples ou multa = contravenção.",
+        "raciocinio": "Não existe diferença “de natureza” entre os dois; é escolha do legislador. Crime é o “irmão mais velho”, punido com reclusão ou detenção. Contravenção é o “caçula”, com prisão simples e/ou multa.",
+        "pegadinha": "Pena máxima até 2 anos define infração de menor potencial ofensivo (Lei 9.099), que inclui crimes também — não é o critério de contravenção.",
+        "maisDetalhes": "Crime pode ter pena de multa junto com reclusão/detenção, mas nunca só multa. Contravenção pode ter só multa. Outras diferenças: tentativa de contravenção não é punível, e a ação penal nas contravenções é sempre pública incondicionada.",
+        "base": "Decreto-Lei 3.914/1941 (LICP), art. 1º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pen-04",
+      "materia": "penal",
+      "editalRef": "penal.2",
+      "topico": "Tentativa de contravenção",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "João iniciou a execução de uma contravenção penal, mas não a consumou por circunstâncias alheias à sua vontade. Nessa situação, João",
+      "alternativas": [
+        "não será punido, pois a tentativa de contravenção não é punível.",
+        "responderá pela contravenção com a pena reduzida de um a dois terços.",
+        "responderá pela contravenção com a pena reduzida à metade.",
+        "responderá por crime tentado, já que a contravenção não admite tentativa.",
+        "será punido apenas se a contravenção for daquelas apenadas com prisão simples."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "A Lei das Contravenções Penais diz: não é punível a tentativa de contravenção.",
+        "raciocinio": "Se a contravenção consumada já é a infração mais leve do sistema, a tentativa dela é algo menor ainda — não justifica pena. É o mesmo raciocínio do “não se gasta canhão com mosquito”.",
+        "pegadinha": "A redução de 1/3 a 2/3 é a regra da tentativa de crime (CP, art. 14, parágrafo único), não se aplica a contravenção.",
+        "base": "Decreto-Lei 3.688/1941 (LCP), art. 4º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pen-05",
+      "materia": "penal",
+      "editalRef": "penal.3.1",
+      "topico": "Abolitio criminis",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Pedro cumpre pena por condenação transitada em julgado quando entra em vigor lei que deixa de considerar crime o fato por ele praticado. Nesse caso,",
+      "alternativas": [
+        "nada se altera, pois a coisa julgada impede a aplicação da lei nova.",
+        "cessam a execução e todos os efeitos da condenação, inclusive o dever de indenizar a vítima.",
+        "cessam a execução e os efeitos penais da sentença condenatória, mas permanecem os efeitos civis, como a obrigação de reparar o dano.",
+        "a lei nova só se aplica se previr expressamente sua retroatividade.",
+        "Pedro deverá ajuizar revisão criminal, única via para afastar a condenação."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Abolitio criminis: a lei que deixa de considerar o fato crime retroage, apagando a execução e os efeitos penais. Efeitos civis continuam.",
+        "raciocinio": "Se a sociedade decidiu que aquilo não merece mais punição, manter alguém preso por isso não faz sentido. Mas o prejuízo causado à vítima existiu de verdade, então a indenização continua devida.",
+        "pegadinha": "A retroatividade benéfica vence até a coisa julgada (CF, art. 5º, XL). O erro está em “todos os efeitos”: os civis subsistem.",
+        "maisDetalhes": "A abolitio criminis é causa de extinção da punibilidade (CP, art. 107, III). Após o trânsito em julgado, quem aplica a lei mais benéfica é o juiz da execução (Súmula 611 do STF). Como o fato deixou de ser crime, a condenação também não gera reincidência.",
+        "base": "CP, art. 2º, caput, e art. 107, III; CF, art. 5º, XL."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-06",
+      "materia": "penal",
+      "editalRef": "penal.3.6",
+      "topico": "Irretroatividade e lei benéfica",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Lei posterior que reduz a pena de determinado crime, sem deixar de considerá-lo crime,",
+      "alternativas": [
+        "aplica-se aos fatos anteriores, ainda que já decididos por sentença condenatória transitada em julgado.",
+        "só se aplica aos fatos praticados após sua entrada em vigor, em respeito à irretroatividade da lei penal.",
+        "aplica-se aos fatos anteriores apenas se ainda não houver sentença condenatória.",
+        "aplica-se aos fatos anteriores somente se o próprio condenado requerer no prazo de 30 dias.",
+        "não retroage, porque somente a abolitio criminis tem efeito retroativo."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "A lei penal não retroage, salvo para beneficiar o réu — e, nesse caso, alcança até condenações transitadas em julgado.",
+        "raciocinio": "A irretroatividade existe para proteger o cidadão de surpresas. Lei nova mais branda não surpreende ninguém para pior; seria injusto dois réus pelo mesmo fato cumprirem penas diferentes só pela data do julgamento.",
+        "pegadinha": "“Irretroatividade” vale só para a lei mais severa. A novatio legis in mellius retroage sempre, sem prazo e sem depender de pedido.",
+        "maisDetalhes": "Macete: lei penal nova “piorou? não volta; melhorou? volta sempre”. Lei mais grave (novatio legis in pejus) nunca alcança fatos anteriores. Lei benéfica alcança fatos anteriores e, com trânsito em julgado, é aplicada pelo juiz da execução (Súmula 611 do STF).",
+        "base": "CF, art. 5º, XL; CP, art. 2º, parágrafo único."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pen-07",
+      "materia": "penal",
+      "editalRef": "penal.3.2",
+      "topico": "Tempo do crime – atividade",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Lucas, dez dias antes de completar 18 anos, esfaqueou a vítima, que morreu no hospital vinte dias depois, quando Lucas já era maior de idade. Considerando o tempo do crime, Lucas",
+      "alternativas": [
+        "responderá segundo o Código Penal, pois o crime se consumou quando ele já tinha 18 anos.",
+        "responderá segundo o Código Penal, porque se adota a teoria da ubiquidade para o tempo do crime.",
+        "terá a lei aplicável escolhida pelo juiz, conforme a solução mais favorável.",
+        "responderá segundo o ECA, porque se adota a teoria do resultado para o tempo do crime.",
+        "responderá segundo o ECA, porque o Código Penal adota a teoria da atividade: considera-se praticado o crime no momento da ação."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Tempo do crime = momento da ação ou omissão (teoria da atividade), ainda que o resultado venha depois.",
+        "raciocinio": "A pessoa só controla o que faz, não quando a vítima morre. Por isso a idade e a lei vigente são aferidas no momento da conduta. Lucas agiu com 17 anos: é inimputável e responde por ato infracional (ECA).",
+        "pegadinha": "Ubiquidade é a teoria do LUGAR do crime, não do tempo. Macete LUTA: Lugar = Ubiquidade; Tempo = Atividade.",
+        "base": "CP, art. 4º; ECA, art. 104, parágrafo único; CF, art. 228."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-08",
+      "materia": "penal",
+      "editalRef": "penal.3.2",
+      "topico": "Lugar do crime – ubiquidade",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um agente postou, no Paraguai, uma encomenda com explosivo endereçada a uma pessoa residente em Palmas–TO, onde o artefato explodiu e matou o destinatário. Quanto ao lugar do crime, é correto afirmar que",
+      "alternativas": [
+        "o crime considera-se praticado apenas no Paraguai, onde ocorreu a ação.",
+        "o crime considera-se praticado também no Brasil, pois o Código Penal adota a teoria da ubiquidade, valendo tanto o lugar da ação quanto o do resultado.",
+        "o crime considera-se praticado apenas no Brasil, pois o Código Penal adota a teoria do resultado.",
+        "a lei brasileira só se aplica se o agente for brasileiro.",
+        "a lei brasileira só se aplica se o agente ingressar no território nacional."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Lugar do crime = onde ocorreu a ação ou omissão (no todo ou em parte) e também onde se produziu ou deveria produzir-se o resultado (ubiquidade).",
+        "raciocinio": "Para crimes que “atravessam fronteiras”, a ubiquidade evita que o autor escape porque cada país só olharia metade do fato. Basta um pedaço — ação ou resultado — em solo brasileiro para o crime ser considerado cometido aqui.",
+        "pegadinha": "Ação no exterior não afasta a lei brasileira: o resultado aqui já basta. Nacionalidade e ingresso no território são condições da extraterritorialidade, que nem é o caso.",
+        "maisDetalhes": "Macete LUTA: Lugar = Ubiquidade; Tempo = Atividade. Como o crime é considerado praticado no Brasil, aplica-se a territorialidade (CP, art. 5º), sem precisar das condições do art. 7º.",
+        "base": "CP, arts. 5º e 6º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pen-09",
+      "materia": "penal",
+      "editalRef": "penal.3.3",
+      "topico": "Lei temporária – ultratividade",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Durante estado de calamidade pública, foi editada lei temporária que tipificou certa conduta, com vigência até o fim da calamidade. Ana praticou a conduta durante a vigência da lei, mas só foi julgada após o término do período. Nessa situação, Ana",
+      "alternativas": [
+        "não poderá ser punida, pois a autorrevogação da lei equivale a abolitio criminis.",
+        "não poderá ser punida, porque a lei penal mais benéfica — a ausência de crime — retroage.",
+        "poderá ser punida, porque a lei temporária aplica-se ao fato praticado durante sua vigência, mesmo após decorrido o período de sua duração.",
+        "só poderá ser punida se já houvesse sentença condenatória antes do fim da calamidade.",
+        "só poderá ser punida se nova lei prorrogar expressamente a vigência da lei temporária."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Leis excepcionais e temporárias têm ultratividade: continuam valendo para os fatos praticados durante sua vigência.",
+        "raciocinio": "Se o fim da lei apagasse os crimes, bastaria ao infrator “segurar” o processo até a calamidade acabar, e a lei viraria letra morta. A ultratividade garante que a regra de emergência tenha força real.",
+        "pegadinha": "O fim da vigência não é abolitio criminis: a sociedade não mudou de opinião sobre o fato; apenas a situação de emergência passou.",
+        "maisDetalhes": "Lei temporária tem prazo de vigência fixado no próprio texto; lei excepcional vale enquanto durar a situação anormal (guerra, calamidade). As duas são autorrevogáveis e ultrativas.",
+        "base": "CP, art. 3º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-10",
+      "materia": "penal",
+      "editalRef": "penal.3.4",
+      "topico": "Territorialidade – navios e aeronaves",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Aplica-se a lei penal brasileira, por força da territorialidade, ao crime praticado a bordo de",
+      "alternativas": [
+        "embarcação brasileira mercante que se encontre no mar territorial de outro país.",
+        "aeronave estrangeira de natureza pública que esteja pousada em aeroporto brasileiro.",
+        "embarcação estrangeira de propriedade privada que navegue em alto-mar.",
+        "aeronave brasileira de propriedade privada em voo no espaço aéreo de outro país.",
+        "embarcação estrangeira de propriedade privada que esteja em porto brasileiro."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Navios e aviões estrangeiros PRIVADOS em porto, mar territorial ou espaço aéreo brasileiro submetem-se à lei brasileira.",
+        "raciocinio": "Embarcação privada não representa Estado nenhum; se está dentro do nosso território, vale a nossa lei. Já a pública (de guerra, oficial) é extensão do país dela, e as brasileiras privadas no exterior estão em território alheio.",
+        "pegadinha": "Aeronave estrangeira pública é extensão do território estrangeiro, mesmo pousada aqui. Embarcação brasileira privada em mar estrangeiro não é território nacional (no máximo, extraterritorialidade condicionada).",
+        "maisDetalhes": "Embarcações e aeronaves brasileiras públicas ou a serviço do governo são território nacional onde quer que estejam. As brasileiras privadas só o são em alto-mar ou no espaço aéreo correspondente. Crime em embarcação brasileira privada no exterior, não julgado lá, pode cair na extraterritorialidade condicionada (art. 7º, II, c).",
+        "base": "CP, art. 5º, §§ 1º e 2º."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pen-11",
+      "materia": "penal",
+      "editalRef": "penal.3.4",
+      "topico": "Extraterritorialidade incondicionada",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um estrangeiro, em viagem a outro país, tentou matar o presidente da República do Brasil e foi absolvido pela justiça local. Nessa situação, segundo o Código Penal,",
+      "alternativas": [
+        "a lei brasileira não se aplica, pois o fato ocorreu fora do território nacional.",
+        "a lei brasileira só se aplica se o agente entrar no território nacional e o fato também for punível no país onde ocorreu.",
+        "a lei brasileira só se aplica mediante requisição do ministro da Justiça.",
+        "a absolvição no estrangeiro impede novo processo no Brasil.",
+        "a lei brasileira aplica-se, ainda que o agente tenha sido absolvido ou condenado no estrangeiro, por se tratar de extraterritorialidade incondicionada."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Crime contra a vida ou a liberdade do presidente da República, cometido no estrangeiro, sujeita-se à lei brasileira incondicionalmente.",
+        "raciocinio": "Certos bens são tão vitais para o Brasil (o chefe de Estado, o patrimônio público, a administração) que o país não aceita depender do julgamento de outro Estado. Daí “incondicionada”: nenhuma condição precisa ser cumprida.",
+        "pegadinha": "Entrar no território e dupla tipicidade são condições da extraterritorialidade condicionada (inciso II). Requisição do ministro da Justiça é para crime de estrangeiro contra brasileiro (§3º).",
+        "maisDetalhes": "Hipóteses incondicionadas (art. 7º, I): crimes contra a vida ou liberdade do presidente; contra o patrimônio ou a fé pública da União, DF, estados, municípios e entes da administração indireta; contra a administração pública, por quem está a seu serviço; e genocídio, quando o agente for brasileiro ou domiciliado no Brasil. Se houver pena cumprida lá fora, ela é descontada (art. 8º).",
+        "base": "CP, art. 7º, I, a, e §1º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-12",
+      "materia": "penal",
+      "editalRef": "penal.3.5",
+      "topico": "Contagem de prazo penal",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um condenado começou a cumprir pena de dois meses de detenção às 23 horas do dia 10 de março. Pelas regras de contagem de prazo do Código Penal, a pena estará integralmente cumprida ao final do dia",
+      "alternativas": [
+        "8 de maio, pois cada mês corresponde a 30 dias.",
+        "9 de maio, pois o dia do começo inclui-se no cômputo e os meses contam-se pelo calendário comum.",
+        "10 de maio, pois os meses são contados de data a data, excluindo-se o dia do começo.",
+        "11 de maio, pois o dia do começo é excluído e o do vencimento, incluído.",
+        "10 de maio, pois o primeiro dia só é contado se a prisão ocorrer antes do meio-dia."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Prazo penal: o dia do começo conta como dia inteiro, e dias, meses e anos seguem o calendário comum.",
+        "raciocinio": "Prazo penal mexe com liberdade, então a contagem favorece o réu: a fração do dia 10 já vale um dia cheio. Dois meses a partir de 10/3, contando o próprio 10, terminam em 9/5.",
+        "pegadinha": "Excluir o dia do começo é regra do prazo PROCESSUAL (CPP, art. 798, §1º). Mês não é “30 dias”: segue o calendário.",
+        "maisDetalhes": "Macete: penal “Põe” o primeiro dia (prazo menor = melhor para o réu); processual “Pula” o primeiro dia. Prazos penais também não se prorrogam por cair em fim de semana ou feriado. Frações de dia são desprezadas (CP, art. 11).",
+        "base": "CP, art. 10; CPP, art. 798, §1º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-13",
+      "materia": "penal",
+      "editalRef": "penal.4",
+      "topico": "Feminicídio autônomo",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Após a Lei nº 14.994/2024 (pacote antifeminicídio), a conduta de matar mulher por razões da condição do sexo feminino",
+      "alternativas": [
+        "continua sendo qualificadora do homicídio, com pena de reclusão de 12 a 30 anos.",
+        "passou a constituir crime autônomo, com pena de reclusão de 12 a 30 anos, não mais considerado hediondo.",
+        "passou a ser qualificadora do homicídio com pena de reclusão de 20 a 40 anos.",
+        "passou a constituir crime autônomo, previsto no art. 121-A do Código Penal, com pena de reclusão de 20 a 40 anos, e é considerado crime hediondo.",
+        "passou a ser punida apenas na forma da Lei Maria da Penha, que prevê pena própria."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Feminicídio virou crime próprio (art. 121-A do CP), com reclusão de 20 a 40 anos, e segue hediondo.",
+        "raciocinio": "Separar o feminicídio do homicídio dá visibilidade ao problema e permite pena própria, mais alta. É como tirar um item de uma lista geral e criar uma regra só para ele, por sua gravidade especial.",
+        "pegadinha": "A pena de 12 a 30 anos é do homicídio qualificado, regime antigo do feminicídio. Hoje não é qualificadora, é tipo autônomo.",
+        "maisDetalhes": "O art. 121-A considera haver razões da condição do sexo feminino quando o crime envolve violência doméstica e familiar ou menosprezo/discriminação à condição de mulher. A Lei 8.072/1990 lista o feminicídio como hediondo (art. 1º, I-B). Em 2026, a Lei 15.384 criou ainda o vicaricídio (art. 121-B), também hediondo.",
+        "base": "CP, art. 121-A (Lei 14.994/2024); Lei 8.072/1990, art. 1º, I-B."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-14",
+      "materia": "penal",
+      "editalRef": "penal.4",
+      "topico": "Perdão judicial no homicídio culposo",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Ao limpar sua arma em casa, descuidadamente, um pai efetuou um disparo que matou o próprio filho. Considerando a disciplina do homicídio no Código Penal, é correto afirmar que",
+      "alternativas": [
+        "o fato é atípico, pois não houve intenção de matar.",
+        "o juiz poderá deixar de aplicar a pena, se as consequências da infração atingiram o próprio agente de forma tão grave que a sanção se torne desnecessária.",
+        "o pai responderá por homicídio doloso, na modalidade de dolo eventual.",
+        "a pena será obrigatoriamente reduzida de um terço, por se tratar de homicídio culposo.",
+        "o perdão judicial só é possível se houver pedido expresso dos demais familiares da vítima."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "No homicídio culposo, o juiz pode conceder perdão judicial quando as consequências do fato atingem o próprio agente tão gravemente que a pena se torna desnecessária.",
+        "raciocinio": "A pena serve para punir e prevenir. Um pai que matou o filho por descuido já carrega uma dor maior que qualquer prisão; puni-lo de novo não ensina nada a ninguém.",
+        "pegadinha": "O fato não é atípico: há homicídio culposo (negligência). O perdão não depende de pedido da família; é decisão do juiz na sentença.",
+        "maisDetalhes": "O perdão judicial extingue a punibilidade (CP, art. 107, IX), e a sentença que o concede não gera reincidência (art. 120). Também cabe nos homicídios culposos de trânsito, por aplicação das regras gerais do CP ao CTB.",
+        "base": "CP, art. 121, §§ 3º e 5º; arts. 107, IX, e 120."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pen-15",
+      "materia": "penal",
+      "editalRef": "penal.4",
+      "topico": "Lesão corporal grave x gravíssima",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma lesão corporal dolosa que resulta em incapacidade para as ocupações habituais por mais de 30 dias e uma lesão corporal dolosa que resulta em aborto são classificadas, respectivamente, como lesão",
+      "alternativas": [
+        "grave (art. 129, §1º) e gravíssima (art. 129, §2º).",
+        "gravíssima (art. 129, §2º) e grave (art. 129, §1º).",
+        "grave e grave, ambas do art. 129, §1º.",
+        "gravíssima e gravíssima, ambas do art. 129, §2º.",
+        "leve e grave."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Incapacidade temporária (mais de 30 dias) é lesão grave (§1º); aborto é lesão gravíssima (§2º).",
+        "raciocinio": "O §1º reúne danos sérios, mas reversíveis ou temporários (afastamento de mais de 30 dias, perigo de vida, aceleração do parto). O §2º reúne danos permanentes ou irreversíveis (perda de membro, deformidade, aborto).",
+        "pegadinha": "Cuidado: ACELERAÇÃO de parto é grave (§1º); ABORTO é gravíssima (§2º). Incapacidade PERMANENTE para o trabalho é gravíssima; temporária para ocupações habituais é grave.",
+        "maisDetalhes": "“Gravíssima” é nome dado pela doutrina ao §2º; a lei fala apenas em pena maior. Macete: §1º = “dá pra voltar”; §2º = “não volta mais”.",
+        "base": "CP, art. 129, §1º, I e IV, e §2º, V."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-16",
+      "materia": "penal",
+      "editalRef": "penal.5",
+      "topico": "Roubo impróprio",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Sem que ninguém percebesse, Caio pegou uma bicicleta alheia que estava encostada em um muro. Ao sair, foi surpreendido pelo dono e o empurrou violentamente ao chão para fugir com o bem, o que conseguiu. Caio praticou",
+      "alternativas": [
+        "furto simples, em concurso com lesão corporal.",
+        "furto qualificado pelo emprego de violência.",
+        "extorsão, pois constrangeu a vítima mediante violência.",
+        "roubo próprio, pois a violência foi o meio de subtrair o bem.",
+        "roubo impróprio, pois empregou violência logo depois da subtração para assegurar a impunidade e a detenção da coisa."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Roubo impróprio: a violência ou grave ameaça vem LOGO DEPOIS da subtração, para garantir a fuga ou ficar com a coisa.",
+        "raciocinio": "No roubo próprio, a violência vem antes ou durante, para tirar o bem. No impróprio, o agente já pegou a coisa e usa a violência para não perdê-la. O resultado para a vítima é o mesmo, então a pena também é.",
+        "pegadinha": "Não é roubo próprio porque, quando Caio empurrou o dono, a subtração já tinha ocorrido sem violência. Extorsão exige que a vítima faça algo; aqui o agente agiu sozinho.",
+        "maisDetalhes": "O roubo impróprio tem a mesma pena do caput. Diferença em um olhar: violência ANTES/DURANTE = próprio; violência DEPOIS, para segurar a coisa ou fugir = impróprio.",
+        "base": "CP, art. 157, caput e §1º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-17",
+      "materia": "penal",
+      "editalRef": "penal.5",
+      "topico": "Extorsão x roubo",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Sob ameaça de morte, a vítima foi obrigada pelo agente a fazer, pelo próprio celular, uma transferência via Pix para a conta dele. O banco bloqueou o valor antes que o agente pudesse sacá-lo. O agente cometeu",
+      "alternativas": [
+        "roubo consumado, pois houve grave ameaça.",
+        "extorsão tentada, pois não chegou a obter a vantagem econômica.",
+        "estelionato, pois houve transferência bancária induzida.",
+        "extorsão consumada, pois a colaboração da vítima era indispensável e o crime se consuma independentemente da obtenção da vantagem.",
+        "constrangimento ilegal, pois não houve prejuízo patrimonial efetivo."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Extorsão: o agente obriga a vítima a FAZER algo (entregar, transferir). Consuma-se com a conduta da vítima, mesmo sem obter a vantagem.",
+        "raciocinio": "No roubo, o ladrão pega sozinho. Na extorsão, ele precisa da vítima — só ela consegue fazer o Pix com sua senha. Como o crime é formal, o que conta é o constrangimento e a ação da vítima, não o lucro.",
+        "pegadinha": "Não importa o bloqueio do valor: pela Súmula 96 do STJ, a extorsão consuma-se independentemente da obtenção da vantagem. Estelionato exige engano, não ameaça.",
+        "maisDetalhes": "Teste prático: a colaboração da vítima era dispensável (o agente podia pegar sozinho)? Roubo. Era indispensável? Extorsão. O “sequestro-relâmpago” (restrição da liberdade para obter vantagem) é extorsão qualificada (art. 158, §3º).",
+        "base": "CP, art. 158; Súmula 96 do STJ."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pen-18",
+      "materia": "penal",
+      "editalRef": "penal.5",
+      "topico": "Estelionato – fraude eletrônica",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um golpista enviou mensagem por aplicativo, fingindo ser filho da vítima com número novo, e pediu dinheiro emprestado. Enganada, a vítima transferiu o valor à conta indicada. Essa conduta configura",
+      "alternativas": [
+        "furto mediante fraude, pois houve uso de meio eletrônico.",
+        "extorsão, pois a vítima foi levada a entregar o dinheiro.",
+        "estelionato na forma simples, com pena de reclusão de 1 a 5 anos.",
+        "falsa identidade, pois o agente atribuiu a si identidade alheia.",
+        "estelionato com fraude eletrônica, punido com reclusão de 4 a 8 anos, e multa, por usar informações obtidas com a vítima induzida a erro por mensagem."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Fraude eletrônica: estelionato cometido com informações da vítima enganada por redes sociais, telefone, e-mail fraudulento ou meio semelhante — reclusão de 4 a 8 anos.",
+        "raciocinio": "No estelionato, a vítima entrega o bem voluntariamente porque foi enganada. Quando o engano usa meios eletrônicos, que alcançam milhares de pessoas com facilidade, a lei pune mais.",
+        "pegadinha": "Furto mediante fraude: o engano só distrai a vítima e o agente SUBTRAI o bem. Aqui a vítima ENTREGOU o dinheiro, por isso é estelionato. Extorsão usa ameaça, não engano.",
+        "maisDetalhes": "A Lei 15.397/2026 reescreveu o §2º-A (mantida a pena de 4 a 8 anos), criou o furto mediante fraude eletrônica (art. 155, §4º-B) e revogou o §5º do art. 171, que condicionava o estelionato à representação da vítima. Confira a regra vigente na data do seu edital.",
+        "base": "CP, art. 171, caput e §2º-A (redação da Lei 15.397/2026)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-19",
+      "materia": "penal",
+      "editalRef": "penal.5",
+      "topico": "Escusas absolutórias",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Marcos, de 30 anos, subtraiu, sem violência ou grave ameaça, dinheiro guardado pelo pai, de 70 anos, com quem morava. Nessa situação, Marcos",
+      "alternativas": [
+        "é isento de pena, pois o crime foi praticado contra ascendente.",
+        "responde pelo furto, pois a imunidade entre parentes não se aplica quando a vítima tem 60 anos ou mais.",
+        "responde pelo furto apenas se o pai oferecer representação.",
+        "é isento de pena, pois não houve violência nem grave ameaça.",
+        "poderá receber perdão judicial, por se tratar de crime em família."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Furto contra ascendente é isento de pena (escusa absolutória), MAS a imunidade não vale se a vítima tem 60 anos ou mais.",
+        "raciocinio": "A lei prefere que pequenas brigas patrimoniais de família se resolvam em casa. Só que idosos são alvo frequente de abuso dos próprios parentes; por isso o Estatuto da Pessoa Idosa retirou a imunidade nesses casos.",
+        "pegadinha": "Sem a idade, a alternativa A estaria certa. A ausência de violência só permite a imunidade, não a garante: a exceção da idade prevalece.",
+        "maisDetalhes": "Art. 181: isento de pena quem comete crime patrimonial contra cônjuge (na constância da sociedade conjugal), ascendente ou descendente. Art. 182: ação condicionada à representação contra cônjuge separado, irmão, tio ou sobrinho com quem coabita. Art. 183: nada disso vale para roubo, extorsão, crimes com violência ou grave ameaça, para o terceiro estranho que participa, nem se a vítima tem 60 anos ou mais.",
+        "base": "CP, arts. 181, II, e 183, III."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-20",
+      "materia": "penal",
+      "editalRef": "penal.6",
+      "topico": "Estupro de vulnerável",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um homem de 20 anos manteve conjunção carnal com a namorada de 13 anos, com o consentimento dela, que já tivera relações sexuais anteriores. A conduta dele configura",
+      "alternativas": [
+        "fato atípico, em razão do consentimento válido da vítima.",
+        "estupro simples, pois houve conjunção carnal.",
+        "estupro de vulnerável, sendo irrelevantes o consentimento da vítima e sua experiência sexual anterior.",
+        "corrupção de menores, apenas.",
+        "importunação sexual, pois não houve violência ou grave ameaça."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Conjunção carnal ou ato libidinoso com menor de 14 anos é estupro de vulnerável, mesmo com consentimento ou experiência sexual anterior.",
+        "raciocinio": "A lei presume que menores de 14 anos ainda não têm maturidade para consentir em atos sexuais. Se o consentimento valesse, o adulto sempre alegaria que “ela quis”; a proteção perderia o sentido.",
+        "pegadinha": "Estupro simples exige violência ou grave ameaça. No vulnerável, a idade já basta; o consentimento não afasta o crime (Súmula 593 do STJ).",
+        "maisDetalhes": "O §5º do art. 217-A, atualizado em 2026, reforça que a pena se aplica independentemente do consentimento, da experiência sexual anterior, de relacionamento prévio ou de gravidez. O crime é hediondo (Lei 8.072/1990, art. 1º, VI).",
+        "base": "CP, art. 217-A, caput e §5º; Súmula 593 do STJ."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pen-21",
+      "materia": "penal",
+      "editalRef": "penal.6",
+      "topico": "Importunação sexual",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em um ônibus lotado, um homem praticou ato libidinoso contra uma passageira, sem violência ou grave ameaça e sem o consentimento dela, para satisfazer a própria lascívia. A conduta configura",
+      "alternativas": [
+        "contravenção penal de importunação ofensiva ao pudor.",
+        "assédio sexual.",
+        "importunação sexual, crime de ação penal pública condicionada à representação.",
+        "importunação sexual, crime de ação penal pública incondicionada.",
+        "estupro, crime de ação penal pública incondicionada."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Ato libidinoso sem consentimento, sem violência ou grave ameaça = importunação sexual (art. 215-A). Crimes sexuais são de ação pública incondicionada.",
+        "raciocinio": "A lei de 2018 criou esse crime justamente para casos como o do ônibus, que antes viravam simples contravenção. E tornou todos os crimes sexuais de ação incondicionada, para a vítima não carregar o peso de decidir pelo processo.",
+        "pegadinha": "A contravenção de importunação ofensiva ao pudor foi revogada. Assédio sexual exige superioridade hierárquica. Estupro exige violência ou grave ameaça.",
+        "base": "CP, arts. 215-A e 225 (Lei 13.718/2018)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-22",
+      "materia": "penal",
+      "editalRef": "penal.7",
+      "topico": "Peculato culposo",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um servidor público, por negligência, deixou aberto o cofre da repartição, o que permitiu que terceiro subtraísse valores públicos. Antes da sentença irrecorrível, o servidor reparou integralmente o dano. Nessa situação,",
+      "alternativas": [
+        "extingue-se a punibilidade do servidor.",
+        "a pena do servidor será reduzida de metade.",
+        "a reparação não produz efeito penal, apenas administrativo.",
+        "a pena será reduzida de um a dois terços, por arrependimento posterior.",
+        "o servidor responderá por peculato doloso, pois facilitou a subtração."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Peculato CULPOSO: reparar o dano antes da sentença irrecorrível extingue a punibilidade; depois dela, reduz a pena pela metade.",
+        "raciocinio": "No peculato culposo, o servidor não quis o desvio, só foi descuidado. Se ele devolve o prejuízo ao Estado, a finalidade principal foi atingida, e a lei o premia com o perdão total ou parcial.",
+        "pegadinha": "A redução de metade vale para reparação APÓS a sentença irrecorrível. E esse benefício é exclusivo do peculato culposo: não se aplica ao doloso.",
+        "maisDetalhes": "Macete: “antes do trânsito, apaga; depois, corta pela metade”. No peculato doloso, a reparação pode, no máximo, gerar arrependimento posterior (CP, art. 16) ou atenuante.",
+        "base": "CP, art. 312, §§ 2º e 3º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pen-23",
+      "materia": "penal",
+      "editalRef": "penal.7",
+      "topico": "Concussão x corrupção passiva",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Durante uma abordagem, um policial exigiu de um motorista R$ 500,00, afirmando que, se não recebesse o valor, lavraria contra ele um flagrante. O policial praticou",
+      "alternativas": [
+        "corrupção passiva.",
+        "prevaricação.",
+        "advocacia administrativa.",
+        "corrupção ativa.",
+        "concussão."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Concussão = EXIGIR vantagem indevida em razão da função. Corrupção passiva = SOLICITAR, RECEBER ou ACEITAR promessa.",
+        "raciocinio": "Na concussão, o funcionário usa o medo que o cargo provoca: a vítima paga porque se sente sem saída. Na corrupção passiva, há um “acordo” ou pedido, não uma imposição.",
+        "pegadinha": "Corrupção passiva tem os verbos solicitar, receber ou aceitar promessa. “Exigir” é o verbo da concussão. Corrupção ativa é crime do particular que oferece ou promete.",
+        "maisDetalhes": "Macete: Concussão = Constranger (exige); Corrupção passiva = Combina (pede, recebe, aceita); Prevaricação = Por interesse ou sentimento Pessoal. A concussão se consuma com a exigência, mesmo que o dinheiro não seja pago.",
+        "base": "CP, arts. 316 e 317."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pen-24",
+      "materia": "penal",
+      "editalRef": "penal.7",
+      "topico": "Prevaricação",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um delegado de polícia deixou de instaurar inquérito policial contra um amigo de infância, autor de crime de ação penal pública incondicionada, apenas por consideração à amizade, sem que ninguém lhe tivesse pedido e sem receber qualquer vantagem. O delegado praticou",
+      "alternativas": [
+        "prevaricação.",
+        "corrupção passiva privilegiada.",
+        "concussão.",
+        "condescendência criminosa.",
+        "advocacia administrativa."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Prevaricação: retardar, deixar de praticar ou praticar ato de ofício contra a lei para satisfazer interesse ou sentimento pessoal.",
+        "raciocinio": "Ninguém pediu nem pagou nada: a motivação veio “de dentro” do delegado (a amizade). Esse “sentimento pessoal” é a marca da prevaricação.",
+        "pegadinha": "Corrupção passiva privilegiada (art. 317, §2º) exige que o funcionário ceda a PEDIDO ou INFLUÊNCIA de outrem. Condescendência criminosa é deixar de responsabilizar subordinado por infração no cargo.",
+        "base": "CP, art. 319; art. 317, §2º; art. 320."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-25",
+      "materia": "penal",
+      "editalRef": "penal.8",
+      "topico": "Hediondos – vedações",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Acerca dos crimes hediondos e dos equiparados (tortura, tráfico ilícito de drogas e terrorismo), assinale a opção correta conforme a Lei nº 8.072/1990 e a interpretação do STF.",
+      "alternativas": [
+        "São afiançáveis, mas a fiança deve ser fixada no valor máximo legal.",
+        "São insuscetíveis de anistia, graça, indulto e fiança, o que não impede a concessão de liberdade provisória sem fiança.",
+        "São imprescritíveis e insuscetíveis de liberdade provisória.",
+        "Neles a pena deve ser cumprida em regime integralmente fechado.",
+        "A prisão temporária nesses crimes é de 5 dias, prorrogável por igual período."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Hediondos e equiparados: sem anistia, graça, indulto e fiança. Mas cabe liberdade provisória sem fiança.",
+        "raciocinio": "A CF quis impedir “perdões” políticos e a soltura mediante pagamento nesses crimes graves. Mas proibir automaticamente qualquer liberdade violaria a presunção de inocência: o juiz avalia, caso a caso, se a prisão é necessária.",
+        "pegadinha": "Imprescritíveis são só racismo e ação de grupos armados. O regime integralmente fechado foi derrubado pelo STF. A temporária nesses crimes é de 30 + 30 dias.",
+        "maisDetalhes": "A CF (art. 5º, XLIII) fala em fiança, graça e anistia; a Lei 8.072 acrescentou o indulto, e o STF validou. A proibição de liberdade provisória foi retirada da lei em 2007. O STF também declarou inconstitucional o regime inicial fechado obrigatório (HC 111.840).",
+        "base": "Lei 8.072/1990, art. 2º, I, II e §4º; CF, art. 5º, XLIII."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-26",
+      "materia": "penal",
+      "editalRef": "penal.9",
+      "topico": "Injúria racial – Lei 14.532/2023",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em uma padaria, durante uma discussão, Paulo ofendeu a dignidade de um cliente chamando-o de “macaco”, em razão da cor de sua pele. Considerando a legislação vigente, Paulo praticou",
+      "alternativas": [
+        "injúria qualificada prevista no Código Penal, de ação penal pública condicionada à representação.",
+        "injúria simples, de ação penal privada.",
+        "contravenção penal de vias de fato.",
+        "injúria racial, hoje tipificada na Lei nº 7.716/1989, com pena de reclusão de 2 a 5 anos, e multa.",
+        "crime de racismo previsto no art. 20 da Lei nº 7.716/1989, por praticar discriminação contra toda a coletividade."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Desde a Lei 14.532/2023, a injúria por raça, cor, etnia ou procedência nacional está no art. 2º-A da Lei 7.716/1989: reclusão de 2 a 5 anos.",
+        "raciocinio": "Ofender alguém pela cor não atinge só aquela pessoa: reforça a exclusão de todo um grupo. Por isso a injúria racial saiu do CP e foi equiparada ao racismo, com pena maior.",
+        "pegadinha": "O art. 20 pune discriminação contra o grupo/coletividade. Ofensa dirigida a pessoa determinada é injúria racial (art. 2º-A). O art. 140, §3º, do CP ficou só para religião, idade e deficiência.",
+        "maisDetalhes": "O STF já havia equiparado a injúria racial ao racismo (HC 154.248/2021), tornando-a imprescritível e inafiançável (CF, art. 5º, XLII). Atenção: injúria por RELIGIÃO continua no CP (art. 140, §3º). A pena do art. 2º-A aumenta de metade se houver concurso de duas ou mais pessoas.",
+        "base": "Lei 7.716/1989, art. 2º-A (Lei 14.532/2023); CP, art. 140, §3º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-27",
+      "materia": "penal",
+      "editalRef": "penal.10",
+      "topico": "Abuso de autoridade – dolo específico",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um agente público, de boa-fé, adotou interpretação de lei divergente da majoritária ao realizar uma diligência, prejudicando o investigado. Segundo a Lei nº 13.869/2019, essa conduta",
+      "alternativas": [
+        "configura abuso de autoridade na modalidade culposa.",
+        "configura abuso de autoridade, que dispensa qualquer finalidade específica.",
+        "configura abuso de autoridade, de ação penal privada.",
+        "configura abuso de autoridade apenas se o investigado sofrer dano material.",
+        "não configura abuso de autoridade, pois a divergência na interpretação de lei não caracteriza o crime, que exige finalidade específica."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Abuso de autoridade exige dolo + finalidade específica: prejudicar outrem, beneficiar a si ou a terceiro, ou mero capricho ou satisfação pessoal.",
+        "raciocinio": "Sem esse filtro, todo policial, promotor ou juiz viveria com medo de ser processado por simplesmente interpretar a lei de forma diferente. A lei pune o abuso consciente, não o erro de boa-fé.",
+        "pegadinha": "Não existe abuso de autoridade culposo. E a lei diz expressamente que divergência na interpretação de lei ou na avaliação de fatos e provas não configura o crime.",
+        "maisDetalhes": "Os crimes da Lei 13.869/2019 são de ação penal pública incondicionada (art. 3º), admitida a ação privada subsidiária se o MP não agir no prazo. A perda do cargo e a inabilitação (1 a 5 anos) dependem de reincidência e devem ser declaradas motivadamente na sentença (art. 4º).",
+        "base": "Lei 13.869/2019, art. 1º, §§ 1º e 2º; art. 3º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-28",
+      "materia": "penal",
+      "editalRef": "penal.11",
+      "topico": "Tortura por omissão",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O chefe de uma delegacia soube que, na carceragem, policiais torturavam um preso para obter sua confissão e, embora tivesse o dever de evitar e apurar a conduta, nada fez. Segundo a Lei nº 9.455/1997, ele",
+      "alternativas": [
+        "responde por tortura, com pena de detenção de 1 a 4 anos, por ter se omitido quando tinha o dever de evitar ou apurar a conduta.",
+        "responde com a mesma pena dos torturadores, reclusão de 2 a 8 anos.",
+        "responde apenas por prevaricação.",
+        "não comete crime, pois não praticou nenhum ato de violência.",
+        "responde apenas administrativamente."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Quem se omite diante da tortura, tendo o dever de evitá-la ou apurá-la, responde pelo §2º da Lei 9.455: detenção de 1 a 4 anos.",
+        "raciocinio": "A lei criou uma figura específica para quem “fecha os olhos”: é grave, mas menos que torturar com as próprias mãos. Por isso a pena é menor (detenção) que a dos executores (reclusão).",
+        "pegadinha": "A pena de 2 a 8 anos é a de quem tortura. O omisso tem pena própria e mais branda, e é o único que não começa obrigatoriamente em regime fechado (§7º).",
+        "maisDetalhes": "Outros pontos cobrados: a condenação acarreta perda do cargo e interdição pelo dobro do prazo da pena (§5º); a tortura é inafiançável e insuscetível de graça ou anistia (§6º); pena aumenta de 1/6 a 1/3 se cometida por agente público (§4º, I). Em 2026, a Lei 15.410 incluiu a tortura reiterada contra mulher em violência doméstica (inciso III).",
+        "base": "Lei 9.455/1997, art. 1º, I, a, §§ 2º, 5º, 6º e 7º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-29",
+      "materia": "penal",
+      "editalRef": "penal.12",
+      "topico": "Ato infracional de criança",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma criança de 11 anos subtraiu um celular de um colega na escola. Conforme o Estatuto da Criança e do Adolescente, essa criança",
+      "alternativas": [
+        "praticou crime de furto, mas é isenta de pena.",
+        "praticou ato infracional e está sujeita a medida socioeducativa de advertência.",
+        "praticou ato infracional e está sujeita somente às medidas de proteção previstas no art. 101 do ECA.",
+        "praticou ato infracional e pode receber internação por até três anos.",
+        "não praticou ato infracional, pois este só pode ser cometido por adolescente."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Criança (até 12 anos incompletos) que pratica ato infracional recebe só medidas de proteção (art. 101). Medida socioeducativa é para adolescente (12 a 18).",
+        "raciocinio": "Ato infracional é qualquer conduta descrita como crime ou contravenção, feita por menor de 18. Mas criança é jovem demais para ser “responsabilizada”: o Estado foca em proteger e orientar (família, escola, acompanhamento).",
+        "pegadinha": "Advertência é medida SOCIOEDUCATIVA (art. 112, I), só para adolescente. A criança comete, sim, ato infracional; só muda a resposta.",
+        "maisDetalhes": "Macete de idade: criança = 0 a 11 (até 12 incompletos); adolescente = 12 a 17. Medidas socioeducativas (art. 112): advertência, reparação do dano, prestação de serviços à comunidade, liberdade assistida, semiliberdade e internação.",
+        "base": "ECA, arts. 2º, 103, 105 e 112."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pen-30",
+      "materia": "penal",
+      "editalRef": "penal.12",
+      "topico": "Internação – prazos no ECA",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A respeito da medida socioeducativa de internação, prevista no ECA, assinale a opção correta.",
+      "alternativas": [
+        "A medida tem prazo determinado na sentença, reavaliado a cada ano.",
+        "A medida não comporta prazo determinado, deve ser reavaliada no máximo a cada seis meses, não pode exceder três anos, e a liberação é compulsória aos 21 anos.",
+        "O período máximo de internação é de cinco anos, com liberação compulsória aos 18 anos.",
+        "A medida pode ser aplicada a qualquer ato infracional, a critério do juiz.",
+        "A desinternação pode ser determinada pela direção da entidade, independentemente de autorização judicial."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Internação: sem prazo fixo, reavaliação no máximo a cada 6 meses, limite de 3 anos e liberação obrigatória aos 21.",
+        "raciocinio": "O objetivo é ressocializar, não punir por tempo marcado. Por isso não há prazo fixo, mas há reavaliação frequente e um teto (3 anos), para a medida não virar prisão indefinida.",
+        "pegadinha": "Liberação compulsória é aos 21, não aos 18: quem cometeu o ato aos 17 pode cumprir a medida depois da maioridade. A desinternação depende de autorização judicial, ouvido o MP.",
+        "maisDetalhes": "Macete “6-3-21”: reavalia a cada 6 meses, máximo de 3 anos, sai aos 21. Só cabe internação em ato com violência ou grave ameaça à pessoa, reiteração de infrações graves ou descumprimento reiterado e injustificado de medida anterior (este com prazo máximo de 3 meses).",
+        "base": "ECA, arts. 121, §§ 2º a 6º, e 122."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-31",
+      "materia": "penal",
+      "editalRef": "penal.13",
+      "topico": "Conceito de organização criminosa",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Três pessoas se associaram de forma estável e estruturada, com divisão de tarefas, para praticar estelionatos reiteradamente. Diante dessa situação, é correto afirmar que a associação",
+      "alternativas": [
+        "pode configurar associação criminosa, prevista no Código Penal, mas não organização criminosa, que exige quatro ou mais pessoas.",
+        "configura organização criminosa, porque o estelionato tem pena máxima superior a quatro anos.",
+        "configura organização criminosa, pois tem estrutura ordenada e divisão de tarefas.",
+        "não configura crime algum, pois a mera associação é ato preparatório.",
+        "configura organização criminosa somente se tiver caráter transnacional."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Organização criminosa (Lei 12.850): 4 ou mais pessoas, estrutura ordenada, divisão de tarefas, para infrações com pena máxima acima de 4 anos ou transnacionais.",
+        "raciocinio": "O número é um requisito objetivo e não negociável. Com 3 pessoas, falta um elemento do conceito legal, mesmo que o resto esteja presente. Para 3 ou mais, existe o crime de associação criminosa (art. 288 do CP).",
+        "pegadinha": "Estrutura e pena alta não bastam sem o mínimo de quatro integrantes. A transnacionalidade é alternativa à pena acima de 4 anos, não requisito obrigatório.",
+        "maisDetalhes": "Macete: “3 é associação (CP, art. 288); 4 é organização (Lei 12.850)”. Integrar organização criminosa é crime autônomo (art. 2º: reclusão de 3 a 8 anos), sem prejuízo das penas dos crimes praticados.",
+        "base": "Lei 12.850/2013, art. 1º, §1º, e art. 2º; CP, art. 288."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-32",
+      "materia": "penal",
+      "editalRef": "penal.14",
+      "topico": "CTB – socorro e flagrante",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um motorista causou acidente de trânsito com vítima e prestou-lhe pronto e integral socorro. Segundo o Código de Trânsito Brasileiro, a esse condutor",
+      "alternativas": [
+        "não se imporá a prisão em flagrante nem se exigirá fiança.",
+        "será imposta a prisão em flagrante, mas a fiança será dispensada.",
+        "será concedido perdão judicial automático.",
+        "não será imputado crime algum, pois o socorro extingue a punibilidade.",
+        "será imposta a prisão em flagrante, cabendo só ao juiz conceder liberdade provisória."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Quem presta pronto e integral socorro à vítima não é preso em flagrante nem precisa pagar fiança.",
+        "raciocinio": "A lei quer que o motorista pare e ajude, não fuja com medo da prisão. É um incentivo: socorrer salva vidas, e quem socorre ganha esse benefício processual.",
+        "pegadinha": "O benefício é só processual (sem flagrante e sem fiança). O condutor ainda pode responder pelo crime culposo, como homicídio ou lesão corporal na direção.",
+        "maisDetalhes": "O contrário também é punido: deixar de prestar socorro imediato à vítima é crime próprio do condutor (CTB, art. 304), mesmo se terceiros socorrerem ou se a vítima morrer na hora.",
+        "base": "CTB (Lei 9.503/1997), arts. 301 e 304."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pen-33",
+      "materia": "penal",
+      "editalRef": "penal.15",
+      "topico": "LMP – afastamento do lar",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em município que não é sede de comarca, verificou-se risco atual à integridade física de mulher em situação de violência doméstica. Havia delegado de polícia disponível no momento da denúncia. Conforme a Lei Maria da Penha,",
+      "alternativas": [
+        "somente o juiz pode afastar o agressor do lar, devendo a vítima procurar a comarca vizinha.",
+        "o delegado pode afastar imediatamente o agressor do lar, comunicando o juiz em até 24 horas, que decidirá em igual prazo sobre a manutenção ou revogação da medida.",
+        "o policial que atender a ocorrência deve afastar o agressor, mesmo havendo delegado disponível.",
+        "o delegado pode afastar o agressor, comunicando o MP em até 48 horas.",
+        "o delegado pode afastar o agressor e conceder liberdade provisória ao preso em qualquer caso."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Afastamento do lar: juiz; se o município não é sede de comarca, delegado; sem delegado disponível, o policial. Juiz é comunicado em 24h e decide em 24h.",
+        "raciocinio": "Em cidade pequena, sem juiz, esperar a ordem judicial pode custar uma vida. A lei cria uma “escada”: decide quem estiver mais perto, e o juiz confere depois, rapidamente.",
+        "pegadinha": "O policial só age quando, além de não haver comarca, não houver delegado disponível. A comunicação é ao juiz, em 24 horas.",
+        "maisDetalhes": "Macete da escada: Juiz → Delegado (sem comarca) → Policial (sem comarca e sem delegado). Se houver risco à integridade da ofendida ou à efetividade da medida protetiva, não se concede liberdade provisória ao preso (§2º).",
+        "base": "Lei 11.340/2006, art. 12-C, I a III, §§ 1º e 2º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-34",
+      "materia": "penal",
+      "editalRef": "penal.15",
+      "topico": "Descumprimento de medida protetiva",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um homem descumpriu decisão judicial que lhe impunha medida protetiva de urgência em favor da ex-companheira e foi preso em flagrante. De acordo com a Lei nº 11.340/2006, é correto afirmar que",
+      "alternativas": [
+        "o delegado pode arbitrar fiança, pois o crime é de menor potencial ofensivo.",
+        "cabe transação penal, se o autor for primário.",
+        "o crime só se configura se a medida tiver sido deferida por juiz criminal.",
+        "a conduta é atípica, gerando apenas multa processual.",
+        "apenas a autoridade judicial poderá conceder fiança."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Descumprir medida protetiva é crime (art. 24-A). Em flagrante, só o juiz pode conceder fiança.",
+        "raciocinio": "Quem descumpre a medida já mostrou que ignora ordens judiciais e põe a vítima em risco. Por isso a lei tira do delegado a decisão de soltar mediante fiança e entrega ao juiz, que avalia o caso com mais cuidado.",
+        "pegadinha": "Não importa se o juiz que deferiu a medida era cível ou criminal (§1º). A Lei 9.099 (transação penal) não se aplica a crimes com violência doméstica contra a mulher (art. 41).",
+        "maisDetalhes": "A Lei 14.994/2024 aumentou a pena do art. 24-A para reclusão de 2 a 5 anos, e multa. Compare: na Lei Henry Borel (Lei 14.344/2022, art. 25), o descumprimento de medida protetiva em favor de criança tem pena de detenção de 3 meses a 2 anos, também com fiança só pelo juiz.",
+        "base": "Lei 11.340/2006, arts. 24-A, §§ 1º e 2º, e 41."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-35",
+      "materia": "penal",
+      "editalRef": "penal.16",
+      "topico": "Porte de maconha – STF Tema 506",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo a tese fixada pelo STF no Tema 506 da repercussão geral, a pessoa flagrada portando 20 g de maconha para consumo pessoal",
+      "alternativas": [
+        "comete o crime do art. 28 da Lei de Drogas e pode ser condenada à prestação de serviços à comunidade.",
+        "deve ser presa em flagrante e encaminhada à audiência de custódia.",
+        "comete tráfico privilegiado, com pena reduzida.",
+        "não comete infração penal; a conduta é ilícito extrapenal, com apreensão da droga e aplicação de advertência e medida educativa, presumindo-se usuário quem porta até 40 g ou seis plantas-fêmeas.",
+        "não comete ilícito algum, devendo a droga ser devolvida, pois há presunção absoluta de uso pessoal até 40 g."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "STF (Tema 506): porte de maconha para uso pessoal não é crime; é ilícito administrativo. Presume-se usuário quem porta até 40 g ou 6 plantas-fêmeas.",
+        "raciocinio": "O STF entendeu que punir criminalmente o usuário de maconha não protege a saúde pública e gera tratamento desigual. Mas a conduta continua proibida: a droga é apreendida e cabem advertência e curso educativo, fora da esfera penal.",
+        "pegadinha": "A presunção de 40 g é RELATIVA: com indícios de comércio (balança, embalagens, anotações), pode haver tráfico. E o Tema 506 vale só para maconha; outras drogas seguem no art. 28 como crime.",
+        "maisDetalhes": "Mesmo antes do Tema 506, o usuário já não podia ser preso em flagrante: lavra-se termo circunstanciado (Lei 11.343, art. 48, §2º). Para distinguir uso de tráfico, o juiz analisa natureza e quantidade da droga, local, circunstâncias e antecedentes (art. 28, §2º). Tráfico: art. 33, reclusão de 5 a 15 anos.",
+        "base": "STF, RE 635.659 (Tema 506), 2024; Lei 11.343/2006, arts. 28 e 48, §2º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-36",
+      "materia": "penal",
+      "editalRef": "penal.17",
+      "topico": "Lei Henry Borel – omissão",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma vizinha presenciou repetidas agressões físicas de um padrasto contra uma criança de 6 anos, mas deixou de comunicar os fatos à autoridade pública. À luz da Lei nº 14.344/2022 (Lei Henry Borel), a vizinha",
+      "alternativas": [
+        "cometeu apenas infração administrativa, punida com multa.",
+        "não cometeu crime, pois não tinha o dever legal de agir como garantidora.",
+        "cometeu crime de omissão de socorro previsto no Código Penal.",
+        "cometeu crime previsto na Lei Henry Borel, punido com detenção de 6 meses a 3 anos.",
+        "só cometeria crime se fosse professora ou médica da criança."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Deixar de comunicar à autoridade pública violência contra criança ou adolescente é crime da Lei Henry Borel: detenção de 6 meses a 3 anos.",
+        "raciocinio": "A violência doméstica contra crianças quase sempre acontece “a portas fechadas”, e a vítima não consegue pedir ajuda. A lei transforma em dever de todos avisar as autoridades, para quebrar o silêncio que matou Henry Borel.",
+        "pegadinha": "O crime não exige ser garantidor nem profissional: o tipo não restringe o autor. A multa do ECA (art. 245) é a infração administrativa de médico/professor, outra regra.",
+        "maisDetalhes": "A pena aumenta de metade se da omissão resulta lesão grave e triplica se resulta morte; dobra se o omisso for ascendente, parente até 3º grau, responsável legal, tutor, guardião, padrasto/madrasta ou quem tenha autoridade sobre a vítima (art. 26, §§ 1º e 2º).",
+        "base": "Lei 14.344/2022, art. 26."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-37",
+      "materia": "penal",
+      "editalRef": "penal.18",
+      "topico": "Responsabilidade penal da pessoa jurídica",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Por decisão de seu conselho de administração, e em benefício da empresa, uma indústria lançou resíduos tóxicos em um rio, causando grave poluição. Segundo a Lei nº 9.605/1998 e a jurisprudência do STF,",
+      "alternativas": [
+        "a pessoa jurídica não pode ser responsabilizada penalmente, apenas na esfera administrativa.",
+        "somente os diretores respondem penalmente, pois pessoa jurídica não pratica crime.",
+        "a pessoa jurídica responde penalmente, e isso exclui a responsabilidade das pessoas físicas envolvidas.",
+        "a pessoa jurídica só pode ser processada se as pessoas físicas responsáveis também forem denunciadas no mesmo processo.",
+        "a pessoa jurídica pode responder penalmente, sem excluir a responsabilidade das pessoas físicas autoras, coautoras ou partícipes do mesmo fato."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Em crimes ambientais, a pessoa jurídica responde penalmente quando a infração decorre de decisão de seus representantes, em seu interesse ou benefício, sem excluir as pessoas físicas.",
+        "raciocinio": "Grandes danos ambientais costumam nascer de decisões empresariais, diluídas em conselhos e diretorias. Punir a empresa (multa, restrição de direitos, prestação de serviços) atinge quem lucrou com o dano.",
+        "pegadinha": "O STF afastou a “dupla imputação” obrigatória: a empresa pode ser processada mesmo sem a denúncia simultânea de uma pessoa física (RE 548.181).",
+        "maisDetalhes": "A CF autoriza expressamente a responsabilidade penal da pessoa jurídica em crimes ambientais (art. 225, §3º). As penas da PJ são multa, restritivas de direitos e prestação de serviços à comunidade (Lei 9.605, art. 21). A personalidade da PJ pode ser desconsiderada quando obstáculo ao ressarcimento (art. 4º).",
+        "base": "Lei 9.605/1998, arts. 3º e 21; CF, art. 225, §3º; STF, RE 548.181."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pen-38",
+      "materia": "penal",
+      "editalRef": "penal.19",
+      "topico": "Posse x porte de arma",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Durante cumprimento de mandado de busca, a polícia encontrou, guardado no quarto da residência do investigado, que é o seu titular, um revólver de uso permitido sem registro. Segundo o Estatuto do Desarmamento, essa conduta configura",
+      "alternativas": [
+        "porte ilegal de arma de fogo de uso permitido, crime inafiançável.",
+        "posse irregular de arma de fogo de uso permitido.",
+        "posse ilegal de arma de fogo de uso restrito.",
+        "porte ilegal de arma de fogo de uso permitido, pois a arma não tinha registro.",
+        "mera infração administrativa, pois a arma estava dentro de casa."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Arma de uso permitido em casa ou no local de trabalho (sendo o titular ou responsável) = posse irregular (art. 12). Fora desses locais = porte ilegal (art. 14).",
+        "raciocinio": "Arma guardada em casa oferece risco menor que arma circulando pela rua. Por isso a posse (art. 12, detenção) tem pena menor que o porte (art. 14, reclusão).",
+        "pegadinha": "A falta de registro não transforma posse em porte: o que separa os dois é o LOCAL. E o STF (ADI 3.112) derrubou a regra que tornava o porte e o disparo inafiançáveis.",
+        "maisDetalhes": "Macete: Posse = Parado em casa; Porte = Passeando com a arma. Arma de uso restrito (art. 16) tem pena maior, seja posse ou porte; se for de uso proibido, a pena sobe para 4 a 12 anos e o crime é hediondo.",
+        "base": "Lei 10.826/2003, arts. 12, 14 e 16; STF, ADI 3.112."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pen-39",
+      "materia": "penal",
+      "editalRef": "penal.20",
+      "topico": "Estatuto da Juventude – conceito",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo o Estatuto da Juventude (Lei nº 12.852/2013),",
+      "alternativas": [
+        "são consideradas jovens as pessoas entre 18 e 29 anos de idade.",
+        "são consideradas jovens as pessoas entre 15 e 24 anos de idade.",
+        "aos adolescentes entre 15 e 18 anos aplica-se exclusivamente o ECA, nunca o Estatuto da Juventude.",
+        "são consideradas jovens as pessoas entre 15 e 29 anos; aos adolescentes entre 15 e 18 anos aplica-se o ECA e, excepcionalmente, o Estatuto da Juventude, quando não conflitar com as normas de proteção integral.",
+        "o Estatuto da Juventude prevalece sobre o ECA em caso de conflito, por ser lei posterior."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Jovem = 15 a 29 anos. Entre 15 e 18, vale o ECA e, só excepcionalmente, o Estatuto da Juventude, se não conflitar com a proteção integral.",
+        "raciocinio": "Há uma faixa de “sobreposição”: o jovem de 16 anos é também adolescente. Como o ECA dá proteção mais ampla, ele vem primeiro; o Estatuto da Juventude só entra para somar, nunca para reduzir.",
+        "pegadinha": "Não vale “lei posterior revoga anterior” aqui: a própria lei manda priorizar o ECA para adolescentes. A faixa começa em 15, não em 18.",
+        "maisDetalhes": "Macete: “15 a 29, a juventude inteira cabe numa década e meia”. O Estatuto da Juventude trata sobretudo de direitos (participação, educação, trabalho, cultura, meia-entrada, transporte interestadual para jovens de baixa renda).",
+        "base": "Lei 12.852/2013, art. 1º, §§ 1º e 2º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pen-40",
+      "materia": "penal",
+      "editalRef": "penal.21",
+      "topico": "Crimes imprescritíveis na CF",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo a Constituição Federal, constituem crimes inafiançáveis e imprescritíveis",
+      "alternativas": [
+        "a tortura e o tráfico ilícito de entorpecentes.",
+        "o terrorismo e os crimes hediondos.",
+        "a prática do racismo e a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático.",
+        "o racismo e a tortura.",
+        "os crimes hediondos e a ação de grupos armados."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Imprescritíveis (e inafiançáveis) na CF: só racismo e ação de grupos armados contra a ordem constitucional e o Estado Democrático.",
+        "raciocinio": "São crimes que atacam a própria base da sociedade (igualdade entre as pessoas e a democracia). Por isso o tempo nunca “apaga” a possibilidade de punir.",
+        "pegadinha": "Tortura, tráfico, terrorismo e hediondos (TTTH) são inafiançáveis e insuscetíveis de graça ou anistia, mas PRESCREVEM.",
+        "maisDetalhes": "Macete: “RAÇÃO não prescreve” — RAcismo + AÇÃO de grupos armados. Já os “3T + H” (Tortura, Tráfico, Terrorismo e Hediondos) não têm fiança, graça ou anistia, mas prescrevem normalmente.",
+        "base": "CF, art. 5º, XLII, XLIII e XLIV."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pp-01",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.1",
+      "topico": "Lei processual no tempo",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Durante o curso de um processo criminal, entra em vigor lei puramente processual que altera a forma de realização de determinado ato. Segundo o CPP, essa lei",
+      "alternativas": [
+        "aplica-se desde logo, sem prejuízo da validade dos atos realizados sob a vigência da lei anterior.",
+        "só se aplica aos processos iniciados após sua vigência.",
+        "aplica-se retroativamente, anulando-se os atos praticados conforme a lei anterior.",
+        "só se aplica se for mais benéfica ao réu.",
+        "só se aplica após o trânsito em julgado da sentença."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Lei processual aplica-se imediatamente (tempus regit actum), mas os atos já praticados continuam válidos.",
+        "raciocinio": "A lei processual regula o “como” do processo, não o crime ou a pena. É como mudar as regras de um campeonato no meio: as partidas jogadas valem, e as próximas seguem a regra nova.",
+        "pegadinha": "Retroatividade benéfica é regra da lei PENAL. A lei puramente processual não olha se beneficia ou prejudica: vale do momento em diante.",
+        "maisDetalhes": "Exceção importante: normas mistas (com conteúdo penal, como as que tratam de extinção da punibilidade ou representação) seguem a regra penal e retroagem se benéficas.",
+        "base": "CPP, art. 2º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pp-02",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.1",
+      "topico": "Lei processual no espaço e pessoas",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um embaixador estrangeiro, acreditado no Brasil, praticou crime em território nacional. Considerando a aplicação da lei processual penal no espaço e em relação às pessoas, ele",
+      "alternativas": [
+        "será processado normalmente pela justiça brasileira, pois o CPP adota a territorialidade absoluta.",
+        "será processado originariamente pelo STF.",
+        "não se submete à jurisdição penal brasileira, por gozar de imunidade diplomática, ressalva que o próprio CPP admite ao resguardar tratados, convenções e regras de direito internacional.",
+        "poderá ser preso em flagrante e processado no Brasil se o crime for hediondo.",
+        "será processado no Brasil se o Estado de origem não o punir em até seis meses."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "O CPP vale em todo o território nacional, ressalvados tratados, convenções e regras de direito internacional, como a imunidade diplomática.",
+        "raciocinio": "A imunidade diplomática protege as relações entre países: um embaixador não pode ser preso ou processado pelo país onde atua, para não virar refém de pressões políticas. Ele responde perante o Estado que representa.",
+        "pegadinha": "A territorialidade do CPP é temperada (não absoluta), justamente por essas ressalvas. A gravidade do crime não afasta a imunidade.",
+        "maisDetalhes": "Outras ressalvas do art. 1º: prerrogativas constitucionais do presidente, ministros de Estado e ministros do STF nos crimes de responsabilidade, processos da Justiça Militar e de tribunais especiais. A imunidade diplomática decorre da Convenção de Viena sobre Relações Diplomáticas (1961).",
+        "base": "CPP, art. 1º, I; Convenção de Viena de 1961 (Decreto 56.435/1965)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pp-03",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.2",
+      "topico": "Características do inquérito",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção que apresenta característica do inquérito policial conforme o CPP.",
+      "alternativas": [
+        "É indispensável ao oferecimento da denúncia.",
+        "Exige contraditório e ampla defesa em todas as suas fases.",
+        "É indisponível para a autoridade policial, que não pode mandar arquivar os autos.",
+        "É procedimento oral, dispensando-se a redução a escrito.",
+        "O sigilo é absoluto, inclusive em relação ao advogado do investigado."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "O delegado não pode arquivar o inquérito: uma vez instaurado, só o titular da ação (MP) pode promover o arquivamento.",
+        "raciocinio": "O inquérito existe para fornecer elementos a quem vai acusar. Se o delegado pudesse arquivar, ele decidiria sozinho quem seria ou não processado, invadindo a função do Ministério Público.",
+        "pegadinha": "O IP é DISPENSÁVEL: o MP pode denunciar com outras provas. É escrito, inquisitivo (sem contraditório pleno) e o sigilo não alcança o advogado quanto às provas já documentadas (SV 14).",
+        "maisDetalhes": "Macete das características: “DIES SOI” — Dispensável, Inquisitivo, Escrito, Sigiloso, Oficioso, Indisponível. Indisponível significa que o delegado não arquiva; ele pode, porém, deixar de instaurar se o fato for claramente atípico.",
+        "base": "CPP, arts. 9º, 12, 17, 20 e 39, §5º; Súmula Vinculante 14."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pp-04",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.2",
+      "topico": "Prazos do inquérito",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em inquérito policial que apura crime comum de competência da justiça estadual, sem regra especial de prazo, o investigado foi preso em flagrante. Segundo o CPP, o inquérito deverá terminar no prazo de",
+      "alternativas": [
+        "10 dias, contados a partir do dia em que se executar a prisão.",
+        "15 dias, prorrogáveis por mais 15.",
+        "30 dias, prorrogáveis por mais 30.",
+        "30 dias, podendo ser duplicado pelo juiz.",
+        "90 dias, contados da instauração."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Prazo do IP no CPP: 10 dias se o investigado estiver preso (contados da prisão); 30 dias se estiver solto.",
+        "raciocinio": "Com alguém preso, cada dia conta contra a liberdade de quem ainda é presumido inocente. Por isso o prazo é curto. Solto, o investigado não sofre com a demora, e a polícia ganha mais tempo.",
+        "pegadinha": "15 + 15 dias (preso) é a regra da Polícia Federal (Lei 5.010/1966). 30 dias (preso) e 90 (solto), duplicáveis, é a regra da Lei de Drogas.",
+        "maisDetalhes": "Tabela-macete: CPP 10 (preso) / 30 (solto); Justiça Federal 15+15 / 30; Drogas 30 / 90, duplicáveis pelo juiz; Crimes contra a economia popular 10 / 10. No caso de investigado solto e fato de difícil elucidação, o delegado pode pedir ao juiz a devolução dos autos para novas diligências (art. 10, §3º).",
+        "base": "CPP, art. 10; Lei 11.343/2006, art. 51."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pp-05",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.2",
+      "topico": "Arquivamento após ADIs 6298",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Considerando o art. 28 do CPP, com redação da Lei nº 13.964/2019, na interpretação conferida pelo STF no julgamento das ADIs 6298, 6299, 6300 e 6305, o arquivamento do inquérito policial",
+      "alternativas": [
+        "pode ser determinado pela autoridade policial quando o fato for atípico.",
+        "é decidido pelo juiz de ofício, independentemente de manifestação do MP.",
+        "é manifestado pelo MP, que submete sua manifestação ao juiz e comunica a vítima, o investigado e a autoridade policial; o juiz, verificando patente ilegalidade ou teratologia, pode submeter a matéria à revisão da instância ministerial.",
+        "dispensa qualquer comunicação à vítima.",
+        "impede definitivamente a reabertura das investigações, mesmo diante de novas provas."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Quem decide arquivar é o MP; ele submete a manifestação ao juiz e comunica vítima, investigado e polícia. O juiz pode provocar revisão ministerial se houver ilegalidade patente.",
+        "raciocinio": "O MP é o dono da ação penal, então é ele quem decide não acusar. Mas, para evitar arquivamentos abusivos, o STF manteve um controle: o juiz e a vítima podem levar o caso à instância revisora do próprio MP.",
+        "pegadinha": "O delegado nunca arquiva (CPP, art. 17). O juiz não arquiva de ofício. E o arquivamento por falta de provas permite reabrir com provas novas.",
+        "maisDetalhes": "A vítima que discordar pode pedir revisão à instância competente do MP em 30 dias da comunicação (art. 28, §1º). Nos crimes contra União, estados e municípios, a revisão pode ser provocada pela chefia do órgão que os representa (§2º).",
+        "base": "CPP, arts. 17 e 28, caput e §§ 1º e 2º; STF, ADIs 6298, 6299, 6300 e 6305 (2023)."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pp-06",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.2",
+      "topico": "Desarquivamento – novas provas",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um inquérito policial foi arquivado por falta de base para a denúncia. Meses depois, a polícia tomou conhecimento de novas provas sobre o fato. Nessa situação,",
+      "alternativas": [
+        "nada pode ser feito, pois o arquivamento faz coisa julgada material.",
+        "a autoridade policial poderá proceder a novas pesquisas, e a ação penal poderá ser iniciada com base nas novas provas.",
+        "a reabertura depende de autorização do tribunal de justiça.",
+        "só a vítima pode pedir a reabertura, mediante queixa-crime.",
+        "a reabertura só é possível dentro de seis meses do arquivamento."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "IP arquivado por falta de provas pode ser reaberto se surgirem provas novas (CPP, art. 18; Súmula 524 do STF).",
+        "raciocinio": "Arquivar por falta de provas é dizer “por enquanto não dá”. Se surge prova nova, a situação mudou, e não faz sentido deixar o crime sem resposta. Já sem prova nova, reabrir seria perseguição.",
+        "pegadinha": "Coisa julgada material só ocorre em arquivamentos por atipicidade ou extinção da punibilidade, conforme a jurisprudência. Não há prazo de seis meses: o limite é a prescrição.",
+        "maisDetalhes": "Súmula 524 do STF: arquivado o inquérito a pedido do MP, a ação penal não pode ser iniciada sem novas provas. Prova nova é a que altera o panorama probatório, não a mera repetição do que já existia.",
+        "base": "CPP, art. 18; Súmula 524 do STF."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pp-07",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.2",
+      "topico": "Instauração e representação",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Tratando-se de crime de ação penal pública condicionada à representação, se a vítima ainda não se manifestou, a autoridade policial",
+      "alternativas": [
+        "deve instaurar o inquérito de ofício, pois toda ação pública é obrigatória.",
+        "pode instaurar o inquérito se houver requisição do MP, independentemente da vítima.",
+        "não pode iniciar o inquérito sem a representação.",
+        "deve instaurar o inquérito e aguardar a representação apenas para o indiciamento.",
+        "pode instaurar o inquérito, que será arquivado se a vítima não representar em 30 dias."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Crime de ação pública condicionada: sem representação da vítima, o inquérito não pode nem começar.",
+        "raciocinio": "Nesses crimes, a lei dá à vítima o poder de decidir se quer expor o caso, porque o processo pode lhe causar mais dano que o próprio crime. Se a investigação começasse sem ela, esse poder seria inútil.",
+        "pegadinha": "A requisição do MP não supre a representação, que é condição de procedibilidade. Na ação privada, a regra é parecida: o IP depende de requerimento de quem pode ajuizar a queixa.",
+        "maisDetalhes": "A representação não tem forma rígida: basta a vítima manifestar inequivocamente a vontade de ver o autor investigado. Prazo: em regra, 6 meses do dia em que souber quem é o autor (CPP, art. 38).",
+        "base": "CPP, art. 5º, §§ 4º e 5º; art. 38."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pp-08",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.2",
+      "topico": "Acesso do advogado – SV 14",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O advogado de um investigado requereu acesso aos autos de inquérito policial que tramita sob sigilo. De acordo com a Súmula Vinculante 14 do STF, o defensor",
+      "alternativas": [
+        "não tem direito de acesso, pois o inquérito é sigiloso.",
+        "tem acesso apenas após o relatório final do delegado.",
+        "tem acesso amplo a todas as diligências, inclusive às que ainda estão em andamento, como interceptações.",
+        "tem direito de acesso amplo aos elementos de prova já documentados que digam respeito ao exercício do direito de defesa.",
+        "depende de autorização judicial para cada consulta aos autos."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "SV 14: o defensor tem acesso amplo às provas JÁ DOCUMENTADAS no procedimento investigatório que digam respeito ao direito de defesa.",
+        "raciocinio": "O investigado precisa saber do que é suspeito para se defender. Mas revelar uma diligência em curso (como uma escuta) a destruiria. A solução: acesso ao que já foi feito, sigilo sobre o que ainda está sendo feito.",
+        "pegadinha": "Diligências em andamento podem ser preservadas do acesso. O acesso não depende de autorização judicial caso a caso: é direito do defensor.",
+        "base": "Súmula Vinculante 14; CPP, art. 20; Lei 8.906/1994, art. 7º, XIV."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pp-09",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.2",
+      "topico": "Valor probatório do inquérito",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em relação ao valor probatório dos elementos colhidos no inquérito policial, o CPP estabelece que o juiz",
+      "alternativas": [
+        "pode condenar com base exclusivamente nos depoimentos colhidos no inquérito, se forem coerentes.",
+        "não pode considerar nenhum elemento do inquérito na sentença.",
+        "deve dar aos elementos do inquérito o mesmo valor das provas produzidas em juízo.",
+        "só pode usar o inquérito para absolver.",
+        "não pode fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "O juiz não pode condenar só com base no inquérito, salvo provas cautelares, não repetíveis e antecipadas.",
+        "raciocinio": "No inquérito não há contraditório: a defesa não pergunta, não contesta. Para condenar, a prova tem de passar pelo “teste” do juízo, com as duas partes. Perícias que não podem ser refeitas são exceção, por necessidade.",
+        "pegadinha": "Os elementos do inquérito PODEM ser usados, desde que não sejam a base EXCLUSIVA. Por isso a alternativa “nenhum elemento” também erra.",
+        "maisDetalhes": "Exemplos de provas não repetíveis: exame de corpo de delito em lesão que desaparece, perícia em local de crime. Por isso a cadeia de custódia e a perícia bem-feita na fase policial são tão importantes.",
+        "base": "CPP, art. 155."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pp-10",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.3",
+      "topico": "Exame de corpo de delito",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em crime que deixou vestígios, o réu confessou a autoria e a materialidade. Segundo o CPP,",
+      "alternativas": [
+        "a confissão dispensa o exame de corpo de delito.",
+        "o exame de corpo de delito é indispensável, não podendo supri-lo a confissão; desaparecidos os vestígios, a prova testemunhal poderá suprir-lhe a falta.",
+        "o exame é facultativo, a critério da autoridade policial.",
+        "desaparecidos os vestígios, o réu deve ser absolvido, ainda que haja testemunhas.",
+        "o exame só é obrigatório nos crimes contra a vida."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Crime que deixa vestígios exige exame de corpo de delito; a confissão não o substitui. Se os vestígios sumiram, testemunhas podem suprir.",
+        "raciocinio": "Confissões podem ser falsas (para proteger alguém, por pressão). O vestígio é prova objetiva. Por isso a lei não aceita trocar a perícia pela palavra do réu; só quando a perícia é impossível, entram as testemunhas.",
+        "pegadinha": "A confissão nunca supre o exame de corpo de delito. O desaparecimento dos vestígios não leva automaticamente à absolvição: a prova testemunhal pode suprir.",
+        "maisDetalhes": "O CPP dá prioridade ao exame quando o crime envolve violência doméstica e familiar contra a mulher, ou violência contra criança, adolescente, idoso ou pessoa com deficiência (art. 158, parágrafo único).",
+        "base": "CPP, arts. 158 e 167."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pp-11",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.3",
+      "topico": "Perícia – quem realiza",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo o CPP, o exame de corpo de delito e as outras perícias serão realizados por",
+      "alternativas": [
+        "dois peritos oficiais, obrigatoriamente.",
+        "perito oficial portador de diploma de curso superior; na falta de perito oficial, por duas pessoas idôneas, portadoras de diploma de curso superior, preferencialmente na área específica.",
+        "qualquer pessoa idônea nomeada pelo delegado, dispensado diploma.",
+        "um perito oficial ou, na sua falta, uma pessoa idônea com diploma de nível médio.",
+        "médico legista, exclusivamente."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Basta UM perito oficial com nível superior. Sem perito oficial, DOIS peritos não oficiais (idôneos, com nível superior, de preferência na área).",
+        "raciocinio": "O perito oficial tem formação e fé pública, então um basta. O não oficial não tem esse vínculo com o Estado, por isso se exigem dois, para que um confira o outro.",
+        "pegadinha": "A exigência de dois peritos oficiais acabou em 2008. Hoje: 1 oficial OU 2 não oficiais.",
+        "maisDetalhes": "Os peritos não oficiais prestam compromisso de bem e fielmente desempenhar o encargo (art. 159, §2º). As partes podem formular quesitos e indicar assistente técnico (art. 159, §3º).",
+        "base": "CPP, art. 159, caput e §§ 1º e 2º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pp-12",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.3",
+      "topico": "Cadeia de custódia – local isolado",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Ao chegar a local de crime já isolado, um investigador recolheu um estojo de munição antes da liberação pelo perito responsável, alegando querer preservá-lo da chuva. De acordo com as regras da cadeia de custódia no CPP, a conduta",
+      "alternativas": [
+        "é lícita, pois qualquer agente público pode coletar vestígios.",
+        "é lícita, desde que o investigador registre a coleta em seu relatório.",
+        "é obrigatória, pois a coleta deve ser feita pelo primeiro policial que chegar ao local.",
+        "é proibida apenas se o vestígio for material biológico.",
+        "é proibida, sendo vedada a entrada em locais isolados e a remoção de vestígios antes da liberação pelo perito, sob pena de configurar fraude processual."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "É proibido entrar em local isolado e remover vestígios antes da liberação pelo perito; fazê-lo tipifica fraude processual.",
+        "raciocinio": "Cada vestígio “conta uma história” pela posição em que está. Se alguém o mexe antes da perícia, essa história se perde e a defesa pode questionar se a prova é confiável. A boa intenção não salva a prova.",
+        "pegadinha": "A coleta deve ser feita, preferencialmente, por perito oficial. O registro em relatório não supre a quebra da cadeia de custódia.",
+        "maisDetalhes": "Cadeia de custódia é o conjunto de procedimentos que documenta a história cronológica do vestígio, da descoberta ao descarte (art. 158-A). O agente que reconhece um elemento como de interesse pericial fica responsável por sua preservação (art. 158-A, §2º) — preservar é isolar e proteger, não recolher.",
+        "base": "CPP, arts. 158-A e 158-C, caput e §2º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pp-13",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.3",
+      "topico": "Cadeia de custódia – etapas",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Entre as etapas do rastreamento de vestígios previstas no CPP, a fixação corresponde à",
+      "alternativas": [
+        "ato de distinguir um elemento como de potencial interesse para a produção da prova pericial.",
+        "ato de evitar que se altere o estado das coisas, isolando e preservando o ambiente.",
+        "ato de recolher o vestígio que será submetido à análise pericial.",
+        "descrição detalhada do vestígio conforme se encontra no local de crime ou no corpo de delito, e sua posição, podendo ser ilustrada por fotografias, filmagens ou croqui.",
+        "embalagem individualizada de cada vestígio, de acordo com suas características."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Fixação = descrever (e, se possível, fotografar, filmar ou desenhar) o vestígio exatamente como e onde foi encontrado.",
+        "raciocinio": "Pense em “fixar” como “congelar a cena”: registra-se a posição antes de tocar em qualquer coisa, para que todos possam conferir depois como estava o local.",
+        "pegadinha": "A ordem ajuda: reconhecer (ver), isolar (proteger), fixar (registrar), coletar (recolher), acondicionar (embalar). Distinguir o elemento é reconhecimento; embalar é acondicionamento.",
+        "maisDetalhes": "As dez etapas (art. 158-B): reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte. Macete: “RIF-CAT-RPAD”.",
+        "base": "CPP, art. 158-B."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pp-14",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.3",
+      "topico": "Interrogatório – silêncio",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "No interrogatório, o acusado, após ser informado de seus direitos, permaneceu em silêncio. Segundo o CPP, esse silêncio",
+      "alternativas": [
+        "importa confissão ficta.",
+        "pode ser interpretado em prejuízo da defesa, como indício de culpa.",
+        "não importará confissão e não poderá ser interpretado em prejuízo da defesa.",
+        "autoriza a decretação de prisão preventiva por falta de colaboração.",
+        "obriga o acusado a responder às perguntas sobre o mérito, sob pena de crime de desobediência."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "O silêncio do acusado não é confissão e não pode ser usado contra ele.",
+        "raciocinio": "Ninguém é obrigado a produzir prova contra si mesmo. Se o silêncio pudesse virar indício de culpa, o direito de ficar calado seria uma armadilha, e não uma garantia.",
+        "pegadinha": "O silêncio não gera confissão ficta nem indício de culpa, e calar não é desobediência: é exercício de um direito constitucional.",
+        "maisDetalhes": "O juiz deve informar o direito ao silêncio antes de iniciar as perguntas (art. 186, caput). A CF garante ao preso o direito de permanecer calado (art. 5º, LXIII).",
+        "base": "CPP, art. 186, caput e parágrafo único; CF, art. 5º, LXIII."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pp-15",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.3",
+      "topico": "Testemunha parente do acusado",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A mãe do acusado foi arrolada como testemunha. Conforme o CPP, ela",
+      "alternativas": [
+        "pode recusar-se a depor, salvo quando não for possível, por outro modo, obter ou integrar a prova do fato; se depuser, não prestará compromisso.",
+        "é obrigada a depor e presta compromisso de dizer a verdade.",
+        "está proibida de depor, em razão do parentesco.",
+        "só pode depor se o acusado autorizar.",
+        "pode recusar-se a depor em qualquer hipótese, sem exceção."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Ascendente, descendente, cônjuge, irmão e afins em linha reta do acusado podem recusar-se a depor, salvo se não houver outro modo de obter a prova; e não prestam compromisso.",
+        "raciocinio": "A lei não quer obrigar uma mãe a escolher entre mentir ou incriminar o filho. Mas, se ela for a única fonte da prova, o interesse da justiça prevalece; ainda assim, sem compromisso, porque seu depoimento é naturalmente parcial.",
+        "pegadinha": "PROIBIDOS de depor são os que guardam sigilo por função, ministério, ofício ou profissão (art. 207), salvo se desobrigados e quiserem. Parentes apenas PODEM recusar.",
+        "maisDetalhes": "Macete: parente = “pode se recusar” (art. 206); profissional com sigilo (padre, advogado, médico) = “proibido, salvo se liberado e quiser” (art. 207). Não prestam compromisso: doentes e deficientes mentais, menores de 14 e os parentes do art. 206 (art. 208).",
+        "base": "CPP, arts. 206, 207 e 208."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pp-16",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.3",
+      "topico": "Reconhecimento de pessoas",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em delegacia, a vítima de um roubo reconheceu o suspeito apenas por uma fotografia enviada por aplicativo de mensagem, sem prévia descrição e sem que lhe fossem apresentadas outras pessoas semelhantes. Segundo o CPP e a jurisprudência atual do STJ e do STF, esse reconhecimento",
+      "alternativas": [
+        "é válido, pois as formalidades do art. 226 são meras recomendações.",
+        "é válido, desde que confirmado depois em juízo pela mesma vítima.",
+        "é inválido, pois o reconhecimento fotográfico é proibido em qualquer hipótese.",
+        "é válido apenas se o suspeito tiver antecedentes criminais.",
+        "não observa o procedimento do art. 226, que é de cumprimento obrigatório; por isso, é inválido e não pode, isoladamente, fundamentar a condenação, ainda que confirmado em juízo."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "As formalidades do reconhecimento (art. 226) são obrigatórias; reconhecimento feito sem elas é inválido e não sustenta condenação, nem se repetido em juízo.",
+        "raciocinio": "A memória humana é frágil e sugestionável: mostrar uma só foto “planta” aquele rosto na lembrança da vítima. Repetir o ato em juízo só confirma a memória contaminada. Por isso o rito (descrição prévia, pessoas parecidas) é essencial.",
+        "pegadinha": "Desde 2020 (STJ, HC 598.886), o art. 226 deixou de ser visto como “recomendação”. O reconhecimento por foto não é proibido, mas deve seguir o mesmo rito e ter outras provas.",
+        "maisDetalhes": "Rito do art. 226: (1) quem reconhece descreve a pessoa; (2) o suspeito é colocado, se possível, ao lado de outras semelhantes; (3) se houver receio de intimidação, a autoridade impede que o reconhecido veja quem reconhece (não vale em juízo); (4) lavra-se auto pormenorizado, com duas testemunhas presenciais.",
+        "base": "CPP, art. 226; STJ, HC 598.886/SC; STF, RHC 206.846/SP."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pp-17",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.3",
+      "topico": "Busca domiciliar à noite",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Com base na Constituição Federal, policiais podem ingressar em domicílio, durante a noite, sem o consentimento do morador,",
+      "alternativas": [
+        "apenas com mandado judicial.",
+        "em caso de flagrante delito, desastre ou para prestar socorro.",
+        "sempre que houver mera suspeita de crime, a critério da autoridade policial.",
+        "com mandado judicial ou ordem escrita do delegado.",
+        "em nenhuma hipótese."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Casa é asilo inviolável. Sem consentimento: de dia, com ordem judicial; a qualquer hora, só em flagrante, desastre ou para prestar socorro.",
+        "raciocinio": "A noite é o momento de maior vulnerabilidade das famílias. Por isso, à noite, nem o mandado judicial autoriza a entrada; só situações urgentes, em que esperar o amanhecer causaria dano maior.",
+        "pegadinha": "Mandado judicial só autoriza entrada DURANTE O DIA. Ordem do delegado não substitui a do juiz. E o flagrante exige fundadas razões, não mera suspeita.",
+        "maisDetalhes": "STF (Tema 280): a entrada forçada sem mandado só é lícita quando amparada em fundadas razões, justificadas depois, de que há flagrante dentro da casa, sob pena de nulidade das provas e responsabilização dos agentes. Com consentimento do morador, a entrada pode ocorrer a qualquer hora.",
+        "base": "CF, art. 5º, XI; CPP, art. 245; STF, RE 603.616 (Tema 280)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pp-18",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.3",
+      "topico": "Busca pessoal sem mandado",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo o CPP, a busca pessoal independe de mandado",
+      "alternativas": [
+        "em qualquer situação, a critério do policial, bastando atitude suspeita ou nervosismo do abordado.",
+        "somente quando autorizada verbalmente pelo delegado.",
+        "no caso de prisão, quando houver fundada suspeita de que a pessoa esteja na posse de arma proibida ou de objetos ou papéis que constituam corpo de delito, ou quando a medida for determinada no curso de busca domiciliar.",
+        "apenas em mulheres, desde que realizada por policial feminina.",
+        "apenas durante o dia."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Busca pessoal sem mandado: em caso de prisão, fundada suspeita de arma proibida ou objetos de crime, ou durante busca domiciliar.",
+        "raciocinio": "Na rua, exigir mandado para revistar alguém armado seria inviável. Mas, para não virar abordagem arbitrária, a lei exige “fundada suspeita”: algo concreto e objetivo, que possa ser explicado depois.",
+        "pegadinha": "O STJ (RHC 158.580) decidiu que impressões subjetivas, como “atitude suspeita” ou nervosismo, não bastam para a fundada suspeita.",
+        "maisDetalhes": "A busca em mulher será feita por outra mulher, se não importar retardamento ou prejuízo da diligência (CPP, art. 249). Note que a regra é de preferência, não proibição absoluta.",
+        "base": "CPP, arts. 244 e 249; STJ, RHC 158.580/BA."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pp-19",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.4",
+      "topico": "Espécies de flagrante",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "José furtou uma loja e foi perseguido, logo após, pelo segurança, que o alcançou duas quadras depois. Já Maria foi encontrada, logo depois de um roubo, com a arma e os objetos subtraídos. As situações de José e de Maria correspondem, respectivamente, ao flagrante",
+      "alternativas": [
+        "próprio e impróprio.",
+        "impróprio e presumido.",
+        "presumido e impróprio.",
+        "próprio e presumido.",
+        "esperado e preparado."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Próprio: está cometendo ou acabou de cometer. Impróprio: perseguido logo após. Presumido: encontrado logo depois com objetos que façam presumir a autoria.",
+        "raciocinio": "A distância do crime vai aumentando: no próprio, o agente está “com a mão na massa”; no impróprio, foge e é perseguido; no presumido, não houve perseguição, mas ele é achado com as “provas na mão”.",
+        "pegadinha": "Perseguição = impróprio (quase-flagrante). Encontrado com instrumentos, sem perseguição = presumido (ficto). Flagrante preparado é ilícito (Súmula 145 do STF) e esperado é válido, mas não se aplicam aqui.",
+        "maisDetalhes": "Macete: Próprio = Pegou na hora; iMpróprio = Missão de perseguição; Presumido = Pegou com as Provas. A perseguição pode durar horas ou dias, desde que contínua.",
+        "base": "CPP, art. 302, I a IV; Súmula 145 do STF."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pp-20",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.4",
+      "topico": "Flagrante em crime permanente",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma vítima de extorsão mediante sequestro está há cinco dias em cativeiro quando a polícia localiza o local. Quanto à prisão dos sequestradores que vigiam a vítima, é correto afirmar que",
+      "alternativas": [
+        "não há flagrante, pois o crime começou há mais de 24 horas.",
+        "a prisão depende de mandado judicial, pois o prazo do flagrante já passou.",
+        "há flagrante, pois nas infrações permanentes entende-se o agente em flagrante enquanto não cessar a permanência.",
+        "só cabe prisão temporária.",
+        "há flagrante presumido, pois a vítima estava com os objetos do crime."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Crime permanente: o flagrante dura enquanto durar a permanência.",
+        "raciocinio": "No sequestro, o crime não terminou no primeiro dia: ele continua acontecendo a cada minuto em que a vítima fica presa. Se o crime está ocorrendo, a pessoa está, literalmente, “cometendo a infração”.",
+        "pegadinha": "Não existe regra de que o flagrante acaba em 24 horas. Nos crimes permanentes, como sequestro, depósito de drogas e porte de arma, o flagrante se renova continuamente.",
+        "maisDetalhes": "Por isso, em crime permanente dentro de casa (droga guardada, por exemplo), cabe entrada sem mandado, desde que haja fundadas razões prévias (STF, Tema 280).",
+        "base": "CPP, art. 303; CF, art. 5º, XI."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pp-21",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.4",
+      "topico": "Audiência de custódia",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Recebido o auto de prisão em flagrante, o juiz deverá promover audiência de custódia em até 24 horas após a prisão e, fundamentadamente,",
+      "alternativas": [
+        "manter a prisão em flagrante até a sentença.",
+        "decretar a prisão temporária, em qualquer caso.",
+        "devolver os autos à autoridade policial para que ela decida sobre a liberdade do preso.",
+        "converter a prisão em preventiva de ofício, mesmo sem requerimento.",
+        "relaxar a prisão ilegal; ou converter a prisão em flagrante em preventiva, quando presentes os requisitos do art. 312 e inadequadas ou insuficientes as cautelares diversas; ou conceder liberdade provisória, com ou sem fiança."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Na audiência de custódia, o juiz tem três caminhos: relaxar (se ilegal), converter em preventiva (se necessária) ou conceder liberdade provisória.",
+        "raciocinio": "O flagrante é uma prisão “de emergência”, feita sem ordem judicial. Por isso não pode durar: em 24 horas o juiz confere se foi legal e decide se a pessoa precisa continuar presa, agora por ordem dele.",
+        "pegadinha": "O flagrante não se mantém “até a sentença”: ou vira preventiva, ou o preso é solto. Pela jurisprudência do STF/STJ pós-Pacote Anticrime, o juiz não converte em preventiva de ofício.",
+        "maisDetalhes": "Lei 15.358/2026 alterou o art. 310 para prever audiência por videoconferência em tempo real, com garantias à defesa. Sem audiência no prazo, sem motivação idônea, a prisão torna-se ilegal (art. 310, §4º). Reincidente ou integrante de organização armada/milícia não recebe liberdade provisória (§2º).",
+        "base": "CPP, art. 310, I a III, e §§ 2º e 4º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pp-22",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.4",
+      "topico": "Preventiva – legitimidade",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Após as alterações da Lei nº 13.964/2019 (Pacote Anticrime), a prisão preventiva",
+      "alternativas": [
+        "pode ser decretada de ofício pelo juiz durante a ação penal.",
+        "pode ser decretada de ofício pelo juiz apenas durante o inquérito.",
+        "só pode ser decretada na fase de investigação.",
+        "pode ser decretada pelo juiz em qualquer fase da investigação ou do processo, mediante requerimento do MP, do querelante ou do assistente, ou por representação da autoridade policial, vedada a decretação de ofício.",
+        "pode ser decretada diretamente pelo delegado em casos de urgência."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Preventiva: decretada só pelo juiz, em qualquer fase, a pedido do MP, querelante ou assistente, ou por representação do delegado. Nunca de ofício.",
+        "raciocinio": "O sistema acusatório separa quem acusa de quem julga. Se o juiz mandasse prender por conta própria, estaria agindo como acusador e perderia a imparcialidade para julgar depois.",
+        "pegadinha": "Antes de 2019, o juiz podia decretar de ofício na ação penal; hoje não pode em nenhuma fase. Delegado representa (pede), mas não decreta.",
+        "maisDetalhes": "O juiz deve revisar a necessidade da preventiva a cada 90 dias, de ofício, sob pena de a prisão se tornar ilegal (art. 316, parágrafo único). A revogação da preventiva, porém, pode ser feita de ofício.",
+        "base": "CPP, arts. 282, §2º, 311 e 316."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pp-23",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.4",
+      "topico": "Preventiva – cabimento (art. 313)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Presentes os requisitos do art. 312 do CPP, será admitida a decretação da prisão preventiva, entre outras hipóteses, nos crimes",
+      "alternativas": [
+        "dolosos punidos com pena privativa de liberdade máxima superior a 4 anos.",
+        "dolosos punidos com pena privativa de liberdade máxima igual ou superior a 4 anos.",
+        "culposos punidos com pena mínima superior a 4 anos.",
+        "de qualquer natureza, inclusive contravenções, se o réu for reincidente.",
+        "punidos com pena mínima superior a 4 anos, apenas."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Preventiva cabe em crime doloso com pena máxima SUPERIOR a 4 anos (além de outras hipóteses, como reincidência em crime doloso e violência doméstica).",
+        "raciocinio": "Abaixo desse patamar, o réu, se condenado, provavelmente nem iria para a prisão (penas alternativas). Prender antes do julgamento alguém que não ficaria preso depois seria desproporcional.",
+        "pegadinha": "É “superior a 4”, não “igual ou superior”. Crime com pena máxima de exatamente 4 anos não entra por esse inciso. Crimes culposos não admitem preventiva por esse critério.",
+        "maisDetalhes": "Outras hipóteses do art. 313: condenado por outro crime doloso em sentença transitada (reincidente); violência doméstica contra mulher, criança, adolescente, idoso, enfermo ou pessoa com deficiência, para garantir medidas protetivas; dúvida sobre identidade. Em 2025–2026 foram incluídas hipóteses ligadas a organizações ultraviolentas/milícias e a crimes sexuais contra crianças. Gravidade abstrata não basta (art. 312, §4º).",
+        "base": "CPP, arts. 312 e 313."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pp-24",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.4",
+      "topico": "Fiança pelo delegado",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um indivíduo foi preso em flagrante por crime afiançável cuja pena é de detenção de 1 a 3 anos. Segundo o CPP, a autoridade policial",
+      "alternativas": [
+        "não pode conceder fiança, que é sempre atribuição do juiz.",
+        "pode conceder fiança apenas se o crime for punido com detenção e o preso for primário.",
+        "pode conceder fiança, pois a pena privativa de liberdade máxima não é superior a 4 anos.",
+        "só pode conceder fiança em crimes com pena máxima de até 2 anos.",
+        "deve encaminhar o caso ao juizado especial, sendo vedada a fiança."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "O delegado pode conceder fiança se a pena máxima do crime não for superior a 4 anos. Acima disso, só o juiz (que decide em 48 horas).",
+        "raciocinio": "Para crimes de gravidade média, esperar o juiz só para arbitrar fiança manteria preso quem a lei já admite soltar. O delegado resolve na hora; nos casos mais graves, a decisão sobe ao juiz.",
+        "pegadinha": "O critério é a pena MÁXIMA (até 4 anos, inclusive), não o tipo de pena (detenção/reclusão). O limite de 2 anos é do JECRIM, outra regra.",
+        "maisDetalhes": "Valores: de 1 a 100 salários mínimos para pena máxima até 4 anos; de 10 a 200 acima disso, podendo ser dispensada, reduzida até 2/3 ou aumentada até mil vezes (art. 325). Exceção da Maria da Penha: no descumprimento de medida protetiva, só o juiz concede fiança.",
+        "base": "CPP, arts. 322 e 325."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pp-25",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.4",
+      "topico": "Prisão domiciliar substitutiva",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O juiz poderá substituir a prisão preventiva pela domiciliar quando o agente for",
+      "alternativas": [
+        "maior de 70 anos.",
+        "homem com filho menor de 12 anos, ainda que não seja o único responsável por seus cuidados.",
+        "portador de qualquer doença crônica.",
+        "gestante.",
+        "primário e com bons antecedentes."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Domiciliar substitutiva: maior de 80, doente grave debilitado, cuidador de criança menor de 6 ou deficiente, gestante, mãe de filho até 12, pai único responsável.",
+        "raciocinio": "A prisão preventiva atinge também quem depende do preso. A lei protege quem é especialmente frágil (bebê, gestante, idoso muito avançado) trocando a cela pela casa, sem soltar a pessoa.",
+        "pegadinha": "A idade é 80, não 70. O homem só tem direito se for o ÚNICO responsável pelo filho menor de 12. A doença precisa ser grave, com extrema debilidade.",
+        "base": "CPP, art. 318, I a VI."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pp-26",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.5",
+      "topico": "Cautelares diversas (art. 319)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção que apresenta medida cautelar diversa da prisão prevista no art. 319 do CPP.",
+      "alternativas": [
+        "Prestação de serviços à comunidade.",
+        "Limitação de fim de semana.",
+        "Prestação pecuniária em favor da vítima.",
+        "Monitoração eletrônica.",
+        "Perda de bens e valores."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Monitoração eletrônica é cautelar do art. 319. As demais opções são penas restritivas de direitos, aplicadas só após condenação.",
+        "raciocinio": "Cautelar serve para proteger o processo antes da sentença (evitar fuga, novos crimes, ameaça a testemunhas). Pena serve para punir depois da condenação. Por isso não faz sentido impor “prestação de serviços” a quem ainda é presumido inocente.",
+        "pegadinha": "Prestação de serviços, limitação de fim de semana, prestação pecuniária e perda de bens estão no art. 43 do CP, como penas.",
+        "maisDetalhes": "Cautelares do art. 319: comparecimento periódico em juízo; proibição de acesso a lugares; proibição de contato com pessoa; proibição de ausentar-se da comarca; recolhimento domiciliar noturno e nas folgas; suspensão de função pública ou atividade econômica; internação provisória; fiança; monitoração eletrônica.",
+        "base": "CPP, art. 319; CP, art. 43."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pp-27",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.5",
+      "topico": "Preventiva como última opção",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Acerca da relação entre a prisão preventiva e as medidas cautelares diversas da prisão, assinale a opção correta.",
+      "alternativas": [
+        "A preventiva pode ser decretada com base apenas na gravidade abstrata do crime.",
+        "A preventiva somente será determinada quando não for cabível a sua substituição por outra medida cautelar, o que deve ser justificado de forma fundamentada e individualizada.",
+        "As cautelares diversas só podem ser aplicadas após a denúncia.",
+        "A necessidade da preventiva deve ser revista a cada 180 dias.",
+        "O descumprimento de cautelar diversa nunca autoriza a preventiva."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "A preventiva é a última opção: só cabe se nenhuma cautelar diversa for suficiente, com fundamentação concreta e individualizada.",
+        "raciocinio": "Funciona como uma escada: primeiro tenta-se a medida mais leve (comparecer em juízo, tornozeleira). Só se ela não bastar, sobe-se para a prisão. Prender alguém presumido inocente exige justificar por que nada menos serviria.",
+        "pegadinha": "Gravidade abstrata não basta (art. 312, §4º, incluído em 2025). A revisão é a cada 90 dias. O descumprimento de cautelar PODE levar à preventiva (art. 282, §4º, e 312, §1º).",
+        "base": "CPP, arts. 282, §§ 4º e 6º; 312, §§ 1º e 4º; 316, parágrafo único."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pp-28",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.6",
+      "topico": "Prisão temporária – prazos",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A respeito dos prazos da prisão temporária, assinale a opção correta.",
+      "alternativas": [
+        "Nos crimes comuns, o prazo é de 10 dias, prorrogável por igual período.",
+        "Nos crimes hediondos, o prazo é de 5 dias, prorrogável por mais 5.",
+        "Decorrido o prazo, o preso só pode ser solto após alvará expedido pelo juiz.",
+        "Nos crimes comuns do rol legal, o prazo é de 5 dias, prorrogável uma vez por igual período em caso de extrema e comprovada necessidade; nos hediondos e equiparados, 30 dias, prorrogáveis por igual período; o dia do cumprimento do mandado conta no prazo.",
+        "O dia do cumprimento do mandado não é computado no prazo da prisão."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Temporária: 5 + 5 dias (crimes comuns do rol); 30 + 30 dias (hediondos, tortura, tráfico, terrorismo). Vencido o prazo, soltura imediata, sem nova ordem.",
+        "raciocinio": "A temporária serve só para a investigação. Crimes hediondos costumam ser mais complexos (quadrilhas, sequestros), por isso o prazo é maior. Como restringe a liberdade, o dia da prisão conta, e acabou o prazo, acabou a prisão.",
+        "pegadinha": "O preso deve ser libertado imediatamente pela autoridade responsável pela custódia, independentemente de nova ordem do juiz, salvo se já houver prorrogação ou preventiva.",
+        "maisDetalhes": "Macete: “5 e 5 para o comum; 30 e 30 para o hediondo”. O mandado deve conter o período de duração e o dia em que o preso deverá ser libertado (art. 2º, §4º-A).",
+        "base": "Lei 7.960/1989, art. 2º, caput, §§ 4º-A, 7º e 8º; Lei 8.072/1990, art. 2º, §4º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pp-29",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.6",
+      "topico": "Prisão temporária – cabimento",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Acerca da prisão temporária (Lei nº 7.960/1989), assinale a opção correta.",
+      "alternativas": [
+        "É cabível somente na fase de investigação, decretada pelo juiz mediante representação da autoridade policial ou requerimento do MP, em decisão fundamentada proferida em até 24 horas.",
+        "Cabe para qualquer crime doloso, desde que o investigado não tenha residência fixa.",
+        "Pode ser decretada de ofício pelo juiz, durante o inquérito ou a ação penal.",
+        "Pode ser decretada pelo delegado de polícia, com comunicação imediata ao juiz.",
+        "Pode ser decretada durante a ação penal, para garantir a ordem pública."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Temporária: só no inquérito, só por ordem do juiz (a pedido do delegado ou do MP), decisão fundamentada em 24 horas, e só para os crimes do rol legal.",
+        "raciocinio": "Seu nome já diz: é uma prisão para ajudar a investigar (colher provas, evitar que o suspeito atrapalhe). Depois da denúncia, a investigação acabou; se ainda for preciso prender, usa-se a preventiva.",
+        "pegadinha": "Não cabe de ofício nem na ação penal. E o STF (ADI 4.109) decidiu que a falta de residência fixa, sozinha, não justifica a temporária.",
+        "maisDetalhes": "Pelo STF, a temporária exige, cumulativamente: imprescindibilidade para a investigação, com elementos concretos; fundadas razões de autoria ou participação em crime do rol (art. 1º, III); fatos novos ou contemporâneos; adequação à gravidade; e insuficiência das cautelares diversas. Se requerida pelo delegado, o juiz ouve o MP antes de decidir (art. 2º, §1º).",
+        "base": "Lei 7.960/1989, arts. 1º e 2º, caput, §§ 1º e 2º; STF, ADIs 3.360 e 4.109."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pp-30",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.7",
+      "topico": "Menor potencial ofensivo",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo a Lei nº 9.099/1995, consideram-se infrações penais de menor potencial ofensivo",
+      "alternativas": [
+        "as contravenções penais e os crimes a que a lei comine pena máxima não superior a 2 anos, cumulada ou não com multa.",
+        "apenas as contravenções penais.",
+        "os crimes com pena mínima não superior a 1 ano.",
+        "os crimes com pena máxima não superior a 4 anos.",
+        "os crimes culposos, independentemente da pena."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Menor potencial ofensivo: todas as contravenções + crimes com pena máxima de até 2 anos (com ou sem multa).",
+        "raciocinio": "Para infrações leves, o processo tradicional seria caro e lento demais. O JECRIM busca acordo, reparação e penas alternativas rápidas. O critério de 2 anos separa o “leve” do resto.",
+        "pegadinha": "Pena MÍNIMA de até 1 ano é critério do sursis processual (art. 89), não da menor potencial ofensividade. Pena máxima de até 4 anos é a fiança pelo delegado.",
+        "maisDetalhes": "Nesses casos, lavra-se termo circunstanciado em vez de auto de prisão em flagrante; se o autor for imediatamente ao juizado ou assumir o compromisso de comparecer, não se impõe prisão em flagrante nem se exige fiança (art. 69, parágrafo único). A Lei 9.099 não se aplica à violência doméstica contra a mulher nem à Justiça Militar.",
+        "base": "Lei 9.099/1995, arts. 61, 69 e 90-A; Lei 11.340/2006, art. 41."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pp-31",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.7",
+      "topico": "Transação penal",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Acerca da transação penal prevista na Lei nº 9.099/1995, assinale a opção correta.",
+      "alternativas": [
+        "A sanção aplicada gera reincidência e consta da certidão de antecedentes criminais.",
+        "Implica a aplicação imediata de pena privativa de liberdade em regime aberto.",
+        "Pode ser proposta a quem já foi condenado definitivamente à pena privativa de liberdade por crime.",
+        "Consiste na suspensão do processo por 2 a 4 anos.",
+        "A sanção aplicada não importa reincidência, sendo registrada apenas para impedir novamente o mesmo benefício no prazo de 5 anos."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Transação penal: aplicação imediata de pena restritiva de direitos ou multa, sem gerar reincidência; o registro só impede novo benefício por 5 anos.",
+        "raciocinio": "É um acordo: o autor aceita uma medida leve e, em troca, não há processo nem condenação. Como não houve condenação, não pode haver reincidência; o registro existe só para evitar que alguém use o benefício repetidamente.",
+        "pegadinha": "Suspensão do processo por 2 a 4 anos é o sursis processual (art. 89), outro instituto. A transação nunca aplica pena de prisão.",
+        "maisDetalhes": "Não cabe transação se o autor: já foi condenado definitivamente à pena privativa de liberdade por crime; recebeu o benefício nos últimos 5 anos; ou se antecedentes, conduta social e personalidade indicarem que a medida não é suficiente (art. 76, §2º). A sanção não tem efeitos civis.",
+        "base": "Lei 9.099/1995, art. 76, caput, §§ 2º, 4º e 6º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pp-32",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.7",
+      "topico": "Suspensão condicional do processo",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A suspensão condicional do processo, prevista no art. 89 da Lei nº 9.099/1995,",
+      "alternativas": [
+        "aplica-se apenas às infrações de menor potencial ofensivo.",
+        "cabe nos crimes com pena mínima cominada igual ou inferior a 1 ano, desde que o acusado não esteja sendo processado nem tenha sido condenado por outro crime; expirado o prazo sem revogação, extingue-se a punibilidade.",
+        "suspende o processo por 1 a 2 anos.",
+        "é proposta pela autoridade policial no termo circunstanciado.",
+        "aplica-se aos crimes praticados com violência doméstica e familiar contra a mulher."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Sursis processual: crimes com pena MÍNIMA de até 1 ano, réu não processado nem condenado por outro crime; período de prova de 2 a 4 anos.",
+        "raciocinio": "O réu cumpre condições (reparar o dano, comparecer mensalmente ao juízo, não frequentar certos lugares) durante um período de prova. Se cumprir, o processo some. É uma segunda chance para quem não tem histórico criminal.",
+        "pegadinha": "Vale para crimes fora do JECRIM também: o critério é a pena mínima, não a máxima. E não se aplica à violência doméstica contra a mulher (Súmula 536 do STJ).",
+        "maisDetalhes": "Macete dos números da Lei 9.099: “2 no máximo” = menor potencial ofensivo; “1 no mínimo” = sursis processual; período de prova de 2 a 4 anos; transação bloqueada por 5 anos. O MP propõe a suspensão ao oferecer a denúncia.",
+        "base": "Lei 9.099/1995, art. 89, caput, §§ 1º e 5º; Súmula 536 do STJ."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pp-33",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.8",
+      "topico": "Indiciamento – Lei 12.830",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "De acordo com a Lei nº 12.830/2013, o indiciamento",
+      "alternativas": [
+        "é ato privativo do delegado de polícia e dar-se-á por ato fundamentado, mediante análise técnico-jurídica do fato, que deverá indicar a autoria, a materialidade e suas circunstâncias.",
+        "pode ser determinado pelo juiz, quando entender presentes indícios de autoria.",
+        "pode ser requisitado pelo MP, ficando o delegado obrigado a cumpri-lo.",
+        "dispensa fundamentação, por se tratar de ato discricionário.",
+        "é ato privativo do MP, praticado no oferecimento da denúncia."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Indiciar é ato privativo do delegado, por ato fundamentado, com análise técnico-jurídica de autoria, materialidade e circunstâncias.",
+        "raciocinio": "Indiciar é a conclusão do delegado de que há indícios de que aquela pessoa cometeu o crime. Como é uma avaliação técnica de quem conduziu a investigação, ninguém pode impô-la de fora; e, por afetar a pessoa, precisa ser justificada.",
+        "pegadinha": "Por ser privativo do delegado, o STF entende que juiz não pode determinar o indiciamento, e o MP não pode requisitá-lo; o MP pode requisitar diligências.",
+        "maisDetalhes": "Outros pontos da lei: IP só pode ser avocado ou redistribuído por superior hierárquico, por despacho fundamentado, por interesse público ou inobservância de procedimentos que prejudique a investigação (§4º); remoção do delegado só por ato fundamentado (§5º); o cargo é privativo de bacharel em Direito, com tratamento protocolar igual ao de magistrados, defensores, MP e advogados (art. 3º).",
+        "base": "Lei 12.830/2013, art. 2º, §6º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pp-34",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.8",
+      "topico": "Delegado – avocação e requisições",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo a Lei nº 12.830/2013, que trata da investigação criminal conduzida pelo delegado de polícia,",
+      "alternativas": [
+        "o inquérito em curso pode ser avocado por qualquer autoridade, independentemente de fundamentação.",
+        "durante a investigação, cabe ao delegado requisitar perícia, informações, documentos e dados que interessem à apuração dos fatos.",
+        "o delegado pode ser removido livremente, por conveniência da administração, sem fundamentação.",
+        "o cargo de delegado pode ser ocupado por qualquer bacharel de nível superior.",
+        "as funções de polícia judiciária exercidas pelo delegado têm natureza meramente administrativa, sem caráter jurídico."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "O delegado conduz a investigação e pode requisitar perícia, informações, documentos e dados. Avocação e remoção exigem fundamentação.",
+        "raciocinio": "Para investigar com independência, o delegado precisa de ferramentas (requisições) e de proteção contra interferências (ninguém tira o caso dele ou o remove sem justificar). É uma blindagem da investigação, não um privilégio pessoal.",
+        "pegadinha": "A lei qualifica as funções como de natureza jurídica, essenciais e exclusivas de Estado. O cargo é privativo de bacharel em DIREITO, não de qualquer curso superior.",
+        "base": "Lei 12.830/2013, arts. 2º, caput, §§ 2º, 4º e 5º, e 3º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pp-35",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.9",
+      "topico": "Direitos do preso na CF",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Conforme a Constituição Federal, a prisão de qualquer pessoa e o local onde se encontre serão comunicados",
+      "alternativas": [
+        "em até 24 horas ao MP, apenas.",
+        "imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada.",
+        "em até 48 horas ao juiz competente.",
+        "imediatamente ao juiz, sendo vedado comunicar a família durante o inquérito.",
+        "apenas à Defensoria Pública, se o preso não tiver advogado."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "A prisão e o local devem ser comunicados IMEDIATAMENTE ao juiz e à família do preso ou a quem ele indicar.",
+        "raciocinio": "Ninguém pode “sumir” nas mãos do Estado. Avisar o juiz garante controle da legalidade; avisar a família garante que alguém saiba onde a pessoa está e possa buscar ajuda. É uma barreira contra prisões secretas.",
+        "pegadinha": "O prazo de 24 horas é para enviar o auto de prisão em flagrante ao juiz e cópia à Defensoria (CPP, art. 306, §1º). A comunicação da prisão é imediata.",
+        "maisDetalhes": "Outros direitos (CF, art. 5º): informação dos direitos, entre eles o de permanecer calado, e assistência da família e de advogado (LXIII); identificação dos responsáveis pela prisão ou interrogatório (LXIV); relaxamento imediato da prisão ilegal pelo juiz (LXV); ninguém será mantido preso quando a lei admitir liberdade provisória (LXVI).",
+        "base": "CF, art. 5º, LXII a LXVI; CPP, art. 306."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pp-36",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.9",
+      "topico": "Identificação criminal na CF",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo a Constituição Federal, o civilmente identificado",
+      "alternativas": [
+        "será sempre submetido a identificação criminal quando indiciado.",
+        "nunca será submetido a identificação criminal.",
+        "não será submetido a identificação criminal, salvo nas hipóteses previstas em lei.",
+        "só será submetido a identificação criminal por ordem do STF.",
+        "será submetido a identificação criminal apenas se for reincidente."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Quem tem identificação civil (RG etc.) não passa por identificação criminal, salvo nas hipóteses previstas em lei.",
+        "raciocinio": "Tirar foto e digitais na delegacia expõe e estigmatiza. Se a pessoa já prova quem é com documento, não há motivo para isso, a não ser em situações específicas que a lei prevê (documento suspeito, rasurado, essencial à investigação).",
+        "pegadinha": "Não é proibição absoluta (“nunca”) nem regra automática (“sempre”): a CF deixa à lei definir as exceções.",
+        "maisDetalhes": "As exceções estão na Lei 12.037/2009, art. 3º: documento com rasura ou indício de falsificação, insuficiente para identificar, documentos conflitantes, identificação essencial às investigações por despacho judicial, registro de uso de outros nomes, estado de conservação do documento que impeça a identificação.",
+        "base": "CF, art. 5º, LVIII; Lei 12.037/2009, art. 3º."
+      },
+      "dificuldade": 1
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "bizu-quest",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/validate-questions.mjs && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "check": "node scripts/validate-questions.mjs"
+  },
+  "dependencies": {
+    "dexie": "^4.4.7",
+    "ts-fsrs": "^5.4.2"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  }
+}

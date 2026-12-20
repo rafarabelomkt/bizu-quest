@@ -1,0 +1,376 @@
+{
+  "arquivo": "pcpe23-agente-p1",
+  "descricao": "PC-PE 2023 – Agente de Polícia – P1 (Conhecimentos Básicos)",
+  "questoes": [
+    {
+      "id": "pcpe23-ag-p1-q03",
+      "materia": "administrativo",
+      "editalRef": "administrativo.12.2",
+      "topico": "Reintegração do servidor",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-PE", "ano": 2024, "cargo": "Agente de Polícia", "numero": 3, "gabarito": "definitivo" },
+      "enunciado": "Suponha que um funcionário público civil do estado de Pernambuco tenha sido demitido ilegalmente do serviço público e, por decisão judicial, reingressado no serviço público. Nessa situação hipotética, o seu reingresso denomina-se",
+      "alternativas": [
+        "reversão, fazendo ele jus ao ressarcimento das vantagens ligadas ao cargo.",
+        "reversão, não fazendo ele jus ao ressarcimento das vantagens ligadas ao cargo.",
+        "reintegração, não fazendo ele jus ao ressarcimento das vantagens ligadas ao cargo.",
+        "reintegração, fazendo ele jus ao ressarcimento das vantagens ligadas ao cargo.",
+        "recondução, não fazendo ele jus ao ressarcimento das vantagens ligadas ao cargo."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Reintegração é a volta de quem foi demitido ilegalmente, com ressarcimento de tudo o que deixou de receber.",
+        "raciocinio": "Se a demissão foi ilegal, é como se nunca tivesse existido: você volta ao cargo e recebe o que perdeu no período. Pense no jogador expulso por erro do juiz: o VAR anula o cartão e ele volta ao jogo.",
+        "pegadinha": "Reversão é o retorno do aposentado; recondução é a volta do estável ao cargo anterior. E não existe reintegração sem ressarcimento: o ato ilegal é desfeito por inteiro.",
+        "maisDetalhes": "A mesma ideia aparece na CF (art. 41, § 2º: servidor estável cuja demissão é invalidada por sentença judicial será reintegrado) e na Lei 8.112/1990 (art. 28: reintegração com ressarcimento de todas as vantagens). A questão foi cobrada pelo estatuto de Pernambuco, mas o conceito é o mesmo em qualquer estatuto.",
+        "base": "CF, art. 41, § 2º; Lei 8.112/1990, art. 28; Lei 6.123/1968 (PE), art. 66."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpe23-ag-p1-q05",
+      "materia": "constitucional",
+      "editalRef": "constitucional.1",
+      "topico": "Princípios, poder constituinte e eficácia",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-PE", "ano": 2024, "cargo": "Agente de Polícia", "numero": 5, "gabarito": "definitivo" },
+      "enunciado": "Com fundamento na Constituição Federal de 1988 (CF) e na doutrina majoritária em matéria constitucional, julgue os itens a seguir.\nI A dignidade da pessoa humana e a promoção do bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação, são princípios fundamentais previstos na CF.\nII O poder constituinte originário é caracterizado pela momentaneidade, já que se exaure após estabelecida a Constituição de um país.\nIII A norma constitucional que dispõe sobre a identificação criminal do civilmente identificado tem aplicabilidade indireta, mediata e reduzida.\nIV A CF veda, expressa e integralmente, a retroatividade da lei penal.\nV Será declarada a perda da nacionalidade do brasileiro que fizer pedido expresso nesse sentido perante autoridade brasileira competente, ressalvadas situações que acarretem apatridia.\nAssinale a opção correta.",
+      "alternativas": [
+        "Apenas os itens I e V estão certos.",
+        "Apenas os itens II e IV estão certos.",
+        "Apenas os itens I, III e V estão certos.",
+        "Apenas os itens II, III e IV estão certos.",
+        "Todos os itens estão certos."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Dignidade e bem de todos são princípios fundamentais (arts. 1º e 3º); a perda da nacionalidade a pedido existe, salvo se gerar apatridia.",
+        "raciocinio": "II erra: o poder originário é permanente, fica 'adormecido' e pode voltar a agir. III erra: identificação criminal é norma de eficácia contida (vale já; a lei pode restringir). IV erra: a lei penal retroage para beneficiar o réu.",
+        "pegadinha": "O item IV parece certo porque a irretroatividade é a regra, mas a própria CF traz a exceção: a lei penal mais benéfica retroage (art. 5º, XL). A vedação não é integral.",
+        "maisDetalhes": "Eficácia contida: aplicabilidade direta e imediata, mas possivelmente não integral (a lei pode restringir). 'Indireta, mediata e reduzida' é a descrição da eficácia limitada, que depende de lei para produzir efeitos plenos. O art. 5º, LVIII, já vale desde 1988: o civilmente identificado não será identificado criminalmente, salvo nas hipóteses previstas em lei.",
+        "base": "CF, arts. 1º, III; 3º, IV; 5º, XL e LVIII; 12, § 4º, II."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpe23-ag-p1-q06",
+      "materia": "constitucional",
+      "editalRef": "constitucional.4.1",
+      "topico": "Federação, aposentadoria policial e greve",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-PE", "ano": 2024, "cargo": "Agente de Polícia", "numero": 6, "gabarito": "definitivo" },
+      "enunciado": "Julgue os seguintes itens, com base no texto da CF vigente e na jurisprudência do Supremo Tribunal Federal (STF).\nI A organização político-administrativa do Brasil compreende a União, os estados, o Distrito Federal e os municípios, todos dotados de autonomia, nos termos da CF.\nII É vedado ao estado de Pernambuco estabelecer idade e tempo de contribuição diferenciados para aposentadoria dos ocupantes dos cargos de agente e de escrivão da Polícia Civil de Pernambuco.\nIII Segundo o STF, o exercício do direito de greve, sob qualquer forma ou modalidade, é vedado aos policiais civis e a todos os servidores públicos que atuem diretamente na área de segurança pública.\nAssinale a opção correta.",
+      "alternativas": [
+        "Apenas o item I está certo.",
+        "Apenas o item II está certo.",
+        "Apenas os itens I e III estão certos.",
+        "Apenas os itens II e III estão certos.",
+        "Todos os itens estão certos."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "União, estados, DF e municípios são todos autônomos; e o STF proíbe greve de policiais civis e de quem atua diretamente na segurança pública.",
+        "raciocinio": "I repete o art. 18 da CF. III é a tese do STF no ARE 654.432: o braço armado do Estado não pode parar, como um hospital que não fecha a UTI. II erra porque a CF permite, e não veda, aposentadoria diferenciada para policiais.",
+        "pegadinha": "O item II inverte a regra: o art. 40, § 4º-B, autoriza o ente federativo, por lei complementar, a fixar idade e tempo de contribuição diferenciados para policiais civis, incluindo agentes e escrivães.",
+        "base": "CF, arts. 18 e 40, § 4º-B; STF, ARE 654.432 (Tema 541)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpe23-ag-p1-q07",
+      "materia": "constitucional",
+      "editalRef": "constitucional.7",
+      "topico": "Legislativo, sucessão presidencial e Judiciário",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-PE", "ano": 2024, "cargo": "Agente de Polícia", "numero": 7, "gabarito": "definitivo" },
+      "enunciado": "Julgue os itens que se seguem, referentes aos Poderes Executivo, Legislativo e Judiciário.\nI No âmbito federal, o Poder Legislativo é exercido pelo Congresso Nacional, cujos membros são eleitos segundo o princípio majoritário, para mandato de quatro anos.\nII Em caso de impedimento do presidente e do vice-presidente da República, ou na vacância dos respectivos cargos, serão chamados ao exercício da Presidência, sucessivamente, o presidente da Câmara dos Deputados, o do Senado Federal e o do STF.\nIII O Conselho Nacional de Justiça e o Superior Tribunal de Justiça Desportiva são órgãos integrantes do Poder Judiciário.\nAssinale a opção correta.",
+      "alternativas": [
+        "Apenas o item I está certo.",
+        "Apenas o item II está certo.",
+        "Apenas os itens I e III estão certos.",
+        "Apenas os itens II e III estão certos.",
+        "Todos os itens estão certos."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Depois do vice, a linha sucessória é: presidente da Câmara, do Senado e do STF, nessa ordem (art. 80).",
+        "raciocinio": "I erra duas vezes: deputados são eleitos pelo sistema proporcional (4 anos) e senadores pelo majoritário (8 anos). III erra: o CNJ integra o Judiciário, mas a Justiça Desportiva não; ela é uma instância administrativa (art. 217).",
+        "pegadinha": "O item III mistura um órgão real do art. 92 (CNJ) com um nome que soa judicial. O STJD pertence à Justiça Desportiva, fora do Poder Judiciário.",
+        "base": "CF, arts. 45, 46, § 1º, 80, 92 e 217, § 1º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpe23-ag-p1-q08",
+      "materia": "administrativo",
+      "editalRef": "administrativo.1",
+      "topico": "Administração, contratos e serviços públicos",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-PE", "ano": 2024, "cargo": "Agente de Polícia", "numero": 8, "gabarito": "definitivo" },
+      "enunciado": "Com fundamento na legislação vigente e na doutrina majoritária a respeito da administração pública, de serviços públicos e de contratos administrativos, julgue os próximos itens.\nI Em sentido subjetivo, formal ou orgânico, a expressão administração pública designa os entes que exercem a atividade administrativa, tais como pessoas jurídicas, órgãos e agentes públicos.\nII É corolário do princípio da supremacia do interesse público a previsão, em lei, de cláusulas exorbitantes aplicáveis aos contratos administrativos.\nIII É legítima a interrupção do fornecimento de energia elétrica por razões de ordem técnica, de segurança das instalações, ou, ainda, em virtude do inadimplemento do usuário, quando houver o devido aviso prévio pela concessionária sobre o possível corte no fornecimento do serviço.\nIV As polícias civis integram a administração pública indireta dos respectivos estados.\nEstão certos apenas os itens",
+      "alternativas": [
+        "I e III.",
+        "I e IV.",
+        "II e IV.",
+        "I, II e III.",
+        "II, III e IV."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Polícia civil é órgão do estado, sem personalidade jurídica própria: integra a administração direta, não a indireta.",
+        "raciocinio": "I: o sentido subjetivo olha 'quem' exerce a função (entes, órgãos, agentes). II: cláusulas exorbitantes existem porque o interesse público pesa mais. III: corte por razão técnica, segurança ou inadimplência, com aviso prévio, não fere a continuidade.",
+        "pegadinha": "Indireta é só para entidades com personalidade própria (autarquias, fundações, empresas públicas e sociedades de economia mista). A polícia civil é um 'departamento' do estado, logo é direta.",
+        "base": "Lei 8.987/1995, art. 6º, § 3º; Decreto-Lei 200/1967, art. 4º; STJ, REsp 1.270.339/SC."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpe23-ag-p1-q09",
+      "materia": "administrativo",
+      "editalRef": "administrativo.6",
+      "topico": "Responsabilidade civil do Estado",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-PE", "ano": 2024, "cargo": "Agente de Polícia", "numero": 9, "gabarito": "definitivo" },
+      "enunciado": "Considerando as disposições da CF acerca da responsabilidade civil do Estado, julgue os itens a seguir.\nI As polícias civis responderão pelos danos que seus agentes, nessa qualidade, eventualmente causarem a terceiros.\nII O direito de regresso do Estado contra o responsável pelo dano é assegurado nos casos de dolo ou culpa do agente causador do dano.\nIII A responsabilidade civil por danos nucleares independe da existência de culpa.\nAssinale a opção correta.",
+      "alternativas": [
+        "Apenas o item I está certo.",
+        "Apenas o item II está certo.",
+        "Apenas os itens I e II estão certos.",
+        "Apenas os itens II e III estão certos.",
+        "Todos os itens estão certos."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Quem responde é a pessoa jurídica (o estado), não o órgão; o agente só responde em regresso, se agiu com dolo ou culpa.",
+        "raciocinio": "A polícia civil é órgão, sem personalidade jurídica, então não pode ser ré: o dano é cobrado do estado (art. 37, § 6º). Numa loja, você processa a empresa, não o 'setor de vendas'. Dano nuclear é responsabilidade objetiva (art. 21, XXIII, d).",
+        "pegadinha": "O item I soa natural porque foi o policial quem causou o dano, mas órgão público não tem personalidade jurídica para responder: a conta vai para o ente federativo.",
+        "base": "CF, arts. 21, XXIII, d, e 37, § 6º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpe23-ag-p1-q10",
+      "materia": "administrativo",
+      "editalRef": "administrativo.9",
+      "topico": "Improbidade, acesso a cargos e autotutela",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-PE", "ano": 2024, "cargo": "Agente de Polícia", "numero": 10, "gabarito": "definitivo" },
+      "enunciado": "À luz da CF e da jurisprudência do STF, julgue os seguintes itens.\nI Os atos de improbidade administrativa importarão a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível.\nII Os cargos, empregos e funções públicas são acessíveis aos estrangeiros, na forma da lei.\nIII A administração pública pode anular os próprios atos, quando eivados de vícios que os tornam ilegais, ou revogá-los, por motivo de conveniência ou oportunidade.\nAssinale a opção correta.",
+      "alternativas": [
+        "Apenas o item I está certo.",
+        "Apenas o item III está certo.",
+        "Apenas os itens I e II estão certos.",
+        "Apenas os itens II e III estão certos.",
+        "Todos os itens estão certos."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Os três itens repetem a CF (art. 37, § 4º e I) e a Súmula 473 do STF: ato ilegal se anula, ato inconveniente se revoga.",
+        "raciocinio": "Improbidade traz quatro consequências: suspensão dos direitos políticos, perda da função, indisponibilidade dos bens e ressarcimento. Estrangeiros acessam cargos 'na forma da lei'. E a autotutela deixa a administração corrigir os próprios atos.",
+        "pegadinha": "O item II assusta porque muita gente acha que cargo público é só para brasileiros. A CF admite estrangeiros, desde que a lei regulamente (art. 37, I).",
+        "base": "CF, art. 37, I e § 4º; STF, Súmula 473."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpe23-ag-p1-q11",
+      "materia": "penal",
+      "editalRef": "penal.5",
+      "topico": "Furto noturno (repouso noturno)",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-PE", "ano": 2024, "cargo": "Agente de Polícia", "numero": 11, "gabarito": "definitivo" },
+      "enunciado": "Durante a noite, uma pessoa adentrou clandestinamente em uma loja que comercializa aparelhos eletrônicos e subtraiu diversos celulares, mas foi detida em flagrante pela polícia.\nA partir dessa situação hipotética, assinale a opção correta em relação à causa de aumento de pena no caso de furto noturno, à luz do entendimento consolidado pelo Superior Tribunal de Justiça (STJ).",
+      "alternativas": [
+        "O fato de a ação delitiva ter ocorrido em estabelecimento comercial enseja, por si só, o aumento da pena aplicável ao furto noturno.",
+        "A presença de outra pessoa dentro do estabelecimento comercial no momento da ação delituosa seria causa de aumento de pena relativa ao furto noturno.",
+        "Para a incidência de causa de aumento de pena relativa ao furto noturno, é imprescindível a comprovação de falta de iluminação adequada no local de ocorrência do delito.",
+        "Para a incidência de causa de aumento de pena relativa ao furto noturno, é preciso representação da vítima.",
+        "A ocorrência do furto à noite e em situação de repouso configura causa de aumento de pena relativa ao furto noturno, independentemente de o local estar ou não habitado."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Furto noturno (art. 155, § 1º): basta ocorrer à noite, durante o repouso; o local (loja, rua, casa vazia) é irrelevante.",
+        "raciocinio": "O STJ (Tema 1.144) fixou que o aumento vem do horário, quando a vigilância natural é menor, e não de haver gente dormindo ou do tipo de imóvel. Loja fechada à noite também conta.",
+        "pegadinha": "A opção A erra no 'por si só': ser loja não gera aumento; o que gera é o repouso noturno. Iluminação, presença de pessoas ou representação da vítima não são exigidas.",
+        "base": "CP, art. 155, § 1º; STJ, REsp 1.979.989/RS (Tema 1.144)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpe23-ag-p1-q12",
+      "materia": "penal",
+      "editalRef": "penal.10",
+      "topico": "Abuso de autoridade: disposições gerais",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-PE", "ano": 2024, "cargo": "Agente de Polícia", "numero": 12, "gabarito": "definitivo" },
+      "enunciado": "De acordo com a Lei n.º 13.869/2019, que dispõe acerca do abuso de autoridade, assinale a opção correta.",
+      "alternativas": [
+        "Divergência na interpretação de lei ou na avaliação de fatos e provas não configura abuso de autoridade.",
+        "Para que agente público responda pelo crime de abuso de autoridade, é suficiente que sua conduta tenha sido praticada mediante dolo geral.",
+        "O rol de sujeitos ativos do crime de abuso de autoridade estabelecido na citada lei é taxativo.",
+        "Os sujeitos ativos do crime de abuso de autoridade são necessariamente servidores públicos, ocupantes de cargo efetivo.",
+        "Os crimes previstos na lei citada são processados mediante ação penal pública condicionada à representação."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Divergência na interpretação da lei ou na avaliação de fatos e provas não é abuso de autoridade (art. 1º, § 2º): não existe 'crime de hermenêutica'.",
+        "raciocinio": "Interpretar a lei é parte do trabalho do agente; puni-lo por discordar travaria a atuação. Além disso, o crime exige finalidade específica: prejudicar, beneficiar alguém ou agir por capricho ou satisfação pessoal.",
+        "pegadinha": "B erra: dolo genérico não basta (art. 1º, § 1º). C e D erram: o rol do art. 2º é exemplificativo e alcança agente servidor ou não. E erra: a ação é pública incondicionada (art. 3º).",
+        "base": "Lei 13.869/2019, arts. 1º, §§ 1º e 2º, 2º e 3º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpe23-ag-p1-q13",
+      "materia": "penal",
+      "editalRef": "penal.6",
+      "topico": "Estupro e simulacro de arma",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-PE", "ano": 2024, "cargo": "Agente de Polícia", "numero": 13, "gabarito": "definitivo" },
+      "enunciado": "Marta, com 18 anos de idade, conheceu Jacinto em uma festa. Após algum tempo de conversa, Jacinto, simulando portar uma arma de fogo, constrangeu Marta fisicamente a fazer sexo oral, sem o consentimento dela.\nAcerca dessa situação hipotética, julgue os itens subsecutivos, considerando a legislação penal brasileira e o entendimento jurisprudencial do STJ.\nI O ato praticado por Jacinto configura apenas constrangimento ilegal, uma vez que não houve conjunção carnal.\nII Jacinto praticou o crime de importunação sexual.\nIII A simulação do porte de arma de fogo pode configurar grave ameaça para fins de estupro.\nAssinale a opção correta.",
+      "alternativas": [
+        "Apenas o item I está certo.",
+        "Apenas o item II está certo.",
+        "Apenas o item III está certo.",
+        "Apenas os itens I e III estão certos.",
+        "Apenas os itens II e III estão certos."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Estupro (art. 213) não exige conjunção carnal: qualquer ato libidinoso imposto com violência ou grave ameaça basta.",
+        "raciocinio": "Sexo oral é ato libidinoso. A arma simulada intimida a vítima tanto quanto a real, porque o medo provocado é o mesmo; por isso o STJ admite que ela configure grave ameaça.",
+        "pegadinha": "Importunação sexual (art. 215-A) é ato libidinoso sem violência nem grave ameaça. Aqui houve constrangimento físico e ameaça: é estupro, não importunação nem mero constrangimento ilegal.",
+        "base": "CP, arts. 213 e 215-A; STJ, REsp 1.916.611/RJ."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpe23-ag-p1-q15",
+      "materia": "penal",
+      "editalRef": "penal.7",
+      "topico": "Corrupção passiva x concussão",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-PE", "ano": 2024, "cargo": "Agente de Polícia", "numero": 15, "gabarito": "definitivo" },
+      "enunciado": "O agente de polícia Júlio, ao tomar conhecimento da prática de um furto qualificado, solicitou dinheiro a um suspeito, com a promessa de não incluir o nome deste no relatório oficial.\nNessa situação hipotética, Júlio cometeu o crime de",
+      "alternativas": [
+        "concussão.",
+        "corrupção passiva.",
+        "peculato.",
+        "prevaricação.",
+        "emprego irregular de verbas ou rendas públicas."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Solicitar ou receber vantagem indevida em razão da função é corrupção passiva (art. 317). Exigir é concussão (art. 316).",
+        "raciocinio": "O verbo decide: Júlio 'pediu' dinheiro em troca de não citar o suspeito. Pedir é solicitar; se ele tivesse imposto o pagamento, intimidando, seria exigir.",
+        "pegadinha": "Concussão tenta porque há abuso do cargo, mas pressupõe exigência (imposição). Prevaricação é deixar de agir por interesse ou sentimento pessoal, sem negociar vantagem com alguém.",
+        "base": "CP, arts. 316 e 317."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpe23-ag-p1-q16",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.1",
+      "topico": "Lei processual no tempo e interpretação",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-PE", "ano": 2024, "cargo": "Agente de Polícia", "numero": 16, "gabarito": "definitivo" },
+      "enunciado": "Assinale a opção correta em relação às normas gerais do processo penal.",
+      "alternativas": [
+        "Os crimes militares são apurados segundo as regras do Código de Processo Penal (CPP), sendo o Código de Processo Penal Militar aplicado de forma subsidiária.",
+        "A superveniência de nova lei processual invalida os atos processuais praticados na vigência da lei anterior, salvo se houver ratificação.",
+        "Em regra, a nova lei processual só alcança as ações penais referentes a crimes praticados após a sua vigência, sob pena de violação ao princípio da irretroatividade.",
+        "É vedada a interpretação extensiva das normas processuais penais, uma vez que vigora o princípio da estrita legalidade.",
+        "Admite-se a aplicação analógica de leis processuais penais, bem como a suplementação pelos princípios gerais do direito."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "O CPP admite interpretação extensiva, aplicação analógica e suplemento dos princípios gerais de direito (art. 3º).",
+        "raciocinio": "No Direito Penal, analogia contra o réu é proibida porque ali se criam crimes e penas. A norma processual só organiza o procedimento, então pode ser completada por analogia.",
+        "pegadinha": "C erra: a lei processual vale de imediato (tempus regit actum), inclusive para crimes anteriores, preservando os atos já praticados (art. 2º). Irretroatividade é regra do Direito Penal material.",
+        "base": "CPP, arts. 1º, III, 2º e 3º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpe23-ag-p1-q17",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.2",
+      "topico": "Requisição de dados cadastrais (art. 13-A)",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-PE", "ano": 2024, "cargo": "Agente de Polícia", "numero": 17, "gabarito": "definitivo" },
+      "enunciado": "Considere que tenha sido instaurado inquérito para apurar a ocorrência de crime de tráfico de pessoas e que, no curso do procedimento para o esclarecimento do fato, tenha-se revelado necessária a requisição de informações cadastrais do investigado constantes do banco de dados de uma empresa privada. Nesse caso,",
+      "alternativas": [
+        "apenas o Ministério Público poderá requisitar tais informações, porém a diligência dependerá de autorização judicial.",
+        "a autoridade policial e o Ministério Público poderão requisitar tais informações diretamente à empresa, a qual terá prazo de 24 horas para atender essa requisição.",
+        "apenas a autoridade policial poderá requisitar tais informações, sendo a diligência dependente de autorização judicial.",
+        "a autoridade policial e o Ministério Público poderão requisitar tais informações, porém a diligência dependerá de autorização judicial.",
+        "a autoridade policial e o Ministério Público poderão requisitar tais informações; porém, no caso da autoridade policial, a diligência dependerá de autorização judicial."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "No tráfico de pessoas (e nos demais crimes do art. 13-A), delegado e MP requisitam dados cadastrais direto, sem juiz; a resposta vem em 24 horas.",
+        "raciocinio": "Dado cadastral (nome, endereço, filiação) não é conteúdo de comunicação, então não exige ordem judicial. A lei criou esse atalho para crimes em que a rapidez pode salvar a vítima.",
+        "pegadinha": "Não confunda com o art. 13-B: sinais que permitem localizar vítima ou suspeito via telefonia dependem de autorização judicial. Para dados cadastrais (art. 13-A), basta a requisição.",
+        "base": "CPP, arts. 13-A, caput e parágrafo único, e 13-B."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpe23-ag-p1-q18",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.2",
+      "topico": "Diligências requeridas no inquérito",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-PE", "ano": 2024, "cargo": "Agente de Polícia", "numero": 18, "gabarito": "definitivo" },
+      "enunciado": "José está sendo investigado pela prática do crime de roubo contra Maria. Tanto José quanto Maria têm mais de 18 anos de idade.\nNo curso do inquérito nessa situação hipotética,",
+      "alternativas": [
+        "José e Maria poderão requerer qualquer diligência, ficando a autoridade policial vinculada ao pedido.",
+        "apenas José poderá requerer qualquer diligência, ficando a autoridade policial vinculada ao pedido.",
+        "apenas Maria poderá requerer qualquer diligência, cuja realização ficará a juízo da autoridade policial.",
+        "José e Maria poderão requerer qualquer diligência, cuja realização ficará a juízo da autoridade policial.",
+        "apenas José poderá requerer qualquer diligência, cuja realização ficará a juízo da autoridade judicial."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Ofendido e indiciado podem requerer diligências no inquérito, mas é o delegado quem decide se elas serão feitas (art. 14).",
+        "raciocinio": "O inquérito é conduzido pela autoridade policial com discricionariedade: os envolvidos sugerem, o delegado avalia a utilidade. É como pedir um exame ao médico: você pode pedir, mas ele decide se é necessário.",
+        "pegadinha": "As opções com 'vinculada ao pedido' erram: não há obrigação de atender. E quem decide é a autoridade policial, não o juiz. Exceção clássica: o exame de corpo de delito não pode ser negado (art. 184).",
+        "base": "CPP, arts. 14 e 184."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpe23-ag-p1-q19",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.3",
+      "topico": "Perícias e corpo de delito",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-PE", "ano": 2024, "cargo": "Agente de Polícia", "numero": 19, "gabarito": "definitivo" },
+      "enunciado": "No que se refere à prova no processo penal, julgue os itens a seguir, à luz do CPP.\nI É vedada a indicação de assistente técnico pelo assistente de acusação para acompanhamento da realização da perícia criminal.\nII Nas perícias de laboratório, os peritos devem guardar material suficiente para a eventualidade de nova perícia.\nIII O juiz está vinculado à conclusão do laudo pericial, por ser este uma prova técnica.\nIV O exame de corpo de delito pode ser feito em qualquer dia e a qualquer hora.\nEstão certos apenas os itens",
+      "alternativas": [
+        "I e II.",
+        "I e III.",
+        "II e IV.",
+        "I, III e IV.",
+        "II, III e IV."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Perícia de laboratório guarda material para nova perícia (art. 170), e o corpo de delito pode ser feito em qualquer dia e hora (art. 161).",
+        "raciocinio": "I erra: o assistente de acusação pode formular quesitos e indicar assistente técnico (art. 159, § 3º). III erra: o juiz não fica preso ao laudo; pode aceitá-lo ou rejeitá-lo, no todo ou em parte (art. 182).",
+        "pegadinha": "O item III seduz porque o laudo é técnico, mas vale o sistema liberatório: o juiz é o 'perito dos peritos' e pode afastar a conclusão, desde que fundamente.",
+        "base": "CPP, arts. 159, § 3º, 161, 170 e 182."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpe23-ag-p1-q20",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.5",
+      "topico": "Cautelares, fiança e preventiva",
+      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-PE", "ano": 2024, "cargo": "Agente de Polícia", "numero": 20, "gabarito": "definitivo" },
+      "enunciado": "Acerca do crime de furto qualificado, para o qual é cabível a pena de 2 a 8 anos de reclusão e multa, assinale a opção correta de acordo com o CPP.",
+      "alternativas": [
+        "Caso seja constatado que o acusado não possui residência e trabalho fixos, será inviável a fixação da medida cautelar de recolhimento domiciliar noturno.",
+        "Caso seja constatado por perícia que o acusado é inimputável, será cabível sua internação provisória.",
+        "Em caso de prisão em flagrante, a liberação do acusado será possível mediante o pagamento de fiança arbitrada pela autoridade policial.",
+        "Em razão da pena prevista e da natureza do delito, não é cabível a prisão preventiva.",
+        "Em caso de prisão em flagrante, caberá a concessão de prisão domiciliar caso o acusado comprove ser o único responsável por adolescente de 14 anos de idade."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "O recolhimento domiciliar noturno e nas folgas só cabe a quem tem residência e trabalho fixos (CPP, art. 319, V).",
+        "raciocinio": "A medida pressupõe uma casa para se recolher e um trabalho para sair de dia; sem esses vínculos, não funciona. B erra: internação provisória exige crime com violência ou grave ameaça, e o furto não tem.",
+        "pegadinha": "C erra: o delegado só arbitra fiança se a pena máxima não passa de 4 anos (aqui são 8). D erra: preventiva cabe em crime doloso com máximo acima de 4 anos. E erra: exige filho menor de 12.",
+        "base": "CPP, arts. 313, I; 318, VI; 319, V e VII; 322."
+      },
+      "dificuldade": 2
+    }
+  ]
+}

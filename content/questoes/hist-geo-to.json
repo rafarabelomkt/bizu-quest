@@ -1,0 +1,1635 @@
+{
+  "arquivo": "hist-geo-to",
+  "descricao": "História e Geografia do Tocantins – questões oficiais Cebraspe (PM-TO 2021; CBMTO 2021 e 2023, adaptadas para 5 opções) e inéditas",
+  "questoes": [
+    {
+      "id": "histgeo-pmto21-q21",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.4",
+      "topico": "Praça dos Girassóis e centro geodésico",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PM-TO",
+        "ano": 2021,
+        "cargo": "Aluno-Soldado (QPPM, QPE e QPS)",
+        "numero": 21,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A figura que segue mostra uma parte da praça dos girassóis, em Palmas, com destaque para o Palácio do Araguaia. O X na imagem marca o centro da rosa dos ventos que se encontra no chão da praça para demarcar, nesse local, a centralidade geodésica do Brasil. A praça também possui referências aos indígenas e aos contextos históricos e culturais do Tocantins.\n[figura não reproduzida]\nInternet: <conexaoto.com.br> (com adaptações).\n\nO local marcado pelo X mencionado no texto e mostrado na figura",
+      "alternativas": [
+        "marca as coordenadas geográficas existentes no Estado.",
+        "marca o ponto altimétrico mais culminante do estado do Tocantins.",
+        "simboliza o planejamento urbano da cidade de Palmas.",
+        "demarca geometricamente o centro do país na praça dos girassóis.",
+        "mostra o mapeamento dos pontos cardeais das cidades tocantinenses no mapa."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Centro geodésico = ponto que marca o centro geométrico do território. A rosa dos ventos da Praça dos Girassóis simboliza o centro do Brasil.",
+        "raciocinio": "O próprio texto entrega: o X “demarca a centralidade geodésica do Brasil”. A Cebraspe só reescreveu isso na D. Palmas, cidade planejada no meio do país, usou esse marco para reforçar a ideia de capital “no coração do Brasil”.",
+        "pegadinha": "A B confunde geodésia (posição/forma da Terra) com altimetria (altura). O marco não tem nada a ver com o ponto mais alto do estado.",
+        "maisDetalhes": "A Praça dos Girassóis, em Palmas, abriga o Palácio Araguaia (sede do governo) e monumentos ligados à história do estado e do país. Em questões de interpretação como esta, a resposta costuma ser a paráfrase mais fiel do texto-base.",
+        "base": "Prova PM-TO 2021 (Cebraspe), Q21; gabarito definitivo (D)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-pmto21-q22",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.13",
+      "topico": "Covid-19 no Tocantins (interpretação)",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PM-TO",
+        "ano": 2021,
+        "cargo": "Aluno-Soldado (QPPM, QPE e QPS)",
+        "numero": 22,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Usar máscara é o mínimo que se pode fazer no meio de uma pandemia, mas não é difícil encontrar pessoas que estão desrespeitando as recomendações dos especialistas, mesmo com os números mostrando que a covid-19 está longe de ir embora. No estado do Tocantins, os casos da doença passaram de 66 mil e a taxa de incidência chegou a níveis alarmantes.\nInternet: <g1.globo.com>, 29/9/2020 (com adaptações).\n\nO texto precedente refere-se",
+      "alternativas": [
+        "ao consenso geral de que é alarmante o contexto da covid-19 no estado do Tocantins.",
+        "a um alerta quanto ao crescimento dos casos de covid-19 no estado do Tocantins.",
+        "à esperança da população em se vacinar contra o novo coronavírus.",
+        "ao isolamento social como uma solução simples de prevenção da covid-19.",
+        "à contenção da pandemia de covid-19 após o início da vacinação."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Em “atualidades” com texto, a resposta é o que o texto realmente diz — nem mais, nem menos.",
+        "raciocinio": "O texto cita casos passando de 66 mil, incidência alarmante e gente sem máscara: é um alerta. Setembro de 2020 é antes da vacinação no Brasil (que começou em janeiro de 2021), o que derruba C e E.",
+        "pegadinha": "A A fala em “consenso geral”, mas o texto diz o contrário: muita gente desrespeita as recomendações. Não há consenso.",
+        "base": "Prova PM-TO 2021 (Cebraspe), Q22; gabarito definitivo (B)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-pmto21-q23",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.1",
+      "topico": "Movimento separatista de 1821",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PM-TO",
+        "ano": 2021,
+        "cargo": "Aluno-Soldado (QPPM, QPE e QPS)",
+        "numero": 23,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "As dificuldades de acesso à região sul do estado de Goiás enfrentadas pelos habitantes do norte do estado os levaram a estabelecer vínculos comerciais mais fortes com os estados do Maranhão e do Pará, o que sedimentou cada vez mais as diferenças entre sul e norte e criou o anseio separatista desde a primeira metade do século XIX.\nInternet: <dominiopublico.gov.br> (com adaptações).\n\nO texto precedente refere-se ao movimento separatista que",
+      "alternativas": [
+        "criou governos autônomos em Cavalcante e, posteriormente, em Natividade, na região norte do atual estado do Tocantins, na primeira metade do século XIX.",
+        "instaurou o governo provinciano de Boa Vista do Tocantins, aprovado pela maioria do Império na segunda metade do século XIX.",
+        "escreveu o Manifesto à Nação, assinado pelo então juiz de direito do Porto Nacional e por todos os representantes das comarcas goianas do norte e do sul.",
+        "acabou por perder força política para formar uma organização governamental na parte de Goiás que, posteriormente, integrou-se ao estado do Tocantins.",
+        "promulgou um governo autônomo que envolvia toda a parte norte do estado de Goiás e perdurou até o Projeto de Redivisão da Amazônia Legal."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Em 1821, liderado por Joaquim Teotônio Segurado, o norte de Goiás proclamou um governo autônomo: primeiro em Cavalcante, depois em Natividade.",
+        "raciocinio": "Por que separar? O norte ficava longe de Vila Boa (capital goiana), sem estradas, pagava impostos sobre o ouro e recebia pouco de volta. Pelos rios Tocantins e Araguaia, era mais fácil negociar com Belém e o Maranhão do que com o sul.",
+        "pegadinha": "A C mistura épocas: o “Manifesto à Nação” é do movimento dos anos 1950, puxado pelo juiz Feliciano Machado Braga, de Porto Nacional — e não teve adesão de “todas” as comarcas do sul.",
+        "maisDetalhes": "O governo autônomo de 1821 durou pouco: com a Independência (1822) e a reação do governo central, o norte voltou a ser subordinado a Goiás. O sentimento separatista, porém, atravessou o Império e a República e reapareceu em várias ondas (anos 1950, anos 1980) até a Constituição de 1988.",
+        "base": "Prova PM-TO 2021 (Cebraspe), Q23; gabarito definitivo (A). IBGE Cidades – histórico de Palmas/Natividade."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-pmto21-q24",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.9",
+      "topico": "PIB do Tocantins e setores",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PM-TO",
+        "ano": 2021,
+        "cargo": "Aluno-Soldado (QPPM, QPE e QPS)",
+        "numero": 24,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "O produto interno bruto (PIB) de 2018 do estado do Tocantins atingiu o valor de 35,67 bilhões de reais e apresentou crescimento em volume de 2,1% em relação ao ano anterior. Conforme divulgação feita pelo Instituto Brasileiro de Geografia e Estatística (IBGE), o resultado alcançado em 2018 representou, em valores correntes, um incremento de 1,56 bilhão de reais à economia tocantinense, em comparação com 2017, ano em que o PIB do estado foi de 34,11 bilhões de reais.\nInternet: <secom.to.gov.br> (com adaptações).\n\nConsiderando-se as informações anteriores e a atual economia do estado do Tocantins, é correto afirmar que o crescimento do PIB do Tocantins está relacionado principalmente ao",
+      "alternativas": [
+        "setor secundário da economia, que, na última década, teve a variação mais positiva no conjunto econômico do estado.",
+        "setor terciário da economia, devido aos serviços voltados para a administração pública.",
+        "incremento da agricultura irrigada, com destaque para o algodão herbáceo em todo o norte do estado.",
+        "cultivo da agropecuária, com destaque para os produtos da policultura voltados para exportação.",
+        "desempenho da agricultura e do ramo de serviços, que se destacaram no crescimento econômico."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "O motor do PIB tocantinense é a dupla agropecuária (sobretudo soja) + serviços. A indústria é o setor de menor peso.",
+        "raciocinio": "Pense no Tocantins como uma fazenda grande com cidades de serviço em volta: a lavoura cresce e puxa comércio, transporte e serviços. O IBGE confirmou o padrão de novo em 2023: o PIB do estado subiu 7,9%, puxado pela soja.",
+        "pegadinha": "A D erra em “policultura para exportação”: o que se exporta é monocultura de grãos (soja, milho). A B exagera ao atribuir o crescimento à administração pública.",
+        "base": "Prova PM-TO 2021 (Cebraspe), Q24; gabarito definitivo (E). IBGE, Contas Regionais 2023 (nov/2025)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-pmto21-q25",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.6",
+      "topico": "Clima: estação chuvosa",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PM-TO",
+        "ano": 2021,
+        "cargo": "Aluno-Soldado (QPPM, QPE e QPS)",
+        "numero": 25,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Palmas tem chuva mais forte do ano e previsão de mais chuva para o fim de semana\n\nQuem presenciou a chuva forte que caiu nesta quinta-feira na capital se surpreendeu com o volume de água. Há quem arrisque dizer que nunca tinha visto uma chuvarada tão forte. É o caso do chefe de cozinha Eduardo Zonta, cujo restaurante foi invadido pela enxurrada.\nInternet: <www.cbntocantins.com.br> (com adaptações).\n\nConsiderando o fragmento de texto sobre fortes chuvas observadas na capital Palmas, assinale a opção correta.",
+      "alternativas": [
+        "A quinta-feira referida é de uma das semanas do mês de julho, período em que as chuvas sempre caem torrenciais no estado do Tocantins.",
+        "O mais provável é que esse grande volume de chuva seja de uma quinta-feira de um dos meses do verão tocantinense.",
+        "A “chuvarada” tão forte é própria do clima do estado de Tocantins porque o estado está sob a influência do clima do Amazonas.",
+        "Esse tipo de chuva torrencial é raridade em um estado dominado pelas secas constantes e, muitas vezes, de extensão anual.",
+        "No verão as chuvas no estado são mais volumosas, mas, como são muito bem distribuídas, essa “chuvarada” acontece com frequência no inverno."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Clima tropical de duas estações: verão chuvoso (aprox. outubro a abril) e inverno seco (aprox. maio a setembro).",
+        "raciocinio": "No Tocantins, quem manda é o “verão das águas” e o “inverno da seca”. Julho é auge da estiagem, com fumaça de queimadas e umidade baixa. Logo, chuvarada recorde quase certamente caiu no verão.",
+        "pegadinha": "A D pinta o estado como semiárido. Não é: o Tocantins chove bastante, só que concentrado em metade do ano. Seca longa e “anual” é coisa do sertão nordestino.",
+        "base": "Prova PM-TO 2021 (Cebraspe), Q25; gabarito definitivo (B). SEPLAN-TO, Atlas do Tocantins (clima)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-pmto21-q26",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.6",
+      "topico": "Hidrografia: Tocantins-Araguaia",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PM-TO",
+        "ano": 2021,
+        "cargo": "Aluno-Soldado (QPPM, QPE e QPS)",
+        "numero": 26,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A região hidrográfica Tocantins-Araguaia, incluída entre outras regiões hidrográficas na figura a seguir, corresponde a 10,8% do território brasileiro, abrangendo os estados de Goiás, Tocantins, Pará, Maranhão, Mato Grosso e o Distrito Federal.\n[figura não reproduzida]\nInternet: <pt.wikipedia.org> (com adaptações).\n\nNo estado do Tocantins, a região hidrográfica Tocantins-Araguaia",
+      "alternativas": [
+        "divide o estado em duas sub-bacias, a do rio Tocantins e a do rio Araguaia, os quais correm de sul para norte, sendo a bacia do rio Tocantins a maior do estado.",
+        "está totalmente contida na bacia do Tocantins, que é a segunda maior bacia do Brasil em dimensão e vazão de água, atrás apenas da bacia amazônica.",
+        "divide o estado em duas sub-bacias, a do rio Tocantins e a do rio Araguaia, os quais correm de norte para sul, sendo a bacia do Araguaia a maior do estado.",
+        "está totalmente contida na bacia do rio Tocantins, mas, por fazer fronteira com muitas outras bacias, possui uma drenagem de escoamento para o interior do continente.",
+        "é a única bacia que envolve a totalidade de um estado em seu interior, fazendo a totalidade da drenagem do Tocantins pelos rios que a compõem."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Dois grandes rios, ambos correndo de sul para norte: o Tocantins (cortando o centro do estado) e o Araguaia (na divisa oeste). A sub-bacia do Tocantins é a maior no estado.",
+        "raciocinio": "Os dois rios nascem no Planalto Central e descem rumo ao norte até se encontrarem no Bico do Papagaio. Imagine um “Y” de cabeça para baixo: as pernas no sul, o encontro no extremo norte, e daí segue para o Pará até o Atlântico.",
+        "pegadinha": "A C troca o sentido (norte → sul) e a bacia maior. Rio nascido no planalto do centro-sul, desaguando no Pará, só pode correr para o norte.",
+        "maisDetalhes": "O rio Tocantins forma o eixo central do estado — Palmas, Porto Nacional, Miracema e Pedro Afonso estão à sua beira. O Araguaia marca a divisa com Mato Grosso e Pará e se divide em dois braços que abraçam a Ilha do Bananal (o outro braço é o rio Javaés).",
+        "base": "Prova PM-TO 2021 (Cebraspe), Q26; gabarito definitivo (A). ANA, Região Hidrográfica Tocantins-Araguaia."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-pmto21-q29",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.9",
+      "topico": "Microrregião de Araguaína e pecuária",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PM-TO",
+        "ano": 2021,
+        "cargo": "Aluno-Soldado (QPPM, QPE e QPS)",
+        "numero": 29,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "O estado do Tocantins está dividido em duas mesorregiões e oito microrregiões, sendo cinco microrregiões pertencentes à mesorregião ocidental e três pertencentes à mesorregião oriental. A microrregião geográfica de Araguaína está localizada na porção norte do estado e pertence à mesorregião ocidental do Tocantins. Possui uma área de 26.000 km² e uma população estimada em 260.498 habitantes, sendo composta por 17 municípios, entre os quais se inclui o de Araguaína.\nInternet: <observatorium.ig.ufu.br> (com adaptações).\n\nCom relação à microrregião geográfica de Araguaína, citada no texto anterior, é correto afirmar que a sua economia",
+      "alternativas": [
+        "ganhou importância devido à expansão e à consolidação da pecuária na região, o que resultou no aparecimento de pequenos núcleos urbanos.",
+        "está em retração, por ser pautada na agricultura de subsistência e nos serviços da administração pública.",
+        "é pautada na pecuária extensiva, por isso, mesmo nos maiores municípios, a população se concentra no campo.",
+        "concentra-se na agricultura e no setor industrial, atividades das quais provém a maior parte do PIB da região.",
+        "apresenta crescimento limitado ao município de Araguaína, enquanto os demais municípios possuem economia rural."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Araguaína cresceu com a pecuária bovina e a rodovia Belém-Brasília; o gado fez surgir e crescer núcleos urbanos ao redor.",
+        "raciocinio": "Gado precisa de frigorífico, leilão, loja agropecuária, transporte: isso gera cidades. Araguaína virou a “capital do boi gordo” e hoje é a 2ª maior cidade do estado (171.301 hab., Censo 2022).",
+        "pegadinha": "A C diz que a população vive no campo. Pecuária extensiva emprega pouca gente por hectare; por isso as pessoas se concentram nas cidades.",
+        "base": "Prova PM-TO 2021 (Cebraspe), Q29; gabarito definitivo (A). IBGE, Censo 2022 (população de Araguaína)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-pmto21-q30",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.9.2",
+      "topico": "Matopiba: arroz no Tocantins",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PM-TO",
+        "ano": 2021,
+        "cargo": "Aluno-Soldado (QPPM, QPE e QPS)",
+        "numero": 30,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "[mapa não reproduzido]\nInternet: <www.embrapa.br>.\n\nMatopiba é uma região formada pelo estado do Tocantins e partes dos estados do Maranhão, Piauí e Bahia, onde ocorreu forte expansão agrícola a partir da segunda metade dos anos 80 do século passado, especialmente no cultivo de grãos. O nome é um acrônimo formado pelas siglas dos quatro estados (MA + TO + PI + BA).\nInternet: <www.embrapa.br> (com adaptações).\n\nAs manchas no mapa do Matopiba referem-se à produção de um grão que ocorre em praticamente todos os municípios do Tocantins. Esse grão é o",
+      "alternativas": [
+        "trigo.",
+        "sorgo.",
+        "arroz.",
+        "amendoim.",
+        "girassol."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Além da soja, o arroz é grão tradicional do Tocantins, presente em quase todos os municípios — com destaque para o arroz irrigado das várzeas do sudoeste.",
+        "raciocinio": "O arroz acompanhou a ocupação do cerrado: era a primeira lavoura após abrir a terra. Hoje, nas várzeas do rio Formoso e do Javaés (Formoso do Araguaia, Lagoa da Confusão), o arroz irrigado faz do Tocantins um grande produtor do Norte.",
+        "pegadinha": "Trigo é lavoura de clima mais frio (Sul do país). Sorgo e girassol aparecem em safrinha, mas não em praticamente todos os municípios.",
+        "base": "Prova PM-TO 2021 (Cebraspe), Q30; gabarito definitivo (C). Embrapa – Matopiba."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-cbmto21-sd-q21",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.1",
+      "topico": "Ocupação pelo ouro (século XVIII)",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2021,
+        "cargo": "Aluno-Soldado",
+        "numero": 21,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "O atual estado do Tocantins, unidade federativa do Brasil desde 5 de outubro de 1988, é resultado de um longo processo de luta política pela emancipação. A sua formação territorial remonta ao século XVIII, quando ele ainda integrava a província de Goiás.\n\nAs atividades que possibilitaram o início da ocupação do atual território do estado do Tocantins no período mencionado no texto anterior relacionam-se",
+      "alternativas": [
+        "à produção de cana-de-açúcar para exportação, escoada pelas bacias dos rios Tocantins e Araguaia.",
+        "à criação de bovinos para abastecimento da colônia por meio de rotas de ligação entre o Tocantins e a região Nordeste.",
+        "ao extrativismo vegetal das palmeiras de babaçu e carnaúba, produtoras de óleo e cera, matéria-prima para a então crescente indústria europeia.",
+        "à exploração de ouro nas chamadas Minas do Tocantins, o que possibilitou a criação dos primeiros núcleos de povoamento e a ocupação do território.",
+        "à extração do látex da seringueira, que atraiu migrantes nordestinos para as matas do norte goiano."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "No século XVIII, o ouro criou os primeiros arraiais do atual Tocantins: Natividade, Arraias, Porto Real (Porto Nacional), entre outros.",
+        "raciocinio": "O ciclo do ouro levou bandeirantes e mineradores de Minas Gerais e São Paulo até Goiás. Onde havia ouro, nascia um arraial com igreja e casario — é por isso que as cidades históricas do Tocantins são coloniais.",
+        "pegadinha": "O gado (B) foi importante, mas veio depois, quando o ouro acabou e a população precisou de outra atividade. A borracha (E) é da Amazônia, no fim do século XIX.",
+        "maisDetalhes": "Natividade, cujo centro histórico é tombado pelo Iphan desde 1987, guarda ruínas da Igreja de Nossa Senhora do Rosário dos Pretos, erguida por escravizados, e uma tradição de ourivesaria em filigrana que vem dessa época. Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2021 (Cebraspe), Cargo 2, Q21; gabarito definitivo (D)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-cbmto21-sd-q22",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.3.1",
+      "topico": "Bico do Papagaio",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2021,
+        "cargo": "Aluno-Soldado",
+        "numero": 22,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Localizada no extremo norte do estado do Tocantins, a microrregião do Bico do Papagaio é uma área de transição entre a fauna e a flora do Cerrado e da Amazônia. O nome dessa microrregião deve-se",
+      "alternativas": [
+        "ao aspecto físico da confluência dos rios Tocantins e Araguaia, que, naquele ponto, tem o formato de um bico de papagaio.",
+        "à existência de um ponto culminante do estado do Tocantins, que é o Pico do Bico do Papagaio.",
+        "à fronteira entre os estados do Tocantins, do Maranhão e do Piauí, que tem a forma do bico de um papagaio.",
+        "ao formato da Ilha do Bananal, no rio Tocantins, maior ilha fluvial do Brasil.",
+        "à grande quantidade de papagaios endêmicos que habitam as matas de babaçu da região."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Bico do Papagaio = a “ponta” norte do mapa, desenhada pelo encontro dos rios Araguaia e Tocantins.",
+        "raciocinio": "Olhe o mapa: os dois rios vão se aproximando até se encontrarem, e a terra entre eles afina como um bico curvo. É geografia pura, não fauna nem relevo.",
+        "pegadinha": "A D erra duas vezes: a Ilha do Bananal fica no Araguaia (não no Tocantins) e está no sudoeste, longe do Bico. Além disso, o Tocantins não faz divisa com o Piauí no Bico (C).",
+        "maisDetalhes": "O Bico do Papagaio é marcado pelo babaçu e pelas quebradeiras de coco, por conflitos agrários históricos e por fazer parte da área da antiga Guerrilha do Araguaia (anos 1970). Ali o Cerrado se mistura com a floresta amazônica. Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2021 (Cebraspe), Cargo 2, Q22; gabarito definitivo (A)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-cbmto21-sd-q23",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.9.2",
+      "topico": "Matopiba e fronteira agrícola",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2021,
+        "cargo": "Aluno-Soldado",
+        "numero": 23,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "O acrônimo MATOPIBA refere-se à região que é formada pelos municípios que compõem, simultaneamente, a fronteira entre os estados do Maranhão, do Tocantins, do Piauí e da Bahia. Nas últimas duas décadas, essa região passou por grandes transformações, em razão da expansão da",
+      "alternativas": [
+        "produção de energia renovável e limpa a partir de diversas matrizes, como a eólica, a solar, a hidroelétrica e a biomassa.",
+        "indústria siderúrgica, que aproveita recursos como o minério de ferro e a madeira de reflorestamento.",
+        "fronteira agrícola brasileira, com destaque para a produção de grãos como soja, milho e arroz.",
+        "integração da logística de transporte envolvendo os modais ferroviário, rodoviário e hidroviário, que encurtam as distâncias entre o Centro-Sul do país e a Amazônia.",
+        "mineração de ouro e diamantes, que atraiu garimpeiros para as chapadas da região."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Matopiba = nova fronteira agrícola do Cerrado (MA+TO+PI+BA), movida a soja, milho e algodão em grandes propriedades mecanizadas.",
+        "raciocinio": "Terra barata, relevo plano de chapada e chuva regular atraíram produtores do Sul e do Centro-Oeste. O Tocantins é o único estado que entra inteiro na delimitação do Matopiba.",
+        "pegadinha": "A D cita a logística, que de fato melhorou (Ferrovia Norte-Sul), mas ela é consequência e apoio — a transformação central foi a expansão agrícola.",
+        "maisDetalhes": "O outro lado da moeda: o Matopiba concentra a maior parte do desmatamento recente do Cerrado medido pelo INPE (PRODES Cerrado), o que gera tensão entre produção e conservação. Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2021 (Cebraspe), Cargo 2, Q23; gabarito definitivo (C). Embrapa – Matopiba."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-cbmto21-sd-q24",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.3.1",
+      "topico": "Desigualdades regionais",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2021,
+        "cargo": "Aluno-Soldado",
+        "numero": 24,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "O crescimento econômico e a urbanização do estado do Tocantins só aconteceram, de fato, a partir da primeira década do século XXI, por isso ainda se enfrentam grandes desigualdades sociais e econômicas tanto no estado quanto na sua capital, Palmas. A respeito das regiões tocantinenses e das desigualdades regionais, assinale a opção correta.",
+      "alternativas": [
+        "No Jalapão e no Bico do Papagaio, concentra-se a maior parte dos municípios pobres do estado do Tocantins, com carência de serviços públicos e entraves ao desenvolvimento.",
+        "Com a construção da BR-153, criou-se um eixo de desenvolvimento no Tocantins, de maneira que todos os municípios atravessados por essa rodovia apresentam altos índices de desenvolvimento e qualidade de vida.",
+        "A expansão da soja e do arroz irrigado no sul do Tocantins tem intensificado o desigual desenvolvimento entre essa região e o Bico do Papagaio, o qual é considerado a região menos desenvolvida do estado.",
+        "A dinamização da economia tocantinense é concentrada em apenas três centros urbanos: Gurupi, Porto Nacional e Araguaína.",
+        "As desigualdades regionais desapareceram com a criação do estado, pois a nova capital distribuiu igualmente os investimentos."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Os bolsões de pobreza do Tocantins ficam no leste (Jalapão, isolado e de solo pobre) e no extremo norte (Bico do Papagaio).",
+        "raciocinio": "O dinheiro seguiu os eixos de rodovia e o agronegócio (centro-oeste do estado). Jalapão ficou isolado por areia e distância; o Bico tem histórico de conflito agrário e economia de pequena produção e extrativismo.",
+        "pegadinha": "A C parece boa, mas afirma que o Bico é “a” região menos desenvolvida, ignorando o Jalapão, e põe a soja no sul; a banca considerou só a A correta.",
+        "maisDetalhes": "Alternativas com “todos” (B) e “apenas três” (D) costumam ser armadilhas de generalização na Cebraspe. Palmas, por exemplo, ficou de fora da D, embora seja a maior economia do estado. Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2021 (Cebraspe), Cargo 2, Q24; gabarito definitivo (A)."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "histgeo-cbmto21-sd-q25",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.8",
+      "topico": "Povo Krahô",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2021,
+        "cargo": "Aluno-Soldado",
+        "numero": 25,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "No estado do Tocantins, existem oito etnias indígenas: Karajá, Xambioá, Javaé, Xerente, Krahô, Krahô Kanela, Apinajé e Avá Canoeiros. A respeito dos povos indígenas no estado do Tocantins, assinale a opção correta.",
+      "alternativas": [
+        "Os povos indígenas tocantinenses se concentram em terras demarcadas ao longo da bacia do Araguaia, na porção oeste do estado, região de maior influência indígena.",
+        "O povo indígena Krahô, um dos mais numerosos do Tocantins, ocupa áreas demarcadas de Cerrado nos municípios de Itacajá e Goiatins.",
+        "Não se verificam indígenas em atividades urbanas no estado do Tocantins, pois a preservação de sua cultura tradicional impede a escolarização dos jovens.",
+        "O grupo étnico Karajá Xambioá vive em terras demarcadas na região do Jalapão, nos limites do Tocantins com o Piauí e a Bahia.",
+        "Os Apinajé vivem na Ilha do Bananal, onde dividem o território com os Javaé."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Krahô: povo timbira do Cerrado, na Terra Indígena Kraolândia, entre Itacajá e Goiatins (nordeste do estado).",
+        "raciocinio": "Associe povo a lugar: Karajá e Javaé na Ilha do Bananal (Araguaia); Xerente em Tocantínia; Apinajé no Bico (Tocantinópolis); Krahô em Itacajá/Goiatins; Karajá Xambioá no norte, às margens do Araguaia.",
+        "pegadinha": "A A generaliza: há povos no leste e no centro (Krahô, Xerente), não só no Araguaia. A D põe os Xambioá no Jalapão, mas eles vivem no norte, beira do Araguaia.",
+        "maisDetalhes": "Pelo Censo 2022 (IBGE), o Tocantins tem 20.023 pessoas indígenas, cerca de 1,3% da população. Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2021 (Cebraspe), Cargo 2, Q25; gabarito definitivo (B). IBGE, Censo 2022 – Indígenas."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-cbmto21-sd-q26",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.8",
+      "topico": "Comunidades quilombolas",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2021,
+        "cargo": "Aluno-Soldado",
+        "numero": 26,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Conforme dados de 2017 da Fundação Cultural Palmares, o estado do Tocantins possui 44 comunidades quilombolas, das quais 37 estão certificadas, além de 35 associações quilombolas organizadas no estado. A respeito dos grupos quilombolas e da cultura negra no Tocantins, assinale a opção correta.",
+      "alternativas": [
+        "As terras quilombolas são organizadas pelo sistema de propriedade privada da terra e igualmente distribuídas entre seus habitantes.",
+        "As comunidades quilombolas apresentam características de intensa miscigenação étnica e cultural com outros grupos, vivendo, em sua maioria, em áreas urbanas.",
+        "As terras quilombolas foram definidas e delimitadas na primeira metade do século XX, quando da constituição do estado do Tocantins.",
+        "Diversas comunidades quilombolas do Tocantins são herança cultural do período da escravidão, quando negros escravizados, fugindo em busca de liberdade e autonomia, constituíram comunidades em regiões isoladas e de difícil acesso.",
+        "As comunidades quilombolas do Tocantins surgiram com a migração de trabalhadores para a construção de Palmas, nos anos 1990."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Quilombos nasceram da resistência à escravidão: comunidades formadas em lugares isolados, longe do controle dos senhores.",
+        "raciocinio": "O ouro trouxe escravizados para o norte goiano no século XVIII. Com a decadência da mineração e as fugas, surgiram comunidades negras em serras e vales isolados — como as do Jalapão (Mumbuca) e do sudeste do estado.",
+        "pegadinha": "A A erra no regime da terra: o território quilombola é coletivo, titulado em nome da comunidade (CF, ADCT art. 68), não propriedade privada individual. A C erra a data: o estado é de 1988.",
+        "maisDetalhes": "Pelo Censo 2022 (IBGE), o Tocantins tem 12.881 pessoas quilombolas. A comunidade Mumbuca, em Mateiros, é famosa pelo artesanato de capim dourado. Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2021 (Cebraspe), Cargo 2, Q26; gabarito definitivo (D). CF/88, ADCT art. 68; IBGE, Censo 2022 – Quilombolas."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-cbmto21-sd-q27",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.9.3",
+      "topico": "Indústria tocantinense",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2021,
+        "cargo": "Aluno-Soldado",
+        "numero": 27,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Os distritos industriais do estado do Tocantins são espaços destinados às empresas que buscam localização estratégica para a sua produção. Segundo dados de 2020 divulgados pelo governo do estado do Tocantins, há onze distritos industriais no estado ― sete efetivamente implantados e quatro em projeto. Com relação à industrialização, à infraestrutura e ao planejamento no estado do Tocantins, assinale a opção correta.",
+      "alternativas": [
+        "As indústrias tocantinenses são, em grande parte, relacionadas à agropecuária e aos ramos de cerâmica, alimentos e vestuário.",
+        "Apesar da política de incentivo à industrialização, Palmas, capital do estado, tem restrições à implantação de indústrias, para conservar as suas funções político-administrativas.",
+        "O transporte hidroviário na bacia do Tocantins-Araguaia e a integração com a ferrovia Norte-Sul têm diversificado a base econômica dos municípios tocantinenses.",
+        "A industrialização do Tocantins ocorre ao longo da BR-153, em cidades ao norte do estado, como Araguaína, Araguatins e Colinas do Tocantins.",
+        "A indústria automobilística é o principal ramo industrial do Tocantins, concentrada em Gurupi."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "A indústria do Tocantins é pequena e ligada ao campo: frigoríficos, laticínios, grãos, além de cerâmica, alimentos e vestuário.",
+        "raciocinio": "Estado novo, agropecuário, longe dos grandes mercados: a indústria que se instala é a que beneficia o que o campo produz (carne, leite, soja) ou atende o mercado local (tijolo, telha, roupa).",
+        "pegadinha": "A C fala de hidrovia como algo que já diversifica a economia, mas a hidrovia Tocantins-Araguaia ainda não opera em escala comercial plena. A D restringe a indústria ao norte, o que não corresponde à realidade.",
+        "maisDetalhes": "Não existe restrição desse tipo em Palmas, o que derruba a B. Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2021 (Cebraspe), Cargo 2, Q27; gabarito definitivo (A)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-cbmto21-sd-q28",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.9",
+      "topico": "BR-153 e urbanização",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2021,
+        "cargo": "Aluno-Soldado",
+        "numero": 28,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Na região Norte do Brasil, a ocupação do território dá-se por dois eixos: o hidroviário e o rodoviário. A construção da BR-153 nos anos 50 do século XX, popularmente chamada de Belém-Brasília, teve como impacto no território",
+      "alternativas": [
+        "a formação de uma rede de cidades dispersa pelo território, o que dinamiza tanto o eixo da rodovia quanto o vale do Tocantins-Araguaia.",
+        "a integração entre os transportes rodoviário, pela BR-153, hidroviário, pela bacia Tocantins-Araguaia, e ferroviário, pela ferrovia Norte-Sul, o que dinamizou todo o território estadual.",
+        "o deslocamento da urbanização e da economia para o eixo formado pela rodovia em detrimento do transporte hidroviário na bacia do Tocantins.",
+        "a intensificação do transporte hidroviário e do desenvolvimento das cidades às margens do rio Tocantins, pois o transporte rodoviário tem custo de transporte maior que o hidroviário.",
+        "o abandono da pecuária no norte goiano, substituída pela indústria pesada instalada às margens da rodovia."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "A Belém-Brasília puxou cidades e economia do rio para a estrada: o eixo de ocupação mudou do vale do Tocantins para a BR-153.",
+        "raciocinio": "Antes, a vida corria pelo rio (Porto Nacional, Pedro Afonso, Tocantinópolis). Com a rodovia, nasceram e cresceram cidades à beira do asfalto — Araguaína, Gurupi, Paraíso, Guaraí — e as cidades ribeirinhas perderam peso.",
+        "pegadinha": "A B soa bonita, mas é anacrônica: a ferrovia Norte-Sul só chegou décadas depois; nos anos 1950–60, a rodovia não se integrou a ela.",
+        "maisDetalhes": "A rodovia foi aberta no governo de Juscelino Kubitschek, junto com a construção de Brasília, para ligar a nova capital a Belém e integrar a Amazônia. Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2021 (Cebraspe), Cargo 2, Q28; gabarito definitivo (C)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-cbmto21-sd-q29",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.9.2",
+      "topico": "Agronegócio no Cerrado",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2021,
+        "cargo": "Aluno-Soldado",
+        "numero": 29,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A reestruturação produtiva a partir da formação de uma nova fronteira agrícola nas duas primeiras décadas do século XXI levou à introdução da moderna agricultura denominada agronegócio. O Cerrado tocantinense favoreceu a expansão do agronegócio por oferecer",
+      "alternativas": [
+        "mão de obra de baixo custo para a atividade agropecuária.",
+        "políticas públicas de apoio à expansão da produção agropecuária, terras agrícolas de baixo custo e condições naturais para a mecanização.",
+        "solos de grande fertilidade, que favorecem altos índices de produtividade.",
+        "proximidade de mercados consumidores e de portos de exportação.",
+        "clima temperado com chuvas bem distribuídas ao longo de todo o ano."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Agronegócio no Cerrado = terra barata + relevo plano (bom para máquinas) + incentivo do governo. A fertilidade vem do adubo e do calcário, não do solo.",
+        "raciocinio": "Solo do Cerrado é ácido e pobre; a Embrapa “corrigiu” com calcário e tecnologia. O que atraiu o produtor foi o preço da terra e as chapadas planas, onde trator e colheitadeira trabalham sem parar.",
+        "pegadinha": "A C é a clássica: solos do Cerrado NÃO são naturalmente férteis. A D erra porque o Tocantins fica longe dos portos e dos grandes centros consumidores.",
+        "maisDetalhes": "A agricultura empresarial é mecanizada e emprega pouca gente, por isso “mão de obra barata” (A) não é o diferencial. Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2021 (Cebraspe), Cargo 2, Q29; gabarito definitivo (B)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-cbmto21-sd-q30",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.7",
+      "topico": "População e concentração urbana",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2021,
+        "cargo": "Aluno-Soldado",
+        "numero": 30,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A estimativa da população do estado do Tocantins é de cerca de 1.590.248 habitantes, segundo o Instituto Brasileiro de Geografia e Estatística (IBGE), o que o torna o quarto estado mais populoso da região Norte. Acerca da população do Tocantins, assinale a opção correta.",
+      "alternativas": [
+        "O Tocantins é um estado caracterizado pelo êxodo rural e pela saída da população para outras unidades da Federação.",
+        "Cerca de metade da população do Tocantins concentra-se em apenas dez cidades do estado.",
+        "A maior parte dos municípios tocantinenses é formada por municípios com até cinco mil habitantes.",
+        "A maioria da população dos municípios tocantinenses vive em áreas rurais, o que torna o Tocantins o estado com o maior percentual de população rural do Brasil.",
+        "Palmas, por ser a capital, concentra mais da metade da população do estado."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Muitos municípios pequenos e poucas cidades grandes: as 10 maiores reúnem cerca de metade dos tocantinenses.",
+        "raciocinio": "Pela estimativa de 2020 usada na prova, as 10 maiores cidades tinham ~52% da população. No Censo 2022: 53,5% (Palmas 302.692, Araguaína 171.301, Gurupi 85.125, Porto Nacional, Paraíso...).",
+        "pegadinha": "A C era falsa na data da prova (68 de 139 municípios tinham até 5 mil hab. em 2020). Atenção: no Censo 2022 já são 80 de 139 — hoje seria maioria.",
+        "maisDetalhes": "Cuidado com o número: a prova usou a estimativa 2020 (1.590.248). O Censo 2022 contou 1.511.460 habitantes. A A erra porque o Tocantins mais recebe do que perde migrantes; a E erra porque Palmas tem cerca de 20% da população. Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2021 (Cebraspe), Cargo 2, Q30; gabarito definitivo (B). IBGE/SIDRA: estimativa 2020 (tab. 6579) e Censo 2022 (tab. 4709)."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "histgeo-cbmto21-cad-q46",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.1",
+      "topico": "Economia inicial do norte goiano",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2021,
+        "cargo": "Cadete",
+        "numero": 46,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A seguir, destaca-se em cinza-escuro a mesorregião do norte goiano.\n[mapa não reproduzido]\nInternet: <pt.m.wikipedia.org> (com adaptações).\n\nA economia do norte goiano inicialmente desenvolveu-se a partir",
+      "alternativas": [
+        "da pecuária e da consequente formação de cidades.",
+        "da descoberta de minas de prata no Vale do Alto Tocantins.",
+        "da agricultura e da mineração aurífera, o que resultou na expansão urbana.",
+        "da mineração exclusivamente, visto que a subsistência agropecuária era externa.",
+        "do cultivo de café para exportação pelo porto de Belém."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "O norte goiano começou com o ouro, acompanhado de roças de subsistência que alimentavam os arraiais.",
+        "raciocinio": "Minerador precisa comer: ao lado das lavras surgiam roças de milho, mandioca e feijão, e pequenas criações. Ouro + agricultura geraram os primeiros núcleos urbanos.",
+        "pegadinha": "A D usa “exclusivamente” — e erra: os arraiais produziam parte da própria comida. A A inverte a ordem: a pecuária ganhou força depois que o ouro se esgotou.",
+        "maisDetalhes": "Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2021 (Cebraspe), Cargo 1, Q46; gabarito definitivo (C)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-cbmto21-cad-q47",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.1",
+      "topico": "Origens do separatismo",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2021,
+        "cargo": "Cadete",
+        "numero": 47,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Divergências levaram, desde a primeira metade do século XVIII, a uma oposição entre o norte e o sul do estado de Goiás. As duas regiões se relacionavam apenas em atos administrativos isolados, com objetivos meramente fiscais ou jurídicos. A amplitude geográfica dificultava o relacionamento interno norte-sul. A região norte era de difícil acesso, com povoamentos rarefeitos e esparsos, distantes da sede administrativa no sul.\nNilton Marques. Desenvolvimento regional e territorial do Tocantins. Palmas: EDUFT, 2019, p. 73 (com adaptações).\n\nNo início do movimento separatista entre o norte e o sul de Goiás, houve",
+      "alternativas": [
+        "imposição estatal da cobrança de impostos do sul sobre a mineração do norte e proibição da navegação pelo Rio Tocantins, a fim de conter o contrabando de ouro.",
+        "proximidade do norte de Goiás com Belém do Pará, com vistas à comercialização e ao escoamento de especiarias voltadas para exportação.",
+        "supremacia da Comarca do Norte, que, ao receber a denominação de Comarca de São João das Duas Barras, foi hegemônica até a criação do estado do Tocantins.",
+        "hegemonia da pecuária, por essa atividade possuir maior volume no norte do estado, o que causou um desconforto às províncias do sul e a posterior separação territorial.",
+        "apoio do governo central à emancipação do norte, interessado em criar uma nova capitania na região."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Raiz do separatismo: o norte pagava impostos sobre o ouro, era proibido de usar o rio Tocantins (contra o contrabando) e recebia pouco em troca.",
+        "raciocinio": "Imagine morar longe da capital, pagar imposto e ainda ser proibido de usar a “estrada” natural (o rio) para vender sua produção em Belém. Isolamento + cobrança sem retorno = revolta.",
+        "pegadinha": "A C inverte a história: o norte nunca foi hegemônico; era justamente a parte esquecida. A B fala em “especiarias” — o produto da região era o ouro.",
+        "maisDetalhes": "A proibição da navegação visava impedir que o ouro escapasse do controle dos registros e da fiscalização da Coroa. Com o fim da mineração, o norte empobreceu e o ressentimento contra o sul cresceu. Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2021 (Cebraspe), Cargo 1, Q47; gabarito definitivo (A)."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "histgeo-cbmto21-cad-q49",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.8",
+      "topico": "Povos indígenas: território e subsistência",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2021,
+        "cargo": "Cadete",
+        "numero": 49,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Cada uma das oito etnias indígenas que vivem no estado do Tocantins tem uma peculiaridade, uma história, um costume. Em 1988, quando o estado ganhava a sua emancipação, a maioria dos povos já estava instalada ali desde a colonização. São aproximadamente 13.171 pessoas, segundo dados do Censo Demográfico de 2010, do Instituto Brasileiro de Geografia e Estatística (IBGE).\nInternet: <g1.globo.com> (com adaptações).\n\nOs povos indígenas que vivem no estado do Tocantins",
+      "alternativas": [
+        "perderam completamente sua identidade cultural com a emancipação do estado do Tocantins.",
+        "preservaram inalterado seu modo de subsistência e continuam a viver da caça, da pesca e do artesanato.",
+        "concentram-se especificamente no extremo norte do estado, devido à biodiversidade da Amazônia.",
+        "vivem em terras demarcadas e boa parte deles ainda retira sua subsistência do meio ambiente.",
+        "abandonaram as terras indígenas e hoje vivem, em sua maioria, em Palmas."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Indígenas do Tocantins: terras demarcadas espalhadas pelo estado e subsistência ainda ligada à natureza — mas com mudanças culturais.",
+        "raciocinio": "A Cebraspe adora pegar extremos: “completamente” (A), “inalterado” (B), “especificamente” (C). A alternativa equilibrada — terras demarcadas + boa parte vivendo do ambiente — é a correta.",
+        "pegadinha": "A B parece respeitosa, mas “inalterado” é falso: há escolas, roças, renda de aposentadoria e trabalho urbano. Cultura viva também muda.",
+        "maisDetalhes": "Atualize o número: o Censo 2010 contou 13.171 indígenas; o Censo 2022 contou 20.023 no Tocantins. Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2021 (Cebraspe), Cargo 1, Q49; gabarito definitivo (D). IBGE, Censo 2022 – Indígenas."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-cbmto21-cad-q50",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.6",
+      "topico": "Domínio natural: Cerrado e Amazônia",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2021,
+        "cargo": "Cadete",
+        "numero": 50,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Embora pertença formalmente à região Norte, o estado do Tocantins encontra-se na zona de transição geográfica entre dois domínios fitogeográficos; portanto, dos cinco grandes tipos de vegetação que formam as províncias vegetacionais que cobrem o país, Tocantins apresenta dois. Além desses dois biomas, há as áreas de tensão ecológica ou de contato entre tipos de vegetação e as formações pioneiras.\nInternet: <terrabrasilis.org.br> (com adaptações).\n\nEm sua predominância, o domínio natural tocantinense",
+      "alternativas": [
+        "é ocupado pela estação seca prolongada do clima semiárido, contendo densa vegetação florestada e formação arbustivo-herbácea.",
+        "possui clima tropical semiúmido, área de transição fitogeográfica, além de conter parte dos biomas Cerrado e Amazônia.",
+        "está tomado pela formação florestada amazônica, devido à atuação do clima equatorial úmido durante todo o ano.",
+        "apresenta vegetação de transição, em porte arbustivo-herbáceo, mas o seu clima predominante é o tropical úmido.",
+        "é dominado pela Caatinga, por causa da proximidade com o Piauí e a Bahia."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Tocantins = clima tropical com estação seca + transição Cerrado (predominante, cerca de 90% do território) e Amazônia (no norte/noroeste).",
+        "raciocinio": "O estado fica na “costura” entre a floresta amazônica e o Cerrado do Planalto Central. A Amazônia aparece no Bico do Papagaio e no noroeste; o resto é Cerrado.",
+        "pegadinha": "A C confunde “estar na região Norte” com “ser Amazônia”. Região é divisão política do IBGE; bioma é natureza. O Tocantins é Norte, mas majoritariamente Cerrado.",
+        "maisDetalhes": "Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2021 (Cebraspe), Cargo 1, Q50; gabarito definitivo (B). IBGE, Mapa de Biomas do Brasil."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-cbmto23-cad-q46",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.6",
+      "topico": "Aspectos físicos: Cerrado predominante",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2023,
+        "cargo": "Cadete",
+        "numero": 46,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Em relação a aspectos físicos do estado do Tocantins, assinale a opção correta.",
+      "alternativas": [
+        "As unidades de conservação do estado do Tocantins concentram-se, sobretudo, na fronteira com o estado de Goiás.",
+        "O clima é predominantemente quente e úmido durante o ano, o que favorece a vegetação do bioma amazônico, majoritária no extremo sul do estado.",
+        "Os principais mananciais usados para abastecimento humano e para as atividades produtivas do estado se encontram nas imediações regionais do Bico do Papagaio.",
+        "O estado do Tocantins encontra-se em uma região transicional de vegetação onde predomina o bioma Cerrado.",
+        "O relevo do estado é dominado por cadeias montanhosas com altitudes superiores a 2.000 metros."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Tocantins: transição entre Amazônia e Cerrado, com predomínio do Cerrado.",
+        "raciocinio": "Se a Amazônia aparecesse em algum lugar, seria no norte (mais perto do Pará), nunca no extremo sul. Isso derruba a B de cara.",
+        "pegadinha": "A A erra: as grandes UCs estão espalhadas — Jalapão (leste), Cantão e Araguaia (oeste), Serra Geral (leste/divisa com a Bahia).",
+        "maisDetalhes": "O relevo é de planaltos, chapadas e depressões, com altitudes modestas (a E foi acrescentada como distrator). Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2022 (Cebraspe, aplicada em 2023), Cargo 1, Q46; gabarito definitivo (D)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-cbmto23-cad-q47",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.9",
+      "topico": "Agropecuária e municípios",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2023,
+        "cargo": "Cadete",
+        "numero": 47,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Acerca da região da MATOPIBA e da agropecuária no estado do Tocantins, assinale a opção correta.",
+      "alternativas": [
+        "A agropecuária é a principal fonte orçamentária da maior parte dos municípios do estado.",
+        "A maior parte da pecuária bovina da MATOPIBA tocantinense está distribuída no leste do estado, predominando nos latifúndios.",
+        "A produção tecnológica do agronegócio no estado do Tocantins é o fator determinante para sua participação na MATOPIBA, já que, no estado, faltam terras férteis e são muito irregulares a topografia e as chuvas.",
+        "A região da MATOPIBA produz, exclusivamente, grãos e fibras, destacando-se o Tocantins pela produção de soja, milho e algodão.",
+        "A agropecuária tocantinense é baseada principalmente na agricultura familiar de subsistência, sem inserção no mercado externo."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Na maioria dos municípios tocantinenses, pequenos e rurais, a agropecuária é a base da economia local.",
+        "raciocinio": "Com mais da metade dos municípios abaixo de 5 mil habitantes, quase não há indústria nem grandes serviços privados: o que move a economia local é o gado e a lavoura.",
+        "pegadinha": "A D usa “exclusivamente” — e o Matopiba também tem pecuária forte. A C erra ao dizer que topografia e chuvas são “muito irregulares”: as chapadas planas e a chuva regular foram atrativos.",
+        "maisDetalhes": "O rebanho bovino tocantinense tem peso maior no norte e no oeste (região de Araguaína e vale do Araguaia) do que no leste, onde fica o Jalapão. Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2022 (Cebraspe, aplicada em 2023), Cargo 1, Q47; gabarito definitivo (A)."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "histgeo-cbmto23-cad-q48",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.9",
+      "topico": "BR-153: traçado",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2023,
+        "cargo": "Cadete",
+        "numero": 48,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A respeito das transformações socioeconômicas no estado do Tocantins decorrentes da construção da BR-153, assinale a opção correta.",
+      "alternativas": [
+        "A previsão, no Plano Nacional de Viação, da construção da rodovia BR-153 causou a imediata emancipação de dezenas de municípios tocantinenses.",
+        "A BR-153 inicia-se no Pará e se estende até o Rio Grande do Sul, cruzando o estado do Tocantins no sentido norte-sul, de modo que dinamiza a economia de municípios tocantinenses.",
+        "A construção e o asfaltamento da BR-153 aconteceram no governo do presidente Juscelino Kubitschek.",
+        "A BR-153 é uma rodovia de ligação paralela à rodovia Belém — Brasília, a qual foi aberta antes de o estado do Tocantins existir economicamente.",
+        "A BR-153 atravessa o Tocantins no sentido leste-oeste, ligando o Piauí ao Mato Grosso."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "BR-153 é longitudinal: vai do Pará (Marabá) ao Rio Grande do Sul, cortando o Tocantins de norte a sul. No trecho TO/GO, é a Belém-Brasília.",
+        "raciocinio": "Rodovias federais BR-1xx são longitudinais (norte-sul). A BR-153 é a espinha dorsal do Tocantins: Araguaína, Guaraí, Paraíso e Gurupi estão nela.",
+        "pegadinha": "A C mistura etapas: JK abriu a estrada (fim dos anos 1950), mas o asfaltamento completo veio depois, nos anos 1970. A D erra: a BR-153 É a Belém-Brasília, não uma paralela.",
+        "maisDetalhes": "Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2022 (Cebraspe, aplicada em 2023), Cargo 1, Q48; gabarito definitivo (B). DNIT – Plano Nacional de Viação."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-cbmto23-cad-q49",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.2",
+      "topico": "Criação: emenda popular",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2023,
+        "cargo": "Cadete",
+        "numero": 49,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "No que se refere ao processo de criação do estado do Tocantins, assinale a opção correta.",
+      "alternativas": [
+        "A criação do estado do Tocantins, via emenda constitucional, aconteceu uma década após o início dos debates acerca da autonomia do norte goiano.",
+        "Siqueira Campos foi o único a ocupar um cargo político sem eleição, tendo sido empossado como governador provisório na também capital provisória de Paraíso do Norte.",
+        "Para a criação do estado do Tocantins, houve mobilização de lideranças e entrega de emenda popular, com milhares de assinaturas, à assembleia constituinte.",
+        "O estado do Tocantins foi criado no ano da promulgação da Constituição Federal de 1988, mas a eleição dos seus primeiros representantes políticos ocorreu no ano seguinte.",
+        "O estado do Tocantins foi criado por decreto do presidente José Sarney, sem participação do Congresso Nacional."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Tocantins nasceu na Constituinte: mobilização popular + emenda com milhares de assinaturas → art. 13 do ADCT da CF/88.",
+        "raciocinio": "Depois de tentativas frustradas por lei ordinária, a Constituinte de 1987–88 abriu espaço para emendas populares. O movimento colheu assinaturas no norte goiano, e a criação entrou direto no texto constitucional.",
+        "pegadinha": "A D erra a eleição: os primeiros governador, senadores e deputados foram eleitos em 15/11/1988, e a posse foi em 1º/1/1989. A B erra a capital provisória: foi Miracema, e Siqueira foi eleito.",
+        "maisDetalhes": "A A também é falsa: o debate tinha mais de 150 anos (desde 1821). A E foi acrescentada como distrator: a criação veio na própria Constituição, aprovada pela Assembleia Constituinte. Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2022 (Cebraspe, aplicada em 2023), Cargo 1, Q49; gabarito definitivo (C). CF/88, ADCT art. 13, §§ 3º e 5º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-cbmto23-cad-q50",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.9.2",
+      "topico": "Cadeias produtivas: grãos",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2023,
+        "cargo": "Cadete",
+        "numero": 50,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "O estado do Tocantins possui um setor produtivo diversificado, em que estão presentes variadas cadeias e arranjos produtivos. A sua área produtiva está distribuída em cerca de 28 milhões de hectares, dos quais aproximadamente 14 milhões de hectares são destinados à produção de cadeias que estão em destaque no território estadual.\nInternet: <www.codevasf.gov.br> (com adaptações).\n\nNesse fragmento de texto, a referida “produção de cadeias que estão em destaque no território estadual” diz respeito à produção",
+      "alternativas": [
+        "da pecuária.",
+        "do comércio.",
+        "de grãos.",
+        "da piscicultura.",
+        "do extrativismo mineral."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "A cadeia em destaque no Tocantins, segundo a banca (texto da Codevasf), é a de grãos — soja, milho e arroz.",
+        "raciocinio": "O Tocantins é vitrine do Matopiba: a soja lidera a pauta de exportações e o PIB agropecuário. Na lógica da prova, “cadeia em destaque” = grãos.",
+        "pegadinha": "A pecuária (A) ocupa muita terra e é tradicional, mas a banca, seguindo o texto da Codevasf, considerou os grãos. Fique com o gabarito oficial.",
+        "maisDetalhes": "Questão polêmica: em área ocupada, as pastagens costumam superar a lavoura de grãos. Mas o gabarito definitivo manteve “grãos” — em prova Cebraspe, quando o texto é da Codevasf, siga a linha do texto. Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2022 (Cebraspe, aplicada em 2023), Cargo 1, Q50; gabarito definitivo (C)."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "histgeo-cbmto23-ap-q41",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.1",
+      "topico": "Rio Tocantins e povoamento",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2023,
+        "cargo": "Aluno-Praça",
+        "numero": 41,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "No Tocantins, o principal caminho utilizado no processo de povoamento do território foi o",
+      "alternativas": [
+        "do Rio São Francisco.",
+        "da Estrada Real.",
+        "do Caminho de Peabiru.",
+        "do Rio Tocantins.",
+        "da Transamazônica."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "O rio Tocantins foi a “estrada” do povoamento: por ele chegaram mineradores, missionários e comerciantes, e às suas margens nasceram as vilas.",
+        "raciocinio": "Antes das rodovias, rio era caminho. Porto Nacional, Pedro Afonso, Tocantinópolis e Peixe nasceram à beira do Tocantins, ligadas a Belém pela navegação.",
+        "pegadinha": "A Estrada Real (B) ligava Minas Gerais ao Rio de Janeiro e Paraty; o São Francisco (A) integra o Nordeste e Minas. Nenhum passa pelo Tocantins.",
+        "maisDetalhes": "Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2022 (Cebraspe, aplicada em 2023), Cargo 2, Q41; gabarito definitivo (D)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-cbmto23-ap-q42",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.8",
+      "topico": "Povo Iny (Karajá e Javaé)",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2023,
+        "cargo": "Aluno-Praça",
+        "numero": 42,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A maior população indígena que vive no estado do Tocantins atualmente é a do povo",
+      "alternativas": [
+        "Iny.",
+        "Ianomâmi.",
+        "Xokleng.",
+        "Pataxó.",
+        "Guarani Kaiowá."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Iny é a autodenominação dos povos Karajá, Javaé e Karajá Xambioá, ligados ao rio Araguaia e à Ilha do Bananal.",
+        "raciocinio": "Elimine por geografia: Ianomâmi vive em Roraima/Amazonas; Xokleng em Santa Catarina; Pataxó na Bahia; Guarani Kaiowá no Mato Grosso do Sul. Sobra o único povo do Tocantins.",
+        "pegadinha": "Quem não conhece o nome “Iny” pode estranhar e chutar um povo famoso. Lembre: Iny = Karajá/Javaé, “povo do rio” Araguaia.",
+        "maisDetalhes": "Os Iny são conhecidos pelas bonecas de cerâmica ritxòkò, reconhecidas como patrimônio cultural imaterial pelo Iphan. Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2022 (Cebraspe, aplicada em 2023), Cargo 2, Q42; gabarito definitivo (A)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-cbmto23-ap-q43",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.9",
+      "topico": "Belém-Brasília e cidades",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2023,
+        "cargo": "Aluno-Praça",
+        "numero": 43,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Uma obra significativa para a realidade do Tocantins, que já foi uma região isolada e com pouca infraestrutura no norte do Brasil, foi a construção da BR–153, conhecida como Belém – Brasília. Acerca da construção da BR–153 e das transformações ocorridas no estado do Tocantins, assinale a opção correta.",
+      "alternativas": [
+        "A BR–153 criou novas cidades e induziu o crescimento de núcleos urbanos, sendo Araguaína a maior cidade às margens dessa rodovia.",
+        "A BR–153 foi construída durante o período da Ditadura Militar, com o objetivo de integrar o território nacional.",
+        "A região que corresponde ao atual estado do Tocantins, norte do estado de Goiás que foi integrado pela construção da rodovia Belém – Brasília ao centro-sul do país, era um importante polo agroindustrial nos anos 1950.",
+        "A rodovia Belém – Brasília, que acompanha o trajeto do rio Tocantins, impulsionou o crescimento das cidades ribeirinhas conectadas tanto pelo rio quanto pela rodovia.",
+        "A BR–153 passa pelo centro de Palmas, que se tornou a maior cidade do estado por causa da rodovia."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "A Belém-Brasília fez nascer e crescer cidades no seu eixo; no Tocantins, a maior delas é Araguaína.",
+        "raciocinio": "Palmas é maior, mas não fica na BR-153 (fica a oeste do eixo, à beira do rio, ligada por outras rodovias). Por isso a maior cidade “às margens” da rodovia é Araguaína.",
+        "pegadinha": "A B erra a época: a obra é do governo JK (anos 1950), antes da ditadura. A D erra porque a rodovia correu longe do rio e esvaziou as cidades ribeirinhas.",
+        "maisDetalhes": "A E foi acrescentada como distrator: Palmas cresceu por ser a capital planejada, não por causa da BR-153. Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2022 (Cebraspe, aplicada em 2023), Cargo 2, Q43; gabarito definitivo (A). IBGE, Censo 2022."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-cbmto23-ap-q44",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.9.2",
+      "topico": "Principal produto agrícola: soja",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2023,
+        "cargo": "Aluno-Praça",
+        "numero": 44,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "O principal produto agrícola do estado do Tocantins consiste",
+      "alternativas": [
+        "na produção de gado leiteiro, a maior da região Norte do Brasil.",
+        "no plantio de arroz de sequeiro, em razão da abundância de recursos hídricos.",
+        "na cultura irrigada de pomares, sobretudo a produção de caju.",
+        "no cultivo de grãos, a exemplo do plantio de soja.",
+        "na extração de borracha natural dos seringais nativos."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Soja é o carro-chefe agrícola do Tocantins e o principal produto de exportação do estado.",
+        "raciocinio": "A pergunta fala em produto AGRÍCOLA (lavoura). Gado é pecuária, não agricultura. Entre os grãos, a soja domina, seguida de milho e arroz.",
+        "pegadinha": "A B tem contradição interna: arroz “de sequeiro” é justamente o que depende só da chuva — não da abundância de água. O arroz que usa muita água é o irrigado.",
+        "maisDetalhes": "Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2022 (Cebraspe, aplicada em 2023), Cargo 2, Q44; gabarito definitivo (D)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-cbmto23-ap-q45",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.8",
+      "topico": "Quilombolas: caracterização",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2023,
+        "cargo": "Aluno-Praça",
+        "numero": 45,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "No que se refere às comunidades quilombolas existentes no estado do Tocantins, essas comunidades podem ser caracterizadas, do ponto de vista histórico-territorial, como comunidades",
+      "alternativas": [
+        "remanescentes de quilombos, formados, em sua maioria, por descendentes de pessoas negras escravizadas.",
+        "rurais, formadas por populações de origem indígena e que vivem de agricultura sustentável.",
+        "desterritoritorializadas e aculturadas, já que perderam suas raízes culturais tradicionais.",
+        "geraizeiras, uma autodenominação decorrente do fato de viverem em áreas de Cerrado nativo.",
+        "urbanas, formadas recentemente por migrantes nordestinos atraídos pela construção de Palmas."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Comunidade quilombola = remanescente de quilombo, formada majoritariamente por descendentes de africanos escravizados, com território e cultura próprios.",
+        "raciocinio": "É a definição da própria Constituição (ADCT, art. 68: “remanescentes das comunidades dos quilombos”). Vínculo com o território e ancestralidade negra são o núcleo do conceito.",
+        "pegadinha": "A D usa “geraizeiros”, termo real, mas que designa outra comunidade tradicional do Cerrado (de Minas/Bahia), não os quilombolas.",
+        "maisDetalhes": "Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2022 (Cebraspe, aplicada em 2023), Cargo 2, Q45; gabarito definitivo (A). CF/88, ADCT art. 68."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-cbmto23-ap-q46",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.6",
+      "topico": "Recursos hídricos (PERH-TO)",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2023,
+        "cargo": "Aluno-Praça",
+        "numero": 46,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Em relação aos aspectos físicos do território tocantinense, assinale a opção correta.",
+      "alternativas": [
+        "O clima do estado do Tocantins é o temperado, com temperaturas médias anuais de 26 ºC, nos meses de seca (outubro – março), e 32 ºC, na estação chuvosa (abril – setembro).",
+        "O relevo do estado do Tocantins apresenta depressões em grande parte do território: na parte central, encontram-se áreas de planaltos, com ocorrência de erosões, ao passo que, nas partes sul e nordeste, predominam planícies extensas.",
+        "O estado do Tocantins encontra-se na zona de transição geográfica entre o Cerrado e o Pantanal, apresentando dois dos cinco grandes tipos de vegetação que cobrem o país, a planície de inundação e a savana.",
+        "O Plano Estadual de Recursos Hídricos do Estado do Tocantins (PERH – TO) estimou as demandas hídricas para os principais usos consuntivos do estado — abastecimento de água, indústria, pecuária, agricultura e mineração —, o qual, por sua vez, está inserido na Região Hidrográfica do Tocantins – Araguaia e é um dos principais estados do país no que se refere à potencialidade hídrica.",
+        "O estado do Tocantins não possui rios perenes, dependendo de açudes para o abastecimento humano."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Tocantins: clima tropical (não temperado), transição Cerrado–Amazônia (não Pantanal) e grande potencial hídrico na bacia Tocantins-Araguaia.",
+        "raciocinio": "A A tem dois erros: “temperado” e estações trocadas (a chuva vai de outubro a abril). A C troca Amazônia por Pantanal. Sobra a D, que descreve corretamente o plano estadual de recursos hídricos.",
+        "pegadinha": "A C engana porque o Tocantins tem áreas alagáveis (Ilha do Bananal, Cantão), mas o bioma Pantanal fica em MT/MS.",
+        "maisDetalhes": "Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2022 (Cebraspe, aplicada em 2023), Cargo 2, Q46; gabarito definitivo (D)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-cbmto23-ap-q50",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.1",
+      "topico": "Ouro e primeiros arraiais (1730–1740)",
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "CBMTO",
+        "ano": 2023,
+        "cargo": "Aluno-Praça",
+        "numero": 50,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Com relação à história do estado do Tocantins, assinale a opção correta.",
+      "alternativas": [
+        "O movimento pela independência do norte goiano iniciou-se na década de 1930, durante o governo de Getúlio Vargas, no contexto de criação dos territórios do Amapá, do Guaporé e de Roraima.",
+        "Nas décadas de 1730 e 1740, ocorreram as descobertas auríferas no norte de Goiás e a formação dos primeiros arraiais onde se situa o Tocantins. Essa descoberta impulsionou a ida de pessoas de todas as partes para o território, razão por que a composição social da população é bem heterogênea.",
+        "Com o objetivo de centralizar a administração e o desenvolvimento da navegação dos rios Tocantins e Araguaia no século XIX, o governo federal uniu as comarcas do norte e do sul, criando a Capitania de Goiás.",
+        "A colonização do Centro-Oeste foi movida pela expansão da fronteira agrícola realizada pelo Estado brasileiro e esteve relacionada ao apogeu dos ciclos do cacau e da borracha.",
+        "O povoamento do norte goiano começou apenas no século XX, com a construção da rodovia Belém-Brasília."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Século XVIII (anos 1730–1740): o ouro criou os primeiros arraiais do atual Tocantins e atraiu gente de várias origens.",
+        "raciocinio": "Corrida do ouro mistura todo mundo: paulistas, mineiros, portugueses, africanos escravizados e indígenas. Daí uma população heterogênea desde o início.",
+        "pegadinha": "A A atrasa demais o movimento (ele vem de 1821; os territórios federais de 1943 nem incluíram o norte goiano). A C é anacrônica: Capitania é coisa colonial (Goiás virou capitania em 1748), não do “governo federal” do século XIX.",
+        "maisDetalhes": "A E foi acrescentada como distrator: a rodovia acelerou a ocupação no século XX, mas o povoamento começou dois séculos antes, com o ouro. Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "base": "Prova CBMTO 2022 (Cebraspe, aplicada em 2023), Cargo 2, Q50; gabarito definitivo (B)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-ined-01",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.1",
+      "topico": "Por que o norte queria se separar",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O desejo de separação do norte de Goiás, que atravessou os séculos XIX e XX até a criação do Tocantins, é explicado principalmente",
+      "alternativas": [
+        "pelas diferenças religiosas entre a população católica do norte e a protestante do sul.",
+        "pela ocupação estrangeira do norte goiano durante o período imperial.",
+        "pela riqueza industrial do norte, que se recusava a sustentar o sul agrícola e pobre.",
+        "pelo isolamento em relação à capital goiana, pela falta de investimentos públicos e pela maior ligação econômica com o Pará e o Maranhão, via rios Tocantins e Araguaia.",
+        "pela imposição do governo federal, que decidiu dividir Goiás contra a vontade dos moradores do norte."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Distância + abandono + economia voltada para o norte (rios rumo a Belém) = sentimento separatista.",
+        "raciocinio": "Pense num bairro afastado que paga imposto, não recebe asfalto nem escola e faz compras na cidade vizinha. Era assim o norte goiano: longe de Vila Boa/Goiânia, ligado pelos rios ao Pará e ao Maranhão.",
+        "pegadinha": "A E inverte a história: a separação foi reivindicada pelos próprios nortenses por mais de 150 anos, com emenda popular na Constituinte.",
+        "maisDetalhes": "Marcos: 1821 (governo autônomo de Teotônio Segurado em Cavalcante e Natividade); anos 1950 (movimento liderado pelo juiz Feliciano Machado Braga, em Porto Nacional); anos 1980 (projetos no Congresso e mobilização liderada por Siqueira Campos); 1988 (criação pelo art. 13 do ADCT).",
+        "base": "IBGE Cidades (histórico de Natividade/Palmas); CF/88, ADCT art. 13."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-ined-02",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.2",
+      "topico": "ADCT art. 13: criação do Tocantins",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O estado do Tocantins foi criado pela Constituição Federal de 1988. De acordo com o art. 13 do Ato das Disposições Constitucionais Transitórias (ADCT),",
+      "alternativas": [
+        "o Tocantins foi criado pelo desmembramento do Mato Grosso e integrado à região Centro-Oeste.",
+        "o estado de Goiás ficou obrigado a pagar as dívidas de empreendimentos situados no território do novo estado.",
+        "a capital definitiva do Tocantins foi fixada em Palmas pelo próprio texto constitucional.",
+        "o governador do novo estado seria nomeado pelo presidente da República até as eleições de 1990.",
+        "o Tocantins foi criado pelo desmembramento de Goiás, integra a região Norte e sua instalação não poderia ocorrer antes de 1º de janeiro de 1989."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "ADCT, art. 13: Tocantins criado do desmembramento de Goiás, na região Norte, instalado não antes de 1º/1/1989.",
+        "raciocinio": "A Constituição criou o estado e deu as regras de transição: eleições em turno único (não antes de 15/11/1988), capital provisória escolhida pelo Executivo e capital definitiva decidida pela Constituinte estadual.",
+        "pegadinha": "A B inverte o § 7º: Goiás foi LIBERADO dos débitos ligados ao território do novo estado, e a União foi autorizada a assumi-los.",
+        "maisDetalhes": "O § 1º diz expressamente que o Tocantins “integra a Região Norte”. Por isso, apesar de o Cerrado predominar, o estado é Norte no mapa do IBGE. A capital não foi fixada na CF (C): o § 2º mandou o Executivo escolher uma capital provisória até a decisão da Assembleia Constituinte estadual.",
+        "base": "CF/88, ADCT art. 13, caput e §§ 1º, 2º, 3º e 7º (planalto.gov.br)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-ined-03",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.2",
+      "topico": "Capital provisória e Palmas",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Instalado o estado do Tocantins em 1º de janeiro de 1989, o governo funcionou durante aquele ano em uma capital provisória, até a transferência para Palmas. Essa capital provisória foi",
+      "alternativas": [
+        "Araguaína.",
+        "Miracema do Tocantins (então Miracema do Norte).",
+        "Porto Nacional.",
+        "Gurupi.",
+        "Paraíso do Tocantins."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Capital provisória: Miracema (Decreto 97.215/1988), durante 1989. Palmas virou sede do governo em 1º de janeiro de 1990.",
+        "raciocinio": "Por que não uma cidade grande, como Araguaína ou Gurupi? A ideia era uma capital no centro geográfico do estado, para não favorecer o norte nem o sul. Miracema, no centro, serviu de ponte até Palmas ficar pronta.",
+        "pegadinha": "Porto Nacional é histórica e fica perto de Palmas — o município de Palmas foi desmembrado de lá —, mas nunca foi a capital provisória.",
+        "maisDetalhes": "A pedra fundamental de Palmas foi lançada em 20 de maio de 1989. A Constituição estadual, de 5 de outubro de 1989, fixou a mudança para 1º de janeiro de 1990. Todo ano, perto de 7 de dezembro, Miracema volta simbolicamente a ser “capital por um dia”.",
+        "base": "Decreto federal 97.215/1988 (planalto.gov.br); IBGE Cidades – Miracema do Tocantins e Palmas; CF/88, ADCT art. 13, § 2º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-ined-04",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.2",
+      "topico": "Linha do tempo da criação",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção que apresenta a sequência cronológica correta de eventos ligados à criação do estado do Tocantins.",
+      "alternativas": [
+        "Promulgação da CF/88 → eleição do primeiro governador → instalação do estado → promulgação da Constituição estadual → transferência da capital para Palmas.",
+        "Instalação do estado → promulgação da CF/88 → eleição do primeiro governador → transferência da capital para Palmas.",
+        "Eleição do primeiro governador → promulgação da CF/88 → promulgação da Constituição estadual → instalação do estado.",
+        "Promulgação da CF/88 → instalação do estado → transferência da capital para Palmas → eleição do primeiro governador.",
+        "Promulgação da Constituição estadual → promulgação da CF/88 → instalação do estado → eleição do primeiro governador."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "5/10/1988 CF → 15/11/1988 eleições → 1º/1/1989 instalação e posse → 5/10/1989 Constituição estadual → 1º/1/1990 capital em Palmas.",
+        "raciocinio": "Siga a lógica: primeiro a lei que cria (CF), depois se escolhem os governantes (eleição), eles tomam posse quando o estado é instalado, a Constituinte estadual escreve a Constituição e, por fim, a capital definitiva começa a funcionar.",
+        "pegadinha": "A D põe a eleição depois da capital. Mas o ADCT exigiu eleição até 75 dias após a CF, e a posse ocorreu na instalação, em 1989.",
+        "maisDetalhes": "O primeiro governador eleito foi José Wilson Siqueira Campos, um dos principais líderes da campanha pela criação do estado.",
+        "base": "CF/88, ADCT art. 13, §§ 3º e 5º; IBGE Cidades – Palmas."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-ined-05",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.3",
+      "topico": "Municípios e regiões do IBGE",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Na divisão regional do IBGE vigente desde 2017, o estado do Tocantins, que possui 139 municípios, está organizado em",
+      "alternativas": [
+        "2 mesorregiões e 8 microrregiões, que substituíram as regiões intermediárias.",
+        "139 regiões imediatas, uma para cada município.",
+        "5 regiões intermediárias, uma para cada grande rio do estado.",
+        "3 regiões geográficas intermediárias (Palmas, Araguaína e Gurupi) e 11 regiões geográficas imediatas.",
+        "4 regiões intermediárias: Norte, Sul, Leste e Oeste."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Desde 2017, o IBGE usa regiões intermediárias e imediatas. No Tocantins: 3 intermediárias (Palmas, Araguaína, Gurupi) e 11 imediatas, para 139 municípios.",
+        "raciocinio": "As novas regiões são desenhadas pela rede urbana: as pessoas vão a uma cidade-polo buscar emprego, hospital, faculdade e comércio. Palmas, Araguaína e Gurupi são os três grandes polos.",
+        "pegadinha": "A A descreve a divisão ANTIGA (meso e microrregiões, de 1990) — que ainda aparece em provas mais velhas, como as da PM-TO e do CBMTO —, mas a lógica está invertida: foram elas as substituídas.",
+        "maisDetalhes": "Regiões imediatas: Palmas, Porto Nacional, Paraíso do Tocantins, Miracema do Tocantins, Araguaína, Guaraí, Colinas do Tocantins, Tocantinópolis, Araguatins, Gurupi e Dianópolis. Na divisão antiga, eram 2 mesorregiões (Ocidental e Oriental) e 8 microrregiões.",
+        "base": "IBGE, Divisão Regional do Brasil em Regiões Geográficas Imediatas e Intermediárias (2017); API de Localidades do IBGE."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-ined-06",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.3",
+      "topico": "Assembleia Legislativa: 24 deputados",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O Tocantins elege 8 deputados federais, o mínimo previsto na Constituição Federal. Considerando a regra do art. 27 da CF/88, a Assembleia Legislativa do Tocantins é composta por",
+      "alternativas": [
+        "8 deputados estaduais.",
+        "16 deputados estaduais.",
+        "24 deputados estaduais.",
+        "36 deputados estaduais.",
+        "41 deputados estaduais."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "CF, art. 27: deputados estaduais = triplo dos federais, até atingir 36. Com 8 federais: 8 × 3 = 24.",
+        "raciocinio": "Conta de padaria: o triplo de 8 é 24, abaixo do limite de 36, então não entra a regra do excedente. Por isso, todo estado com o mínimo de 8 federais tem 24 deputados estaduais.",
+        "pegadinha": "36 é o teto da regra do triplo, só para quem tem 12 ou mais deputados federais. O Tocantins está no piso.",
+        "maisDetalhes": "Se o estado tivesse mais de 12 federais, somaria 1 estadual para cada federal acima de 12 (ex.: 13 federais → 37 estaduais). O Poder Legislativo tocantinense é unicameral e funciona em Palmas.",
+        "base": "CF/88, art. 27, caput, e art. 45, § 1º (mínimo de 8 deputados federais por estado)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-ined-07",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.4",
+      "topico": "Natividade e Porto Nacional (Iphan)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O Tocantins possui dois centros históricos tombados pelo Instituto do Patrimônio Histórico e Artístico Nacional (Iphan), ambos com origem no período colonial. São eles os centros históricos de",
+      "alternativas": [
+        "Palmas e Araguaína.",
+        "Arraias e Dianópolis, ambos tombados antes de 1950.",
+        "Gurupi e Paraíso do Tocantins.",
+        "Miracema do Tocantins e Taquaruçu.",
+        "Natividade (tombado em 1987) e Porto Nacional (tombado em 2008)."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Patrimônio colonial do Tocantins no Iphan: Natividade (1987, ainda em Goiás) e Porto Nacional (2008).",
+        "raciocinio": "Centro histórico tombado precisa de casario antigo. Natividade nasceu no ouro do século XVIII; Porto Nacional, porto do rio Tocantins, guarda a Catedral de Nossa Senhora das Mercês. Cidades de rodovia, como Gurupi e Paraíso, são do século XX.",
+        "pegadinha": "Palmas (A) é símbolo do estado, mas é uma cidade planejada de 1989 — moderna demais para um tombamento de centro colonial.",
+        "maisDetalhes": "Natividade guarda as ruínas da Igreja de Nossa Senhora do Rosário dos Pretos, a Festa do Divino e a ourivesaria em filigrana. Porto Nacional foi polo religioso e educacional do antigo norte goiano.",
+        "base": "Iphan (tombamentos de Natividade/1987 e Porto Nacional/2008), conforme Conexão Tocantins (28/11/2008) e artigos da UFT."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-ined-08",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.4",
+      "topico": "Capim dourado do Jalapão",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O artesanato de capim dourado, produzido sobretudo por comunidades do Jalapão, como a comunidade quilombola Mumbuca, em Mateiros, é um dos maiores símbolos culturais do Tocantins. Em 2011, esse artesanato recebeu",
+      "alternativas": [
+        "o registro de Indicação Geográfica (Indicação de Procedência “Região do Jalapão”) concedido pelo INPI.",
+        "o título de Patrimônio Mundial da UNESCO.",
+        "o tombamento federal como bem material pelo Iphan.",
+        "a proibição de comercialização, por ser feito com planta ameaçada de extinção.",
+        "a patente industrial em nome do governo do estado."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Capim dourado do Jalapão = Indicação Geográfica (Indicação de Procedência), registrada pelo INPI em 2011.",
+        "raciocinio": "Indicação Geográfica é um “selo de origem”, como o do queijo da Canastra: garante que o produto vem daquele lugar e foi feito daquele jeito. Isso protege as artesãs contra imitações.",
+        "pegadinha": "O Iphan (C) cuida de tombamento e registro de patrimônio cultural; o selo de origem de produto é do INPI, órgão de propriedade industrial.",
+        "maisDetalhes": "O capim dourado (Syngonanthus nitens) cresce nas veredas do Jalapão. A colheita tem calendário próprio para garantir a renovação da planta. O titular do registro é a associação regional de artesãos.",
+        "base": "INPI, lista de Indicações de Procedência reconhecidas (Região do Jalapão – capim dourado, 30/08/2011)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-ined-09",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.5",
+      "topico": "Bandeira do Tocantins",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A bandeira do Tocantins, instituída pela Lei estadual nº 94/1989, é formada por um triângulo azul, uma faixa diagonal branca com um sol dourado e um triângulo amarelo. Sobre o simbolismo das cores, é correto afirmar que",
+      "alternativas": [
+        "o azul representa o céu do Cerrado, e o amarelo, as plantações de soja.",
+        "o sol representa a capital Palmas, e o amarelo, o capim dourado.",
+        "o branco representa o algodão, principal produto do estado na época de sua criação.",
+        "o azul representa os rios e as águas; o branco, a paz e a harmonia social; e o amarelo, o sol, a riqueza do solo e os minérios.",
+        "o azul e o amarelo foram herdados da bandeira de Goiás, para lembrar a origem do estado."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Azul = águas (rios e bacias); branco = paz; amarelo/ouro = sol, solo fértil e riqueza mineral.",
+        "raciocinio": "Pense no que o Tocantins tem de sobra: rios (Tocantins e Araguaia), sol forte e terra. O sol dourado no centro da faixa branca reforça a ideia de que “o sol nasce para todos”.",
+        "pegadinha": "A B associa o sol a Palmas e o amarelo ao capim dourado — leituras populares, mas não o significado oficial previsto para a bandeira.",
+        "maisDetalhes": "O sol tem 24 pontas (8 maiores e 16 menores). A bandeira foi desenhada pelo heraldista José Luiz de Moura Pereira, e a Lei nº 159/1990 ajustou detalhes geométricos. A Lei nº 92/1989 trata do brasão.",
+        "base": "Lei estadual nº 94, de 17/11/1989 (bandeira); Lei nº 159/1990; SECOM-TO, “Símbolos do Tocantins”."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-ined-10",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.5",
+      "topico": "Hino do Tocantins",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O Hino do Tocantins, oficializado pela Lei estadual nº 977, de 30 de abril de 1998, tem letra e música, respectivamente, de",
+      "alternativas": [
+        "Siqueira Campos e Carlos Gomes.",
+        "Raimundo Boi e José Luiz de Moura Pereira.",
+        "Feliciano Machado Braga e Teotônio Segurado.",
+        "Abiezer Alves da Rocha e Liberato Póvoa.",
+        "Liberato Póvoa e Abiezer Alves da Rocha."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Hino do Tocantins: letra de José Liberato Costa Póvoa, música de Abiezer Alves da Rocha (Lei nº 977/1998).",
+        "raciocinio": "Um truque para lembrar: “Liberato Letra” (os dois com L). Abiezer, o músico, fica com a melodia.",
+        "pegadinha": "A D tem os nomes certos na ordem errada. Em questão de autoria, confira quem fez a letra e quem fez a música.",
+        "maisDetalhes": "O hino foi oficializado no governo de Raimundo Boi (1998). Os símbolos oficiais do estado são a bandeira, o brasão, o hino e o selo.",
+        "base": "Lei estadual nº 977, de 30/04/1998 (Assembleia Legislativa do Tocantins); PM-TO, página “Hino Estadual”."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-ined-11",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.6",
+      "topico": "Ilha do Bananal",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A Ilha do Bananal, no sudoeste do Tocantins, é considerada a maior ilha fluvial do mundo. Sobre ela, é correto afirmar que",
+      "alternativas": [
+        "é formada pela bifurcação do rio Tocantins, próximo a Palmas.",
+        "é uma ilha oceânica incorporada ao Tocantins pela Constituição de 1988.",
+        "é cercada pelos rios Araguaia e Javaés e abriga o Parque Nacional do Araguaia, criado em 1959, além de terras indígenas dos povos Karajá e Javaé.",
+        "está inteiramente coberta por floresta amazônica densa, sem áreas alagáveis.",
+        "é a principal área de plantio de soja do estado, por causa de seus solos férteis."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Bananal: entre o Araguaia (oeste) e o braço do Javaés (leste); Parque Nacional do Araguaia (1959) e terras dos Iny (Karajá e Javaé).",
+        "raciocinio": "O Araguaia se divide em dois braços e volta a se juntar mais ao norte, “abraçando” uma área enorme. Na cheia, boa parte da ilha alaga — por isso é uma área de transição com várzeas, cerrado e mata.",
+        "pegadinha": "A A troca o rio: a ilha está no Araguaia, longe de Palmas, que fica à beira do Tocantins.",
+        "maisDetalhes": "O Parque Nacional do Araguaia foi criado pelo Decreto nº 47.570, de 31/12/1959, originalmente abrangendo toda a ilha; depois os limites foram reduzidos para o norte da ilha, e o restante ficou com as terras indígenas.",
+        "base": "Decreto federal nº 47.570/1959 (planalto.gov.br); ICMBio – Parque Nacional do Araguaia."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-ined-12",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.6",
+      "topico": "Relevo e Jalapão",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O Jalapão, no leste do Tocantins, é conhecido por dunas de areia alaranjada, fervedouros e serras de topo plano. Essas paisagens resultam principalmente",
+      "alternativas": [
+        "de antigos vulcões ativos na região até o século XIX.",
+        "da construção de usinas hidrelétricas que alteraram o curso dos rios.",
+        "da ação de geleiras durante a última glaciação.",
+        "do avanço do mar sobre o interior do continente.",
+        "da erosão de chapadas e serras de arenito, como a Serra do Espírito Santo, que fornece a areia das dunas."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Jalapão = relevo de chapadas e serras de arenito; a erosão do arenito gera as dunas, e a água subterrânea abundante gera os fervedouros.",
+        "raciocinio": "Vento e chuva “lixam” as escarpas de arenito da Serra do Espírito Santo; a areia solta vai se acumulando ao pé da serra e forma as dunas. O arenito também funciona como esponja, armazenando água que brota nas nascentes e nos fervedouros.",
+        "pegadinha": "Dunas lembram praia (D), mas aqui não há mar: são dunas continentais, formadas pela erosão das rochas sedimentares.",
+        "maisDetalhes": "O Parque Estadual do Jalapão foi criado pela Lei estadual nº 1.203/2001 e faz parte de um grande mosaico de áreas protegidas do Cerrado, junto à Estação Ecológica Serra Geral do Tocantins.",
+        "base": "Lei estadual nº 1.203, de 12/01/2001 (Assembleia Legislativa do TO); Naturatins – Parque Estadual do Jalapão."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-ined-13",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.7",
+      "topico": "Censo 2022: população",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo o Censo Demográfico 2022 do IBGE, o Tocantins tem 1.511.460 habitantes. Sobre a distribuição dessa população, é correto afirmar que",
+      "alternativas": [
+        "Palmas é o município mais populoso (302.692 habitantes), seguido de Araguaína e Gurupi.",
+        "Araguaína é o município mais populoso do estado, à frente de Palmas.",
+        "Gurupi tem mais de 200 mil habitantes e é a segunda maior cidade do estado.",
+        "mais da metade da população do estado vive em Palmas.",
+        "a população do estado diminuiu em relação ao Censo de 2010."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Censo 2022: TO = 1.511.460 hab. Ranking: Palmas (302.692), Araguaína (171.301), Gurupi (85.125), Porto Nacional, Paraíso.",
+        "raciocinio": "Palmas é a capital mais jovem do país e foi a que mais cresceu no estado (cerca de 2,4% ao ano desde 2010, contra 0,74% do estado). Atrai servidores públicos, estudantes e migrantes de outros municípios e estados.",
+        "pegadinha": "A E erra: a população cresceu (1.383.445 em 2010 → 1.511.460 em 2022). O crescimento só ficou menor que o projetado pelas estimativas, que apontavam ~1,59 milhão.",
+        "maisDetalhes": "Palmas concentra cerca de 20% dos tocantinenses. No outro extremo, Oliveira de Fátima, com 1.164 habitantes, é o menor município do estado. As 10 maiores cidades reúnem 53,5% da população.",
+        "base": "IBGE, Censo 2022 (SIDRA, tabela 4709) e Censo 2010 (tabela 1552)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-ined-14",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.7.1",
+      "topico": "Migração e estrutura municipal",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Com base nos Censos do IBGE, assinale a opção correta sobre a dinâmica populacional do Tocantins.",
+      "alternativas": [
+        "O estado perdeu população entre 2010 e 2022 por causa da emigração para o Sudeste.",
+        "A população tocantinense é majoritariamente rural, como era em 1988.",
+        "Todos os municípios do estado cresceram no mesmo ritmo, graças à interiorização do desenvolvimento.",
+        "A maioria dos 139 municípios tem menos de 5 mil habitantes, enquanto a capital, Palmas, cresceu bem acima da média estadual, alimentada por migrações.",
+        "Palmas perdeu habitantes para cidades menores, num processo de desconcentração urbana."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Tocantins = muitos municípios pequenos (80 dos 139 com até 5 mil hab. em 2022) + capital que cresce rápido atraindo migrantes.",
+        "raciocinio": "O estado é jovem: Palmas foi construída do zero e atraiu gente do interior e de outros estados. Enquanto isso, muitos municípios rurais crescem pouco ou perdem jovens.",
+        "pegadinha": "A C usa “todos” e “mesmo ritmo” — generalização típica de alternativa errada. O crescimento é desigual: Palmas a ~2,4% ao ano, o estado a 0,74%.",
+        "maisDetalhes": "Estrutura etária: como no resto do Brasil, a população do Tocantins está envelhecendo, com queda da natalidade e aumento da proporção de idosos, embora o estado ainda seja relativamente jovem.",
+        "base": "IBGE, Censo 2022 (SIDRA, tabela 4709) e Censo 2010 (tabela 1552)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-ined-15",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.8",
+      "topico": "Povos indígenas: onde vivem",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção que associa corretamente o povo indígena à sua principal área no Tocantins.",
+      "alternativas": [
+        "Xerente — Ilha do Bananal.",
+        "Xerente — Tocantínia, à margem direita do rio Tocantins; Karajá e Javaé — Ilha do Bananal.",
+        "Apinajé — região do Jalapão, na divisa com a Bahia.",
+        "Krahô — Bico do Papagaio, às margens do Araguaia.",
+        "Javaé — Palmas, em área urbana demarcada."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Mapa mental: Iny (Karajá, Javaé, Xambioá) no Araguaia/Bananal; Xerente em Tocantínia; Krahô em Itacajá/Goiatins; Apinajé em Tocantinópolis (Bico).",
+        "raciocinio": "Divida o estado em dois: povos do rio Araguaia (Iny: Karajá, Javaé, Karajá Xambioá) e povos do Cerrado, da família Jê (Xerente, Krahô, Apinajé), no centro, nordeste e norte.",
+        "pegadinha": "A D troca Krahô por Apinajé: quem vive no Bico do Papagaio são os Apinajé; os Krahô estão no nordeste do estado (Itacajá e Goiatins).",
+        "maisDetalhes": "Os Xerente e os Krahô são povos de língua Jê, assim como os Apinajé. Pelo Censo 2022, o Tocantins tem 20.023 indígenas.",
+        "base": "IBGE, Censo 2022 – Indígenas; Funai/ISA (Terras Indígenas Xerente, Kraolândia, Apinajé, Parque do Araguaia)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-ined-16",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.9.1",
+      "topico": "Extrativismo: babaçu",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "No norte do Tocantins, especialmente no Bico do Papagaio, uma atividade extrativa vegetal tradicional, ligada a milhares de mulheres trabalhadoras rurais, é",
+      "alternativas": [
+        "a extração de látex de seringueira nativa.",
+        "a coleta de castanha-do-pará em grandes castanhais nativos.",
+        "a quebra do coco babaçu, para obtenção de amêndoas, óleo e carvão.",
+        "a extração de madeira de araucária.",
+        "a coleta de erva-mate nativa."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Babaçu = extrativismo típico do Bico do Papagaio, sustentado pelas quebradeiras de coco babaçu.",
+        "raciocinio": "O Bico fica na transição para a Amazônia e para os babaçuais do Maranhão. Do coco se aproveita tudo: amêndoa (óleo, sabão, alimento), casca (carvão) e mesocarpo (farinha).",
+        "pegadinha": "Araucária e erva-mate (D e E) são típicas do Sul do país; seringueira (A) é das matas amazônicas mais ao norte e oeste.",
+        "maisDetalhes": "As quebradeiras lutam pelo “babaçu livre”, isto é, pelo acesso às palmeiras mesmo em terras privadas, e se organizam em movimentos sociais desde os anos 1990.",
+        "base": "Embrapa – babaçu; Movimento Interestadual das Quebradeiras de Coco Babaçu (MIQCB)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-ined-17",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.10",
+      "topico": "Hidrelétricas no rio Tocantins",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A matriz de geração de energia elétrica do Tocantins é dominada pelas usinas hidrelétricas instaladas no rio Tocantins. A usina cujo reservatório forma o lago que banha a capital, Palmas, é a",
+      "alternativas": [
+        "UHE Tucuruí.",
+        "UHE Serra da Mesa.",
+        "UHE Itaipu.",
+        "UHE Luís Eduardo Magalhães (Lajeado).",
+        "UHE Belo Monte."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Lago de Palmas = reservatório da UHE Luís Eduardo Magalhães (Lajeado), entre Lajeado e Miracema, a cerca de 50 km da capital.",
+        "raciocinio": "No Tocantins, o rio Tocantins virou uma “escada” de usinas: Peixe Angical e São Salvador no sul, Lajeado no centro e Estreito no norte. O desnível e a vazão do rio são o “combustível” das turbinas.",
+        "pegadinha": "Tucuruí e Belo Monte são hidrelétricas do Pará; Serra da Mesa fica em Goiás, no alto curso do Tocantins. Todas estão fora do território tocantinense.",
+        "maisDetalhes": "A UHE Estreito fica na divisa com o Maranhão. A formação dos lagos trouxe energia, turismo e praias artificiais, mas também deslocou famílias ribeirinhas e alterou o rio, tema frequente quando se discute a questão ambiental.",
+        "base": "Artigos da UFT/UFNT sobre as UHEs Lajeado, Peixe Angical, São Salvador e Estreito; Global Energy Monitor – UHE Luís Eduardo Magalhães."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-ined-18",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.11",
+      "topico": "Questão ambiental: Cerrado e Matopiba",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Acerca da questão ambiental no Tocantins, assinale a opção correta.",
+      "alternativas": [
+        "A expansão da fronteira agrícola no Matopiba está associada ao desmatamento do Cerrado e às queimadas, sobretudo na estação seca.",
+        "O principal problema ambiental do estado é a desertificação provocada pelo clima semiárido.",
+        "O Tocantins não registra queimadas, pois o Cerrado é resistente ao fogo.",
+        "A poluição industrial é a principal causa de degradação ambiental do estado, devido ao grande parque fabril de Palmas.",
+        "As usinas hidrelétricas não causaram impactos ambientais ou sociais, por serem fontes de energia limpa."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Os grandes problemas ambientais do Tocantins são o desmatamento do Cerrado (puxado pela soja e pelo gado) e as queimadas na seca.",
+        "raciocinio": "Lavoura e pasto avançam sobre a vegetação nativa; na seca (maio a setembro), o capim seco vira combustível e o fogo, muitas vezes usado para limpar áreas, foge do controle. O monitoramento PRODES Cerrado, do INPE, mostra o Matopiba como foco do desmatamento recente.",
+        "pegadinha": "A C distorce: o Cerrado é adaptado ao fogo natural, mas isso não impede as queimadas — que são frequentes e muitas vezes provocadas.",
+        "maisDetalhes": "Hidrelétrica é renovável, mas não sem impacto (E): alaga áreas, desloca ribeirinhos e altera peixes e o regime do rio. A indústria tocantinense é pequena, o que derruba a D.",
+        "base": "INPE – PRODES Cerrado e Programa Queimadas; Embrapa – Matopiba."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-ined-19",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.12",
+      "topico": "Unidades de conservação",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção que associa corretamente a unidade de conservação a uma de suas características.",
+      "alternativas": [
+        "Parque Estadual do Cantão — criado em 1998, protege áreas alagáveis de transição entre Cerrado e Amazônia, próximo a Pium.",
+        "Parque Estadual do Jalapão — unidade federal criada em 1959 na Ilha do Bananal.",
+        "Parque Nacional do Araguaia — unidade estadual criada em 2001 no leste do estado.",
+        "Estação Ecológica Serra Geral do Tocantins — localizada no Bico do Papagaio, na divisa com o Pará.",
+        "Parque Estadual do Cantão — unidade de uso sustentável destinada à mineração controlada."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Cantão (estadual, 1998, Lei 996) = alagados do vale do Araguaia; Jalapão (estadual, 2001, Lei 1.203) = leste; Araguaia (nacional, 1959) = Bananal.",
+        "raciocinio": "Organize por data e esfera: o federal mais antigo é o Parque Nacional do Araguaia (1959). Depois vêm as estaduais: Cantão (1998, a primeira de proteção integral do estado) e Jalapão (2001). A Serra Geral fica no leste, vizinha ao Jalapão.",
+        "pegadinha": "B e C trocam as características de Jalapão e Araguaia. Lembre: “Nacional” = federal = Bananal, 1959; “Estadual” do Jalapão = 2001, no leste.",
+        "maisDetalhes": "Parque é unidade de proteção integral: permite pesquisa e turismo, mas não exploração direta dos recursos (o que derruba a E).",
+        "base": "Lei estadual nº 996/1998 (Cantão); Lei estadual nº 1.203/2001 (Jalapão); Decreto federal nº 47.570/1959 (Araguaia); Lei 9.985/2000 (SNUC)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "histgeo-ined-20",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.13",
+      "topico": "Eleição de 2026 para governador",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Nas eleições de 2026, o governo do Tocantins foi decidido em segundo turno, realizado em 25 de outubro. O candidato eleito, que toma posse em 1º de janeiro de 2027, foi",
+      "alternativas": [
+        "Wanderlei Barbosa.",
+        "Vicentinho Júnior.",
+        "Professora Dorinha.",
+        "Siqueira Campos.",
+        "Mauro Carlesse."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Vicentinho Júnior (PSDB) venceu Professora Dorinha (União Brasil) no 2º turno de 2026, com cerca de 64,5% dos votos válidos.",
+        "raciocinio": "Dorinha liderou o 1º turno, mas Vicentinho virou no 2º turno. Vale lembrar: segundo turno existe porque ninguém atingiu mais da metade dos votos válidos no primeiro (CF, art. 28 c/c art. 77).",
+        "pegadinha": "Professora Dorinha (C) liderou o 1º turno, o que confunde quem acompanhou só a primeira rodada. Wanderlei Barbosa era o governador que encerrava o mandato.",
+        "maisDetalhes": "O vice eleito é Amélio Cayres (MDB). Os mandatos de governador eleitos em 2026 vão de 1º/1/2027 a 2030.",
+        "base": "TSE, notícia “Vicentinho Júnior é eleito governador do Tocantins” (out/2026), confirmada por vários veículos de imprensa."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "histgeo-ined-21",
+      "materia": "hist_geo_to",
+      "editalRef": "hist_geo_to.13",
+      "topico": "Economia recente: PIB 2023",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo as Contas Regionais divulgadas pelo IBGE em novembro de 2025, o PIB do Tocantins cresceu 7,9% em 2023, um dos maiores avanços entre as unidades da Federação. O principal fator desse desempenho foi",
+      "alternativas": [
+        "a instalação de montadoras de veículos em Palmas.",
+        "a expansão da indústria têxtil exportadora.",
+        "a exploração de petróleo na bacia do Araguaia.",
+        "o crescimento do turismo internacional no Jalapão.",
+        "o bom desempenho da agropecuária, em especial do cultivo de soja."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "O PIB tocantinense sobe e desce com a safra: em 2023, a soja puxou o crescimento de 7,9%.",
+        "raciocinio": "Em economia de base agrícola, safra boa = PIB alto. O IBGE apontou a soja como decisiva para o forte crescimento de Acre, Mato Grosso do Sul, Mato Grosso e Tocantins em 2023.",
+        "pegadinha": "O turismo no Jalapão (D) cresceu, mas é pequeno perto do agro na soma do PIB. Não há montadoras nem petróleo explorado no estado.",
+        "maisDetalhes": "Entre 2002 e 2023, o Tocantins teve um dos maiores crescimentos médios do país (cerca de 4,9% ao ano), também puxado pela agropecuária. Mesmo assim, responde por apenas cerca de 0,6% do PIB nacional.",
+        "base": "IBGE, Contas Regionais 2023 – “PIB cresce em todos os 27 estados do país em 2023” (Agência IBGE, nov/2025)."
+      },
+      "dificuldade": 1
+    }
+  ]
+}

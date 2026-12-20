@@ -1,0 +1,1166 @@
+{
+ "contabilidade": [
+  {
+   "ref": "contabilidade.1",
+   "num": "1",
+   "titulo": "Conceitos, objetivos e finalidades da contabilidade"
+  },
+  {
+   "ref": "contabilidade.2",
+   "num": "2",
+   "titulo": "Patrimônio: componentes, equação fundamental do patrimônio, situação líquida, representação gráfica"
+  },
+  {
+   "ref": "contabilidade.3",
+   "num": "3",
+   "titulo": "Atos e fatos administrativos: conceitos, fatos permutativos, modificativos e mistos"
+  },
+  {
+   "ref": "contabilidade.4",
+   "num": "4",
+   "titulo": "Contas: conceitos, contas de débitos, contas de créditos e saldos"
+  },
+  {
+   "ref": "contabilidade.5",
+   "num": "5",
+   "titulo": "Plano de contas: conceitos, elenco de contas, função e funcionamento das contas"
+  },
+  {
+   "ref": "contabilidade.6",
+   "num": "6",
+   "titulo": "Escrituração: conceitos, lançamentos contábeis, elementos essenciais, fórmulas de lançamentos, livros de escrituração, métodos e processos, regime de competência e regime de caixa"
+  },
+  {
+   "ref": "contabilidade.7",
+   "num": "7",
+   "titulo": "Contabilização de operações contábeis diversas: juros, descontos, tributos, aluguéis, variação monetária/cambial, folha de pagamento, compras, vendas e provisões, depreciações e baixa de bens"
+  },
+  {
+   "ref": "contabilidade.8",
+   "num": "8",
+   "titulo": "Balancete de verificação: conceitos, modelos e técnicas de elaboração"
+  },
+  {
+   "ref": "contabilidade.9",
+   "num": "9",
+   "titulo": "Balanço patrimonial: conceitos, objetivo, composição"
+  },
+  {
+   "ref": "contabilidade.10",
+   "num": "10",
+   "titulo": "Demonstração de resultado de exercício: conceito, objetivo, composição"
+  },
+  {
+   "ref": "contabilidade.11",
+   "num": "11",
+   "titulo": "Normas Brasileiras de Contabilidade"
+  }
+ ],
+ "direitos_humanos": [
+  {
+   "ref": "direitos_humanos.1",
+   "num": "1",
+   "titulo": "Teoria geral dos direitos humanos: conceito, características, princípios e evolução histórica dos direitos humanos"
+  },
+  {
+   "ref": "direitos_humanos.2",
+   "num": "2",
+   "titulo": "Sistemas de proteção dos direitos humanos"
+  },
+  {
+   "ref": "direitos_humanos.2.1",
+   "num": "2.1",
+   "titulo": "Sistema global e sistema interamericano de proteção dos direitos humanos"
+  },
+  {
+   "ref": "direitos_humanos.2.2",
+   "num": "2.2",
+   "titulo": "Tratados internacionais de proteção dos direitos humanos"
+  },
+  {
+   "ref": "direitos_humanos.2.3",
+   "num": "2.3",
+   "titulo": "Direitos humanos na Constituição da República Federativa do Brasil"
+  },
+  {
+   "ref": "direitos_humanos.3",
+   "num": "3",
+   "titulo": "Democracia, cidadania e direitos humanos"
+  },
+  {
+   "ref": "direitos_humanos.4",
+   "num": "4",
+   "titulo": "Direitos humanos e grupos vulneráveis: mulheres, idosos, crianças e adolescentes, povos indígenas e comunidades tradicionais, pessoas com deficiência, população LGBTQIA+ e refugiados"
+  },
+  {
+   "ref": "direitos_humanos.5",
+   "num": "5",
+   "titulo": "Segurança pública e direitos humanos"
+  },
+  {
+   "ref": "direitos_humanos.5.1",
+   "num": "5.1",
+   "titulo": "Dignidade da pessoa humana"
+  },
+  {
+   "ref": "direitos_humanos.5.2",
+   "num": "5.2",
+   "titulo": "Uso proporcional da força"
+  },
+  {
+   "ref": "direitos_humanos.5.3",
+   "num": "5.3",
+   "titulo": "Prevenção da tortura"
+  },
+  {
+   "ref": "direitos_humanos.5.4",
+   "num": "5.4",
+   "titulo": "Direitos da pessoa presa"
+  },
+  {
+   "ref": "direitos_humanos.5.5",
+   "num": "5.5",
+   "titulo": "Atuação policial e direitos humanos"
+  },
+  {
+   "ref": "direitos_humanos.6",
+   "num": "6",
+   "titulo": "Política Nacional de Direitos Humanos, educação em direitos humanos e cultura de proteção dos direitos humanos"
+  }
+ ],
+ "estatistica": [
+  {
+   "ref": "estatistica.1",
+   "num": "1",
+   "titulo": "Estatística descritiva e análise exploratória de dados: gráficos, diagramas, tabelas, medidas descritivas (posição, dispersão, assimetria e curtose)"
+  },
+  {
+   "ref": "estatistica.2",
+   "num": "2",
+   "titulo": "Probabilidade"
+  },
+  {
+   "ref": "estatistica.2.1",
+   "num": "2.1",
+   "titulo": "Definições básicas e axiomas"
+  },
+  {
+   "ref": "estatistica.2.2",
+   "num": "2.2",
+   "titulo": "Probabilidade condicional e independência"
+  },
+  {
+   "ref": "estatistica.3",
+   "num": "3",
+   "titulo": "Técnicas de amostragem"
+  },
+  {
+   "ref": "estatistica.3.1",
+   "num": "3.1",
+   "titulo": "Amostragem aleatória simples, estratificada, sistemática e por conglomerados"
+  },
+  {
+   "ref": "estatistica.3.2",
+   "num": "3.2",
+   "titulo": "Tamanho amostral"
+  }
+ ],
+ "hist_geo_to": [
+  {
+   "ref": "hist_geo_to.1",
+   "num": "1",
+   "titulo": "Movimento separatista"
+  },
+  {
+   "ref": "hist_geo_to.2",
+   "num": "2",
+   "titulo": "O processo de criação do Estado de Tocantins"
+  },
+  {
+   "ref": "hist_geo_to.3",
+   "num": "3",
+   "titulo": "Organização política e territorial"
+  },
+  {
+   "ref": "hist_geo_to.3.1",
+   "num": "3.1",
+   "titulo": "Divisão política e regiões administrativas"
+  },
+  {
+   "ref": "hist_geo_to.4",
+   "num": "4",
+   "titulo": "Patrimônio histórico e cultural"
+  },
+  {
+   "ref": "hist_geo_to.5",
+   "num": "5",
+   "titulo": "Símbolos do Tocantins"
+  },
+  {
+   "ref": "hist_geo_to.6",
+   "num": "6",
+   "titulo": "Clima, vegetação, hidrografia e relevo"
+  },
+  {
+   "ref": "hist_geo_to.7",
+   "num": "7",
+   "titulo": "Dinâmica populacional"
+  },
+  {
+   "ref": "hist_geo_to.7.1",
+   "num": "7.1",
+   "titulo": "Migração e estrutura etária"
+  },
+  {
+   "ref": "hist_geo_to.8",
+   "num": "8",
+   "titulo": "Povos indígenas e comunidades quilombolas"
+  },
+  {
+   "ref": "hist_geo_to.9",
+   "num": "9",
+   "titulo": "Matriz produtiva"
+  },
+  {
+   "ref": "hist_geo_to.9.1",
+   "num": "9.1",
+   "titulo": "Atividades extrativas"
+  },
+  {
+   "ref": "hist_geo_to.9.2",
+   "num": "9.2",
+   "titulo": "Agricultura empresarial"
+  },
+  {
+   "ref": "hist_geo_to.9.3",
+   "num": "9.3",
+   "titulo": "Atividades industriais"
+  },
+  {
+   "ref": "hist_geo_to.10",
+   "num": "10",
+   "titulo": "Matriz energética"
+  },
+  {
+   "ref": "hist_geo_to.11",
+   "num": "11",
+   "titulo": "A questão ambiental"
+  },
+  {
+   "ref": "hist_geo_to.12",
+   "num": "12",
+   "titulo": "Unidades de conservação"
+  },
+  {
+   "ref": "hist_geo_to.13",
+   "num": "13",
+   "titulo": "Atualidades: economia, política e desenvolvimento"
+  }
+ ],
+ "informatica": [
+  {
+   "ref": "informatica.1",
+   "num": "1",
+   "titulo": "Sistema operacional Windows (versões 10 e 11)"
+  },
+  {
+   "ref": "informatica.1.1",
+   "num": "1.1",
+   "titulo": "Fundamentos do Windows: operações com janelas, menus, barra de tarefas, área de trabalho e atalhos de teclado"
+  },
+  {
+   "ref": "informatica.1.2",
+   "num": "1.2",
+   "titulo": "Trabalho com pastas e arquivos: Explorador de Arquivos, localização, movimentação, cópia, criação, exclusão, compactação e gerenciamento básico de permissões de arquivos e pastas"
+  },
+  {
+   "ref": "informatica.1.3",
+   "num": "1.3",
+   "titulo": "Configurações básicas do Windows: tela, dispositivos de impressão, contas de usuário, rede e atualizações do sistema"
+  },
+  {
+   "ref": "informatica.2",
+   "num": "2",
+   "titulo": "Microsoft 365"
+  },
+  {
+   "ref": "informatica.2.1",
+   "num": "2.1",
+   "titulo": "Processador de textos Word: área de trabalho, barras de ferramentas, botões e menus; formatação de documentos (margens, tabulação, recuo, espaçamento, fontes e destaques); organização de texto em listas e colunas; tabelas; estilos e modelos; cabeçalhos e rodapés; configuração de página e exportação de documentos (PDF)"
+  },
+  {
+   "ref": "informatica.2.2",
+   "num": "2.2",
+   "titulo": "Planilha eletrônica Excel: área de trabalho, barras de ferramentas, botões e menus; deslocamento e seleção de células, linhas e colunas; introdução de números, textos, fórmulas e datas; referência absoluta e relativa; principais funções (matemáticas, estatísticas, de data e hora, lógicas, de texto e de procura); formatação e edição de planilhas; classificação de dados; gráficos; filtros, validação de dados, tabelas dinâmicas e importação de dados"
+  },
+  {
+   "ref": "informatica.2.3",
+   "num": "2.3",
+   "titulo": "Software de apresentação PowerPoint: conceitos básicos de criação, edição e formatação de apresentações e slides; inserção de tabelas, gráficos e imagens; modos de visualização e integração com Word e Excel"
+  },
+  {
+   "ref": "informatica.3",
+   "num": "3",
+   "titulo": "Redes de computadores e Internet"
+  },
+  {
+   "ref": "informatica.3.1",
+   "num": "3.1",
+   "titulo": "Conceitos básicos, ferramentas, aplicativos e procedimentos de Internet e intranet, computação na nuvem, navegadores, redes sociais, deep web e dark web"
+  },
+  {
+   "ref": "informatica.3.2",
+   "num": "3.2",
+   "titulo": "Correio eletrônico: endereços, utilização de recursos típicos e boas práticas"
+  },
+  {
+   "ref": "informatica.3.3",
+   "num": "3.3",
+   "titulo": "Sítios de busca e pesquisa na Internet"
+  },
+  {
+   "ref": "informatica.3.4",
+   "num": "3.4",
+   "titulo": "Conceitos básicos de segurança de acessos e proteção de dados"
+  },
+  {
+   "ref": "informatica.3.5",
+   "num": "3.5",
+   "titulo": "Procedimentos de backup e armazenamento de dados na nuvem"
+  },
+  {
+   "ref": "informatica.4",
+   "num": "4",
+   "titulo": "Redes e Internet aplicadas à investigação"
+  },
+  {
+   "ref": "informatica.4.1",
+   "num": "4.1",
+   "titulo": "Noções de endereçamento IPv4 e IPv6, portas lógicas e compartilhamento de IP (noções básicas de NAT e CGNAT aplicadas à requisição de dados)"
+  },
+  {
+   "ref": "informatica.4.2",
+   "num": "4.2",
+   "titulo": "Conceitos básicos de DNS, HTTP, HTTPS, SMTP e IMAP"
+  },
+  {
+   "ref": "informatica.4.3",
+   "num": "4.3",
+   "titulo": "Noções de VPN, proxy e rede Tor"
+  },
+  {
+   "ref": "informatica.4.4",
+   "num": "4.4",
+   "titulo": "Registros de conexão e de acesso a aplicações: identificação de endereço IP, data, hora (fuso horário/UTC) e porta lógica"
+  },
+  {
+   "ref": "informatica.4.5",
+   "num": "4.5",
+   "titulo": "Leitura básica de cabeçalho de mensagens de correio eletrônico"
+  },
+  {
+   "ref": "informatica.5",
+   "num": "5",
+   "titulo": "Segurança da informação"
+  },
+  {
+   "ref": "informatica.5.1",
+   "num": "5.1",
+   "titulo": "Princípios básicos: confidencialidade, integridade, disponibilidade e autenticidade"
+  },
+  {
+   "ref": "informatica.5.2",
+   "num": "5.2",
+   "titulo": "Autenticação multifator, certificação e assinatura digital"
+  },
+  {
+   "ref": "informatica.5.3",
+   "num": "5.3",
+   "titulo": "Noções de criptografia simétrica, assimétrica e funções de hash"
+  },
+  {
+   "ref": "informatica.5.4",
+   "num": "5.4",
+   "titulo": "Códigos maliciosos: vírus, worm, trojan, spyware, keylogger, ransomware e botnet"
+  },
+  {
+   "ref": "informatica.6",
+   "num": "6",
+   "titulo": "Crimes cibernéticos e fraudes eletrônicas"
+  },
+  {
+   "ref": "informatica.6.1",
+   "num": "6.1",
+   "titulo": "Engenharia social, phishing e suas variações"
+  },
+  {
+   "ref": "informatica.6.2",
+   "num": "6.2",
+   "titulo": "Invasão de dispositivos e de contas, clonagem de linha telefônica (SIM swap) e fraudes em meios de pagamento eletrônicos"
+  },
+  {
+   "ref": "informatica.6.3",
+   "num": "6.3",
+   "titulo": "Conteúdo sintético (deepfake): conceitos e identificação básica"
+  },
+  {
+   "ref": "informatica.7",
+   "num": "7",
+   "titulo": "Preservação de evidências digitais"
+  },
+  {
+   "ref": "informatica.7.1",
+   "num": "7.1",
+   "titulo": "Conceito de evidência digital e noções de metadados"
+  },
+  {
+   "ref": "informatica.7.2",
+   "num": "7.2",
+   "titulo": "Procedimentos iniciais de identificação, isolamento e preservação de dispositivos eletrônicos na investigação policial"
+  },
+  {
+   "ref": "informatica.7.3",
+   "num": "7.3",
+   "titulo": "Noções de integridade digital (função hash) e cadeia de custódia aplicada aos vestígios digitais"
+  },
+  {
+   "ref": "informatica.8",
+   "num": "8",
+   "titulo": "Dispositivos móveis"
+  },
+  {
+   "ref": "informatica.8.1",
+   "num": "8.1",
+   "titulo": "Conceitos básicos de IMEI, SIM, eSIM e Estações Rádio Base (ERB)"
+  },
+  {
+   "ref": "informatica.8.2",
+   "num": "8.2",
+   "titulo": "Noções de geolocalização, aplicativos de mensagens e cópias de segurança em nuvem"
+  },
+  {
+   "ref": "informatica.9",
+   "num": "9",
+   "titulo": "Investigação em fontes abertas (OSINT)"
+  },
+  {
+   "ref": "informatica.9.1",
+   "num": "9.1",
+   "titulo": "Operadores avançados de busca, pesquisa em redes sociais, verificação básica de imagens e procedimentos de preservação de conteúdo publicado na Internet"
+  },
+  {
+   "ref": "informatica.10",
+   "num": "10",
+   "titulo": "Dados e inteligência artificial"
+  },
+  {
+   "ref": "informatica.10.1",
+   "num": "10.1",
+   "titulo": "Noções de dados estruturados e não estruturados"
+  },
+  {
+   "ref": "informatica.10.2",
+   "num": "10.2",
+   "titulo": "Noções básicas de bancos de dados, cruzamento de informações e análise de vínculos"
+  },
+  {
+   "ref": "informatica.10.3",
+   "num": "10.3",
+   "titulo": "Inteligência artificial generativa: conceitos básicos, aplicações na rotina administrativa e investigativa, limitações e riscos relacionados ao sigilo e à segurança da informação"
+  },
+  {
+   "ref": "informatica.11",
+   "num": "11",
+   "titulo": "Noções básicas de criptoativos"
+  },
+  {
+   "ref": "informatica.11.1",
+   "num": "11.1",
+   "titulo": "Conceitos introdutórios de blockchain, carteiras digitais (wallets), chaves pública e privada, rastreabilidade básica de transações e atuação de corretoras (exchanges) no auxílio à investigação policial"
+  },
+  {
+   "ref": "informatica.12",
+   "num": "12",
+   "titulo": "Legislação aplicada à tecnologia e investigação digital"
+  },
+  {
+   "ref": "informatica.12.1",
+   "num": "12.1",
+   "titulo": "Marco Civil da Internet (Lei nº 12.965/2014 e Decreto nº 8.771/2016)"
+  },
+  {
+   "ref": "informatica.12.2",
+   "num": "12.2",
+   "titulo": "Lei Geral de Proteção de Dados Pessoais — LGPD (Lei nº 13.709/2018): conceitos básicos e hipóteses de tratamento para fins de segurança pública e investigação penal"
+  },
+  {
+   "ref": "informatica.12.3",
+   "num": "12.3",
+   "titulo": "Lei nº 12.737/2012 (delitos informáticos)"
+  },
+  {
+   "ref": "informatica.12.4",
+   "num": "12.4",
+   "titulo": "Convenção sobre o Crime Cibernético — Convenção de Budapeste (Decreto nº 11.491/2023)"
+  }
+ ],
+ "legislacao": [
+  {
+   "ref": "legislacao.1",
+   "num": "1",
+   "titulo": "Lei estadual nº 3.461/2019 (Estatuto dos Servidores da Polícia Civil do Estado do Tocantins)"
+  },
+  {
+   "ref": "legislacao.2",
+   "num": "2",
+   "titulo": "Lei federal nº 14.735/2023 (Lei Orgânica Nacional das Polícias Civis)"
+  },
+  {
+   "ref": "legislacao.3",
+   "num": "3",
+   "titulo": "Lei estadual nº 4.653/2025 (adaptação à Lei Orgânica Nacional das Polícias Civis)"
+  }
+ ],
+ "portugues": [
+  {
+   "ref": "portugues.1",
+   "num": "1",
+   "titulo": "Compreensão e interpretação de textos de gêneros variados"
+  },
+  {
+   "ref": "portugues.2",
+   "num": "2",
+   "titulo": "Reconhecimento de tipos e gêneros textuais"
+  },
+  {
+   "ref": "portugues.3",
+   "num": "3",
+   "titulo": "Domínio da ortografia oficial"
+  },
+  {
+   "ref": "portugues.4",
+   "num": "4",
+   "titulo": "Domínio dos mecanismos de coesão textual"
+  },
+  {
+   "ref": "portugues.4.1",
+   "num": "4.1",
+   "titulo": "Emprego de elementos de referenciação, substituição e repetição, de conectores e de outros elementos de sequenciação textual"
+  },
+  {
+   "ref": "portugues.4.2",
+   "num": "4.2",
+   "titulo": "Emprego de tempos e modos verbais"
+  },
+  {
+   "ref": "portugues.5",
+   "num": "5",
+   "titulo": "Domínio da estrutura morfossintática do período"
+  },
+  {
+   "ref": "portugues.5.1",
+   "num": "5.1",
+   "titulo": "Emprego das classes de palavras"
+  },
+  {
+   "ref": "portugues.5.2",
+   "num": "5.2",
+   "titulo": "Relações de coordenação entre orações e entre termos da oração"
+  },
+  {
+   "ref": "portugues.5.3",
+   "num": "5.3",
+   "titulo": "Relações de subordinação entre orações e entre termos da oração"
+  },
+  {
+   "ref": "portugues.5.4",
+   "num": "5.4",
+   "titulo": "Emprego dos sinais de pontuação"
+  },
+  {
+   "ref": "portugues.5.5",
+   "num": "5.5",
+   "titulo": "Concordância verbal e nominal"
+  },
+  {
+   "ref": "portugues.5.6",
+   "num": "5.6",
+   "titulo": "Regência verbal e nominal"
+  },
+  {
+   "ref": "portugues.5.7",
+   "num": "5.7",
+   "titulo": "Emprego do sinal indicativo de crase"
+  },
+  {
+   "ref": "portugues.5.8",
+   "num": "5.8",
+   "titulo": "Colocação dos pronomes átonos"
+  },
+  {
+   "ref": "portugues.6",
+   "num": "6",
+   "titulo": "Reescrita de frases e parágrafos do texto"
+  },
+  {
+   "ref": "portugues.6.1",
+   "num": "6.1",
+   "titulo": "Significação das palavras"
+  },
+  {
+   "ref": "portugues.6.2",
+   "num": "6.2",
+   "titulo": "Substituição de palavras ou de trechos de texto"
+  },
+  {
+   "ref": "portugues.6.3",
+   "num": "6.3",
+   "titulo": "Reorganização da estrutura de orações e de períodos do texto"
+  },
+  {
+   "ref": "portugues.6.4",
+   "num": "6.4",
+   "titulo": "Reescrita de textos de diferentes gêneros e níveis de formalidade"
+  },
+  {
+   "ref": "portugues.7",
+   "num": "7",
+   "titulo": "Correspondência oficial (conforme Manual de Redação da Presidência da República)"
+  },
+  {
+   "ref": "portugues.7.1",
+   "num": "7.1",
+   "titulo": "Aspectos gerais da redação oficial"
+  },
+  {
+   "ref": "portugues.7.2",
+   "num": "7.2",
+   "titulo": "Finalidade dos expedientes oficiais"
+  },
+  {
+   "ref": "portugues.7.3",
+   "num": "7.3",
+   "titulo": "Adequação da linguagem ao tipo de documento"
+  },
+  {
+   "ref": "portugues.7.4",
+   "num": "7.4",
+   "titulo": "Adequação do formato do texto ao gênero"
+  }
+ ],
+ "matematica": [
+  {
+   "ref": "matematica.1",
+   "num": "1",
+   "titulo": "Conjuntos numéricos: números inteiros, racionais e reais"
+  },
+  {
+   "ref": "matematica.2",
+   "num": "2",
+   "titulo": "Sistema legal de medidas"
+  },
+  {
+   "ref": "matematica.3",
+   "num": "3",
+   "titulo": "Razões e proporções"
+  },
+  {
+   "ref": "matematica.3.1",
+   "num": "3.1",
+   "titulo": "Divisão proporcional"
+  },
+  {
+   "ref": "matematica.3.2",
+   "num": "3.2",
+   "titulo": "Regras de três simples e compostas"
+  },
+  {
+   "ref": "matematica.3.3",
+   "num": "3.3",
+   "titulo": "Porcentagens"
+  },
+  {
+   "ref": "matematica.4",
+   "num": "4",
+   "titulo": "Equações e inequações de 1º e de 2º graus"
+  },
+  {
+   "ref": "matematica.5",
+   "num": "5",
+   "titulo": "Sistemas lineares"
+  },
+  {
+   "ref": "matematica.6",
+   "num": "6",
+   "titulo": "Funções e gráficos"
+  },
+  {
+   "ref": "matematica.7",
+   "num": "7",
+   "titulo": "Princípios de contagem"
+  },
+  {
+   "ref": "matematica.8",
+   "num": "8",
+   "titulo": "Progressões aritméticas e geométricas"
+  },
+  {
+   "ref": "matematica.9",
+   "num": "9",
+   "titulo": "Compreensão de estruturas lógicas"
+  },
+  {
+   "ref": "matematica.10",
+   "num": "10",
+   "titulo": "Lógica de argumentação: analogias, inferências, deduções e conclusões"
+  },
+  {
+   "ref": "matematica.11",
+   "num": "11",
+   "titulo": "Lógica sentencial (ou proposicional)"
+  },
+  {
+   "ref": "matematica.11.1",
+   "num": "11.1",
+   "titulo": "Proposições simples e compostas"
+  },
+  {
+   "ref": "matematica.11.2",
+   "num": "11.2",
+   "titulo": "Tabelas-verdade"
+  },
+  {
+   "ref": "matematica.11.3",
+   "num": "11.3",
+   "titulo": "Equivalências"
+  },
+  {
+   "ref": "matematica.11.4",
+   "num": "11.4",
+   "titulo": "Leis de De Morgan"
+  },
+  {
+   "ref": "matematica.11.5",
+   "num": "11.5",
+   "titulo": "Diagramas lógicos"
+  },
+  {
+   "ref": "matematica.12",
+   "num": "12",
+   "titulo": "Lógica de primeira ordem"
+  },
+  {
+   "ref": "matematica.13",
+   "num": "13",
+   "titulo": "Princípios de contagem e probabilidade"
+  },
+  {
+   "ref": "matematica.14",
+   "num": "14",
+   "titulo": "Operações com conjuntos"
+  },
+  {
+   "ref": "matematica.15",
+   "num": "15",
+   "titulo": "Raciocínio lógico envolvendo problemas aritméticos, geométricos e matriciais"
+  }
+ ],
+ "administrativo": [
+  {
+   "ref": "administrativo.1",
+   "num": "1",
+   "titulo": "Estado, governo e administração pública"
+  },
+  {
+   "ref": "administrativo.2",
+   "num": "2",
+   "titulo": "Direito administrativo"
+  },
+  {
+   "ref": "administrativo.3",
+   "num": "3",
+   "titulo": "Ato administrativo"
+  },
+  {
+   "ref": "administrativo.4",
+   "num": "4",
+   "titulo": "Poderes da administração pública"
+  },
+  {
+   "ref": "administrativo.4.1",
+   "num": "4.1",
+   "titulo": "Hierárquico, disciplinar, regulamentar e de polícia"
+  },
+  {
+   "ref": "administrativo.4.2",
+   "num": "4.2",
+   "titulo": "Uso e abuso do poder"
+  },
+  {
+   "ref": "administrativo.5",
+   "num": "5",
+   "titulo": "Regime jurídico-administrativo"
+  },
+  {
+   "ref": "administrativo.5.1",
+   "num": "5.1",
+   "titulo": "Conceito"
+  },
+  {
+   "ref": "administrativo.5.2",
+   "num": "5.2",
+   "titulo": "Princípios expressos e implícitos da administração pública"
+  },
+  {
+   "ref": "administrativo.6",
+   "num": "6",
+   "titulo": "Responsabilidade civil do Estado"
+  },
+  {
+   "ref": "administrativo.7",
+   "num": "7",
+   "titulo": "Serviços públicos"
+  },
+  {
+   "ref": "administrativo.8",
+   "num": "8",
+   "titulo": "Organização administrativa"
+  },
+  {
+   "ref": "administrativo.8.1",
+   "num": "8.1",
+   "titulo": "Centralização, descentralização, concentração e desconcentração"
+  },
+  {
+   "ref": "administrativo.8.2",
+   "num": "8.2",
+   "titulo": "Administração direta e indireta"
+  },
+  {
+   "ref": "administrativo.9",
+   "num": "9",
+   "titulo": "Controle da administração pública"
+  },
+  {
+   "ref": "administrativo.9.1",
+   "num": "9.1",
+   "titulo": "Controle exercido pela administração pública"
+  },
+  {
+   "ref": "administrativo.9.2",
+   "num": "9.2",
+   "titulo": "Controle judicial"
+  },
+  {
+   "ref": "administrativo.9.3",
+   "num": "9.3",
+   "titulo": "Controle legislativo"
+  },
+  {
+   "ref": "administrativo.9.4",
+   "num": "9.4",
+   "titulo": "Improbidade administrativa"
+  },
+  {
+   "ref": "administrativo.10",
+   "num": "10",
+   "titulo": "Processo administrativo"
+  },
+  {
+   "ref": "administrativo.11",
+   "num": "11",
+   "titulo": "Licitações e contratos administrativos"
+  },
+  {
+   "ref": "administrativo.12",
+   "num": "12",
+   "titulo": "Agente público"
+  },
+  {
+   "ref": "administrativo.12.1",
+   "num": "12.1",
+   "titulo": "Legislação pertinente"
+  },
+  {
+   "ref": "administrativo.12.2",
+   "num": "12.2",
+   "titulo": "Disposições constitucionais aplicáveis"
+  },
+  {
+   "ref": "administrativo.13",
+   "num": "13",
+   "titulo": "Cargo, emprego e função pública"
+  }
+ ],
+ "constitucional": [
+  {
+   "ref": "constitucional.1",
+   "num": "1",
+   "titulo": "Constituição da República Federativa do Brasil de 1988"
+  },
+  {
+   "ref": "constitucional.1.1",
+   "num": "1.1",
+   "titulo": "Princípios fundamentais"
+  },
+  {
+   "ref": "constitucional.1.2",
+   "num": "1.2",
+   "titulo": "Poderes constituintes originário, derivado e decorrente"
+  },
+  {
+   "ref": "constitucional.2",
+   "num": "2",
+   "titulo": "Aplicabilidade das normas constitucionais"
+  },
+  {
+   "ref": "constitucional.3",
+   "num": "3",
+   "titulo": "Direitos e garantias fundamentais"
+  },
+  {
+   "ref": "constitucional.4",
+   "num": "4",
+   "titulo": "Organização político-administrativa do Estado"
+  },
+  {
+   "ref": "constitucional.4.1",
+   "num": "4.1",
+   "titulo": "Estado federal brasileiro, União, estados, Distrito Federal, municípios e territórios"
+  },
+  {
+   "ref": "constitucional.5",
+   "num": "5",
+   "titulo": "Administração pública"
+  },
+  {
+   "ref": "constitucional.5.1",
+   "num": "5.1",
+   "titulo": "Disposições gerais, servidores públicos"
+  },
+  {
+   "ref": "constitucional.6",
+   "num": "6",
+   "titulo": "Poder Executivo"
+  },
+  {
+   "ref": "constitucional.7",
+   "num": "7",
+   "titulo": "Poder Legislativo"
+  },
+  {
+   "ref": "constitucional.8",
+   "num": "8",
+   "titulo": "Poder Judiciário"
+  },
+  {
+   "ref": "constitucional.9",
+   "num": "9",
+   "titulo": "Funções essenciais à justiça"
+  },
+  {
+   "ref": "constitucional.9.1",
+   "num": "9.1",
+   "titulo": "Ministério Público"
+  },
+  {
+   "ref": "constitucional.9.2",
+   "num": "9.2",
+   "titulo": "Advocacia pública"
+  },
+  {
+   "ref": "constitucional.9.3",
+   "num": "9.3",
+   "titulo": "Defensoria Pública"
+  },
+  {
+   "ref": "constitucional.10",
+   "num": "10",
+   "titulo": "Defesa do Estado e das instituições democráticas"
+  }
+ ],
+ "penal": [
+  {
+   "ref": "penal.1",
+   "num": "1",
+   "titulo": "Princípios básicos"
+  },
+  {
+   "ref": "penal.2",
+   "num": "2",
+   "titulo": "Crime e contravenção penal"
+  },
+  {
+   "ref": "penal.3",
+   "num": "3",
+   "titulo": "Aplicação da lei penal"
+  },
+  {
+   "ref": "penal.3.1",
+   "num": "3.1",
+   "titulo": "Lei penal no tempo e no espaço"
+  },
+  {
+   "ref": "penal.3.2",
+   "num": "3.2",
+   "titulo": "Tempo e lugar do crime"
+  },
+  {
+   "ref": "penal.3.3",
+   "num": "3.3",
+   "titulo": "Lei penal excepcional, especial e temporária"
+  },
+  {
+   "ref": "penal.3.4",
+   "num": "3.4",
+   "titulo": "Territorialidade e extraterritorialidade da lei penal"
+  },
+  {
+   "ref": "penal.3.5",
+   "num": "3.5",
+   "titulo": "Contagem de prazo"
+  },
+  {
+   "ref": "penal.3.6",
+   "num": "3.6",
+   "titulo": "Irretroatividade da lei penal"
+  },
+  {
+   "ref": "penal.4",
+   "num": "4",
+   "titulo": "Crimes contra a pessoa"
+  },
+  {
+   "ref": "penal.5",
+   "num": "5",
+   "titulo": "Crimes contra o patrimônio"
+  },
+  {
+   "ref": "penal.6",
+   "num": "6",
+   "titulo": "Crimes contra a dignidade sexual"
+  },
+  {
+   "ref": "penal.7",
+   "num": "7",
+   "titulo": "Crimes contra a administração pública"
+  },
+  {
+   "ref": "penal.8",
+   "num": "8",
+   "titulo": "Crimes hediondos (Lei nº 8.072/1990)"
+  },
+  {
+   "ref": "penal.9",
+   "num": "9",
+   "titulo": "Crimes resultantes de preconceito de raça ou de cor (Lei nº 7.716/1989)"
+  },
+  {
+   "ref": "penal.10",
+   "num": "10",
+   "titulo": "Crimes de abuso de autoridade (Lei nº 13.869/2019)"
+  },
+  {
+   "ref": "penal.11",
+   "num": "11",
+   "titulo": "Crimes de tortura (Lei nº 9.455/1997)"
+  },
+  {
+   "ref": "penal.12",
+   "num": "12",
+   "titulo": "Estatuto da Criança e do Adolescente (Lei nº 8.069/1990)"
+  },
+  {
+   "ref": "penal.13",
+   "num": "13",
+   "titulo": "Organizações criminosas (Lei nº 12.850/2013)"
+  },
+  {
+   "ref": "penal.14",
+   "num": "14",
+   "titulo": "Crimes de trânsito (Lei nº 9.503/1997)"
+  },
+  {
+   "ref": "penal.15",
+   "num": "15",
+   "titulo": "Violência doméstica e familiar contra a mulher (Lei nº 11.340/2006)"
+  },
+  {
+   "ref": "penal.16",
+   "num": "16",
+   "titulo": "Lei de drogas (Lei nº 11.343/2006)"
+  },
+  {
+   "ref": "penal.17",
+   "num": "17",
+   "titulo": "Violência doméstica e familiar contra a criança e o adolescente (Lei nº 14.344/2022)"
+  },
+  {
+   "ref": "penal.18",
+   "num": "18",
+   "titulo": "Crimes ambientais (Lei nº 9.605/1998)"
+  },
+  {
+   "ref": "penal.19",
+   "num": "19",
+   "titulo": "Estatuto do Desarmamento (Lei nº 10.826/2003)"
+  },
+  {
+   "ref": "penal.20",
+   "num": "20",
+   "titulo": "Estatuto da Juventude (Lei nº 12.852/2013)"
+  },
+  {
+   "ref": "penal.21",
+   "num": "21",
+   "titulo": "Disposições constitucionais aplicáveis ao direito penal"
+  }
+ ],
+ "processo_penal": [
+  {
+   "ref": "processo_penal.1",
+   "num": "1",
+   "titulo": "Aplicação da lei processual no tempo, no espaço e em relação às pessoas"
+  },
+  {
+   "ref": "processo_penal.2",
+   "num": "2",
+   "titulo": "Inquérito policial"
+  },
+  {
+   "ref": "processo_penal.3",
+   "num": "3",
+   "titulo": "Prova: exame de corpo de delito e perícias em geral; interrogatório do acusado; confissão do ofendido; testemunhas; reconhecimento de pessoas e coisas; acareação; documentos; indícios; busca e apreensão"
+  },
+  {
+   "ref": "processo_penal.4",
+   "num": "4",
+   "titulo": "Prisão e liberdade provisória"
+  },
+  {
+   "ref": "processo_penal.5",
+   "num": "5",
+   "titulo": "Medidas cautelares diversas da prisão"
+  },
+  {
+   "ref": "processo_penal.6",
+   "num": "6",
+   "titulo": "Lei nº 7.960/1989 (prisão temporária)"
+  },
+  {
+   "ref": "processo_penal.7",
+   "num": "7",
+   "titulo": "Juizados especiais criminais (Lei nº 9.099/1995)"
+  },
+  {
+   "ref": "processo_penal.8",
+   "num": "8",
+   "titulo": "Investigação criminal (Lei nº 12.830/2013)"
+  },
+  {
+   "ref": "processo_penal.9",
+   "num": "9",
+   "titulo": "Disposições constitucionais aplicáveis ao direito processual penal"
+  }
+ ]
+}

@@ -1,0 +1,2010 @@
+{
+  "arquivo": "constitucional-administrativo-dh",
+  "descricao": "Questões inéditas (estilo Cebraspe A–E) – Direito Constitucional, Direito Administrativo e Direitos Humanos – PC-TO 2026",
+  "questoes": [
+    {
+      "id": "const-01",
+      "materia": "constitucional",
+      "editalRef": "constitucional.1.1",
+      "topico": "Fundamentos da República",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "De acordo com o art. 1º da Constituição Federal de 1988, NÃO constitui fundamento da República Federativa do Brasil",
+      "alternativas": [
+        "a erradicação da pobreza e da marginalização.",
+        "a cidadania.",
+        "a dignidade da pessoa humana.",
+        "o pluralismo político.",
+        "a soberania."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Fundamentos (art. 1º) são substantivos: SO-CI-DI-VA-PLU. Objetivos (art. 3º) começam com verbo: construir, garantir, erradicar, promover.",
+        "raciocinio": "Fundamento é a base em que o país já se apoia (o alicerce). Objetivo é a meta que ele quer alcançar (o telhado que ainda vai construir). Erradicar a pobreza é meta, logo objetivo.",
+        "pegadinha": "As quatro primeiras são fundamentos literais. Erradicar a pobreza soa nobre como um fundamento, mas o verbo no infinitivo denuncia: é objetivo do art. 3º, III.",
+        "maisDetalhes": "Mnemônico SOCIDIVAPLU: SOberania, CIdadania, DIgnidade da pessoa humana, VAlores sociais do trabalho e da livre iniciativa, PLUralismo político. Truque para o art. 3º: todos os objetivos começam com verbo (construir uma sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza...; promover o bem de todos).",
+        "base": "CF/1988, art. 1º, I a V, e art. 3º, III."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "const-02",
+      "materia": "constitucional",
+      "editalRef": "constitucional.1.1",
+      "topico": "Objetivos fundamentais (art. 3º)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Constitui objetivo fundamental da República Federativa do Brasil, nos termos do art. 3º da CF/1988,",
+      "alternativas": [
+        "a independência nacional.",
+        "a não intervenção.",
+        "a soberania.",
+        "garantir o desenvolvimento nacional.",
+        "a prevalência dos direitos humanos."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Objetivo fundamental = meta com verbo (art. 3º). Princípio das relações internacionais = regra de convivência com outros países (art. 4º).",
+        "raciocinio": "Pense em três gavetas: art. 1º é a base (fundamentos), art. 3º são as metas internas (verbos), art. 4º é como o Brasil se comporta lá fora. Só “garantir o desenvolvimento nacional” é meta com verbo.",
+        "pegadinha": "Independência nacional, não intervenção e prevalência dos direitos humanos são princípios das relações internacionais (art. 4º). Soberania é fundamento (art. 1º).",
+        "base": "CF/1988, art. 3º, II; art. 4º, I, II e IV; art. 1º, I."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "const-03",
+      "materia": "constitucional",
+      "editalRef": "constitucional.1.2",
+      "topico": "Poder constituinte decorrente",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Acerca das espécies de poder constituinte, assinale a opção correta.",
+      "alternativas": [
+        "O poder constituinte decorrente é exercido pelo Congresso Nacional quando aprova emendas à Constituição Federal.",
+        "O poder constituinte derivado decorrente é o poder conferido aos estados-membros de elaborarem as próprias constituições, observados os princípios da Constituição Federal.",
+        "O poder constituinte originário é limitado pelas cláusulas pétreas da Constituição anterior.",
+        "O poder constituinte derivado reformador é ilimitado e incondicionado, pois pode alterar qualquer norma constitucional.",
+        "O poder constituinte decorrente é aquele que cria um novo Estado e uma nova ordem jurídica."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Originário cria a Constituição (inicial, ilimitado, incondicionado). Derivado reformador muda a CF por emenda. Derivado decorrente: estados fazem suas constituições, respeitando a CF.",
+        "raciocinio": "Decorrente vem de “decorrer” da federação: como os estados são autônomos, cada um se auto-organiza com a sua constituição estadual, mas dentro das regras da “casa maior”, a CF.",
+        "pegadinha": "Emenda pelo Congresso é poder reformador, não decorrente. E o originário não obedece à Constituição anterior: ele rompe com ela.",
+        "maisDetalhes": "O poder derivado (reformador e decorrente) é secundário, limitado e condicionado: precisa seguir o rito e os limites que o originário fixou (ex.: art. 60 da CF). A base do decorrente está no art. 25 da CF (“Os Estados organizam-se e regem-se pelas Constituições e leis que adotarem, observados os princípios desta Constituição”) e no art. 11 do ADCT.",
+        "base": "CF/1988, art. 25; ADCT, art. 11; CF, art. 60."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "const-04",
+      "materia": "constitucional",
+      "editalRef": "constitucional.1.2",
+      "topico": "Cláusulas pétreas",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo o art. 60, § 4º, da CF/1988, não será objeto de deliberação a proposta de emenda constitucional tendente a abolir",
+      "alternativas": [
+        "a forma republicana de governo.",
+        "a obrigatoriedade do voto.",
+        "o bicameralismo do Poder Legislativo federal.",
+        "o sistema presidencialista de governo.",
+        "a forma federativa de Estado."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Cláusulas pétreas expressas: forma federativa, voto direto-secreto-universal-periódico, separação dos Poderes e direitos e garantias individuais. Mnemônico: FO-VO-SE-DI.",
+        "raciocinio": "O constituinte originário “trancou” o núcleo que ele considerou essencial para a democracia não ser desmontada por maiorias passageiras. A federação ficou na lista; república e presidencialismo foram até a plebiscito em 1993.",
+        "pegadinha": "Forma republicana não está no § 4º (é princípio sensível, art. 34, VII, a). E o voto protegido é o direto, secreto, universal e periódico, não o obrigatório.",
+        "maisDetalhes": "Também é limite ao poder reformador: a CF não pode ser emendada na vigência de intervenção federal, estado de defesa ou estado de sítio (art. 60, § 1º), e a PEC precisa de 3/5 dos votos, em dois turnos, em cada Casa (art. 60, § 2º).",
+        "base": "CF/1988, art. 60, §§ 1º, 2º e 4º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "const-05",
+      "materia": "constitucional",
+      "editalRef": "constitucional.2",
+      "topico": "Norma de eficácia contida",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O art. 5º, XIII, da CF/1988 dispõe que “é livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações profissionais que a lei estabelecer”. Segundo a classificação clássica de José Afonso da Silva, trata-se de norma de eficácia",
+      "alternativas": [
+        "plena, pois não admite qualquer restrição por lei.",
+        "limitada de princípio institutivo, pois só produz efeitos após a lei.",
+        "contida, pois produz efeitos imediatos, mas a lei pode restringir seu alcance.",
+        "limitada de princípio programático, pois apenas fixa metas ao Estado.",
+        "exaurida, pois já cumpriu seu papel."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Contida: vale já e por inteiro, mas a lei pode “conter” (reduzir) o alcance. Limitada: precisa de lei para funcionar. Plena: vale já e lei nenhuma restringe.",
+        "raciocinio": "Hoje qualquer pessoa pode trabalhar em qualquer profissão, sem esperar lei. Mas a lei pode exigir requisitos (o exame da OAB para advogar, por exemplo). Direito pronto que a lei pode apertar = eficácia contida.",
+        "pegadinha": "A expressão “que a lei estabelecer” faz pensar em norma limitada. Mas aqui a lei serve para restringir, não para dar vida ao direito, que já existe.",
+        "base": "CF/1988, art. 5º, XIII; classificação de José Afonso da Silva."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "const-06",
+      "materia": "constitucional",
+      "editalRef": "constitucional.2",
+      "topico": "Norma de eficácia limitada",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O direito de greve do servidor público, que “será exercido nos termos e nos limites definidos em lei específica” (art. 37, VII, da CF/1988), é exemplo de norma de eficácia",
+      "alternativas": [
+        "limitada, cuja omissão legislativa pode ser enfrentada por mandado de injunção.",
+        "contida, pois só a lei pode ampliar o direito.",
+        "plena, aplicável imediatamente e sem restrições.",
+        "absoluta, pois não pode ser alterada nem por emenda constitucional.",
+        "plena, pois todo direito fundamental tem aplicação imediata e dispensa lei."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Eficácia limitada: o direito existe no papel, mas depende de lei para ser exercido plenamente. Se a lei não vem, cabe mandado de injunção.",
+        "raciocinio": "É como um eletrodoméstico sem tomada: está lá, mas não funciona até o legislador “instalar” a lei. Como a lei da greve do servidor nunca veio, o STF mandou aplicar, no que couber, a lei da greve privada.",
+        "pegadinha": "O art. 5º, § 1º, diz que direitos fundamentais têm aplicação imediata, mas isso não transforma toda norma em plena: algumas dependem de lei por natureza.",
+        "maisDetalhes": "Nos MIs 670, 708 e 712 (2007), o STF determinou a aplicação da Lei 7.783/1989 (greve no setor privado) aos servidores públicos enquanto não editada a lei específica. Atenção: o STF entende que policiais civis não podem fazer greve (ARE 654.432, 2017), por exercerem atividade essencial à segurança pública.",
+        "base": "CF/1988, art. 37, VII; art. 5º, LXXI; STF, MI 670, 708 e 712."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "const-07",
+      "materia": "constitucional",
+      "editalRef": "constitucional.3",
+      "topico": "Inviolabilidade do domicílio",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um delegado de polícia obteve mandado judicial de busca e apreensão em uma residência. Às 23h, sem consentimento do morador e sem situação de flagrante, a equipe pretende cumprir o mandado. À luz do art. 5º, XI, da CF/1988, a equipe",
+      "alternativas": [
+        "pode ingressar, pois o mandado judicial autoriza a entrada a qualquer hora.",
+        "pode ingressar, desde que esteja acompanhada de duas testemunhas.",
+        "não pode ingressar em hipótese alguma à noite, nem mesmo em caso de flagrante delito.",
+        "não pode ingressar com base apenas no mandado, que só pode ser cumprido durante o dia.",
+        "pode ingressar se o delegado lavrar termo justificando a urgência."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Casa é asilo inviolável. Sem consentimento, só se entra: a qualquer hora em flagrante, desastre ou socorro; com ordem judicial, apenas durante o dia.",
+        "raciocinio": "A noite é o momento de maior vulnerabilidade da família. A CF permite a entrada noturna apenas em emergências (flagrante, desastre, socorro). Uma ordem judicial pode esperar o amanhecer sem prejuízo grave.",
+        "pegadinha": "O mandado não vale como “passe livre” 24 horas. E o flagrante permite entrada até de madrugada, por isso a opção que proíbe tudo à noite também está errada.",
+        "maisDetalhes": "A Lei de Abuso de Autoridade (Lei 13.869/2019, art. 22, § 1º, III) tipifica cumprir mandado de busca domiciliar após as 21h ou antes das 5h. O STF (Tema 280) admite entrada sem mandado em flagrante, desde que amparada em fundadas razões, justificadas a posteriori.",
+        "base": "CF/1988, art. 5º, XI; Lei 13.869/2019, art. 22, § 1º, III."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "const-08",
+      "materia": "constitucional",
+      "editalRef": "constitucional.3",
+      "topico": "Crimes inafiançáveis e imprescritíveis",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo a CF/1988, constituem crimes inafiançáveis e imprescritíveis",
+      "alternativas": [
+        "a tortura e o terrorismo.",
+        "o racismo e a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado democrático.",
+        "o tráfico ilícito de entorpecentes e os crimes hediondos.",
+        "o racismo e a tortura.",
+        "o terrorismo e a ação de grupos armados contra o Estado democrático."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Imprescritíveis (e inafiançáveis): só RAcismo e AÇÃO de grupos armados (RAÇÃO). Tortura, Tráfico, Terrorismo e Hediondos (3TH): inafiançáveis e sem graça ou anistia.",
+        "raciocinio": "Os imprescritíveis atacam a própria base da convivência democrática (igualdade e a ordem constitucional), então o Estado nunca perde o direito de punir. Para os 3TH a CF escolheu outra dureza: proibir perdão (graça e anistia).",
+        "pegadinha": "Tortura é crime gravíssimo, mas a CF não a fez imprescritível: é inafiançável e insuscetível de graça ou anistia (inciso XLIII).",
+        "base": "CF/1988, art. 5º, XLII, XLIII e XLIV."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "const-09",
+      "materia": "constitucional",
+      "editalRef": "constitucional.3",
+      "topico": "Prisão: ordem escrita do juiz",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Conforme o art. 5º, LXI, da CF/1988, ressalvados os casos de transgressão militar ou crime propriamente militar, ninguém será preso senão em flagrante delito ou por",
+      "alternativas": [
+        "ordem verbal de autoridade judiciária, confirmada por escrito em 24 horas.",
+        "ordem escrita do delegado de polícia, em casos de urgência.",
+        "requisição do Ministério Público, fundamentada.",
+        "ordem de qualquer autoridade policial, comunicada imediatamente ao juiz.",
+        "ordem escrita e fundamentada de autoridade judiciária competente."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Fora do flagrante, prisão só por ordem escrita e fundamentada de juiz competente (cláusula de reserva de jurisdição).",
+        "raciocinio": "Liberdade é tão importante que a CF entrega a decisão de prendê-la a quem é imparcial e precisa explicar por escrito o porquê: o juiz. Escrito e fundamentado permite controle e recurso.",
+        "pegadinha": "O delegado pode lavrar o auto de prisão em flagrante, mas não expede ordem de prisão. O MP pede (requer), não decreta.",
+        "maisDetalhes": "Direitos do preso na CF: comunicação imediata da prisão ao juiz e à família (LXII); ser informado dos seus direitos, inclusive o de permanecer calado (LXIII); identificação dos responsáveis pela prisão ou pelo interrogatório (LXIV); relaxamento imediato da prisão ilegal (LXV).",
+        "base": "CF/1988, art. 5º, LXI a LXV."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "const-10",
+      "materia": "constitucional",
+      "editalRef": "constitucional.3",
+      "topico": "Habeas data",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Pedro pediu a um órgão público acesso às informações a seu respeito constantes de um banco de dados governamental, e o pedido foi negado. Para assegurar o conhecimento dessas informações, o remédio constitucional adequado é o",
+      "alternativas": [
+        "habeas corpus.",
+        "mandado de injunção.",
+        "habeas data.",
+        "mandado de segurança coletivo.",
+        "ação popular."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Habeas data: conhecer ou retificar informações sobre a própria pessoa em bancos de dados governamentais ou de caráter público.",
+        "raciocinio": "Data = dados. O habeas data nasceu como reação aos arquivos secretos da ditadura: o cidadão tem direito de saber o que o Estado guarda sobre ele e corrigir erros.",
+        "pegadinha": "Mandado de segurança é residual: só cabe quando o direito não é protegido por habeas corpus ou habeas data. Informação sobre si mesmo é campo próprio do habeas data.",
+        "maisDetalhes": "Segundo a Súmula 2 do STJ e a Lei 9.507/1997 (art. 8º), é preciso demonstrar a recusa administrativa prévia ao pedido de informações. Se a informação desejada fosse de interesse geral ou de terceiros, o caminho seria outro (ex.: Lei de Acesso à Informação ou mandado de segurança).",
+        "base": "CF/1988, art. 5º, LXIX e LXXII; Lei 9.507/1997, art. 8º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "const-11",
+      "materia": "constitucional",
+      "editalRef": "constitucional.3",
+      "topico": "Ação popular",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um cidadão pretende anular ato lesivo ao patrimônio público praticado pelo prefeito de seu município. Segundo a CF/1988, ele poderá ajuizar",
+      "alternativas": [
+        "ação popular, ficando isento de custas judiciais e do ônus da sucumbência, salvo comprovada má-fé.",
+        "habeas data, desde que haja recusa administrativa prévia.",
+        "mandado de injunção, isento de custas em qualquer hipótese.",
+        "ação civil pública, da qual o cidadão é legitimado exclusivo.",
+        "mandado de segurança coletivo, em nome próprio."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Ação popular: qualquer cidadão pode anular ato lesivo ao patrimônio público, à moralidade, ao meio ambiente e ao patrimônio histórico-cultural. Isento de custas, salvo má-fé.",
+        "raciocinio": "O cidadão vira “fiscal” do dinheiro público. A isenção de custas existe para que o medo de pagar não desestimule quem quer proteger o que é de todos; a má-fé é a exceção para evitar abusos.",
+        "pegadinha": "Cidadão, aqui, é quem está em gozo dos direitos políticos (eleitor). Ação civil pública é proposta por MP, Defensoria e outros entes, não pelo cidadão individualmente.",
+        "base": "CF/1988, art. 5º, LXXIII; Lei 4.717/1965."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "const-12",
+      "materia": "constitucional",
+      "editalRef": "constitucional.3",
+      "topico": "Identificação criminal",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Preso em flagrante, João apresentou carteira de identidade válida e sem indícios de falsificação. De acordo com o art. 5º, LVIII, da CF/1988, João",
+      "alternativas": [
+        "deverá ser obrigatoriamente identificado criminalmente, por se tratar de prisão em flagrante.",
+        "poderá ser identificado criminalmente por decisão discricionária do delegado, em qualquer caso.",
+        "só poderá ser identificado criminalmente se consentir.",
+        "não será submetido a identificação criminal, salvo nas hipóteses previstas em lei.",
+        "nunca poderá ser identificado criminalmente, pois já está civilmente identificado."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Quem já é civilmente identificado não passa por identificação criminal (digitais, fotos), salvo nas hipóteses previstas em lei.",
+        "raciocinio": "A identificação criminal é constrangedora e só faz sentido quando há dúvida sobre quem a pessoa é. Se o documento resolve, não há porquê. A lei (12.037/2009) lista as exceções, como documento rasurado ou suspeita de falsidade.",
+        "pegadinha": "“Nunca” é forte demais: a própria CF ressalva as hipóteses legais. E a decisão não fica ao gosto do delegado: depende de situação prevista na lei.",
+        "base": "CF/1988, art. 5º, LVIII; Lei 12.037/2009, art. 3º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "const-13",
+      "materia": "constitucional",
+      "editalRef": "constitucional.3",
+      "topico": "Direito de reunião",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um grupo pretende realizar manifestação pacífica, sem armas, em praça pública. Nos termos do art. 5º, XVI, da CF/1988, o grupo",
+      "alternativas": [
+        "precisa de autorização prévia da autoridade competente.",
+        "precisa apenas de prévio aviso à autoridade competente, desde que não frustre outra reunião anteriormente convocada para o mesmo local.",
+        "precisa de autorização judicial, se a reunião envolver mais de cem pessoas.",
+        "não precisa de aviso nem autorização, em nenhuma hipótese.",
+        "precisa de autorização da polícia militar, que pode negá-la por conveniência."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Reunião pacífica, sem armas, em local aberto: independe de autorização; exige só prévio aviso e não pode frustrar reunião já marcada no mesmo local.",
+        "raciocinio": "Se precisasse de autorização, o governo poderia negar protestos contra ele mesmo. O aviso serve apenas para o Estado organizar trânsito e segurança. Quem marcou primeiro tem preferência pelo espaço.",
+        "pegadinha": "Aviso não é pedido de permissão: a autoridade é informada, não consultada. Por isso “autorização” em qualquer forma está errada.",
+        "base": "CF/1988, art. 5º, XVI."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "const-14",
+      "materia": "constitucional",
+      "editalRef": "constitucional.3",
+      "topico": "Sigilo das comunicações telefônicas",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Quanto à interceptação de comunicações telefônicas, a CF/1988 admite sua quebra",
+      "alternativas": [
+        "por requisição do Ministério Público, dispensada ordem judicial em caso de urgência.",
+        "por determinação do delegado de polícia, em investigação de crime hediondo.",
+        "por ordem judicial, para instruir qualquer processo, inclusive civil.",
+        "por decisão de comissão parlamentar de inquérito, por maioria de seus membros.",
+        "por ordem judicial, nas hipóteses e na forma que a lei estabelecer, para fins de investigação criminal ou instrução processual penal."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Interceptação telefônica exige ordem judicial e só serve à esfera penal (investigação criminal ou instrução processual penal), na forma da lei.",
+        "raciocinio": "Escutar conversa alheia invade muito a intimidade. Por isso a CF exige um juiz decidindo e limita o uso ao crime, que é o campo mais grave. Para um processo civil comum, o sacrifício não compensa.",
+        "pegadinha": "CPI tem poderes de investigação de autoridade judicial, mas o STF entende que interceptação telefônica é reserva de jurisdição: só o juiz pode ordenar.",
+        "maisDetalhes": "A lei mencionada é a Lei 9.296/1996. Não confunda interceptação (ouvir a conversa em tempo real) com quebra de sigilo de dados telefônicos (registro de ligações), que a CPI pode determinar fundamentadamente.",
+        "base": "CF/1988, art. 5º, XII; Lei 9.296/1996."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "const-15",
+      "materia": "constitucional",
+      "editalRef": "constitucional.4.1",
+      "topico": "Organização político-administrativa",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A respeito da organização político-administrativa do Estado brasileiro, assinale a opção correta.",
+      "alternativas": [
+        "Os territórios federais são entes federativos dotados de autonomia política.",
+        "Os municípios não possuem autonomia, sendo subordinados aos estados.",
+        "Os territórios federais integram a União, e sua criação, transformação em estado ou reintegração ao estado de origem serão reguladas em lei complementar.",
+        "O Distrito Federal pode ser dividido em municípios, mediante lei distrital.",
+        "Um estado pode separar-se da Federação, desde que aprovado em plebiscito pela população interessada."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Entes autônomos: União, estados, DF e municípios. Território não é ente federativo: é parte da União (uma “autarquia territorial”).",
+        "raciocinio": "Autonomia significa se auto-organizar, se governar e ter competências próprias. Território não tem isso: é administrado pela União. Por isso a CF diz que eles “integram a União”.",
+        "pegadinha": "A Federação é indissolúvel (art. 1º): estado não pode sair, nem com plebiscito. E o DF é vedado de se dividir em municípios (art. 32).",
+        "base": "CF/1988, art. 18, caput e § 2º; art. 1º; art. 32."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "const-16",
+      "materia": "constitucional",
+      "editalRef": "constitucional.4.1",
+      "topico": "Competência para legislar sobre direito penal",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A Assembleia Legislativa de um estado aprovou lei que cria um novo tipo penal, punindo com reclusão determinada conduta praticada em seu território. Essa lei é",
+      "alternativas": [
+        "inconstitucional, pois legislar sobre direito penal é competência privativa da União.",
+        "constitucional, pois os estados têm competência residual para legislar.",
+        "constitucional, pois direito penal é matéria de competência legislativa concorrente.",
+        "constitucional, desde que a pena não ultrapasse dois anos.",
+        "inconstitucional, pois direito penal é competência exclusiva dos municípios."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Direito penal e processual penal: competência privativa da União para legislar (art. 22, I).",
+        "raciocinio": "Imagine se a mesma conduta fosse crime em Palmas e permitida em Goiânia: insegurança total. Crime e pena precisam ser iguais em todo o país, por isso só o Congresso Nacional legisla sobre isso.",
+        "pegadinha": "Direito penitenciário é concorrente (art. 24, I); direito penal é privativo da União. A semelhança dos nomes é a armadilha clássica.",
+        "maisDetalhes": "Competência privativa pode ser delegada: lei complementar da União pode autorizar os estados a legislar sobre questões específicas das matérias do art. 22 (parágrafo único). Mnemônico do art. 22, I: CAPACETE PM (Civil, Agrário, Penal, Aeronáutico, Comercial, Eleitoral, Trabalho, Espacial, Processual, Marítimo).",
+        "base": "CF/1988, art. 22, I e parágrafo único; art. 24, I."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "const-17",
+      "materia": "constitucional",
+      "editalRef": "constitucional.5.1",
+      "topico": "Prazo de validade do concurso",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo o art. 37, III, da CF/1988, o prazo de validade do concurso público será de",
+      "alternativas": [
+        "até dois anos, prorrogável sucessivamente enquanto houver candidatos aprovados.",
+        "dois anos, improrrogável.",
+        "até quatro anos, prorrogável uma vez, por igual período.",
+        "até dois anos, prorrogável uma vez, por igual período.",
+        "um ano, prorrogável por mais dois anos."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Validade: até 2 anos, prorrogável uma única vez por igual período (máximo de 4 anos no total).",
+        "raciocinio": "O concurso não pode valer para sempre: a lista envelhece e novos candidatos merecem chance. Mas também não pode ser curto demais, para não desperdiçar o dinheiro gasto. O “igual período” impede prorrogação maior que o prazo original.",
+        "pegadinha": "“Até” dois anos significa que o edital pode fixar menos (ex.: 1 ano). A prorrogação, então, seria de 1 ano, não 2: “por igual período”.",
+        "base": "CF/1988, art. 37, III e IV."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "const-18",
+      "materia": "constitucional",
+      "editalRef": "constitucional.5.1",
+      "topico": "Estabilidade do servidor",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Sobre a estabilidade do servidor público prevista no art. 41 da CF/1988, assinale a opção correta.",
+      "alternativas": [
+        "É adquirida após dois anos de efetivo exercício em cargo de provimento efetivo.",
+        "O servidor estável pode perder o cargo mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa.",
+        "O servidor estável só perde o cargo por sentença judicial transitada em julgado.",
+        "Alcança também os ocupantes de cargo em comissão após três anos.",
+        "Dispensa a avaliação especial de desempenho por comissão."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Estável após 3 anos de efetivo exercício em cargo efetivo (concursado). Perde o cargo por sentença transitada, processo administrativo ou avaliação periódica de desempenho (LC), com ampla defesa.",
+        "raciocinio": "A estabilidade protege o servidor de perseguição política, não da incompetência. Por isso há saídas legítimas: crime ou falta grave apurados e mau desempenho avaliado com regras claras.",
+        "pegadinha": "Estabilidade não é absoluta: “só por sentença judicial” ignora o processo administrativo e a avaliação periódica. E dois anos era a regra antiga, antes da EC 19/1998.",
+        "maisDetalhes": "Também pode perder o cargo por excesso de despesa com pessoal (art. 169, § 4º). Para adquirir estabilidade, a avaliação especial de desempenho por comissão é obrigatória (art. 41, § 4º). Cargo em comissão é de livre exoneração, sem estabilidade.",
+        "base": "CF/1988, art. 41, caput, §§ 1º e 4º; art. 169, § 4º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "const-19",
+      "materia": "constitucional",
+      "editalRef": "constitucional.5.1",
+      "topico": "Acumulação de cargos públicos",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Conforme o art. 37, XVI, da CF/1988, é permitida a acumulação remunerada de",
+      "alternativas": [
+        "três cargos de professor, havendo compatibilidade de horários.",
+        "dois cargos técnicos ou científicos, havendo compatibilidade de horários.",
+        "qualquer cargo efetivo com outro cargo efetivo, desde que a soma das jornadas não supere 60 horas.",
+        "dois cargos privativos de profissionais de saúde, ainda que sem compatibilidade de horários.",
+        "dois cargos de professor, havendo compatibilidade de horários."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Regra: não pode acumular. Exceções, sempre com compatibilidade de horários: 2 de professor; 1 professor + 1 técnico/científico; 2 de saúde com profissão regulamentada.",
+        "raciocinio": "A proibição existe para o servidor se dedicar ao cargo e não “colecionar” salários. As exceções atendem áreas carentes (ensino e saúde), onde dividir o tempo é viável e útil à sociedade.",
+        "pegadinha": "Dois cargos técnicos não podem: o técnico/científico só se combina com um de professor. E sem compatibilidade de horários nenhuma acumulação é válida.",
+        "base": "CF/1988, art. 37, XVI, a, b e c."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "const-20",
+      "materia": "constitucional",
+      "editalRef": "constitucional.6",
+      "topico": "Imunidade do Presidente da República",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Descobre-se que o Presidente da República, antes de assumir o mandato, praticou crime comum sem relação com as funções presidenciais. Segundo a CF/1988, durante o mandato, o Presidente",
+      "alternativas": [
+        "será julgado pelo Senado Federal.",
+        "pode ser preso preventivamente por ordem do STF.",
+        "não pode ser responsabilizado por esse ato, pois é estranho ao exercício de suas funções.",
+        "será processado pela justiça comum de primeiro grau.",
+        "perde automaticamente o mandato."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Na vigência do mandato, o Presidente não pode ser responsabilizado por atos estranhos ao exercício de suas funções (imunidade temporária).",
+        "raciocinio": "A ideia é proteger o cargo, não a pessoa: evitar que processos antigos paralisem o governo. Não é impunidade: terminado o mandato, ele responde normalmente.",
+        "pegadinha": "Senado julga crimes de responsabilidade; crimes comuns ligados às funções vão ao STF, após autorização de 2/3 da Câmara. E, sem sentença condenatória, o Presidente não pode ser preso (art. 86, § 3º).",
+        "base": "CF/1988, art. 86, caput, §§ 3º e 4º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "const-21",
+      "materia": "constitucional",
+      "editalRef": "constitucional.7",
+      "topico": "Poderes da CPI",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma comissão parlamentar de inquérito (CPI) investiga desvio de verbas da segurança pública. Por ato próprio e fundamentado, a CPI pode",
+      "alternativas": [
+        "determinar a quebra do sigilo bancário e fiscal do investigado.",
+        "expedir mandado de busca e apreensão domiciliar.",
+        "decretar a prisão preventiva de testemunha que mentir.",
+        "condenar os responsáveis e aplicar-lhes multa.",
+        "determinar a interceptação telefônica dos investigados."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "CPI tem poderes de investigação de juiz, mas não os protegidos por reserva de jurisdição (interceptação, busca domiciliar, prisão salvo flagrante). Pode quebrar sigilos bancário, fiscal e de dados.",
+        "raciocinio": "A CPI investiga, não julga. Ela pode reunir provas, mas medidas que invadem fortemente a liberdade ou a casa ficam com o Judiciário. Ao final, as conclusões vão ao Ministério Público, se for o caso.",
+        "pegadinha": "Mentir na CPI pode gerar prisão em flagrante por falso testemunho, mas não preventiva. E a CPI não aplica penas: só encaminha conclusões.",
+        "maisDetalhes": "Requisitos da CPI: requerimento de 1/3 dos membros da Casa, fato determinado e prazo certo (art. 58, § 3º).",
+        "base": "CF/1988, art. 58, § 3º; jurisprudência do STF (ex.: MS 23.452)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "const-22",
+      "materia": "constitucional",
+      "editalRef": "constitucional.8",
+      "topico": "Garantias da magistratura",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Entre as garantias dos juízes previstas no art. 95 da CF/1988, a vitaliciedade, no primeiro grau, é adquirida",
+      "alternativas": [
+        "no ato da posse.",
+        "após três anos de efetivo exercício, como ocorre com a estabilidade dos servidores.",
+        "após cinco anos de exercício.",
+        "após dois anos de exercício.",
+        "somente após a promoção ao segundo grau."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Garantias do juiz: vitaliciedade (após 2 anos no 1º grau), inamovibilidade e irredutibilidade de subsídio.",
+        "raciocinio": "Essas garantias são do cidadão, não do juiz: um juiz que pode ser demitido, removido ou ter o salário cortado por desagradar alguém não julga com independência. Vitalício só perde o cargo por sentença judicial transitada.",
+        "pegadinha": "Não confunda: servidor comum ganha estabilidade em 3 anos (art. 41); juiz ganha vitaliciedade em 2 anos. Vitaliciedade é mais forte que estabilidade.",
+        "base": "CF/1988, art. 95, I a III."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "const-23",
+      "materia": "constitucional",
+      "editalRef": "constitucional.9.1",
+      "topico": "Funções do Ministério Público",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "É função institucional do Ministério Público, segundo a CF/1988,",
+      "alternativas": [
+        "presidir o inquérito policial.",
+        "exercer o controle externo da atividade policial, na forma da lei complementar.",
+        "prestar orientação jurídica e defesa dos necessitados.",
+        "exercer a representação judicial dos estados.",
+        "julgar as infrações penais de menor potencial ofensivo."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "MP: promove a ação penal pública, defende a ordem jurídica e exerce o controle externo da atividade policial (art. 129).",
+        "raciocinio": "Quem usa as provas da polícia no processo é o MP, então faz sentido ele fiscalizar se essas provas foram obtidas de forma legal. É um “freio” externo sobre um poder forte do Estado.",
+        "pegadinha": "Inquérito é presidido pelo delegado; representar os estados é dos procuradores do estado; defender necessitados é da Defensoria. Cada função essencial tem seu dono.",
+        "maisDetalhes": "Princípios institucionais do MP: unidade, indivisibilidade e independência funcional (art. 127, § 1º). O STF reconhece que o MP pode realizar investigação criminal própria (RE 593.727), mas isso não o torna presidente do inquérito policial.",
+        "base": "CF/1988, art. 129, I e VII; art. 127, § 1º; art. 144, § 4º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "const-24",
+      "materia": "constitucional",
+      "editalRef": "constitucional.9.2",
+      "topico": "Advocacia pública: AGU e PGFN",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Na execução da dívida ativa de natureza tributária, a representação da União cabe, segundo o art. 131, § 3º, da CF/1988, à",
+      "alternativas": [
+        "Defensoria Pública da União.",
+        "Procuradoria-Geral da República.",
+        "Controladoria-Geral da União.",
+        "Receita Federal do Brasil.",
+        "Procuradoria-Geral da Fazenda Nacional."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "AGU representa a União em juízo; na cobrança da dívida ativa tributária, quem atua é a Procuradoria-Geral da Fazenda Nacional (PGFN).",
+        "raciocinio": "Fazenda Nacional = cofres da União. Cobrar tributo não pago exige especialização, então a CF reservou essa tarefa a um braço específico da advocacia pública federal.",
+        "pegadinha": "Procuradoria-Geral da República é a chefia do Ministério Público da União, não advocacia do Estado. O nome parecido é a armadilha.",
+        "maisDetalhes": "O Advogado-Geral da União é de livre nomeação pelo Presidente, dentre cidadãos maiores de 35 anos, de notável saber jurídico e reputação ilibada (art. 131, § 1º). Nos estados e no DF, a representação judicial e consultoria cabem aos procuradores do estado, organizados em carreira com ingresso por concurso (art. 132).",
+        "base": "CF/1988, art. 131, caput, §§ 1º e 3º; art. 132."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "const-25",
+      "materia": "constitucional",
+      "editalRef": "constitucional.9.3",
+      "topico": "Defensoria Pública",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A respeito da Defensoria Pública estadual, assinale a opção correta conforme a CF/1988.",
+      "alternativas": [
+        "É órgão subordinado à secretaria estadual de justiça.",
+        "Seus membros podem exercer a advocacia privada fora das atribuições institucionais.",
+        "Tem autonomia funcional e administrativa e iniciativa de sua proposta orçamentária.",
+        "Atua exclusivamente na defesa criminal.",
+        "Integra o Ministério Público estadual."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Defensoria: instituição permanente, essencial à justiça, com autonomia funcional e administrativa e iniciativa de proposta orçamentária. Defensor não pode advogar fora.",
+        "raciocinio": "A Defensoria muitas vezes processa o próprio Estado em favor dos pobres. Se fosse subordinada ao governo, ficaria de mãos atadas. A autonomia garante que ela defenda o necessitado até contra quem paga seu salário.",
+        "pegadinha": "Ela atua em todas as áreas (cível, família, criminal, direitos coletivos), inclusive na promoção de direitos humanos, não só na defesa criminal.",
+        "base": "CF/1988, art. 134, caput, §§ 1º e 2º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "const-26",
+      "materia": "constitucional",
+      "editalRef": "constitucional.10",
+      "topico": "Polícias civis (art. 144, § 4º)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo o art. 144, § 4º, da CF/1988, às polícias civis",
+      "alternativas": [
+        "dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.",
+        "incumbem o policiamento ostensivo e a preservação da ordem pública.",
+        "incumbe a apuração de todas as infrações penais, inclusive as militares.",
+        "subordinadas ao Ministério Público, incumbe a investigação criminal.",
+        "dirigidas por oficiais de carreira, incumbe a execução de atividades de defesa civil."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Polícia civil: dirigida por delegado de carreira, faz polícia judiciária e apura infrações penais, exceto militares, ressalvada a competência da União (Polícia Federal).",
+        "raciocinio": "Divisão de trabalho: a PM previne, fardada na rua (ostensiva); a civil investiga depois do crime e auxilia o Judiciário. Crimes militares têm investigação própria, e os de competência federal ficam com a PF.",
+        "pegadinha": "Policiamento ostensivo é da PM (§ 5º). E a polícia civil se subordina ao Governador (§ 6º), não ao MP, que apenas faz o controle externo.",
+        "maisDetalhes": "A EC 142/2026 (dez./2026) alterou o art. 144: revogou a polícia ferroviária federal, criou as polícias municipais e incluiu o sistema socioeducativo, mas não mudou o § 4º, que trata das polícias civis.",
+        "base": "CF/1988, art. 144, §§ 4º, 5º e 6º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "const-27",
+      "materia": "constitucional",
+      "editalRef": "constitucional.10",
+      "topico": "Estado de defesa e estado de sítio",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Acerca do estado de defesa e do estado de sítio, assinale a opção correta.",
+      "alternativas": [
+        "Ambos dependem de autorização prévia do Congresso Nacional.",
+        "O estado de defesa pode durar até 90 dias, prorrogáveis indefinidamente.",
+        "O estado de defesa é decretado pelo Presidente do Senado Federal.",
+        "O estado de sítio depende de autorização prévia do Congresso Nacional, ao passo que o decreto do estado de defesa é submetido ao Congresso depois de editado.",
+        "Durante o estado de sítio, é permitida a aprovação de emendas constitucionais por maioria simples."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Defesa: Presidente decreta e submete ao Congresso em 24h (até 30 dias, prorrogável uma vez). Sítio: Presidente pede autorização prévia ao Congresso.",
+        "raciocinio": "O sítio é a medida mais grave (comoção nacional, guerra) e restringe mais direitos, por isso o Congresso precisa autorizar antes. O de defesa é mais localizado e urgente: decreta-se primeiro e o Congresso confere depois.",
+        "pegadinha": "Na vigência de estado de defesa ou de sítio, a CF não pode ser emendada de forma alguma (art. 60, § 1º).",
+        "base": "CF/1988, art. 136, caput, §§ 2º e 4º; art. 137; art. 60, § 1º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "adm-01",
+      "materia": "administrativo",
+      "editalRef": "administrativo.1",
+      "topico": "Governo x Administração Pública",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A atividade de fixar diretrizes e políticas públicas, com ampla margem de decisão política, comandando os rumos do Estado, é característica",
+      "alternativas": [
+        "da administração pública em sentido objetivo.",
+        "do governo.",
+        "da administração indireta.",
+        "do poder de polícia.",
+        "da função jurisdicional."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Governo decide os rumos (atividade política, discricionária). Administração executa (atividade neutra, técnica, subordinada à lei).",
+        "raciocinio": "Pense num navio: o governo é o comandante que escolhe o destino; a administração é a tripulação que faz o navio andar até lá. Escolher a política de segurança é governo; abrir a delegacia e investigar é administração.",
+        "pegadinha": "Administração em sentido objetivo é a própria atividade administrativa de execução (serviços, polícia, fomento), não a definição política dos rumos.",
+        "maisDetalhes": "Estado = povo + território + governo soberano. A administração pública pode ser vista em sentido subjetivo (quem: órgãos, entidades e agentes) ou objetivo (o quê: a atividade de executar, como serviço público, poder de polícia, fomento e intervenção).",
+        "base": "Doutrina (Hely Lopes Meirelles; Maria Sylvia Di Pietro)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "adm-02",
+      "materia": "administrativo",
+      "editalRef": "administrativo.2",
+      "topico": "Fontes do direito administrativo",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo a doutrina tradicional, a fonte primária do direito administrativo é",
+      "alternativas": [
+        "a doutrina.",
+        "o costume administrativo.",
+        "a jurisprudência não vinculante dos tribunais.",
+        "o parecer dos órgãos de consultoria jurídica.",
+        "a lei, em sentido amplo, incluindo a Constituição."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Fonte primária: lei em sentido amplo (CF, leis, atos normativos). Secundárias: doutrina, jurisprudência e costumes.",
+        "raciocinio": "Pelo princípio da legalidade, o administrador só pode fazer o que a lei autoriza. Logo, a lei é a fonte que cria direitos e deveres; as demais ajudam a interpretar e preencher lacunas.",
+        "pegadinha": "Jurisprudência comum orienta, mas não obriga a administração. A exceção são as súmulas vinculantes e decisões em controle concentrado do STF, que vinculam.",
+        "base": "Doutrina; CF/1988, art. 37, caput, e art. 103-A."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "adm-03",
+      "materia": "administrativo",
+      "editalRef": "administrativo.3",
+      "topico": "Atributo da imperatividade",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Entre os atos administrativos a seguir, aquele que NÃO possui o atributo da imperatividade é a",
+      "alternativas": [
+        "aplicação de multa de trânsito.",
+        "interdição de estabelecimento por falta de higiene.",
+        "emissão de certidão requerida pelo interessado.",
+        "ordem de dispersão de aglomeração em via pública.",
+        "apreensão de mercadoria irregular."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Imperatividade: o ato se impõe ao particular, independentemente da vontade dele. Atos enunciativos (certidão, atestado) e negociais (licença, autorização) não a possuem.",
+        "raciocinio": "A certidão não obriga ninguém a nada: só declara um fato, e foi o próprio cidadão quem pediu. Multa, interdição e ordem de dispersão, ao contrário, se impõem mesmo contra a vontade do destinatário.",
+        "pegadinha": "Nem todo ato administrativo tem todos os atributos. Presunção de legitimidade está em todos; imperatividade e autoexecutoriedade, não.",
+        "maisDetalhes": "Atributos (mnemônico PATI): Presunção de legitimidade e veracidade, Autoexecutoriedade, Tipicidade, Imperatividade.",
+        "base": "Doutrina (Di Pietro; Hely Lopes Meirelles)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "adm-04",
+      "materia": "administrativo",
+      "editalRef": "administrativo.3",
+      "topico": "Elementos do ato e mérito",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "No ato administrativo discricionário, os elementos (ou requisitos) em que se concentra o mérito administrativo são",
+      "alternativas": [
+        "motivo e objeto.",
+        "forma e competência.",
+        "competência e finalidade.",
+        "finalidade e forma.",
+        "objeto e competência."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Elementos: COmpetência, FInalidade, FOrma, MOtivo, OBjeto (COFIFOMOB). Competência, finalidade e forma são vinculados; motivo e objeto podem ser discricionários (mérito).",
+        "raciocinio": "Mérito é a escolha do “porquê agir” (motivo) e do “o que fazer” (objeto) dentro do que a lei permite. Já quem pode agir, para que fim público e de que forma, a lei sempre fixa.",
+        "pegadinha": "Finalidade parece escolha, mas é sempre vinculada: todo ato deve buscar o interesse público e o fim que a lei previu. Fugir disso é desvio de finalidade.",
+        "base": "Lei 4.717/1965, art. 2º; doutrina."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "adm-05",
+      "materia": "administrativo",
+      "editalRef": "administrativo.3",
+      "topico": "Anulação x revogação",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Acerca da extinção dos atos administrativos, assinale a opção correta.",
+      "alternativas": [
+        "A revogação incide sobre atos ilegais e produz efeitos retroativos.",
+        "O Poder Judiciário, no exercício da função jurisdicional, pode revogar atos administrativos inconvenientes.",
+        "A anulação só pode ser feita pelo Poder Judiciário.",
+        "A revogação incide sobre ato válido, por razões de conveniência e oportunidade, com efeitos ex nunc, respeitados os direitos adquiridos.",
+        "A anulação de ato ilegal é faculdade da administração, que pode mantê-lo por conveniência."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Anular: ato ilegal, efeitos ex tunc (retroage), pela Administração ou Judiciário. Revogar: ato válido que deixou de ser conveniente, ex nunc, só pela própria Administração.",
+        "raciocinio": "Anular é corrigir um erro: apaga desde o início. Revogar é mudar de ideia sobre algo que estava certo: vale daqui para frente. O juiz controla legalidade, não a conveniência das escolhas do gestor.",
+        "pegadinha": "A Lei 9.784 diz que a Administração “deve” anular atos ilegais (dever) e “pode” revogar (faculdade). Anular não é opção de conveniência.",
+        "base": "Lei 9.784/1999, art. 53; STF, Súmula 473."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "adm-06",
+      "materia": "administrativo",
+      "editalRef": "administrativo.4.1",
+      "topico": "Poder de polícia: autoexecutoriedade",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A vigilância sanitária municipal, constatando grave risco à saúde pública, interditou imediatamente um restaurante, sem prévia ordem judicial. O atributo do poder de polícia que fundamenta essa atuação é a",
+      "alternativas": [
+        "tipicidade.",
+        "autoexecutoriedade.",
+        "presunção de veracidade.",
+        "indelegabilidade absoluta.",
+        "hierarquia."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Poder de polícia limita a liberdade e a propriedade em favor do interesse público. Atributos: discricionariedade, autoexecutoriedade e coercibilidade.",
+        "raciocinio": "Se a vigilância sanitária precisasse esperar um juiz para fechar um restaurante com comida estragada, as pessoas adoeceriam antes. A autoexecutoriedade permite agir direto, com controle judicial posterior se o dono quiser.",
+        "pegadinha": "Presunção de veracidade explica por que se acredita no auto de infração, mas o que permite interditar sem juiz é a autoexecutoriedade.",
+        "maisDetalhes": "Conceito legal: CTN, art. 78. O STF (Tema 532, RE 633.782) admite delegar o poder de polícia, por lei, a pessoas jurídicas de direito privado da administração indireta, de capital majoritariamente público, que prestem exclusivamente serviço público próprio do Estado em regime não concorrencial.",
+        "base": "CTN, art. 78; STF, Tema 532."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "adm-07",
+      "materia": "administrativo",
+      "editalRef": "administrativo.4.1",
+      "topico": "Poder disciplinar",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A aplicação de multa contratual a empresa contratada pela administração, em razão de atraso na execução do contrato, decorre do poder",
+      "alternativas": [
+        "de polícia.",
+        "hierárquico.",
+        "regulamentar.",
+        "normativo.",
+        "disciplinar."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Poder disciplinar: punir servidores e particulares com vínculo especial com a Administração (contratados). Poder de polícia: atinge particulares em geral, sem vínculo específico.",
+        "raciocinio": "A empresa assinou um contrato e entrou numa relação especial com o Estado, como um servidor. Quem aceita regras especiais se submete às punições previstas nelas: isso é disciplina.",
+        "pegadinha": "Multa lembra poder de polícia, mas a de polícia vale para qualquer cidadão (ex.: multa de trânsito). Aqui a multa nasce do vínculo contratual, logo disciplinar.",
+        "maisDetalhes": "Hierárquico: dar ordens, fiscalizar, delegar, avocar e rever atos de subordinados. Ele serve de base ao disciplinar quanto aos servidores, mas não alcança particulares contratados, que não são subordinados.",
+        "base": "Doutrina; Lei 14.133/2021, art. 156."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "adm-08",
+      "materia": "administrativo",
+      "editalRef": "administrativo.4.1",
+      "topico": "Poder regulamentar",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Por meio do poder regulamentar, o chefe do Poder Executivo pode",
+      "alternativas": [
+        "criar obrigações para os particulares não previstas em lei.",
+        "criar tributos por decreto em casos de urgência.",
+        "expedir decretos e regulamentos para a fiel execução das leis, sem inovar no ordenamento.",
+        "extinguir cargos públicos ocupados por decreto.",
+        "revogar leis que considere inconvenientes."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Decreto regulamentar detalha a lei para sua fiel execução. Não pode criar direitos ou obrigações novos (não inova).",
+        "raciocinio": "A lei é a receita aprovada pelo Parlamento; o regulamento é o modo de preparo. O Executivo pode explicar como cumprir a lei, mas não pode mudar os ingredientes, senão usurparia a função do Legislativo.",
+        "pegadinha": "O decreto autônomo (art. 84, VI) permite extinguir cargos ou funções quando vagos, não ocupados. Se o regulamento exorbitar, o Congresso pode sustá-lo (art. 49, V).",
+        "base": "CF/1988, art. 84, IV e VI; art. 49, V."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "adm-09",
+      "materia": "administrativo",
+      "editalRef": "administrativo.4.2",
+      "topico": "Desvio de finalidade",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um delegado-geral, competente para remover servidores, removeu um escrivão para cidade distante com o único objetivo de puni-lo por desavença pessoal. Essa conduta configura",
+      "alternativas": [
+        "desvio de finalidade, espécie de abuso de poder.",
+        "excesso de poder, pois o delegado-geral não tinha competência.",
+        "exercício regular do poder hierárquico.",
+        "ato legal, pois a remoção é ato discricionário.",
+        "mera irregularidade formal, sanável."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Abuso de poder: excesso (age além da competência) ou desvio de finalidade (age dentro da competência, mas para fim diverso do previsto em lei).",
+        "raciocinio": "A remoção existe para atender necessidade do serviço, não para castigar. O delegado tinha competência, mas usou a ferramenta para outro fim: é como usar a ambulância para buscar pizza.",
+        "pegadinha": "Excesso de poder seria se ele não tivesse competência para remover. Discricionariedade não é cheque em branco: a finalidade é sempre vinculada.",
+        "base": "Lei 4.717/1965, art. 2º, e, e parágrafo único, e; doutrina."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "adm-10",
+      "materia": "administrativo",
+      "editalRef": "administrativo.5.1",
+      "topico": "Pilares do regime jurídico-administrativo",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "As restrições impostas à administração, como a obrigatoriedade de concurso público e de licitação, decorrem principalmente do princípio da",
+      "alternativas": [
+        "supremacia do interesse público sobre o privado.",
+        "presunção de legitimidade.",
+        "autoexecutoriedade.",
+        "indisponibilidade do interesse público.",
+        "hierarquia."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Regime jurídico-administrativo = prerrogativas (supremacia do interesse público) + sujeições (indisponibilidade do interesse público).",
+        "raciocinio": "O gestor administra o que é de todos, não o que é dele. Como não pode dispor livremente, precisa escolher servidores por concurso e fornecedores por licitação. A supremacia dá poderes; a indisponibilidade impõe limites.",
+        "pegadinha": "Supremacia explica os poderes especiais (desapropriar, multar, alterar contratos). As amarras, como concurso e licitação, vêm da indisponibilidade.",
+        "base": "Doutrina (Celso Antônio Bandeira de Mello); CF/1988, art. 37, II e XXI."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "adm-11",
+      "materia": "administrativo",
+      "editalRef": "administrativo.5.2",
+      "topico": "Impessoalidade e publicidade oficial",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma prefeitura divulgou campanha de vacinação com a foto e o nome do prefeito em destaque. Segundo o art. 37, § 1º, da CF/1988, essa prática viola, sobretudo, o princípio da",
+      "alternativas": [
+        "legalidade estrita, por falta de lei autorizadora.",
+        "impessoalidade.",
+        "publicidade, que proíbe a divulgação de campanhas.",
+        "eficiência.",
+        "continuidade do serviço público."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "A publicidade oficial deve ter caráter educativo, informativo ou de orientação social, sem nomes, símbolos ou imagens que caracterizem promoção pessoal.",
+        "raciocinio": "A obra e a campanha são da prefeitura (do povo), não da pessoa do prefeito. Usar a máquina pública para se promover confunde o agente com o Estado, e a impessoalidade existe justamente para separar os dois.",
+        "pegadinha": "A regra fica no parágrafo da publicidade, mas a publicidade em si é obrigatória e boa. O que se proíbe é a promoção pessoal, ofensa à impessoalidade.",
+        "base": "CF/1988, art. 37, caput e § 1º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "adm-12",
+      "materia": "administrativo",
+      "editalRef": "administrativo.5.2",
+      "topico": "Princípios implícitos",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Entre os princípios a seguir, aquele que NÃO está expresso no caput do art. 37 da CF/1988, embora seja reconhecido como princípio da administração e esteja previsto na Lei 9.784/1999, é o da",
+      "alternativas": [
+        "legalidade.",
+        "moralidade.",
+        "publicidade.",
+        "eficiência.",
+        "razoabilidade."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Expressos no art. 37: LIMPE (Legalidade, Impessoalidade, Moralidade, Publicidade, Eficiência). Implícitos na CF: razoabilidade, proporcionalidade, autotutela, segurança jurídica, motivação, entre outros.",
+        "raciocinio": "A CF não lista tudo; certos princípios decorrem do sistema. A razoabilidade, por exemplo, impede medidas absurdas ou desproporcionais, e a Lei 9.784 (art. 2º) a tornou expressa no processo administrativo federal.",
+        "pegadinha": "Eficiência é a “caçula” do LIMPE (incluída pela EC 19/1998), mas está expressa no caput. Quem não está é a razoabilidade.",
+        "base": "CF/1988, art. 37, caput; Lei 9.784/1999, art. 2º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "adm-13",
+      "materia": "administrativo",
+      "editalRef": "administrativo.6",
+      "topico": "Responsabilidade objetiva do Estado",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma viatura da polícia civil, em serviço, colidiu com o carro de um particular, causando-lhe prejuízo. Segundo o art. 37, § 6º, da CF/1988 e a jurisprudência do STF, assinale a opção correta.",
+      "alternativas": [
+        "O particular deve provar a culpa do policial para ser indenizado.",
+        "O particular deve ajuizar a ação diretamente contra o policial que dirigia a viatura.",
+        "O Estado responde objetivamente, bastando ao particular provar o dano e o nexo causal, assegurado o direito de regresso contra o policial em caso de dolo ou culpa.",
+        "O Estado só responde se o policial for condenado criminalmente.",
+        "O Estado nunca responde por danos causados em serviço policial, por se tratar de atividade de risco."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Estado responde objetivamente (sem precisar provar culpa) pelos danos de seus agentes. Contra o agente, só em regresso, provando dolo ou culpa.",
+        "raciocinio": "A atividade estatal beneficia todos; se causa dano a um, todos dividem o prejuízo pelos cofres públicos. Exigir prova de culpa da vítima seria injusto diante da força do Estado.",
+        "pegadinha": "O STF (Tema 940) fixou a dupla garantia: a vítima processa o Estado, não o agente diretamente. O agente responde depois, ao Estado, se agiu com dolo ou culpa.",
+        "maisDetalhes": "Adota-se a teoria do risco administrativo: o Estado pode se eximir provando culpa exclusiva da vítima, caso fortuito ou força maior, ou fato exclusivo de terceiro. Culpa concorrente reduz a indenização.",
+        "base": "CF/1988, art. 37, § 6º; STF, Tema 940 (RE 1.027.633)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "adm-14",
+      "materia": "administrativo",
+      "editalRef": "administrativo.6",
+      "topico": "Morte de preso sob custódia",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um preso foi morto por outro detento dentro de uma cadeia pública. Conforme a tese fixada pelo STF (Tema 592), o Estado",
+      "alternativas": [
+        "é responsável pela morte, por inobservância do dever específico de proteção previsto no art. 5º, XLIX, da CF.",
+        "responde apenas se for provada a culpa do diretor do estabelecimento.",
+        "não responde, pois o dano foi causado por terceiro.",
+        "responde somente se o preso já estivesse condenado definitivamente.",
+        "responde apenas subsidiariamente, após a família acionar o autor do homicídio."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "O Estado tem dever específico de proteger quem está sob sua custódia. Morte de detento gera responsabilidade do Estado (STF, Tema 592).",
+        "raciocinio": "Quem prende tira da pessoa a capacidade de se defender sozinha; em troca, assume a obrigação de mantê-la íntegra. A CF assegura ao preso o respeito à integridade física e moral.",
+        "pegadinha": "Fato de terceiro normalmente exclui a responsabilidade, mas aqui o Estado tinha o dever de impedir exatamente esse dano. Só se exime se provar que era impossível agir para evitá-lo.",
+        "base": "CF/1988, art. 5º, XLIX, e art. 37, § 6º; STF, Tema 592 (RE 841.526)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "adm-15",
+      "materia": "administrativo",
+      "editalRef": "administrativo.7",
+      "topico": "Continuidade do serviço público",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo a Lei 8.987/1995, a interrupção do fornecimento de energia elétrica ao usuário inadimplente, após prévio aviso,",
+      "alternativas": [
+        "é sempre proibida, por violar o princípio da continuidade.",
+        "só é admitida se o débito superar um ano de atraso.",
+        "depende de autorização judicial prévia.",
+        "não caracteriza descontinuidade do serviço, considerado o interesse da coletividade.",
+        "pode ocorrer sem aviso, a qualquer dia da semana."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Não é descontinuidade a interrupção em emergência, ou após aviso prévio, por razões técnicas/segurança ou por inadimplemento do usuário, considerado o interesse da coletividade.",
+        "raciocinio": "Se ninguém precisasse pagar, o serviço quebraria e todos ficariam sem energia. Cortar quem não paga, com aviso, protege a continuidade para a coletividade.",
+        "pegadinha": "Continuidade não significa gratuidade nem fornecimento a qualquer custo. Mas o corte exige aviso e não pode começar na sexta, sábado, domingo, feriado ou véspera de feriado.",
+        "base": "Lei 8.987/1995, art. 6º, §§ 1º, 3º e 4º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "adm-16",
+      "materia": "administrativo",
+      "editalRef": "administrativo.8.1",
+      "topico": "Desconcentração x descentralização",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O estado do Tocantins criou, dentro da estrutura da Polícia Civil, uma nova delegacia especializada em crimes cibernéticos. Trata-se de",
+      "alternativas": [
+        "descentralização por outorga.",
+        "desconcentração.",
+        "descentralização por delegação.",
+        "concentração.",
+        "criação de entidade da administração indireta."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Desconcentração: distribuição de tarefas entre órgãos dentro da mesma pessoa jurídica (há hierarquia). Descentralização: transfere a outra pessoa (física ou jurídica).",
+        "raciocinio": "A delegacia nova é só um “departamento” do mesmo estado: não tem personalidade jurídica própria. É como uma empresa que cria um novo setor, sem abrir outra empresa.",
+        "pegadinha": "Descentralização exige pessoa diferente (autarquia, empresa pública, concessionária). Órgão novo na mesma estrutura é sempre desconcentração. DEScentralizar = outra pessoa; desCONcentrar = mesmo CONjunto.",
+        "base": "Doutrina; Lei 9.784/1999, art. 1º, § 2º, I."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "adm-17",
+      "materia": "administrativo",
+      "editalRef": "administrativo.8.2",
+      "topico": "Criação de entidades da indireta",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Conforme o art. 37, XIX, da CF/1988, assinale a opção correta.",
+      "alternativas": [
+        "A autarquia tem sua criação apenas autorizada por lei, dependendo do registro de seus atos constitutivos.",
+        "A empresa pública é criada diretamente por lei, sem necessidade de registro.",
+        "Fundações públicas dispensam qualquer lei para sua instituição.",
+        "Sociedades de economia mista podem ser criadas por decreto do chefe do Executivo.",
+        "A autarquia é criada por lei específica, ao passo que a instituição de empresa pública e de sociedade de economia mista é autorizada por lei específica."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Lei específica CRIA autarquia; lei específica AUTORIZA a instituição de empresa pública, sociedade de economia mista e fundação.",
+        "raciocinio": "A autarquia é de direito público, um “pedaço do Estado”, então nasce da própria lei. Empresas estatais são de direito privado: a lei dá a permissão e elas nascem com o registro, como qualquer empresa.",
+        "pegadinha": "A palavra-chave muda: autarquia é “criada”; estatais são “autorizadas”. Decreto não basta para nenhuma delas.",
+        "base": "CF/1988, art. 37, XIX."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "adm-18",
+      "materia": "administrativo",
+      "editalRef": "administrativo.9.1",
+      "topico": "Controle finalístico (tutela)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A relação entre a secretaria estadual à qual está vinculada uma autarquia e essa autarquia caracteriza-se por",
+      "alternativas": [
+        "subordinação hierárquica, podendo a secretaria rever livremente todos os atos da autarquia.",
+        "ausência de qualquer controle, dada a autonomia da autarquia.",
+        "controle finalístico (tutela ou supervisão), sem subordinação hierárquica, nos limites da lei.",
+        "controle exclusivamente judicial.",
+        "controle exercido apenas pelo Tribunal de Contas."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Entre a administração direta e a indireta há vinculação, não hierarquia: controle finalístico (tutela/supervisão ministerial), nos limites da lei.",
+        "raciocinio": "A autarquia foi criada para ter autonomia; se a secretaria mandasse em tudo, não haveria razão de criá-la. A tutela verifica se ela cumpre a finalidade para a qual nasceu, sem gerir seu dia a dia.",
+        "pegadinha": "Autonomia não é ausência de controle. E hierarquia só existe dentro da mesma pessoa jurídica (entre órgãos), não entre pessoas diferentes.",
+        "maisDetalhes": "Dentro de cada órgão, vale a autotutela: a Administração anula seus atos ilegais e revoga os inconvenientes (Súmula 473 do STF). O controle administrativo pode ser de ofício ou por provocação (recursos, petições).",
+        "base": "Decreto-Lei 200/1967, arts. 19 a 26; STF, Súmula 473."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "adm-19",
+      "materia": "administrativo",
+      "editalRef": "administrativo.9.2",
+      "topico": "Controle judicial dos atos",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um servidor foi demitido por falta leve, isolada, que a lei pune com advertência. Provocado, o Poder Judiciário pode",
+      "alternativas": [
+        "anular a demissão, por ilegalidade, inclusive por ofensa à razoabilidade e à proporcionalidade.",
+        "revogar a demissão, por inconveniência.",
+        "nada fazer, pois a penalidade é ato discricionário imune ao controle judicial.",
+        "apreciar o caso apenas após o esgotamento de todas as instâncias administrativas.",
+        "aplicar de ofício outra penalidade mais adequada, sem provocação."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "O Judiciário controla a legalidade (incluindo razoabilidade e proporcionalidade) de qualquer ato, mas não revoga atos por conveniência e só age se provocado.",
+        "raciocinio": "Punição desproporcional não é escolha legítima, é ilegalidade disfarçada. O juiz não diz o que é mais conveniente, mas pode dizer que o gestor saiu dos limites da lei.",
+        "pegadinha": "Não é preciso esgotar a via administrativa: a lei não exclui lesão ou ameaça a direito da apreciação do Judiciário (art. 5º, XXXV). Revogar é só para a própria Administração.",
+        "base": "CF/1988, art. 5º, XXXV; Lei 9.784/1999, art. 2º; STF, Súmula 473."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "adm-20",
+      "materia": "administrativo",
+      "editalRef": "administrativo.9.3",
+      "topico": "Controle legislativo e TCU",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Acerca do controle legislativo da administração pública, assinale a opção correta.",
+      "alternativas": [
+        "O Tribunal de Contas da União é órgão do Poder Judiciário.",
+        "O Tribunal de Contas da União julga as contas anuais do Presidente da República.",
+        "O controle legislativo alcança apenas a administração direta.",
+        "Compete ao Congresso Nacional sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar.",
+        "O Congresso Nacional pode anular qualquer ato administrativo concreto por mera conveniência política."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Congresso susta atos normativos do Executivo que exorbitem do poder regulamentar (art. 49, V). TCU auxilia o Congresso; contas do Presidente: TCU dá parecer, Congresso julga.",
+        "raciocinio": "Quem faz a lei é o Legislativo. Se o Executivo, a pretexto de regulamentar, cria regras novas, o Congresso defende sua competência sustando o excesso. É freio e contrapeso.",
+        "pegadinha": "TCU julga contas dos administradores em geral (art. 71, II), mas as contas anuais do Presidente ele só aprecia com parecer prévio; quem julga é o Congresso (art. 49, IX).",
+        "base": "CF/1988, art. 49, V e IX; art. 71, I e II."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "adm-21",
+      "materia": "administrativo",
+      "editalRef": "administrativo.9.4",
+      "topico": "Improbidade exige dolo",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um servidor, por descuido, sem intenção de causar prejuízo, deixou de conferir uma nota fiscal, o que gerou dano ao erário. À luz da Lei 8.429/1992, com a redação dada pela Lei 14.230/2021, essa conduta",
+      "alternativas": [
+        "configura improbidade culposa por lesão ao erário.",
+        "não configura ato de improbidade administrativa, que exige dolo, sem prejuízo de outras responsabilizações.",
+        "configura improbidade por violação a princípios, que dispensa dolo.",
+        "configura improbidade, pois basta a voluntariedade do agente.",
+        "configura improbidade, desde que a culpa seja grave."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Desde a Lei 14.230/2021, só há improbidade com dolo: vontade livre e consciente de alcançar o resultado ilícito. Culpa, mesmo grave, não basta.",
+        "raciocinio": "Improbidade significa desonestidade. Um servidor descuidado pode ser incompetente, mas não é desonesto. Para o descuido existem outras vias: processo disciplinar e ressarcimento civil do dano.",
+        "pegadinha": "Antes de 2021, o art. 10 admitia culpa. A nova lei acabou com a modalidade culposa e diz que mera voluntariedade não é dolo.",
+        "base": "Lei 8.429/1992, art. 1º, §§ 1º a 3º, e art. 10, caput (redação da Lei 14.230/2021)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "adm-22",
+      "materia": "administrativo",
+      "editalRef": "administrativo.9.4",
+      "topico": "Sanções por violação a princípios",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo a Lei 8.429/1992, com a redação da Lei 14.230/2021, para o ato de improbidade que atenta contra os princípios da administração pública (art. 11), a lei prevê",
+      "alternativas": [
+        "suspensão dos direitos políticos por até 14 anos.",
+        "perda da função pública e suspensão dos direitos políticos por até 12 anos.",
+        "apenas ressarcimento integral do dano, vedada a multa.",
+        "suspensão dos direitos políticos de 3 a 5 anos e perda da função pública.",
+        "pagamento de multa civil de até 24 vezes o valor da remuneração do agente e proibição de contratar com o poder público por prazo não superior a 4 anos."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Art. 11 (princípios), após 2021: só multa de até 24x a remuneração e proibição de contratar por até 4 anos. Sem perda da função e sem suspensão dos direitos políticos.",
+        "raciocinio": "A lei gradua as sanções pela gravidade: enriquecimento ilícito (art. 9º) é o mais grave (até 14 anos), dano ao erário (art. 10) vem depois (até 12 anos), e violar princípios sem enriquecimento nem dano é o mais leve.",
+        "pegadinha": "Suspensão de direitos políticos de 3 a 5 anos era a regra antiga do art. 11, revogada em 2021. Hoje não existe para o art. 11.",
+        "base": "Lei 8.429/1992, art. 12, I, II e III (redação da Lei 14.230/2021)."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "adm-23",
+      "materia": "administrativo",
+      "editalRef": "administrativo.9.4",
+      "topico": "STF Tema 1199 (Lei 14.230/2021)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Conforme as teses fixadas pelo STF no Tema 1.199, a respeito da aplicação da Lei 14.230/2021, assinale a opção correta.",
+      "alternativas": [
+        "A revogação da modalidade culposa alcança inclusive as condenações já transitadas em julgado.",
+        "O novo regime prescricional (prazo de 8 anos e prescrição intercorrente) retroage para alcançar fatos anteriores à lei.",
+        "A nova lei aplica-se aos atos culposos praticados na vigência do texto anterior, porém sem condenação transitada em julgado, devendo o juiz analisar eventual dolo do agente.",
+        "A culpa grave continua suficiente para configurar o ato de improbidade que causa lesão ao erário.",
+        "A Lei 14.230/2021 não se aplica a nenhum processo em curso quando de sua publicação."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Tema 1199: dolo é indispensável; a revogação da culpa não atinge coisa julgada, mas vale para processos sem trânsito; prazos prescricionais novos não retroagem.",
+        "raciocinio": "O STF equilibrou dois valores: respeitar a coisa julgada (segurança jurídica) e não condenar alguém por conduta que deixou de ser improbidade. Para quem ainda não tem condenação definitiva, o juiz verifica se houve dolo.",
+        "pegadinha": "Benefício não é ilimitado: a coisa julgada fica preservada e o novo regime prescricional vale a partir da publicação da Lei 14.230/2021 (outubro de 2021).",
+        "maisDetalhes": "A ação de improbidade prescreve em 8 anos, contados do fato ou, nas infrações permanentes, do dia em que cessou a permanência (art. 23). Interrompida a prescrição, o prazo recomeça pela metade (4 anos), a chamada prescrição intercorrente (art. 23, § 5º).",
+        "base": "STF, ARE 843.989 (Tema 1.199), 2022; Lei 8.429/1992, art. 23, caput e § 5º."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "adm-24",
+      "materia": "administrativo",
+      "editalRef": "administrativo.10",
+      "topico": "Atos indelegáveis (Lei 9.784)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo a Lei 9.784/1999, NÃO pode ser objeto de delegação",
+      "alternativas": [
+        "a decisão de recursos administrativos.",
+        "a realização de diligências de instrução.",
+        "a emissão de certidões.",
+        "a análise de requerimentos de férias de servidores.",
+        "o despacho de expedientes de rotina."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Indelegáveis (art. 13): edição de atos normativos, decisão de recursos administrativos e matérias de competência exclusiva. Mnemônico: NO-RE-EX.",
+        "raciocinio": "Recurso é pedido para outra autoridade rever a decisão. Se ela delegasse o julgamento a quem está abaixo, o recurso perderia sentido. Atos normativos e competências exclusivas a lei quis concentrar numa autoridade específica.",
+        "pegadinha": "A regra é a delegação ser permitida (art. 12); as proibições são só as três do art. 13. Tarefas de rotina e instrução podem ser delegadas.",
+        "base": "Lei 9.784/1999, arts. 12 e 13."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "adm-25",
+      "materia": "administrativo",
+      "editalRef": "administrativo.10",
+      "topico": "Decadência para anular (art. 54)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um servidor de boa-fé recebe há seis anos uma gratificação concedida por ato administrativo com vício de legalidade. Segundo a Lei 9.784/1999, a administração",
+      "alternativas": [
+        "pode anular o ato a qualquer tempo, pois atos ilegais não geram direitos.",
+        "pode anular o ato, desde que no prazo de dez anos.",
+        "pode revogar o ato, com efeitos retroativos.",
+        "não pode mais anular o ato, pois decaiu o direito de anular atos que geram efeitos favoráveis após cinco anos, salvo comprovada má-fé.",
+        "só pode anular o ato por decisão judicial."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "O direito de anular atos favoráveis ao destinatário decai em 5 anos da prática do ato, salvo comprovada má-fé.",
+        "raciocinio": "Segurança jurídica: depois de anos, a pessoa de boa-fé organizou a vida contando com aquele dinheiro. O Estado teve tempo de sobra para corrigir o próprio erro; o prazo protege a confiança do cidadão.",
+        "pegadinha": "A ressalva é só a má-fé comprovada. Revogação não serve para ato ilegal e nunca retroage.",
+        "maisDetalhes": "Outros prazos da Lei 9.784: recurso administrativo em 10 dias (art. 59); a autoridade pode reconsiderar em 5 dias antes de encaminhar o recurso (art. 56, § 1º); no máximo três instâncias (art. 57); na revisão do processo não pode haver agravamento da sanção (art. 65, parágrafo único).",
+        "base": "Lei 9.784/1999, art. 54."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "adm-26",
+      "materia": "administrativo",
+      "editalRef": "administrativo.11",
+      "topico": "Modalidades de licitação",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "De acordo com a Lei 14.133/2021, NÃO constitui modalidade de licitação",
+      "alternativas": [
+        "o pregão.",
+        "a tomada de preços.",
+        "o diálogo competitivo.",
+        "o leilão.",
+        "a concorrência."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Modalidades da Lei 14.133: pregão, concorrência, concurso, leilão e diálogo competitivo. Tomada de preços e convite foram extintos.",
+        "raciocinio": "A nova lei simplificou: em vez de separar modalidades pelo valor do contrato (como a lei antiga fazia com tomada de preços e convite), passou a separar pelo tipo de objeto. É proibido criar outras modalidades ou combiná-las.",
+        "pegadinha": "Tomada de preços existia na Lei 8.666/1993 e aparece em questões para pegar quem estudou a lei antiga. O diálogo competitivo é a novidade.",
+        "maisDetalhes": "Pregão: obrigatório para bens e serviços comuns. Concorrência: bens e serviços especiais e obras e serviços de engenharia. Concurso: trabalho técnico, científico ou artístico. Leilão: alienação de bens. Diálogo competitivo: contratações inovadoras, com diálogo com licitantes pré-selecionados.",
+        "base": "Lei 14.133/2021, art. 28, caput e § 2º; art. 6º, XXXVIII a XLII."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "adm-27",
+      "materia": "administrativo",
+      "editalRef": "administrativo.11",
+      "topico": "Inexigibilidade de licitação",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A Polícia Civil precisa adquirir um software forense que, comprovadamente, só pode ser fornecido por um único fornecedor exclusivo. Segundo a Lei 14.133/2021, trata-se de hipótese de",
+      "alternativas": [
+        "licitação obrigatória na modalidade pregão.",
+        "dispensa de licitação, por ser compra de pequeno valor.",
+        "concurso, por envolver trabalho técnico.",
+        "licitação dispensada, típica das alienações de bens públicos.",
+        "inexigibilidade de licitação, por inviabilidade de competição."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Inexigibilidade: a competição é inviável (fornecedor exclusivo, artista consagrado, serviço técnico especializado). Dispensa: competição seria possível, mas a lei permite não licitar.",
+        "raciocinio": "Licitação serve para fazer fornecedores competirem. Se só existe um, não há com quem competir: seria uma corrida com um único corredor. Por isso a licitação é inexigível.",
+        "pegadinha": "Na dispensa a competição é possível e a lei, por conveniência, abre mão (ex.: pequeno valor). Exclusividade é o exemplo clássico de inexigibilidade.",
+        "base": "Lei 14.133/2021, art. 74, caput e I; art. 75."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "adm-28",
+      "materia": "administrativo",
+      "editalRef": "administrativo.12.1",
+      "topico": "Classificação dos agentes públicos",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O cidadão convocado para atuar como jurado no Tribunal do Júri é classificado, pela doutrina, como",
+      "alternativas": [
+        "agente político.",
+        "servidor público estatutário.",
+        "particular em colaboração com o Poder Público.",
+        "empregado público.",
+        "servidor temporário contratado por necessidade excepcional."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Agentes públicos: políticos, servidores (estatutários, empregados, temporários), militares e particulares em colaboração (jurados, mesários, concessionários).",
+        "raciocinio": "O jurado não ocupa cargo nem tem vínculo profissional com o Estado: é um cidadão comum chamado a colaborar temporariamente. Mesmo assim exerce função pública naquele momento.",
+        "pegadinha": "Ser particular em colaboração não significa ficar fora da lei: para fins de improbidade e de crimes funcionais, o conceito de agente público é amplo e pode alcançá-lo.",
+        "base": "Doutrina (Celso Antônio Bandeira de Mello; Di Pietro); Lei 8.429/1992, art. 2º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "adm-29",
+      "materia": "administrativo",
+      "editalRef": "administrativo.12.2",
+      "topico": "Servidor no exercício de mandato eletivo",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um agente de polícia civil, servidor efetivo, foi eleito vereador, havendo compatibilidade de horários. Segundo o art. 38 da CF/1988, ele",
+      "alternativas": [
+        "perceberá as vantagens de seu cargo, sem prejuízo da remuneração do cargo eletivo.",
+        "deverá afastar-se do cargo, sem direito a remuneração.",
+        "deverá optar obrigatoriamente por uma das remunerações.",
+        "perderá o cargo efetivo ao tomar posse.",
+        "deverá afastar-se do cargo, como ocorre com os deputados."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Mandato federal, estadual ou distrital: afasta-se do cargo. Prefeito: afasta-se e escolhe a remuneração. Vereador com compatibilidade de horários: acumula; sem compatibilidade, segue a regra do prefeito.",
+        "raciocinio": "Vereança costuma ser exercida em poucas sessões semanais, então dá para conciliar com o cargo. Deputado e prefeito exigem dedicação integral, por isso o afastamento.",
+        "pegadinha": "A opção pela remuneração vale para prefeito, ou para vereador quando não há compatibilidade de horários. Com compatibilidade, ele recebe as duas.",
+        "base": "CF/1988, art. 38, I, II e III."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "adm-30",
+      "materia": "administrativo",
+      "editalRef": "administrativo.13",
+      "topico": "Cargo em comissão x função de confiança",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Acerca de cargos, empregos e funções públicas, assinale a opção correta à luz da CF/1988.",
+      "alternativas": [
+        "Cargos em comissão podem ser criados para atribuições técnicas e burocráticas ordinárias.",
+        "Empregados públicos são regidos por estatuto próprio e adquirem estabilidade após três anos.",
+        "O ocupante de cargo em comissão adquire estabilidade após três anos de exercício.",
+        "Funções de confiança são exercidas exclusivamente por servidores ocupantes de cargo efetivo.",
+        "Funções de confiança podem ser ocupadas por qualquer pessoa, sem vínculo com a administração."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Função de confiança: só para servidor efetivo. Cargo em comissão: livre nomeação e exoneração, inclusive de quem não é servidor (respeitado percentual mínimo para efetivos). Ambos só para direção, chefia e assessoramento.",
+        "raciocinio": "Cargo é um “lugar” na estrutura, com atribuições; emprego é vínculo pela CLT; função é um conjunto de atribuições sem cargo próprio. A função de confiança é um “extra” dado a quem já é concursado.",
+        "pegadinha": "Cargo em comissão para tarefa técnica rotineira é burla ao concurso (o STF derruba). E comissionado é demissível ad nutum: nunca adquire estabilidade.",
+        "base": "CF/1988, art. 37, II e V; art. 41."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "dh-01",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.1",
+      "topico": "Características dos direitos humanos",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um preso assinou documento em que “renuncia” ao direito de não ser submetido a tratamento degradante. Esse documento não tem validade porque os direitos humanos são",
+      "alternativas": [
+        "históricos.",
+        "irrenunciáveis.",
+        "relativos.",
+        "prescritíveis.",
+        "territoriais."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Características: universalidade, historicidade, indivisibilidade, interdependência, inalienabilidade, irrenunciabilidade, imprescritibilidade, relatividade (não são absolutos) e vedação ao retrocesso.",
+        "raciocinio": "Direitos humanos protegem a dignidade, que pertence à condição humana, não é mercadoria. Se pudessem ser renunciados, bastaria pressionar alguém fragilizado (como um preso) a assinar um papel para retirá-los.",
+        "pegadinha": "Eles são relativos (podem ceder em conflito com outros direitos), mas isso não autoriza abrir mão deles. E são imprescritíveis, não prescritíveis.",
+        "base": "Doutrina; Declaração e Programa de Ação de Viena (1993), § 5º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "dh-02",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.1",
+      "topico": "Dimensões (gerações) dos direitos",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O direito ao meio ambiente ecologicamente equilibrado é tradicionalmente classificado como direito de",
+      "alternativas": [
+        "primeira dimensão, ligado à liberdade.",
+        "segunda dimensão, ligado à igualdade.",
+        "segunda dimensão, por ser um direito trabalhista.",
+        "primeira dimensão, por exigir abstenção do Estado.",
+        "terceira dimensão, ligado à fraternidade ou solidariedade."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "1ª dimensão: liberdades civis e políticas (Estado se abstém). 2ª: direitos sociais, econômicos e culturais (Estado presta). 3ª: direitos difusos, como meio ambiente, paz e desenvolvimento (fraternidade).",
+        "raciocinio": "Siga o lema da Revolução Francesa na ordem: liberdade, igualdade, fraternidade. O meio ambiente é de todos ao mesmo tempo, inclusive das gerações futuras: só a solidariedade dá conta disso.",
+        "pegadinha": "Fala-se hoje em “dimensões” e não “gerações” porque os direitos se somam, não se substituem: os novos não apagam os anteriores.",
+        "base": "Doutrina (Karel Vasak; Paulo Bonavides); CF/1988, art. 225."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "dh-03",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.1",
+      "topico": "Declaração Universal de 1948",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Sobre a Declaração Universal dos Direitos Humanos (DUDH), assinale a opção correta.",
+      "alternativas": [
+        "Foi aprovada pelo Conselho de Segurança da ONU, em 1945.",
+        "É um tratado internacional ratificado pelo Brasil com status de emenda constitucional.",
+        "Foi adotada pela Assembleia Geral da ONU em 1948, sob a forma de resolução, após os horrores da Segunda Guerra Mundial.",
+        "Criou a Corte Interamericana de Direitos Humanos.",
+        "Restringe-se aos direitos civis e políticos, sem mencionar direitos sociais."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "DUDH: Assembleia Geral da ONU, 10/12/1948, adotada como resolução (não tratado). Marco da internacionalização dos direitos humanos.",
+        "raciocinio": "Depois do Holocausto, o mundo percebeu que deixar os direitos só nas mãos de cada Estado era perigoso: o próprio Estado pode ser o violador. A DUDH lançou um padrão mínimo comum para toda a humanidade.",
+        "pegadinha": "Formalmente não é tratado, por isso não passou por ratificação. Mesmo assim, é considerada norma de grande força (costume internacional). E ela traz direitos civis, políticos, sociais e culturais.",
+        "base": "Resolução 217 A (III) da Assembleia Geral da ONU, 1948."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "dh-04",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.2.1",
+      "topico": "Carta Internacional de Direitos Humanos",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "No sistema global (ONU) de proteção, a chamada Carta Internacional dos Direitos Humanos (International Bill of Rights) é formada por",
+      "alternativas": [
+        "Declaração Universal dos Direitos Humanos, Pacto Internacional sobre Direitos Civis e Políticos e Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais.",
+        "Carta da ONU, Convenção Americana e Estatuto de Roma.",
+        "Convenção contra a Tortura, Convenção sobre os Direitos da Criança e Declaração de Viena.",
+        "Pacto de San José da Costa Rica e Protocolo de San Salvador.",
+        "Magna Carta, Declaração de Direitos da Virgínia e Declaração dos Direitos do Homem e do Cidadão."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "International Bill of Rights = DUDH (1948) + PIDCP (1966) + PIDESC (1966).",
+        "raciocinio": "A DUDH era uma declaração sem força de tratado. Para torná-la obrigatória, a ONU a “transformou” em dois tratados em 1966, um para direitos civis e políticos e outro para direitos sociais, econômicos e culturais.",
+        "pegadinha": "Pacto de San José e Protocolo de San Salvador são do sistema interamericano (OEA), regional, não do sistema global.",
+        "base": "ONU: DUDH (1948); PIDCP e PIDESC (1966), promulgados no Brasil pelos Decretos 592/1992 e 591/1992."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "dh-05",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.2.1",
+      "topico": "Petição ao sistema interamericano",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Vítima de grave violação de direitos humanos no Brasil, sem resposta efetiva das instituições internas, deseja acionar o sistema interamericano. Segundo a Convenção Americana de Direitos Humanos, ela deve",
+      "alternativas": [
+        "apresentar o caso diretamente à Corte Interamericana de Direitos Humanos.",
+        "ajuizar ação no Tribunal Penal Internacional contra o Estado brasileiro.",
+        "recorrer ao Conselho de Segurança da ONU.",
+        "apresentar petição à Comissão Interamericana de Direitos Humanos, observados os requisitos, como o esgotamento dos recursos internos, ressalvadas as exceções.",
+        "aguardar que o próprio Brasil denuncie o caso à Corte."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Indivíduo peticiona à Comissão IDH. Só os Estados-partes e a Comissão podem submeter casos à Corte IDH.",
+        "raciocinio": "A Comissão funciona como um filtro: recebe as denúncias, tenta solução amistosa e, se o Estado não cumprir as recomendações, leva o caso à Corte. O esgotamento interno dá ao Estado a chance de corrigir antes.",
+        "pegadinha": "O indivíduo não tem acesso direto à Corte para iniciar o caso. E o TPI julga pessoas por crimes internacionais, não Estados.",
+        "maisDetalhes": "Exceções ao esgotamento (art. 46.2): não haver devido processo legal interno, impedimento de acesso aos recursos ou demora injustificada na decisão. A Comissão fica em Washington; a Corte, em San José (Costa Rica). O Brasil reconheceu a jurisdição da Corte em 1998.",
+        "base": "Convenção Americana (Decreto 678/1992), arts. 44, 46 e 61."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "dh-06",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.2.1",
+      "topico": "Caso Maria da Penha",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O caso Maria da Penha Maia Fernandes, que impulsionou a edição da Lei 11.340/2006, foi apreciado no sistema interamericano pela",
+      "alternativas": [
+        "Corte Interamericana de Direitos Humanos, que condenou o Brasil em sentença de 2001.",
+        "Comissão Interamericana de Direitos Humanos, que responsabilizou o Brasil por negligência e omissão diante da violência doméstica.",
+        "Corte Internacional de Justiça, em Haia.",
+        "Assembleia Geral da ONU.",
+        "Comissão de Direitos Humanos da Câmara dos Deputados, apenas."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Maria da Penha: Comissão IDH (Relatório 54/2001) responsabilizou o Brasil por tolerância e omissão com a violência doméstica.",
+        "raciocinio": "Após quase duas décadas sem punição definitiva do agressor, o caso chegou à Comissão, que recomendou punição e reformas. A pressão internacional resultou na lei de 2006: exemplo de como o sistema regional muda o direito interno.",
+        "pegadinha": "Não houve sentença da Corte nesse caso. A primeira condenação do Brasil na Corte IDH foi o caso Ximenes Lopes (2006), sobre morte em clínica psiquiátrica.",
+        "base": "CIDH, Relatório nº 54/2001, Caso 12.051; Lei 11.340/2006."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "dh-07",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.2.2",
+      "topico": "Hierarquia dos tratados de DH",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo a CF/1988 e a jurisprudência do STF, um tratado internacional de direitos humanos ratificado pelo Brasil, mas NÃO aprovado pelo rito do art. 5º, § 3º, da CF, possui status",
+      "alternativas": [
+        "de emenda constitucional.",
+        "de lei ordinária.",
+        "supraconstitucional.",
+        "de lei complementar.",
+        "supralegal: abaixo da Constituição e acima das leis."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Tratado de DH com rito do § 3º (2 turnos, 3/5 em cada Casa) = emenda constitucional. Sem esse rito = supralegal. Tratado comum (não DH) = lei ordinária.",
+        "raciocinio": "Direitos humanos merecem mais força que uma lei comum, mas a CF continua no topo. O STF, em 2008, criou o degrau intermediário: o tratado fica acima das leis e as “paralisa” quando conflitam.",
+        "pegadinha": "Só vira emenda constitucional se passar pelo mesmo rito de uma PEC. Supraconstitucional não é aceito pelo STF.",
+        "maisDetalhes": "Aprovados pelo rito do § 3º (até aqui): Convenção sobre os Direitos das Pessoas com Deficiência e seu Protocolo (Decreto 6.949/2009), Tratado de Marraqueche (Decreto 9.522/2018) e Convenção Interamericana contra o Racismo (Decreto 10.932/2022).",
+        "base": "CF/1988, art. 5º, §§ 2º e 3º; STF, RE 466.343 (2008)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "dh-08",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.2.2",
+      "topico": "Depositário infiel (SV 25)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Embora o art. 5º, LXVII, da CF/1988 mencione a prisão civil do depositário infiel, o STF, com base no Pacto de San José da Costa Rica, consolidou entendimento de que",
+      "alternativas": [
+        "a prisão do depositário infiel é lícita apenas no depósito judicial.",
+        "a prisão civil é ilícita inclusive para o devedor de alimentos.",
+        "é ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade do depósito.",
+        "o Pacto de San José foi revogado pela CF.",
+        "a prisão do depositário infiel continua lícita, pois a CF prevalece sobre tratados."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Súmula Vinculante 25: é ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade de depósito. Só resta a prisão do devedor de alimentos.",
+        "raciocinio": "A CF não obriga a prender; só permite, “nos termos da lei”. Como o Pacto (supralegal) proíbe essa prisão, as leis que a regulavam ficaram paralisadas. Sem lei aplicável, a permissão constitucional ficou sem uso.",
+        "pegadinha": "A prisão por dívida de alimentos continua válida: a própria Convenção Americana a admite (art. 7.7).",
+        "base": "STF, Súmula Vinculante 25; RE 466.343; CADH, art. 7.7; CF/1988, art. 5º, LXVII."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "dh-09",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.2.3",
+      "topico": "DH na Constituição Federal",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Acerca dos direitos humanos na Constituição Federal de 1988, assinale a opção correta.",
+      "alternativas": [
+        "O Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão.",
+        "A CF determina expressamente que o Brasil se submete à jurisdição da Corte Interamericana de Direitos Humanos.",
+        "A prevalência dos direitos humanos é fundamento da República, previsto no art. 1º.",
+        "Os direitos expressos na CF excluem outros decorrentes de tratados internacionais.",
+        "As normas definidoras de direitos fundamentais dependem sempre de lei para ter aplicação."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Art. 5º, § 4º (EC 45/2004): o Brasil se submete ao TPI. Prevalência dos DH é princípio das relações internacionais (art. 4º, II).",
+        "raciocinio": "O TPI julga pessoas por genocídio, crimes contra a humanidade e de guerra quando o país não pune. Ao aderir, o Brasil reconhece que esses crimes interessam à humanidade inteira, não só a ele.",
+        "pegadinha": "A Corte IDH não está citada na CF; o Brasil aceitou sua jurisdição por decreto (Decreto 4.463/2002). E o § 2º diz que os direitos da CF NÃO excluem os de tratados.",
+        "base": "CF/1988, art. 4º, II; art. 5º, §§ 1º, 2º e 4º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "dh-10",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.2.3",
+      "topico": "Incidente de deslocamento de competência",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Nas hipóteses de grave violação de direitos humanos, para assegurar o cumprimento de obrigações decorrentes de tratados internacionais, o incidente de deslocamento de competência para a Justiça Federal pode ser suscitado",
+      "alternativas": [
+        "pelo Ministro da Justiça, perante o STF.",
+        "pelo Defensor Público-Geral, perante o STF.",
+        "por qualquer cidadão, perante o Tribunal Regional Federal.",
+        "pelo Procurador-Geral da República, perante o Superior Tribunal de Justiça.",
+        "pelo delegado de polícia, perante o juiz federal."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "IDC (federalização): PGR suscita perante o STJ, em qualquer fase do inquérito ou processo, nos casos de grave violação de DH.",
+        "raciocinio": "Perante a comunidade internacional, quem responde é a União, não o estado. Se a justiça estadual falha, a União precisa poder assumir o caso para cumprir os tratados que assinou.",
+        "pegadinha": "Não é o STF quem decide, mas o STJ. E só o PGR pode provocar.",
+        "base": "CF/1988, art. 109, V-A e § 5º (EC 45/2004)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "dh-11",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.3",
+      "topico": "Soberania popular: referendo",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Nos termos da CF/1988 e da Lei 9.709/1998, a consulta ao povo convocada depois da edição de ato legislativo ou administrativo, para que o povo o ratifique ou rejeite, denomina-se",
+      "alternativas": [
+        "plebiscito.",
+        "referendo.",
+        "iniciativa popular.",
+        "ação popular.",
+        "audiência pública."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Plebiscito: consulta antes do ato. Referendo: depois do ato, para ratificar ou rejeitar. Ambos são formas de soberania popular, ao lado da iniciativa popular.",
+        "raciocinio": "Democracia não é só votar a cada eleição: a CF permite que o povo decida diretamente certos temas. Truque: Plebiscito = Prévio; Referendo = Ratifica (vem depois).",
+        "pegadinha": "Ação popular é instrumento judicial de controle de atos lesivos, não consulta. Iniciativa popular é o povo propondo um projeto de lei.",
+        "base": "CF/1988, art. 14, I a III; Lei 9.709/1998, art. 2º, §§ 1º e 2º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "dh-12",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.4",
+      "topico": "Refugiados (Lei 9.474/1997)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um estrangeiro ingressou irregularmente no Brasil, fugindo de perseguição política em seu país, e pediu refúgio a uma autoridade migratória. Segundo a Lei 9.474/1997,",
+      "alternativas": [
+        "o ingresso irregular impede o pedido de refúgio.",
+        "ele deve ser imediatamente deportado para seu país de origem.",
+        "a condição de refugiado só é reconhecida em caso de guerra declarada.",
+        "o pedido só pode ser feito na embaixada brasileira do país de origem.",
+        "o ingresso irregular não impede a solicitação de refúgio, e ele não pode ser deportado para território onde sua vida ou liberdade esteja ameaçada."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Quem pede refúgio não pode ser devolvido a lugar onde sua vida ou liberdade corra risco (non-refoulement). O ingresso irregular não impede o pedido.",
+        "raciocinio": "Quem foge para salvar a vida raramente tem tempo de tirar visto. Exigir entrada regular tornaria o refúgio inútil. Devolver a pessoa ao perseguidor seria tornar-se cúmplice da violação.",
+        "pegadinha": "Refúgio não exige guerra: basta fundado temor de perseguição por raça, religião, nacionalidade, grupo social ou opinião política, ou grave e generalizada violação de direitos humanos.",
+        "base": "Lei 9.474/1997, arts. 1º, 7º, § 1º, e 8º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "dh-13",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.4",
+      "topico": "Homotransfobia e Lei 7.716/1989",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "No julgamento da ADO 26 e do MI 4.733 (2019), o STF decidiu que, até que o Congresso Nacional edite lei específica, as condutas homofóbicas e transfóbicas",
+      "alternativas": [
+        "não podem ser punidas criminalmente, por falta de lei.",
+        "configuram apenas infração administrativa.",
+        "enquadram-se nos tipos penais da Lei 7.716/1989 (crimes de racismo).",
+        "são punidas como contravenção penal.",
+        "configuram crime de tortura."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "STF: homotransfobia se enquadra nos crimes da Lei 7.716/1989, por ser forma de racismo em sentido social, até que sobrevenha lei própria.",
+        "raciocinio": "Para o STF, racismo não é só cor da pele: é inferiorizar um grupo humano para dominá-lo. Diante da omissão do Congresso por décadas, o tribunal aplicou a lei de racismo para dar proteção mínima à população LGBTQIA+.",
+        "pegadinha": "O argumento da “falta de lei” foi afastado porque a lei de racismo já existe; o STF interpretou o conceito de raça em sentido social. A decisão não alcança a liberdade religiosa de pregar, sem incitar ódio.",
+        "base": "STF, ADO 26 e MI 4.733 (2019); Lei 7.716/1989."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "dh-14",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.4",
+      "topico": "Grupos vulneráveis: marcos legais",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Acerca da proteção de grupos vulneráveis no ordenamento brasileiro, assinale a opção correta.",
+      "alternativas": [
+        "A Convenção sobre os Direitos das Pessoas com Deficiência foi incorporada com equivalência de emenda constitucional.",
+        "O Estatuto da Pessoa Idosa considera idosa a pessoa com idade igual ou superior a 65 anos.",
+        "O ECA considera criança a pessoa até 14 anos de idade incompletos.",
+        "As terras tradicionalmente ocupadas pelos indígenas são de propriedade dos próprios povos indígenas.",
+        "A Convenção sobre os Direitos das Pessoas com Deficiência tem status de lei ordinária."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "CDPD tem status de emenda constitucional (rito do art. 5º, § 3º). Criança: até 12 anos incompletos. Idoso: 60 anos ou mais. Terras indígenas: bens da União.",
+        "raciocinio": "Grupos vulneráveis recebem proteção reforçada porque, na prática, têm mais dificuldade de exercer direitos iguais. Dar status constitucional à convenção sinaliza que a inclusão é compromisso máximo do país.",
+        "pegadinha": "Terras indígenas são da União (art. 20, XI), mas os indígenas têm posse permanente e usufruto exclusivo (art. 231, § 2º). A propriedade da União protege as terras contra venda.",
+        "base": "Decreto 6.949/2009; ECA (Lei 8.069/1990), art. 2º; Lei 10.741/2003, art. 1º; CF/1988, arts. 20, XI, e 231."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "dh-15",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.5.1",
+      "topico": "Dignidade da pessoa humana",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Na Constituição Federal de 1988, a dignidade da pessoa humana está prevista como",
+      "alternativas": [
+        "objetivo fundamental da República (art. 3º).",
+        "princípio das relações internacionais (art. 4º).",
+        "direito social (art. 6º).",
+        "fundamento da República Federativa do Brasil (art. 1º).",
+        "garantia restrita aos brasileiros natos."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Dignidade da pessoa humana é fundamento da República (art. 1º, III) e núcleo de todos os direitos fundamentais.",
+        "raciocinio": "A ideia, de raiz kantiana: a pessoa é um fim em si mesma, nunca um meio ou objeto. Por isso o preso, o suspeito e a vítima têm a mesma dignidade, e o Estado existe para servir às pessoas, não o contrário.",
+        "pegadinha": "Ela não é meta a alcançar (objetivo), é a base. E vale para todo ser humano, inclusive estrangeiros e presos, não só brasileiros.",
+        "base": "CF/1988, art. 1º, III."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "dh-16",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.5.2",
+      "topico": "Lei 13.060/2014: arma de fogo",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um motorista desrespeita bloqueio policial em via pública e foge, sem representar risco imediato de morte ou lesão aos policiais ou a terceiros. Segundo a Lei 13.060/2014, o uso de arma de fogo contra o veículo",
+      "alternativas": [
+        "é legítimo, pois a fuga caracteriza crime.",
+        "não é legítimo, salvo se o ato representar risco de morte ou lesão aos agentes ou a terceiros.",
+        "é legítimo, desde que se mire nos pneus.",
+        "é legítimo após um disparo de advertência.",
+        "depende de autorização do superior hierárquico."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Não é legítimo atirar em pessoa desarmada em fuga sem risco imediato, nem em veículo que fura bloqueio, salvo risco de morte ou lesão a agentes ou terceiros.",
+        "raciocinio": "Arma de fogo pode matar; só se justifica para proteger vida contra ameaça real e imediata. Furar bloqueio, sozinho, não ameaça vidas. Atirar arrisca matar passageiros e pedestres por algo que pode ser resolvido depois.",
+        "pegadinha": "Mirar nos pneus ou dar tiro de advertência continua sendo uso de arma de fogo, sujeito à mesma regra. O que legitima é o risco à vida, não a fuga.",
+        "maisDetalhes": "Princípios da Lei 13.060: legalidade, necessidade, razoabilidade e proporcionalidade. Os órgãos devem priorizar instrumentos de menor potencial ofensivo, desde que não coloquem em risco a integridade do policial. Ferido em ação policial: socorro imediato e comunicação à família (art. 6º).",
+        "base": "Lei 13.060/2014, art. 2º, parágrafo único, II."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "dh-17",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.5.2",
+      "topico": "Decreto 12.341/2024: uso da força",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O Decreto 12.341/2024 disciplina o uso da força e dos instrumentos de menor potencial ofensivo pelos profissionais de segurança pública. NÃO figura entre os princípios previstos nesse decreto o da",
+      "alternativas": [
+        "legalidade.",
+        "precaução.",
+        "proporcionalidade.",
+        "não discriminação.",
+        "discricionariedade."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Princípios do Decreto 12.341/2024: legalidade, precaução, necessidade, proporcionalidade, razoabilidade, responsabilização e não discriminação. Arma de fogo é último recurso.",
+        "raciocinio": "Uso da força é o poder mais perigoso do Estado. Por isso ele é amarrado a critérios objetivos e controláveis, e não ao “gosto” do agente. Precaução significa planejar a operação para reduzir a chance de precisar usar força.",
+        "pegadinha": "Precaução e não discriminação parecem estranhas, mas estão no decreto. A discricionariedade, que daria liberdade ampla ao agente, é justamente o que o decreto quer limitar.",
+        "maisDetalhes": "O decreto adota o uso diferenciado da força: o nível escolhido deve corresponder à ameaça real ou potencial, para minimizar lesões e mortes. Quando resultar ferimento ou morte, deve haver relatório detalhado (art. 3º, § 5º).",
+        "base": "Decreto 12.341/2024, arts. 2º e 3º; Lei 13.060/2014."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "dh-18",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.5.3",
+      "topico": "Tortura por omissão (Lei 9.455)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um policial, responsável pela custódia de presos, presencia colegas torturando um detento e, podendo evitar a conduta, nada faz. Segundo a Lei 9.455/1997, esse policial",
+      "alternativas": [
+        "não comete crime, pois não praticou a violência.",
+        "responde apenas administrativamente.",
+        "comete crime de tortura na forma omissiva, punido com detenção de um a quatro anos.",
+        "comete apenas prevaricação.",
+        "responde pela mesma pena dos executores, com início obrigatório em regime fechado."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Quem se omite diante da tortura, quando tinha o dever de evitá-la ou apurá-la, responde pelo art. 1º, § 2º: detenção de 1 a 4 anos.",
+        "raciocinio": "Quem tem o dever de proteger e se cala vira parte da engrenagem da tortura. A lei pune o omisso, mas com pena menor que a do executor, por ser conduta menos grave que torturar com as próprias mãos.",
+        "pegadinha": "O regime inicial fechado obrigatório (§ 7º) vale para os crimes da lei, salvo a hipótese do § 2º, que é justamente a omissão.",
+        "maisDetalhes": "Pena da tortura comissiva: reclusão de 2 a 8 anos; aumenta de 1/6 a 1/3 se cometida por agente público (§ 4º, I). A condenação acarreta perda do cargo e interdição pelo dobro do prazo da pena (§ 5º). Tortura é inafiançável e insuscetível de graça ou anistia (§ 6º).",
+        "base": "Lei 9.455/1997, art. 1º, §§ 2º, 4º, 5º, 6º e 7º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "dh-19",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.5.3",
+      "topico": "Sistema Nacional de Prevenção à Tortura",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A respeito do Mecanismo Nacional de Prevenção e Combate à Tortura (MNPCT), instituído pela Lei 12.847/2013, assinale a opção correta.",
+      "alternativas": [
+        "É composto por 11 peritos, com mandato de 3 anos, e realiza visitas periódicas e regulares a pessoas privadas de liberdade.",
+        "É órgão do Poder Judiciário, competente para julgar crimes de tortura.",
+        "Seus peritos têm mandato vitalício.",
+        "Atua apenas em estabelecimentos prisionais, excluídos hospitais psiquiátricos e unidades socioeducativas.",
+        "Pode aplicar diretamente sanções penais aos agentes torturadores."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "MNPCT: 11 peritos, mandato fixo de 3 anos (uma recondução), faz visitas periódicas e regulares a locais de privação de liberdade e recomenda medidas.",
+        "raciocinio": "Tortura acontece longe dos olhos. A melhor prevenção é a visita frequente de alguém independente que entra, vê e relata. O mecanismo não pune: recomenda e pode pedir a abertura de processos às autoridades competentes.",
+        "pegadinha": "Privação de liberdade é conceito amplo: inclui hospitais psiquiátricos, instituições socioeducativas, abrigos e outros locais de onde a pessoa não pode sair por vontade própria.",
+        "maisDetalhes": "O Sistema Nacional (SNPCT) é formado pelo Comitê Nacional (CNPCT), pelo Mecanismo Nacional (MNPCT), pelo Conselho Nacional de Política Criminal e Penitenciária e pelo órgão federal do sistema penitenciário. A lei cumpre o Protocolo Facultativo à Convenção da ONU contra a Tortura.",
+        "base": "Lei 12.847/2013, arts. 2º, 3º, 8º e 9º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "dh-20",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.5.4",
+      "topico": "Direitos da pessoa presa",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo a Lei de Execução Penal (Lei 7.210/1984) e a CF/1988, ao condenado e ao preso",
+      "alternativas": [
+        "suspendem-se automaticamente todos os direitos civis.",
+        "não se assegura entrevista reservada com advogado, por razões de segurança.",
+        "não se garante proteção contra sensacionalismo, pois a prisão é ato público.",
+        "são assegurados todos os direitos não atingidos pela sentença ou pela lei, incluindo o respeito à integridade física e moral.",
+        "não se assegura visita de familiares, que é mera concessão do diretor."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "O preso perde apenas o que a sentença ou a lei retiram (sobretudo a liberdade). Mantém os demais direitos, como integridade física e moral, advogado e visitas.",
+        "raciocinio": "A pena é a privação da liberdade, não da humanidade. Tratar mal o preso não está na sentença e ainda dificulta a volta dele à sociedade, que é um dos objetivos da execução penal.",
+        "pegadinha": "Visita, entrevista reservada com advogado e proteção contra sensacionalismo são direitos expressos no art. 41 da LEP, não favores.",
+        "base": "Lei 7.210/1984, arts. 3º, 40 e 41, VIII, IX e X; CF/1988, art. 5º, XLIX."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "dh-21",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.5.5",
+      "topico": "Uso de algemas (SV 11)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo a Súmula Vinculante 11 do STF, o uso de algemas é lícito",
+      "alternativas": [
+        "em toda e qualquer prisão, como medida padrão de segurança.",
+        "em casos de resistência e de fundado receio de fuga ou de perigo à integridade física própria ou alheia, justificada a excepcionalidade por escrito.",
+        "apenas por determinação judicial.",
+        "somente para presos condenados definitivamente.",
+        "apenas para crimes hediondos."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Algema é exceção: só com resistência, fundado receio de fuga ou perigo à integridade física, e sempre com justificativa por escrito.",
+        "raciocinio": "Algemar expõe a pessoa como culpada antes do julgamento e fere a dignidade. Quando há risco real, a segurança prevalece; a justificativa escrita permite controlar se o risco existia mesmo.",
+        "pegadinha": "Não precisa de ordem judicial: o policial decide na hora, mas responde (disciplinar, civil e penalmente) se não justificar, podendo até gerar nulidade da prisão.",
+        "base": "STF, Súmula Vinculante 11."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "dh-22",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.6",
+      "topico": "PNDH-3: eixos orientadores",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O Programa Nacional de Direitos Humanos (PNDH-3), aprovado pelo Decreto 7.037/2009, estrutura-se em seis eixos orientadores, entre os quais se inclui o eixo",
+      "alternativas": [
+        "Defesa Nacional e Soberania Militar.",
+        "Controle Migratório e Proteção de Fronteiras.",
+        "Desenvolvimento Econômico e Livre Mercado.",
+        "Ordem Pública e Segurança Nacional.",
+        "Direito à Memória e à Verdade."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Eixos do PNDH-3: interação Estado-sociedade; desenvolvimento e DH; universalizar direitos; segurança pública, acesso à justiça e combate à violência; educação e cultura em DH; memória e verdade.",
+        "raciocinio": "Um país que não conhece as violações do passado (como as da ditadura) tende a repeti-las. Por isso o programa trata memória e verdade como direito, ao lado da educação em DH, que forma a cultura de proteção.",
+        "pegadinha": "“Segurança Nacional” lembra a doutrina do regime militar; o PNDH-3 fala em segurança pública ligada a acesso à justiça e combate à violência, com foco em direitos.",
+        "base": "Decreto 7.037/2009, art. 2º."
+      },
+      "dificuldade": 2
+    }
+  ]
+}

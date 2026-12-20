@@ -1,0 +1,2084 @@
+{
+  "arquivo": "pcro22-agente",
+  "descricao": "PC-RO 2022 – Agente de Polícia – Conhecimentos Gerais e Específicos (Cebraspe)",
+  "textos": {
+    "T1": {
+      "titulo": "Texto CG1A1-I",
+      "texto": "No meio científico, a imaginação é conhecida como especulação e tratada com certa desconfiança — nas publicações, costuma ser acompanhada de uma advertência obrigatória. Parte da redação de uma pesquisa consiste em limpá-la de voos fantasiosos, de conversa fiada e dos milhares de tentativas e erros que dão origem até mesmo às menores descobertas. Nem todo mundo que lê um estudo quer atravessar muito espalhafato. Ainda, os cientistas precisam parecer confiáveis. Entre sorrateiramente nos bastidores da ciência e talvez você não encontre as pessoas em sua melhor aparência. Mesmo nos bastidores, nas reflexões noturnas que compartilhei com colegas, era incomum entrar em detalhes de como havíamos imaginado — de modo acidental ou deliberado — os organismos que estudamos, fossem eles peixes, bromélias, cipós, fungos ou bactérias. Havia algo embaraçoso em admitir que o emaranhado de nossas conjecturas, fantasias e metáforas sem fundamento pudesse ter ajudado a moldar a nossa pesquisa. Apesar disso, a imaginação faz parte da atividade cotidiana da pesquisa. A ciência não é um exercício de racionalidade a sangue-frio. Os cientistas são – e sempre foram – emocionais, criativos, intuitivos, seres humanos inteiros, lançando perguntas sobre um mundo que não foi feito para ser catalogado e sistematizado. Sempre que eu perguntava o que esses fungos faziam e elaborava estudos para tentar entender seu comportamento, precisava imaginá-los.\n\nMerlin Sheldrake. A trama da vida. Como os fungos constroem o mundo. São Paulo: Fósforo/Ubu Editora, 2021, p. 29 (com adaptações)."
+    },
+    "T2": {
+      "titulo": "Texto CG1A1-II",
+      "texto": "A contínua ampliação das sociedades humanas no interior do universo “físico”, alheio ao homem, contribuiu para estimular um modo de falar que sugere que “sociedade” e “natureza” ocupariam compartimentos separados, impressão esta que foi reforçada pelo desenvolvimento divergente das ciências naturais e das ciências sociais. Todavia, o problema do tempo coloca-se em termos tais que não podemos esperar resolvê-lo, se explorarmos suas dimensões física e social independentemente uma da outra. Se transformarmos em verbo o substantivo “tempo”, constataremos de imediato que não se pode separar inteiramente a determinação temporal dos acontecimentos sociais e a dos acontecimentos físicos. Com o desenvolvimento dos instrumentos de medição do tempo fabricados pelo homem, a determinação do tempo social ganhou autonomia, certamente, em relação à do tempo físico. A relação entre as duas foi se tornando indireta, mas nunca foi totalmente rompida, porquanto não pode sê-lo. Durante muito tempo, foram as necessidades sociais que motivaram a mensuração do tempo dos “corpos celestes”. É fácil mostrar como o desenvolvimento desse segundo tipo de medida foi e continua a ser dependente do desenvolvimento do primeiro tipo, a despeito das influências recíprocas.\n\nNorbert Elias. Sobre o tempo. Rio de Janeiro: Zahar, 1998, p. 38-9 (com adaptações)."
+    },
+    "T3": {
+      "titulo": "Texto CG1A2-I",
+      "texto": "P: “Deus ajuda quem cedo madruga.”\n\nIndicam-se, respectivamente, por X, Y e Z os conjuntos das pessoas para as quais são verdadeiras as afirmações “Deus ajuda essa pessoa”, “essa pessoa cedo madruga” e a afirmação presente em P, sendo os referidos conjuntos supostamente não vazios, e indica-se por C_W S o complementar de S em W."
+    }
+  },
+  "questoes": [
+    {
+      "id": "pcro22-ag-cg-q01",
+      "materia": "portugues",
+      "editalRef": "portugues.1",
+      "topico": "Tese do autor",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 1,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T1",
+      "enunciado": "Assinale a opção em que é corretamente resumida a posição assumida pelo autor na discussão desenvolvida no texto CG1A1-I.",
+      "alternativas": [
+        "transgressão às normas de objetividade das publicações científicas especializadas",
+        "oposição às normas de objetividade nas publicações científicas",
+        "crítica à falta de espaço para a imaginação nas comunicações entre cientistas",
+        "reprovação da racionalidade das práticas científicas",
+        "defesa do lugar da imaginação nas práticas científicas"
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Para achar a posição do autor, veja aonde o texto chega: ele parte da desconfiança e termina defendendo a imaginação.",
+        "raciocinio": "O autor admite que a ciência desconfia da imaginação, mas vira a chave em “Apesar disso”: imaginar faz parte da pesquisa, e ele mesmo precisava imaginar os fungos. É defesa, não ataque às normas.",
+        "pegadinha": "A e B soam críticas, mas o autor não combate nem transgride a objetividade das publicações; só mostra que, nos bastidores, a imaginação está sempre presente."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-cg-q03",
+      "materia": "portugues",
+      "editalRef": "portugues.1",
+      "topico": "Relação lógica entre ideias",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 3,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T1",
+      "enunciado": "No texto CG1A1-I, ao qualificar o mundo estudado pelos cientistas como “um mundo que não foi feito para ser catalogado e sistematizado” (penúltimo período), o autor indica",
+      "alternativas": [
+        "certa distância entre os propósitos da ciência e os propósitos dos cientistas.",
+        "uma consequência da emotividade, criatividade e intuição dos cientistas.",
+        "uma concessão à emotividade dos cientistas.",
+        "uma justificativa para a emotividade, criatividade e intuição dos cientistas.",
+        "a contradição entre a sistematicidade da ciência e a emotividade dos cientistas."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Trecho que explica por que algo é como é funciona como justificativa.",
+        "raciocinio": "Os cientistas são emocionais, criativos e intuitivos porque lidam com um mundo que não cabe em catálogos. É como cozinhar sem receita: se o ingrediente não vem com manual, você precisa improvisar.",
+        "pegadinha": "B inverte a relação: o mundo não catalogável não é consequência da emoção dos cientistas; é a causa que justifica essa postura."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-cg-q04",
+      "materia": "portugues",
+      "editalRef": "portugues.4.2",
+      "topico": "Tempos e modos verbais",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 4,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T1",
+      "enunciado": "Assinale a opção em que as duas formas verbais destacadas do texto CG1A1-I estão conjugadas no mesmo tempo e modo.",
+      "alternativas": [
+        "“quer” (terceiro período) e “parecer” (quarto período)",
+        "“Entre” (quinto período) e “encontre” (quinto período)",
+        "“precisam” (quarto período) e “foram” (penúltimo período)",
+        "“compartilhei” (sexto período) e “foi” (penúltimo período)",
+        "“havíamos imaginado” (sexto período) e “ter ajudado” (sétimo período)"
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "“Compartilhei” e “foi” estão no pretérito perfeito do indicativo: ação concluída no passado.",
+        "raciocinio": "Compare os pares: “quer” é presente e “parecer”, infinitivo; “precisam” é presente e “foram”, pretérito; “havíamos imaginado” é mais-que-perfeito composto e “ter ajudado”, infinitivo composto.",
+        "pegadinha": "B engana pela terminação igual, mas “Entre” é ordem (imperativo) e “encontre”, depois de “talvez”, é hipótese (presente do subjuntivo)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-cg-q05",
+      "materia": "portugues",
+      "editalRef": "portugues.4.1",
+      "topico": "Referenciação e coesão",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 5,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T1",
+      "enunciado": "Considerando as relações coesivas do texto CG1A1-I, assinale a opção correta.",
+      "alternativas": [
+        "No último período, “los”, em “imaginá-los” remete a “estudos”.",
+        "No segundo período, “la”, em “limpá-la”, retoma “imaginação” (primeiro período).",
+        "No sétimo período, o pronome “nossa” indica a relação de posse do autor do texto e de seus colegas com a pesquisa que cada um desenvolve.",
+        "A expressão “Apesar disso” (oitavo período) está empregada em relação a “algo embaraçoso” (sétimo período).",
+        "O segmento “esses fungos” (último período) retoma figuradamente “mundo” (penúltimo período)."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Para testar coesão, troque o pronome pelo termo que ele supostamente retoma e veja se o sentido se mantém.",
+        "raciocinio": "“Nossa pesquisa” vem logo após “nossas conjecturas”: o autor fala por ele e pelos colegas das conversas noturnas, cada um com sua pesquisa. Já “imaginá-los” retoma os fungos, e “limpá-la” retoma a pesquisa.",
+        "pegadinha": "B parece lógica porque o texto trata de imaginação, mas o que se limpa de “voos fantasiosos” é a pesquisa (sua redação), não a imaginação."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-cg-q06",
+      "materia": "portugues",
+      "editalRef": "portugues.2",
+      "topico": "Gênero textual",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 6,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T1",
+      "enunciado": "Pela linguagem empregada no texto CG1A1-I, conclui-se, em relação ao gênero textual, que o fragmento apresentado faz parte de",
+      "alternativas": [
+        "um livro de divulgação científica.",
+        "um livro didático de ciências.",
+        "um artigo científico.",
+        "uma reportagem científica de jornal.",
+        "um relato de memórias de um cientista."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Divulgação científica: cientista explicando ciência ao público leigo, com linguagem acessível, primeira pessoa e até “você”.",
+        "raciocinio": "O texto vem de um livro, usa tom pessoal (“compartilhei”), conversa com o leitor (“talvez você não encontre”) e explica os bastidores da ciência. Um artigo científico seria impessoal e técnico.",
+        "pegadinha": "E atrai pelas lembranças pessoais, mas elas servem para explicar como a ciência funciona; o foco é o tema científico, não a vida do autor."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-cg-q07",
+      "materia": "portugues",
+      "editalRef": "portugues.6.1",
+      "topico": "Sinonímia",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 7,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T1",
+      "enunciado": "A palavra “espalhafato”, empregada no terceiro período do texto CG1A1-I, é sinônima de",
+      "alternativas": [
+        "minúcia.",
+        "titubeio.",
+        "devaneio.",
+        "casualidade.",
+        "alarde."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Espalhafato é barulho, exagero, ostentação: o mesmo que alarde.",
+        "raciocinio": "O leitor de um estudo não quer atravessar a bagunça de tentativas, erros e conversa fiada. Pense numa festa espalhafatosa: muito barulho e exibição, ou seja, alarde.",
+        "pegadinha": "C (devaneio) combina com o tema da imaginação, mas a palavra indica exagero e ruído, não fantasia."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-cg-q08",
+      "materia": "portugues",
+      "editalRef": "portugues.5.5",
+      "topico": "Concordância e infinitivo",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 8,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T1",
+      "enunciado": "Considerando a correção gramatical das substituições propostas para vocábulos e trechos do texto CG1A1-I, julgue os itens seguintes.\nI “dos milhares” (segundo período) por das milhares\nII “parecer” (quarto período) por parecerem\nIII “entrar” (sexto período) por entrarem\nAssinale a opção correta.",
+      "alternativas": [
+        "Nenhum item está certo.",
+        "Apenas o item I está certo.",
+        "Apenas o item II está certo.",
+        "Apenas os itens I e III estão certos.",
+        "Todos os itens estão certos."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Milhar é masculino; infinitivo em locução verbal não varia; e flexionar o infinitivo muda o sujeito.",
+        "raciocinio": "I: “os milhares”, nunca “as milhares”. II: em “precisam parecer” só o auxiliar varia. III: quem entrava em detalhes era o autor com os colegas (“havíamos”); “entrarem” aponta para um “eles” que não existe.",
+        "pegadinha": "III parece certo porque infinitivo flexionado existe, mas aqui, se flexionado, teria de ser “entrarmos”, incluindo o autor."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pcro22-ag-cg-q09",
+      "materia": "portugues",
+      "editalRef": "portugues.1",
+      "topico": "Compreensão de texto",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 9,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T2",
+      "enunciado": "De acordo com o texto CG1A1-II, a interdependência entre as determinações social e física do tempo caracteriza-se como uma hierarquia em posições que se",
+      "alternativas": [
+        "mantêm antes e depois da invenção dos instrumentos de medição, já que são fatores sociais que impulsionam a determinação do tempo físico, e a determinação do tempo social depende ainda menos da do tempo físico ao ser mediada por esses instrumentos.",
+        "invertem conforme duas etapas distintas, já que, antes da invenção dos instrumentos de medição, a determinação do tempo social se subordinava à do tempo físico, mas, após a invenção desses instrumentos, é a determinação do tempo físico que passa a se subordinar à do tempo social.",
+        "invertem conforme duas etapas distintas, já que, antes da invenção dos instrumentos de medição, a determinação do tempo físico se subordinava à do tempo social, mas, após a invenção desses instrumentos, é a determinação do tempo social que passa a se subordinar à do tempo físico.",
+        "mantêm antes e depois da invenção dos instrumentos de medição, já que são os fatores físicos que impulsionam a determinação do tempo social, mas a determinação do tempo social depende menos da do tempo físico ao passar a ser mediada por esses instrumentos.",
+        "mantêm antes e depois da invenção dos instrumentos de medição, já que são fatores sociais que impulsionam a determinação do tempo físico, mas a determinação do tempo físico depende menos da do tempo social ao passar a ser mediada por esses instrumentos."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "No texto, o social sempre comanda: as necessidades sociais movem a medição do tempo físico, antes e depois dos instrumentos.",
+        "raciocinio": "Os instrumentos deram ainda mais autonomia ao tempo social em relação ao físico, e a medição dos astros sempre dependeu das necessidades sociais. A hierarquia não se inverte; só se reforça.",
+        "pegadinha": "B e C falam em inversão, mas o autor diz que a medida física “foi e continua a ser” dependente da social: não há troca de posições."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pcro22-ag-cg-q10",
+      "materia": "portugues",
+      "editalRef": "portugues.1",
+      "topico": "Interpretação de itens",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 10,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T2",
+      "enunciado": "Considerando os sentidos do texto CG1A1-II, julgue os itens a seguir.\nI De acordo com o texto, a impressão de que “sociedade” e “natureza” são compartimentos distintos decorre de divergências entre os postulados das ciências sociais e os das ciências naturais.\nII No terceiro período, o autor emprega a primeira pessoa do plural para incluir o leitor em uma proposta de pensar o “tempo” como um processo em curso, em vez de um objeto imóvel.\nIII Entende-se da leitura do último período que “o primeiro tipo” de medida corresponde à mensuração do tempo físico e “o segundo tipo”, à mensuração do tempo social.\nAssinale a opção correta.",
+      "alternativas": [
+        "Nenhum item está certo.",
+        "Apenas o item II está certo.",
+        "Apenas o item III está certo.",
+        "Apenas os itens I e II estão certos.",
+        "Todos os itens estão certos."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Só II está certo: “Se transformarmos em verbo” convida o leitor a ver o tempo como ação, um processo.",
+        "raciocinio": "I erra a causa: a impressão vem da ampliação das sociedades e só foi reforçada pelas ciências. III inverte: o “segundo tipo” é a medida dos corpos celestes (física); o primeiro, a social.",
+        "pegadinha": "I parece fiel por citar as duas ciências, mas o texto fala em desenvolvimento divergente que reforçou a impressão, não em divergência de postulados como causa."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pcro22-ag-cg-q11",
+      "materia": "portugues",
+      "editalRef": "portugues.5.6",
+      "topico": "Substituição e regência",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 11,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T2",
+      "enunciado": "Assinale a opção em que é gramaticalmente correta a substituição de termo destacado do texto CG1A1-II.",
+      "alternativas": [
+        "“alheio” (primeiro período) por distante",
+        "“contribuiu” (primeiro período) por ajudou",
+        "“constataremos” (terceiro período) por perceberemos",
+        "“dependente” (último período) por subordinado",
+        "“transformarmos” (terceiro período) por transformássemos"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Na substituição, confira a regência do novo termo e a correlação dos tempos verbais.",
+        "raciocinio": "“Constataremos que” vira “perceberemos que” sem mudar nada. Já “alheio ao” pediria “distante do”, “contribuiu para” pediria “ajudou a”, e “dependente do” pediria “subordinado ao”.",
+        "pegadinha": "E troca o futuro do subjuntivo pelo imperfeito (“Se transformássemos”), que não combina com “constataremos”; exigiria “constataríamos”."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-cg-q12",
+      "materia": "portugues",
+      "editalRef": "portugues.6.3",
+      "topico": "Reescrita e colocação pronominal",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 12,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T2",
+      "enunciado": "Assinale a opção em que a proposta de reescrita apresentada para trecho destacado do texto CG1A1-II mantém a correção gramatical e as ideias nele veiculadas.",
+      "alternativas": [
+        "“que não podemos esperar resolvê-lo” (segundo período): que não podemos o esperar resolver",
+        "“foi se tornando indireta” (quinto período): foi tornando-se indireta",
+        "“foram as necessidades sociais que motivaram a mensuração” (sexto período): as necessidades sociais é que motivou a mensuração",
+        "“impressão esta que foi reforçada” (primeiro período): impressão na qual esta foi reforçada",
+        "“se explorarmos suas dimensões física e social” (segundo período): se caso exploramos sua dimensão física e a social"
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Em locução com gerúndio, o pronome pode ficar após o auxiliar ou após o gerúndio: “foi se tornando” = “foi tornando-se”.",
+        "raciocinio": "B só muda a posição do pronome, o que a norma permite. A afasta o pronome do verbo a que se liga, C erra a concordância, D muda o sentido e E junta “se caso” com indicativo.",
+        "pegadinha": "C parece só uma ênfase com “é que”, mas o verbo deve concordar com “as necessidades sociais”: “é que motivaram”."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-cg-q13",
+      "materia": "portugues",
+      "editalRef": "portugues.4.1",
+      "topico": "Conectores",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 13,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T2",
+      "enunciado": "No quinto período do texto CG1A1-II, o conector “porquanto” introduz segmento de sentido",
+      "alternativas": [
+        "concessivo.",
+        "conclusivo.",
+        "opositivo.",
+        "condicional.",
+        "explicativo."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "“Porquanto” = porque, visto que: introduz explicação.",
+        "raciocinio": "A relação nunca foi rompida porque não pode ser rompida. Troque por “pois” e o sentido se mantém: é o motivo da afirmação anterior.",
+        "pegadinha": "A (concessivo) confunde “porquanto” com “conquanto” (= embora). Uma sílaba muda tudo."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-cg-q14",
+      "materia": "portugues",
+      "editalRef": "portugues.5.4",
+      "topico": "Pontuação",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 14,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T2",
+      "enunciado": "Acerca do emprego dos sinais de pontuação no texto CG1A1-II, julgue os itens a seguir.\nI No primeiro período, as aspas são usadas para assinalar que o autor se refere a um conceito particular, pessoal, de universo, sociedade e natureza.\nII O acréscimo de uma vírgula logo após “esta” (primeiro período) comprometeria a correção gramatical do texto.\nIII Estaria mantida a correção gramatical do último período caso fosse inserido um travessão imediatamente depois da forma verbal “foi” e outro imediatamente depois de “ser”.\nAssinale a opção correta.",
+      "alternativas": [
+        "Nenhum item está certo.",
+        "Apenas os itens I e II estão certos.",
+        "Apenas os itens I e III estão certos.",
+        "Apenas os itens II e III estão certos.",
+        "Todos os itens estão certos."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Travessões duplos isolam trecho intercalado; e “impressão esta que” é um bloco que não aceita vírgula no meio.",
+        "raciocinio": "III: “foi — e continua a ser — dependente” isola o acréscimo, como vírgulas fariam. II: a vírgula após “esta” separaria o pronome da oração que o especifica. I erra: as aspas marcam termos de uso especial, não um conceito pessoal.",
+        "pegadinha": "I seduz, mas “universo” nem está entre aspas (está “físico”), e as aspas sinalizam palavras usadas com ressalva, não definição particular do autor."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pcro22-ag-cg-q15",
+      "materia": "portugues",
+      "editalRef": "portugues.6.2",
+      "topico": "Substituição de expressão",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 15,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T2",
+      "enunciado": "Assinale a opção em que é apresentada proposta de reescrita gramaticalmente correta e coerente para o trecho “a despeito das influências recíprocas”, no último período do texto CG1A1-II.",
+      "alternativas": [
+        "não obstante as influências recíprocas",
+        "malgrado às influências recíprocas",
+        "independentes da reciprocidade das influências",
+        "ressalvado a reciprocidade das influências",
+        "embora hajam influências recíprocas"
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "“A despeito de” = apesar de = não obstante: ideia de concessão.",
+        "raciocinio": "“Não obstante as influências recíprocas” mantém o sentido concessivo e a estrutura. As demais erram: crase indevida, concordâncias trocadas ou “haver” existencial no plural.",
+        "pegadinha": "E soa natural, mas “haver” no sentido de existir é impessoal: “embora haja influências”, nunca “hajam”."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-cg-q16",
+      "materia": "matematica",
+      "editalRef": "matematica.11.5",
+      "topico": "Condicional e conjuntos",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 16,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T3",
+      "enunciado": "Assinale a opção em que é corretamente apresentada a relação determinada, no texto CG1A2-I, pela proposição P sobre os conjuntos X e Y.",
+      "alternativas": [
+        "X ∩ Y = { }",
+        "X ⊂ Y",
+        "Y ⊂ X",
+        "X ∪ Y = Z",
+        "C_Z Y ⊂ C_Z X"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "“Deus ajuda quem cedo madruga” = todo madrugador é ajudado: os que madrugam (Y) estão dentro dos ajudados (X).",
+        "raciocinio": "É um “se madruga, então é ajudado”. Todo “se p, então q” vira inclusão: o conjunto de p dentro do de q. Como “todo gato é mamífero”: gatos ⊂ mamíferos.",
+        "pegadinha": "B inverte: a frase não diz que todo ajudado madruga. Deus pode ajudar também quem dorme até tarde."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-cg-q17",
+      "materia": "matematica",
+      "editalRef": "matematica.11.3",
+      "topico": "Equivalências do condicional",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 17,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T3",
+      "enunciado": "Considerando que, no texto CG1A2-I, João seja uma das pessoas que compõem o conjunto Z, assinale a opção em que a proposição apresentada pode ser falsa.",
+      "alternativas": [
+        "Se Deus não o ajuda, João não madruga cedo.",
+        "Se João cedo madruga, Deus o ajuda.",
+        "João cedo madruga, ou Deus não o ajuda.",
+        "Ou João cedo madruga, ou João não madruga cedo.",
+        "João não madruga cedo, ou Deus o ajuda."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Se P vale para João (madruga → é ajudado), só pode falhar a frase que não seja equivalente a P nem tautologia.",
+        "raciocinio": "A é a contrapositiva de P; B é o próprio P; E é P escrita com “ou” (¬p ∨ q); D é sempre verdadeira. C equivale a “se Deus o ajuda, ele madruga”, a recíproca, que pode falhar.",
+        "pegadinha": "C parece E, mas troca os lados: “madruga ou não é ajudado” é a recíproca de P, e recíproca não é garantida."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-cg-q18",
+      "materia": "matematica",
+      "editalRef": "matematica.11.1",
+      "topico": "Negação de proposição",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 18,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Assinale a opção em que é expressa corretamente a negação da proposição “Ser uma pessoa boa já é o suficiente.”.",
+      "alternativas": [
+        "Não ser uma pessoa boa já não é o suficiente.",
+        "Não ser uma pessoa boa já é o suficiente.",
+        "Ser uma pessoa boa já não é o suficiente.",
+        "Não ser uma pessoa ruim já é o suficiente.",
+        "Ser uma pessoa ruim já é o suficiente."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Para negar uma proposição simples, negue o verbo principal: “é” vira “não é”.",
+        "raciocinio": "A frase diz que ser bom basta. A negação diz que ser bom não basta. O sujeito (“ser uma pessoa boa”) continua igual; só o predicado é negado.",
+        "pegadinha": "A e B mexem no sujeito (“não ser boa”), criando outra afirmação. Negar “ser bom basta” não é falar de quem não é bom."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-cg-q20",
+      "materia": "matematica",
+      "editalRef": "matematica.8",
+      "topico": "Progressão aritmética",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 20,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Ao investigar um possível crime de parcelamento irregular de terras, um agente de polícia identificou o seguinte padrão no comportamento do suspeito: este vendeu um lote por dia na primeira semana, três lotes por dia na segunda, cinco lotes por dia na terceira, seguindo esse mesmo padrão até o fim da quinta semana, quando então foi preso em flagrante.\nNessa situação hipotética, supondo-se que tenham sido vendidos lotes todos os dias durante esse período, o total de lotes vendidos foi de",
+      "alternativas": [
+        "175.",
+        "25.",
+        "125.",
+        "63.",
+        "35."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Os lotes por dia seguem a PA dos ímpares (1, 3, 5, 7, 9); depois multiplique pelos 7 dias de cada semana.",
+        "raciocinio": "Soma diária das 5 semanas: 1 + 3 + 5 + 7 + 9 = 25 (soma dos n primeiros ímpares = n²). Cada semana tem 7 dias: 25 × 7 = 175 lotes.",
+        "pegadinha": "B (25) esquece que cada valor é por dia, não por semana: conta só um dia de cada semana."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q31",
+      "materia": "estatistica",
+      "editalRef": "estatistica.1",
+      "topico": "Moda",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 31,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "[Figura: gráfico de pontos ligados por linha tracejada, com t (1 a 7) no eixo horizontal e X no eixo vertical. Valores: t = 1 → X = 0; t = 2 → X = 1; t = 3 → X = 3; t = 4 → X = 2; t = 5 → X = 1; t = 6 → X = 1; t = 7 → X = 0.]\nConforme a figura precedente, que mostra os valores da variável X obtidos em uma amostra de tamanho n = 7, tem-se que a moda de X é igual a",
+      "alternativas": [
+        "0.",
+        "1.",
+        "1,5.",
+        "3.",
+        "2."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Moda é o valor que mais se repete na amostra.",
+        "raciocinio": "Os valores de X são 0, 1, 3, 2, 1, 1, 0. O 1 aparece três vezes; o 0, duas. O eixo t só indica a ordem das observações.",
+        "pegadinha": "D (3) é o pico do gráfico, mas o maior valor não é a moda. Moda é frequência, não altura."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q32",
+      "materia": "estatistica",
+      "editalRef": "estatistica.3.1",
+      "topico": "Variância da proporção amostral",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 32,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Para a estimação de uma proporção p por meio de amostragem aleatória simples (com reposição) de tamanho n = 100, considere que o estimador dessa proporção seja p̂ = T/100, em que T representa uma soma de valores 1 (sucessos) ou 0 (fracassos). Se a estimativa da variância de p̂ for igual a 0,0025, então p̂ será igual a",
+      "alternativas": [
+        "0,95.",
+        "0,05.",
+        "0,25.",
+        "0,50.",
+        "0,75."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "A variância estimada da proporção amostral é p̂(1 − p̂)/n.",
+        "raciocinio": "0,0025 = p̂(1 − p̂)/100, logo p̂(1 − p̂) = 0,25. Esse produto só chega a 0,25 quando p̂ = 0,5, que é o máximo da parábola p(1 − p).",
+        "pegadinha": "C (0,25) é o valor de p̂(1 − p̂), não de p̂. Faltou o último passo."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q33",
+      "materia": "estatistica",
+      "editalRef": "estatistica.1",
+      "topico": "Média e mediana",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 33,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A figura que representa a distribuição de uma variável X com média amostral e mediana amostral iguais a 3 é\n[Cada opção é um gráfico de barras de frequência relativa para X = 1, 2, 3 e 4.]",
+      "alternativas": [
+        "[Gráfico] X = 1: 0,25; X = 2: 0,25; X = 3: 0,25; X = 4: 0,25.",
+        "[Gráfico] X = 1: 0,1; X = 2: 0,3; X = 3: 0,4; X = 4: 0,2.",
+        "[Gráfico] X = 1: 0,4; X = 2: 0,3; X = 3: 0,2; X = 4: 0,1.",
+        "[Gráfico] X = 1: 0,1; X = 2: 0,4; X = 3: 0,3; X = 4: 0,2.",
+        "[Gráfico] X = 1: 0,1; X = 2: 0,2; X = 3: 0,3; X = 4: 0,4."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Média = soma de valor × frequência relativa; mediana = valor em que a frequência acumulada passa de 50%.",
+        "raciocinio": "Em E: média = 1(0,1) + 2(0,2) + 3(0,3) + 4(0,4) = 3; acumulada: 0,1; 0,3; 0,6, que passa de 0,5 no 3. Média e mediana iguais a 3.",
+        "pegadinha": "B tem mediana 3 (acumulada 0,1; 0,4; 0,8), mas média 2,7. As duas medidas precisam dar 3."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q34",
+      "materia": "estatistica",
+      "editalRef": "estatistica.2.2",
+      "topico": "Probabilidade total",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 34,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Um andarilho pode chegar a determinado destino (C) partindo de uma origem A ou B. A probabilidade de ele chegar em C a partir de A é representada pela probabilidade condicional P(C|A) = 0,3, enquanto a probabilidade de ele chegar em C a partir de B é representada pela probabilidade condicional P(C|B) = 0,2.\nConsiderando-se a situação hipotética apresentada, e ainda que P(A) = P(B) = 0,5, é correto afirmar que P(C) é igual a",
+      "alternativas": [
+        "0,25.",
+        "0,30.",
+        "1,00.",
+        "0,50.",
+        "0,75."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Probabilidade total: P(C) = P(C|A)·P(A) + P(C|B)·P(B).",
+        "raciocinio": "0,3 × 0,5 + 0,2 × 0,5 = 0,15 + 0,10 = 0,25. É uma média das chances de cada caminho, pesada pela chance de cada origem.",
+        "pegadinha": "D (0,50) soma 0,3 + 0,2 sem ponderar pelos 50% de cada origem."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q35",
+      "materia": "estatistica",
+      "editalRef": "estatistica.3.1",
+      "topico": "Erro padrão da média",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 35,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Caso uma amostra aleatória simples (com reposição) de tamanho n = 400 seja retirada de uma população com média desconhecida e desvio padrão 6, então o erro padrão da média amostral será igual a",
+      "alternativas": [
+        "6.",
+        "0,3.",
+        "1,8.",
+        "1.",
+        "0,9."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Erro padrão da média = desvio padrão ÷ √n.",
+        "raciocinio": "√400 = 20; 6 ÷ 20 = 0,3. Quanto maior a amostra, mais a média amostral se concentra perto da média real.",
+        "pegadinha": "A (6) é o desvio padrão da população, não o da média amostral."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q36",
+      "materia": "informatica",
+      "editalRef": "informatica.3.4",
+      "topico": "Firewall e DMZ",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 36,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "O dispositivo utilizado para se criar uma DMZ (zona desmilitarizada) e para se oferecer mais segurança ao ambiente de rede é chamado de",
+      "alternativas": [
+        "firewall.",
+        "antivírus.",
+        "arpanet.",
+        ".mil.",
+        "servidor."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "DMZ é uma sub-rede isolada por firewall entre a internet e a rede interna.",
+        "raciocinio": "Servidores expostos (web, e-mail) ficam na DMZ, como a recepção de um prédio: visitantes entram ali, mas o firewall barra o acesso às salas internas.",
+        "pegadinha": "E (servidor) é o que costuma ficar dentro da DMZ, não o dispositivo que a cria."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q37",
+      "materia": "informatica",
+      "editalRef": "informatica.5.4",
+      "topico": "Ransomware",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 37,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Um tipo de malware que, ao infectar um computador, pode tanto criptografar dados de arquivos individuais quanto corromper algumas funções básicas do computador, realizando uma extorsão cuja recuperação é feita mediante algum tipo de resgate, é o",
+      "alternativas": [
+        "backdoor.",
+        "rootkit.",
+        "screenlogger.",
+        "ransomware.",
+        "spyware."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Ransomware sequestra dados ou o sistema e exige resgate.",
+        "raciocinio": "Ele criptografa arquivos ou trava funções do computador e cobra, em geral em criptomoeda, pela liberação. Extorsão + resgate = ransom (resgate, em inglês).",
+        "pegadinha": "B (rootkit) também mexe no sistema, mas seu objetivo é se esconder e manter acesso, não cobrar resgate."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q38",
+      "materia": "informatica",
+      "editalRef": "informatica.1.2",
+      "topico": "Compartilhar no Explorador",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 38,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "No Explorador de Arquivos do Windows, a opção que permite disponibilizar um arquivo na nuvem para um usuário, seja por meio do seu endereço de email ou envio do link de acesso ao arquivo, é",
+      "alternativas": [
+        "Exibir online.",
+        "Compartilhar.",
+        "Conceder acesso a.",
+        "Abrir com.",
+        "Enviar para."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "No Explorador, “Compartilhar” (com o OneDrive) envia convite por e-mail ou gera link para outra pessoa acessar o arquivo.",
+        "raciocinio": "Clique com o botão direito no arquivo do OneDrive, escolha Compartilhar e informe o e-mail ou copie o link. É como mandar a chave da sala, em vez de carregar a sala inteira.",
+        "pegadinha": "C (Conceder acesso a) trata de permissões para usuários da rede local, não de envio de link ou e-mail pela nuvem."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q40",
+      "materia": "informatica",
+      "editalRef": "informatica.2.1",
+      "topico": "Orientação da página",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 40,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "No MS Word, a orientação da página é um recurso de configuração de página adequado para permitir alternância entre os modos",
+      "alternativas": [
+        "recuo e espaçamento.",
+        "cabeçalho e rodapé.",
+        "A4 e carta.",
+        "linha e coluna.",
+        "retrato e paisagem."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Orientação da página: retrato (em pé) ou paisagem (deitada).",
+        "raciocinio": "Fica em Layout > Orientação. Pense na foto: retrato é vertical; paisagem é horizontal.",
+        "pegadinha": "C (A4 e carta) são opções de Tamanho do papel, outro botão da mesma guia Layout."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q41",
+      "materia": "informatica",
+      "editalRef": "informatica.2.1",
+      "topico": "Controlar alterações",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 41,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Ao se revisar um texto no MS Word, é possível realizar alterações no texto e na formatação do documento de modo que tais mudanças fiquem visíveis para fins de rastreamento. Tal recurso chama-se",
+      "alternativas": [
+        "Salvar como.",
+        "Marcação Simples.",
+        "Mostrar Comentários.",
+        "Ortografia e Gramática.",
+        "Comparar."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "O rastreamento é feito por Controlar Alterações; “Marcação Simples” é um dos modos de exibir essas marcas.",
+        "raciocinio": "Na guia Revisão, grupo Controle, você liga Controlar Alterações e escolhe a exibição: Marcação Simples, Todas as Marcações, Sem Marcações ou Original. Das opções, só essa pertence ao rastreamento.",
+        "pegadinha": "E (Comparar) gera um terceiro documento com as diferenças entre duas versões prontas; não registra alterações enquanto você revisa.",
+        "maisDetalhes": "A banca chamou de “Marcação Simples” o recurso que, a rigor, se chama Controlar Alterações; Marcação Simples é o modo de exibição padrão das alterações controladas. Na prova, procure a opção ligada ao grupo Controle da guia Revisão."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q42",
+      "materia": "informatica",
+      "editalRef": "informatica.2.1",
+      "topico": "Botão Bordas",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 42,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "[Figura: faixa de opções do Word, guia Página Inicial.]\nNo MS Word, o botão [ícone: quadrado de linhas pontilhadas com a linha inferior contínua, seguido de seta de menu] indica o comando destinado a",
+      "alternativas": [
+        "alterar espaçamento de linha e parágrafo.",
+        "adicionar uma tabela.",
+        "ajustar layout de colunas.",
+        "definir margens personalizadas.",
+        "adicionar ou remover bordas."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "O quadrado pontilhado com uma linha cheia é o botão Bordas, no grupo Parágrafo da Página Inicial.",
+        "raciocinio": "A linha contínua mostra qual borda será aplicada (no caso, a inferior); a seta abre a lista para escolher outras bordas ou remover todas.",
+        "pegadinha": "B (adicionar tabela) tem ícone de grade parecido, mas fica na guia Inserir, não na Página Inicial."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q43",
+      "materia": "informatica",
+      "editalRef": "informatica.2.1",
+      "topico": "Cor do Realce do Texto",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 43,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "No MS Word, o botão [ícone: letras “ab” com uma caneta inclinada e uma barra colorida embaixo, seguido de seta de menu] da barra de ferramentas permite o uso do recurso",
+      "alternativas": [
+        "Sublinhado.",
+        "Cor da Fonte.",
+        "Efeitos de Texto e Tipografia.",
+        "Limpar Toda Formatação.",
+        "Cor do Realce do Texto."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "“ab” com caneta e barra colorida = Cor do Realce do Texto, o marca-texto do Word.",
+        "raciocinio": "A barra embaixo mostra a cor atual (amarelo por padrão), e a seta escolhe outra. Funciona como passar marca-texto no papel: pinta o fundo atrás das letras.",
+        "pegadinha": "B (Cor da Fonte) é o “A” com barra colorida: muda a cor das letras, não o fundo."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q45",
+      "materia": "informatica",
+      "editalRef": "informatica.3.5",
+      "topico": "Histórico de Arquivos",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 45,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "No MS Windows, uma das opções para se fazer o backup apenas das pastas e arquivos selecionados pelo usuário, indicando-se a periodicidade e o período de disponibilidade do backup, é chamada de",
+      "alternativas": [
+        "Fazer o backup de arquivos no OneDrive.",
+        "Fazer backup usando Histórico de arquivos.",
+        "Fazer backup agora.",
+        "Fazer backup em uma unidade diferente.",
+        "Restaurar arquivos de um backup atual."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "O Histórico de Arquivos copia periodicamente as pastas escolhidas e guarda versões pelo tempo que você definir.",
+        "raciocinio": "Você indica as pastas, a frequência (por exemplo, a cada hora) e por quanto tempo manter as cópias. É uma máquina do tempo para seus arquivos, gravada em outra unidade.",
+        "pegadinha": "A (OneDrive) sincroniza pastas com a nuvem, mas não oferece essa escolha de periodicidade e prazo de retenção do backup."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q54",
+      "materia": "administrativo",
+      "editalRef": "administrativo.8.2",
+      "topico": "Autarquias especiais",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 54,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A Agência Nacional de Cinema (ANCINE) e o Banco Central do Brasil (BACEN) são entes",
+      "alternativas": [
+        "da administração direta.",
+        "da administração funcional e indireta, respectivamente.",
+        "da administração funcional.",
+        "da administração indireta.",
+        "da administração direta e indireta, respectivamente."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Agências reguladoras e o Banco Central são autarquias de regime especial: administração indireta.",
+        "raciocinio": "Autarquia é pessoa jurídica de direito público criada por lei, com autonomia e fora da estrutura dos ministérios. A ANCINE regula o cinema; o BACEN cuida da moeda. Ambos são indiretos.",
+        "pegadinha": "E acerta o BACEN, mas põe a ANCINE na administração direta. Agência reguladora é autarquia, nunca órgão da direta.",
+        "base": "MP 2.228-1/2001, art. 5º (ANCINE); LC 179/2021, art. 6º (BACEN)"
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q55",
+      "materia": "administrativo",
+      "editalRef": "administrativo.11",
+      "topico": "Abrangência da Lei 14.133",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 55,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Julgue os próximos itens, de acordo com o que prevê a Lei n.º 14.133/2021 (nova Lei de Licitações e Contratos), que rege a administração de recursos materiais no setor público e estabelece as normas para aquisição de bens e serviços necessários à prestação de serviços públicos no Brasil.\nI As determinações da Lei n.º 14.133/2021 se aplicam sempre que houver uso de recursos públicos por órgãos da administração direta, indireta, fundacional e por sociedades de economia mista.\nII As determinações da Lei n.º 14.133/2021 abrangem os fundos especiais e demais entidades sujeitas a controle direto ou indireto da administração pública.\nIII As determinações da Lei n.º 14.133/2021 abrangem os órgãos do Poder Judiciário dos estados e municípios quando no desempenho de função administrativa.\nAssinale a opção correta.",
+      "alternativas": [
+        "Apenas o item I está certo.",
+        "Apenas os itens I e III estão certos.",
+        "Apenas os itens I e II estão certos.",
+        "Apenas os itens II e III estão certos.",
+        "Todos os itens estão certos."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "A Lei 14.133 alcança fundos especiais e entidades controladas, mas exclui as estatais (empresas públicas e sociedades de economia mista).",
+        "raciocinio": "I erra ao incluir sociedades de economia mista: elas seguem a Lei 13.303/2016. II repete o art. 1º, II. III foi aceito pela banca: Judiciário em função administrativa (licitar, contratar) segue a lei.",
+        "pegadinha": "I parece completo por falar em “recursos públicos”, mas o art. 1º, § 1º, tira expressamente as estatais do alcance da lei.",
+        "maisDetalhes": "Ressalva: o art. 1º, I, cita o Judiciário da União, dos Estados e do DF e, nos Municípios, só o Legislativo (municípios não têm Poder Judiciário). Mesmo assim, a banca manteve o item III como certo no gabarito definitivo, pela ideia central: órgão judiciário em função administrativa segue a Lei 14.133. Na prova, julgue pelo núcleo do item e pela exclusão das estatais.",
+        "base": "Lei 14.133/2021, art. 1º, I e II, e § 1º"
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pcro22-ag-ce-q56",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.11",
+      "topico": "Características qualitativas",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 56,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "As características qualitativas fundamentais de informações financeiras úteis são",
+      "alternativas": [
+        "a relevância e a representação fidedigna.",
+        "a comparabilidade e a verificabilidade.",
+        "a tempestividade e a compreensibilidade.",
+        "a consistência e a confiabilidade.",
+        "a materialidade e o custo-benefício."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "As fundamentais são duas: relevância e representação fidedigna. As outras são de melhoria.",
+        "raciocinio": "Sem ser relevante e fiel à realidade, a informação não serve. Comparabilidade, verificabilidade, tempestividade e compreensibilidade são o acabamento: melhoram uma informação que já é útil.",
+        "pegadinha": "B e C listam as quatro características de melhoria; parecem fundamentais, mas só refinam a informação.",
+        "base": "CPC 00 (R2) – Estrutura Conceitual (NBC TG Estrutura Conceitual), itens 2.5 e 2.23"
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q57",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.2",
+      "topico": "Situação líquida",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 57,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "fornecedores 22.000\nativo imobilizado 35.000\ncaixa e equivalentes de caixa 10.000\ndepreciação acumulada 4.000\nestoques 24.000\nempréstimos a pagar no longo prazo 30.000\nConsiderando que as informações (em reais) acima se refiram ao primeiro exercício financeiro de determinada entidade, assinale a opção em que é apresentado corretamente o valor da situação líquida patrimonial desse período.",
+      "alternativas": [
+        "negativa em R$ 11.000,00",
+        "negativa em R$ 7.000,00",
+        "positiva em R$ 7.000,00",
+        "positiva em R$ 13.000,00",
+        "positiva em R$ 17.000,00"
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Situação líquida = Ativo − Passivo exigível; depreciação acumulada reduz o ativo.",
+        "raciocinio": "Ativo: 35.000 − 4.000 + 10.000 + 24.000 = 65.000. Passivo: 22.000 + 30.000 = 52.000. Situação líquida: 65.000 − 52.000 = 13.000, positiva.",
+        "pegadinha": "E (17.000) esquece a depreciação acumulada, conta redutora que diminui o imobilizado."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q58",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.3",
+      "topico": "Fato permutativo",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 58,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Assinale a opção em que o fato administrativo apresentado corresponde ao conceito de fato administrativo permutativo.",
+      "alternativas": [
+        "venda de equipamento com desconto",
+        "prestação de serviços com recebimento à vista",
+        "recebimento de bem em doação",
+        "pagamento de fornecedores",
+        "baixa de bem inservível"
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Fato permutativo troca elementos patrimoniais sem alterar o patrimônio líquido.",
+        "raciocinio": "Pagar fornecedor: sai dinheiro do caixa (ativo −) e some a dívida (passivo −) no mesmo valor. O PL fica igual, como trocar uma nota de 50 por duas de 20 e uma de 10.",
+        "pegadinha": "B (serviço à vista) parece troca, mas gera receita e aumenta o PL: é fato modificativo aumentativo."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q59",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.4",
+      "topico": "Natureza das contas",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 59,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Considerando os conceitos de débitos e créditos das contas contábeis, assinale a opção em que todas as contas contábeis relacionadas são de natureza credora.",
+      "alternativas": [
+        "caixa e equivalentes de caixa; contas a receber; máquinas e equipamentos",
+        "despesas com salários; máquinas e equipamentos; receita de vendas",
+        "contas a receber; empréstimos a pagar; salários a pagar",
+        "empréstimos a pagar; salários a pagar; receita de vendas",
+        "caixa e equivalentes de caixa; despesas com salários; empréstimos a pagar"
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Passivo, PL e receitas têm natureza credora; ativo e despesas, devedora.",
+        "raciocinio": "Empréstimos e salários a pagar são obrigações (passivo), e receita de vendas aumenta o PL: todas credoras. Crédito mostra a origem dos recursos; débito, a aplicação.",
+        "pegadinha": "C inclui “contas a receber”, que é direito da empresa (ativo), logo devedora, apesar de vir junto com obrigações."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q60",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.5",
+      "topico": "Plano de contas",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 60,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Assinale a opção que apresenta corretamente a classificação das contas especificadas em relação ao plano de contas.",
+      "alternativas": [
+        "despesas de pessoal: resultado; imóveis: ativo; receita de vendas: resultado; fornecedores: passivo; caixa e equivalentes de caixa: ativo.",
+        "despesas de pessoal: ativo; imóveis: ativo; receita de vendas: resultado; fornecedores: passivo; caixa e equivalentes de caixa: resultado.",
+        "despesas de pessoal: resultado; imóveis: passivo; receita de vendas: resultado; fornecedores: ativo; caixa e equivalentes de caixa: passivo.",
+        "despesas de pessoal: passivo; imóveis: resultado; receita de vendas: ativo; fornecedores: passivo; caixa e equivalentes de caixa: ativo.",
+        "despesas de pessoal: ativo; imóveis: ativo; receita de vendas: passivo; fornecedores: passivo; caixa e equivalentes de caixa: resultado."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Bens e direitos são ativo; obrigações são passivo; receitas e despesas são contas de resultado.",
+        "raciocinio": "Imóveis e caixa: ativo. Fornecedores: passivo (dívida). Despesas de pessoal e receita de vendas: resultado, apuradas na DRE e encerradas no fim do exercício.",
+        "pegadinha": "B e E põem despesas no ativo porque “sai” dinheiro, mas despesa consumida é resultado, não bem nem direito."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q61",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.6",
+      "topico": "Lançamento de compra à vista",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 61,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "No que diz respeito ao registro contábil de uma compra de veículo à vista, é correto afirmar que uma conta de",
+      "alternativas": [
+        "ativo será debitada e uma conta de passivo será creditada.",
+        "ativo será debitada e uma conta de ativo será creditada.",
+        "passivo será debitada e uma conta de resultado será creditada.",
+        "resultado será debitada e uma conta de passivo será creditada.",
+        "resultado será debitada e uma conta de ativo será creditada."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Compra à vista de bem: debita o bem (ativo +) e credita o caixa (ativo −).",
+        "raciocinio": "Entra um veículo, sai dinheiro: troca dentro do próprio ativo. Débito em Veículos (imobilizado) e crédito em Caixa ou Bancos, sem mexer em passivo nem resultado.",
+        "pegadinha": "A descreve compra a prazo: aí sim surge uma obrigação (passivo creditado). À vista não há dívida."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q62",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.6",
+      "topico": "Conciliação bancária",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 62,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Ao realizar a conciliação bancária, o profissional contábil verificou que o extrato bancário da conta corrente da empresa X apresentava um saldo de R$ 9.200,00 enquanto a razão contábil, na mesma data, apresentava um saldo de R$ 6.450,00, tendo sido necessários os seguintes ajustes:\n1 cobrança de despesa bancária de R$ 100,00 pelo banco, ainda não contabilizada;\n2 emissão de cheque já contabilizado pela empresa no valor de R$ 1.400,00, ainda não sacado pelo favorecido; e\n3 depósito de PIX à vista em favor da empresa no valor de R$ 1.450,00, ainda não contabilizado.\nNessa situação, o valor em conta corrente após a conciliação bancária efetuada seria de",
+      "alternativas": [
+        "R$ 2.750,00.",
+        "R$ 6.350,00.",
+        "R$ 6.450,00.",
+        "R$ 7.800,00.",
+        "R$ 7.900,00."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Na conciliação, ajuste cada lado com o que ele ainda não registrou; os dois devem chegar ao mesmo saldo.",
+        "raciocinio": "Banco: 9.200 − 1.400 (cheque ainda não sacado) = 7.800. Empresa: 6.450 − 100 (tarifa) + 1.450 (PIX) = 7.800. Saldo conciliado: R$ 7.800,00.",
+        "pegadinha": "E (7.900) esquece a tarifa bancária de R$ 100, que a empresa ainda precisa lançar."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q63",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.9",
+      "topico": "Ativo não circulante",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 63,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "De acordo com o disposto no Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis, o ativo não circulante, na composição do balanço patrimonial, deve ser subdividido em",
+      "alternativas": [
+        "bens de infraestrutura, bens ambientais e bens culturais.",
+        "bens próprios, bens de terceiros e bens a classificar.",
+        "realizável a longo prazo, investimentos, imobilizado e intangível.",
+        "móveis, imóveis, tangíveis e intangíveis.",
+        "bens de uso administrativo, bens de uso comum e bens de uso especial."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Ativo não circulante = realizável a longo prazo + investimentos + imobilizado + intangível.",
+        "raciocinio": "É a divisão da Lei 6.404/1976, seguida pelo CPC 26. Dica de memória: “RLP + 3 I”: realizável a longo prazo, investimentos, imobilizado e intangível.",
+        "pegadinha": "A e E trazem classificações de bens públicos (uso comum, especial, infraestrutura), que não dividem o balanço de uma entidade empresarial.",
+        "base": "Lei 6.404/1976, art. 178, § 1º, II; CPC 26"
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q64",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.10",
+      "topico": "Apuração do resultado",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 64,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Os seguintes eventos foram contabilizados na demonstração de resultado da empresa Y em determinado exercício financeiro:\n1 receita de vendas R$ 40.000,00;\n2 despesas de pessoal R$ 32.000,00;\n3 descontos recebidos R$ 2.000,00;\n4 recebimento de bem em doação R$ 28.000,00;\n5 despesas de água, luz e telefone R$ 6.000,00; e\n6 baixa de bem inservível R$ 14.000,00.\nNessa situação, o resultado no referido exercício indica",
+      "alternativas": [
+        "prejuízo de R$ 10.000,00.",
+        "lucro de R$ 2.000,00.",
+        "lucro de R$ 4.000,00.",
+        "lucro de R$ 8.000,00.",
+        "lucro de R$ 18.000,00."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Resultado = receitas e ganhos − despesas e perdas do período.",
+        "raciocinio": "Receitas: 40.000 + 2.000 (descontos recebidos) + 28.000 (doação) = 70.000. Despesas: 32.000 + 6.000 + 14.000 (baixa) = 52.000. Lucro de R$ 18.000,00.",
+        "pegadinha": "A (prejuízo de 10.000) ignora a doação recebida, que é ganho e entra no resultado."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q66",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.4",
+      "topico": "Hipóteses de prisão preventiva",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 66,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A prisão preventiva será admitida",
+      "alternativas": [
+        "se houver dúvida sobre a identidade civil do suspeito ou quando este não fornecer elementos suficientes para esclarecê-la.",
+        "nos crimes dolosos ou culposos punidos com pena privativa de liberdade máxima superior a quatro anos.",
+        "pelo prazo máximo de cinco dias, prorrogável por igual período, em caso de extrema e comprovada necessidade.",
+        "nos crimes punidos com reclusão, podendo ser decretada de ofício pelo juiz.",
+        "nos crimes elencados em rol taxativo, durante o inquérito policial e no curso da ação penal."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Dúvida sobre a identidade civil autoriza preventiva, com soltura assim que a pessoa for identificada.",
+        "raciocinio": "O CPP admite a preventiva quando a pessoa não se identifica ou não dá elementos para isso, mas manda soltá-la logo após a identificação, salvo outro motivo. É prisão a serviço da identificação.",
+        "pegadinha": "B inclui crimes culposos, mas o art. 313, I, só fala em dolosos com pena máxima acima de 4 anos. C e E descrevem a prisão temporária.",
+        "maisDetalhes": "D erra duas vezes: não basta ser crime de reclusão, e o juiz não decreta preventiva de ofício desde a Lei 13.964/2019 (CPP, art. 311). Em 2026, as Leis 15.358 e 15.487 acrescentaram incisos ao art. 313 (organização criminosa ultraviolenta ou milícia; crimes sexuais contra criança ou adolescente), sem mudar o gabarito.",
+        "base": "CPP, art. 313, § 1º"
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q67",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.4",
+      "topico": "Flagrante presumido",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 67,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Assinale a opção correta com relação à prisão em flagrante.",
+      "alternativas": [
+        "O flagrante ilegal pode ser convertido em prisão preventiva.",
+        "As infrações penais permanentes não admitem prisão em flagrante.",
+        "A pessoa encontrada, logo depois do fato, com objetos que façam presumir ser ela autora da infração, pode ser considerada como em situação de flagrância.",
+        "O auto de prisão em flagrante será encaminhado ao juiz, e, no mesmo dia em que efetuada sua prisão, serão comunicados o Ministério Público, a Defensoria Pública, a família ou a pessoa indicada pelo flagranteado.",
+        "O flagrante após perseguição do autor é legal, desde que não seja efetuado depois de ultrapassadas vinte e quatro horas da infração penal."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Flagrante presumido: encontrado logo depois com instrumentos, armas ou objetos que façam presumir a autoria.",
+        "raciocinio": "O art. 302 traz quatro situações: está cometendo, acabou de cometer, é perseguido logo após, ou é encontrado logo depois com objetos do crime. C é exatamente a última.",
+        "pegadinha": "E inventa um limite de 24 horas: a perseguição vale enquanto for contínua, sem prazo fixo. A erra porque flagrante ilegal deve ser relaxado.",
+        "maisDetalhes": "B: nos crimes permanentes, o flagrante é possível enquanto não cessar a permanência (art. 303). D: a prisão é comunicada imediatamente ao juiz, ao MP e à família; em até 24 horas o auto vai ao juiz, e cópia à Defensoria só se o preso não informar advogado (art. 306).",
+        "base": "CPP, art. 302, IV"
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q68",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.2",
+      "topico": "Prazo do inquérito",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 68,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Valdo está sendo investigado pelo crime de extorsão, em liberdade. Há indícios de que agiu com um comparsa.\nNessa situação hipotética, em tese,",
+      "alternativas": [
+        "o crime imputado na investigação não preenche os requisitos de admissibilidade para decretação de prisão temporária.",
+        "como Valdo está solto, o inquérito deverá terminar no prazo de trinta dias, podendo ser prorrogado.",
+        "ao ser indiciado, Valdo deve ser ouvido e o termo, após ter sido lido em voz alta, deve ser assinado pelo escrivão, dispensando-se a assinatura por testemunhas, caso Valdo saiba ler e escrever.",
+        "para a instauração do inquérito policial, é necessária representação da vítima de extorsão.",
+        "caso Valdo denuncie o comparsa à autoridade, terá sua pena reduzida de um a dois terços."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Inquérito: 10 dias com o indiciado preso; 30 dias com ele solto, prorrogável.",
+        "raciocinio": "Valdo responde solto, então o prazo é de 30 dias, e o juiz pode devolver os autos para novas diligências se o fato for de difícil elucidação. Preso, o prazo encurta porque a liberdade está em jogo.",
+        "pegadinha": "A erra: extorsão está no rol da prisão temporária (Lei 7.960, art. 1º, III, d). D erra: extorsão é de ação penal pública incondicionada.",
+        "maisDetalhes": "C: o termo de oitiva do indiciado deve ser assinado por duas testemunhas que ouviram a leitura (CPP, art. 6º, V). E: não há redução geral de pena para quem entrega o comparsa; a delação premiada depende de previsão em lei específica e de requisitos próprios.",
+        "base": "CPP, art. 10, caput e § 3º; Lei 7.960/1989, art. 1º, III, d"
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q69",
+      "materia": "penal",
+      "editalRef": "penal.2",
+      "topico": "Autoria colateral incerta",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 69,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A e B desejam a morte de C e ambos, sem saber da intenção do outro e sem combinação prévia, atiram contra a vítima. A vítima morre em decorrência de um dos tiros; o outro tiro, conforme verificado em exame pericial, atingiu a vítima de raspão. Não foi possível identificar a autoria do tiro mortal.\nNa situação hipotética apresentada, A e B podem responder por",
+      "alternativas": [
+        "homicídio culposo.",
+        "lesão corporal seguida de morte.",
+        "homicídio doloso tentado, com concurso de pessoas.",
+        "homicídio doloso consumado, sem concurso de pessoas.",
+        "homicídio doloso tentado, sem concurso de pessoas."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Sem vínculo de vontades não há concurso de pessoas; se não se sabe quem matou, ambos respondem por tentativa.",
+        "raciocinio": "É a autoria colateral incerta: cada um agiu sozinho. Como não dá para provar quem causou a morte, vale o in dubio pro reo, e os dois respondem por homicídio tentado.",
+        "pegadinha": "D pune os dois pela morte, mas só um matou e não se sabe qual. C erra porque, sem combinação ou adesão, não existe concurso de pessoas.",
+        "base": "CP, art. 14, II, e art. 29"
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q70",
+      "materia": "penal",
+      "editalRef": "penal.2",
+      "topico": "Legítima defesa",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 70,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Em relação às excludentes de ilicitude, assinale a opção correta.",
+      "alternativas": [
+        "A legítima defesa sucessiva é a que se origina após a agressão inicial e excede a causa.",
+        "Os ofendículos são artefatos utilizados para defesa do bem jurídico e configuram estado de necessidade.",
+        "O Código Penal não admite a legítima defesa real recíproca.",
+        "Na legítima defesa, o excesso será punido apenas na modalidade dolosa.",
+        "Na legítima defesa putativa, o agente responderá pelo crime doloso na modalidade tentada."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Legítima defesa real contra legítima defesa real é impossível: só um lado pode estar sofrendo agressão injusta.",
+        "raciocinio": "Se A agride injustamente, a reação de B é lícita, e A não pode se defender de uma reação lícita. Admite-se, porém, legítima defesa real contra legítima defesa putativa.",
+        "pegadinha": "D erra: o excesso é punido como doloso ou culposo (art. 23, parágrafo único). B erra: ofendículos são exercício regular de direito ou legítima defesa preordenada.",
+        "maisDetalhes": "A: legítima defesa sucessiva é a reação contra o excesso de quem se defendia, e não o próprio excesso. E: a legítima defesa putativa é erro (descriminante putativa, art. 20, § 1º): se o erro é escusável, isenta de pena; se é inescusável, o agente responde por crime culposo, não por tentativa dolosa.",
+        "base": "CP, art. 23, parágrafo único, e art. 25"
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pcro22-ag-ce-q71",
+      "materia": "penal",
+      "editalRef": "penal.4",
+      "topico": "Feminicídio e causa de aumento",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 71,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "João foi preso logo após ter matado dolosamente a esposa, mãe de seu filho com dois meses de vida. Durante a lavratura do auto de prisão em flagrante, ele confessou que praticou o ato por ciúmes.\nConsiderando a situação hipotética apresentada, assinale a opção correta.",
+      "alternativas": [
+        "Ao assumir a culpa, fica comprovada a autoria e materialidade do crime e justifica-se a manutenção da prisão.",
+        "A criança ficará sob a guarda do Conselho Tutelar, já que, ao matar a esposa, João deixa de ser responsável por ela e não pode indicar alguém que o seja.",
+        "Por ter filho menor de seis anos de idade sem outro representante legal, é inadmissível a decretação de prisão preventiva.",
+        "A identificação datiloscópica será obrigatória e a oitiva de João durante a lavratura do auto não observa o procedimento do interrogatório judicial.",
+        "A conduta de João configura o crime de feminicídio com uma causa específica de aumento de pena."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Matar a mulher em contexto de violência doméstica, nos 3 meses após o parto, é feminicídio com pena aumentada.",
+        "raciocinio": "Matar a esposa em contexto doméstico revela a razão de gênero. O filho tem 2 meses, dentro dos 3 meses após o parto: incide causa específica de aumento.",
+        "pegadinha": "C confunde: filho pequeno pode permitir trocar a preventiva por domiciliar (CPP, art. 318), mas não impede decretá-la.",
+        "maisDetalhes": "Em 2022, o feminicídio era qualificadora do homicídio (CP, art. 121, § 2º, VI), com aumento no § 7º, I. A Lei 14.994/2024 o tornou crime autônomo (art. 121-A, pena de 20 a 40 anos), mantendo o aumento de 1/3 até a metade nos 3 meses posteriores ao parto (§ 2º, I). O gabarito não muda. A: confissão isolada não prova o crime (CPP, art. 197). D: o civilmente identificado não passa por identificação criminal, salvo exceções legais (CF, art. 5º, LVIII), e a oitiva segue, no que couber, as regras do interrogatório (CPP, art. 6º, V).",
+        "base": "CP, art. 121-A, § 2º, I (Lei 14.994/2024); à época, art. 121, § 2º, VI, e § 7º, I"
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q72",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.4",
+      "topico": "Flagrante e perseguição",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 72,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Em relação à prisão cautelar, assinale a opção correta.",
+      "alternativas": [
+        "Qualquer agente policial poderá cumprir mandado de prisão registrado no Conselho Nacional de Justiça, desde que na competência territorial do juiz que o expediu.",
+        "A prisão preventiva é admitida nos crimes dolosos e culposos com pena privativa de liberdade máxima superior a quatro anos.",
+        "A prisão temporária pode ser decretada durante o inquérito ou ação penal por solicitação do delegado ou do Ministério Público nos crimes previstos no rol taxativo.",
+        "Configura flagrante quando o executor persegue o autor do fato e, tendo-o avistado, vai no seu encalço sem interrupção.",
+        "Em até 24 horas após o ocorrido, o auto de prisão em flagrante deverá ser encaminhado ao juiz e a nota de culpa para a Defensoria Pública."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Há flagrante impróprio quando o executor, tendo avistado o autor, segue no seu encalço sem interrupção.",
+        "raciocinio": "O art. 302, III, considera em flagrante quem é perseguido logo após o crime, e o art. 290, § 1º, define perseguição: avistar e seguir sem parar, ainda que depois perca de vista. É uma corrida contínua.",
+        "pegadinha": "A inverte a regra: o mandado registrado no CNJ pode ser cumprido por qualquer agente, ainda que fora da competência territorial do juiz (art. 289-A, § 1º).",
+        "maisDetalhes": "B: só crimes dolosos (art. 313, I). C: a prisão temporária cabe apenas no inquérito policial (Lei 7.960/1989, art. 1º, I). E: a nota de culpa é entregue ao preso, mediante recibo; à Defensoria vai cópia do auto, se o preso não informar advogado (art. 306, §§ 1º e 2º).",
+        "base": "CPP, art. 302, III, e art. 290, § 1º, a"
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q73",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.2",
+      "topico": "Arquivamento do inquérito",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 73,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Quanto ao inquérito policial, assinale a opção correta.",
+      "alternativas": [
+        "Mesmo com a extinção da punibilidade do investigado, o delegado não pode arquivar o inquérito policial.",
+        "O juiz pode fundamentar a sentença exclusivamente nos elementos informativos colhidos na investigação.",
+        "No crime de estupro, a instauração do inquérito policial depende de representação da vítima no prazo legal.",
+        "Em regra é cabível o desarquivamento do inquérito quando este tiver ocorrido por atipicidade do fato.",
+        "O inquérito é um procedimento indispensável para reunir elementos para a propositura da ação penal."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "O delegado nunca arquiva inquérito, nem quando a punibilidade já está extinta.",
+        "raciocinio": "Arquivar cabe ao Ministério Público, com o controle do art. 28 do CPP. O delegado investiga e relata; mesmo diante de prescrição, envia os autos, sem arquivar por conta própria.",
+        "pegadinha": "E parece óbvia, mas o inquérito é dispensável: se o MP já tem elementos suficientes, pode denunciar sem ele.",
+        "maisDetalhes": "B: o juiz não pode condenar só com elementos do inquérito (CPP, art. 155). C: desde a Lei 13.718/2018, o estupro é crime de ação penal pública incondicionada (CP, art. 225). D: arquivamento por atipicidade faz coisa julgada material e, em regra, impede o desarquivamento.",
+        "base": "CPP, art. 17"
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q74",
+      "materia": "penal",
+      "editalRef": "penal.2",
+      "topico": "Concurso de pessoas",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 74,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "De acordo com o que o Código Penal estabelece quanto ao concurso de pessoas, assinale a opção correta.",
+      "alternativas": [
+        "Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na medida de sua punibilidade.",
+        "Não se comunicam as circunstâncias e as condições de caráter pessoal, salvo quando elementares do crime.",
+        "Em regra, a participação na modalidade de instigação é punida, ainda que o crime não seja sequer tentado.",
+        "A mesma pena é aplicável a todos os coautores, ainda que a participação seja de menor importância.",
+        "No caso de concorrente que quis participar de crime menos grave, o juiz pode deixar de aplicar a pena."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Circunstâncias pessoais não passam para os comparsas, salvo quando são elementares do crime.",
+        "raciocinio": "Ser funcionário público é elementar do peculato; por isso o particular que ajuda, sabendo disso, também responde por peculato. Já a reincidência de um não se comunica ao outro.",
+        "pegadinha": "A troca uma palavra: o art. 29 diz “na medida de sua culpabilidade”, não “punibilidade”.",
+        "maisDetalhes": "C: ajuste, instigação e auxílio não são puníveis se o crime nem chega a ser tentado (art. 31). D: participação de menor importância permite reduzir a pena de 1/6 a 1/3 (art. 29, § 1º). E: quem quis participar de crime menos grave recebe a pena deste, aumentada até a metade se o resultado mais grave era previsível (art. 29, § 2º).",
+        "base": "CP, art. 30"
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q75",
+      "materia": "penal",
+      "editalRef": "penal.7",
+      "topico": "Crimes contra a administração da justiça",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 75,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Considerando os crimes contra a administração pública, assinale a opção correta.",
+      "alternativas": [
+        "É atípica a conduta do indivíduo que assume perante a autoridade policial a prática de contravenção penal cometida por outra pessoa.",
+        "O indiciado por latrocínio que altera suas feições por cirurgia plástica para evitar ser responsabilizado criminalmente não comete crime.",
+        "É isenta de pena a conduta da mãe do criminoso que, não sendo coautora ou receptadora, lhe presta auxílio para tornar seguro o proveito do crime.",
+        "O crime de coação no curso do processo exige como elemento do tipo que a violência ocorra em processo judicial, penal ou civil, em curso.",
+        "O preposto que promete dinheiro à testemunha para que esta minta em processo trabalhista responde como coautor do crime de falso testemunho."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Autoacusação falsa exige crime; assumir contravenção de outra pessoa é fato atípico.",
+        "raciocinio": "O art. 341 pune quem se acusa de “crime inexistente ou praticado por outrem”. Contravenção não é crime, e o tipo penal não pode ser ampliado por analogia contra o réu.",
+        "pegadinha": "C copia a isenção do favorecimento pessoal (art. 348, § 2º), mas garantir o proveito do crime é favorecimento real (art. 349), que não tem isenção para parentes.",
+        "maisDetalhes": "B: alterar o estado de pessoa para enganar juiz ou perito, mesmo antes do processo penal, configura fraude processual (art. 347, parágrafo único). D: a coação no curso do processo alcança também processo policial, administrativo e juízo arbitral (art. 344). E: quem dá ou promete dinheiro à testemunha comete crime autônomo (art. 343), e não coautoria no falso testemunho.",
+        "base": "CP, art. 341"
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pcro22-ag-ce-q76",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.2.1",
+      "topico": "Comissão Interamericana",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 76,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Segundo a Convenção Americana sobre Direitos Humanos, a Comissão Interamericana de Direitos Humanos é composta por",
+      "alternativas": [
+        "5 membros e tem competência para conhecer de qualquer caso relativo à interpretação e aplicação das disposições desta Convenção que lhe seja submetido.",
+        "9 membros e tem competência para conhecer de qualquer caso relativo à interpretação e aplicação das disposições desta Convenção que lhe seja submetido.",
+        "5 membros e tem a função principal de promover a observância e a defesa dos direitos humanos.",
+        "7 membros e tem competência para conhecer de qualquer caso relativo à interpretação e aplicação das disposições desta Convenção que lhe seja submetido.",
+        "7 membros e tem a função principal de promover a observância e a defesa dos direitos humanos."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Comissão Interamericana: 7 membros, com a função principal de promover a observância e a defesa dos direitos humanos.",
+        "raciocinio": "A Comissão é a porta de entrada: recebe petições, investiga e recomenda. Quem julga casos sobre interpretação e aplicação da Convenção é a Corte. As duas têm 7 membros.",
+        "pegadinha": "D acerta o número, mas dá à Comissão a competência da Corte (art. 62.3): conhecer de casos sobre interpretação e aplicação da Convenção.",
+        "base": "Convenção Americana sobre Direitos Humanos (Decreto 678/1992), arts. 34, 41 e 62.3"
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q77",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.2.2",
+      "topico": "Pacto de San José",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 77,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Acerca da Convenção Americana sobre Direitos Humanos, julgue os seguintes itens.\nI Salvo em circunstâncias excepcionais, os processados devem ficar separados dos condenados.\nII Toda pessoa detida ou retida deve ser informada das razões da sua detenção, sem necessidade de ser notificada das acusações formuladas contra ela.\nIII Permite-se a expulsão coletiva de estrangeiros.\nAssinale a opção correta.",
+      "alternativas": [
+        "Apenas o item I está certo.",
+        "Apenas o item II está certo.",
+        "Apenas os itens I e III estão certos.",
+        "Apenas os itens II e III estão certos.",
+        "Todos os itens estão certos."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Na Convenção Americana, processados ficam separados dos condenados, salvo circunstâncias excepcionais.",
+        "raciocinio": "I repete o art. 5.4. II erra: o detido deve saber as razões e ser notificado, sem demora, das acusações (art. 7.4). III erra: a expulsão coletiva de estrangeiros é proibida (art. 22.9).",
+        "pegadinha": "II parece razoável, mas corta metade da garantia: além das razões, a pessoa tem direito de conhecer as acusações sem demora.",
+        "base": "Convenção Americana sobre Direitos Humanos (Decreto 678/1992), arts. 5.4, 7.4 e 22.9"
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q78",
+      "materia": "constitucional",
+      "editalRef": "constitucional.3",
+      "topico": "Direitos dos domésticos",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 78,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Segundo a Constituição Federal de 1988, é assegurado à categoria dos trabalhadores domésticos o direito",
+      "alternativas": [
+        "ao adicional de remuneração para as atividades penosas, insalubres ou perigosas.",
+        "à proteção em face da automação.",
+        "ao seguro-desemprego, em caso de desemprego involuntário.",
+        "ao piso salarial proporcional à extensão e à complexidade do trabalho.",
+        "à proteção do mercado de trabalho da mulher, mediante incentivos específicos."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Domésticos têm direito ao seguro-desemprego (art. 7º, II), na forma da lei; os outros direitos citados não foram estendidos a eles.",
+        "raciocinio": "A EC 72/2013 ampliou a lista dos domésticos e incluiu o seguro-desemprego entre os direitos que dependem de lei (regulados pela LC 150/2015). Adicionais, piso por complexidade e proteção contra automação ficaram de fora.",
+        "pegadinha": "A (adicional de insalubridade) parece natural para quem limpa, mas o inciso XXIII não está na lista dos domésticos.",
+        "maisDetalhes": "A lista dos domésticos ficava no parágrafo único do art. 7º. A EC 141/2026 renumerou esse dispositivo para § 1º, sem mudar seu conteúdo, e o gabarito continua o mesmo.",
+        "base": "CF/88, art. 7º, II, e § 1º (antigo parágrafo único, renumerado pela EC 141/2026)"
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q79",
+      "materia": "constitucional",
+      "editalRef": "constitucional.3",
+      "topico": "Aplicação imediata",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 79,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "De acordo com o texto constitucional, as normas definidoras dos direitos e garantias fundamentais têm aplicação",
+      "alternativas": [
+        "mediata.",
+        "imediata.",
+        "diferida.",
+        "limitada.",
+        "indireta."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Normas definidoras de direitos e garantias fundamentais têm aplicação imediata (art. 5º, § 1º).",
+        "raciocinio": "Direito fundamental não pode ficar esperando o legislador para valer. Mesmo quando a norma depende de lei, o juiz deve buscar dar a ela a máxima efetividade.",
+        "pegadinha": "D (limitada) é a eficácia de algumas normas específicas, mas a regra geral escrita na CF para os direitos fundamentais é a aplicação imediata.",
+        "base": "CF/88, art. 5º, § 1º"
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q81",
+      "materia": "constitucional",
+      "editalRef": "constitucional.3",
+      "topico": "Idade mínima para o trabalho",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 81,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "No Brasil, é proibido qualquer trabalho a menor de",
+      "alternativas": [
+        "dezoito anos, salvo na condição de aprendiz, a partir de dezesseis anos.",
+        "dezesseis anos, salvo na condição de aprendiz, a partir de quatorze anos.",
+        "dezesseis anos, salvo na condição de aprendiz, a partir de quinze anos.",
+        "dezoito anos, salvo na condição de aprendiz, a partir de quatorze anos.",
+        "dezoito anos, salvo na condição de aprendiz, a partir de quinze anos."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Qualquer trabalho: só a partir dos 16 anos, salvo aprendiz desde os 14; noturno, perigoso ou insalubre: só a partir dos 18.",
+        "raciocinio": "Guarde a escada 14–16–18: com 14 pode ser aprendiz; com 16 pode trabalhar; com 18 pode fazer trabalho noturno, perigoso ou insalubre.",
+        "pegadinha": "A e D usam os 18 anos, que valem para trabalho noturno, perigoso ou insalubre, e não para a proibição geral, que é de 16.",
+        "base": "CF/88, art. 7º, XXXIII"
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q82",
+      "materia": "constitucional",
+      "editalRef": "constitucional.3",
+      "topico": "Ações gratuitas",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 82,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Segundo o texto constitucional, são necessariamente gratuitas as ações de",
+      "alternativas": [
+        "habeas corpus e habeas data.",
+        "mandado de segurança e mandado de injunção.",
+        "habeas corpus e ação popular.",
+        "habeas corpus e mandado de segurança.",
+        "mandado de segurança e ação popular."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "A CF torna gratuitas as ações de habeas corpus e habeas data.",
+        "raciocinio": "As duas protegem bens muito pessoais: a liberdade de locomoção e o acesso aos próprios dados. A gratuidade evita que o custo seja barreira. A ação popular só é isenta se o autor agir de boa-fé.",
+        "pegadinha": "C troca o habeas data pela ação popular, cujo autor paga custas e ônus se houver má-fé comprovada (art. 5º, LXXIII).",
+        "base": "CF/88, art. 5º, LXXVII"
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q83",
+      "materia": "constitucional",
+      "editalRef": "constitucional.3",
+      "topico": "Prescrição trabalhista",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 83,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "É direito dos trabalhadores a ação, quanto aos créditos resultantes das relações de trabalho, com prazo prescricional de",
+      "alternativas": [
+        "dois anos para os trabalhadores urbanos e rurais, até o limite de um ano após a extinção do contrato de trabalho.",
+        "cinco anos para os trabalhadores urbanos e rurais, até o limite de um ano após a extinção do contrato de trabalho.",
+        "cinco anos para os trabalhadores urbanos e rurais, até o limite de dois anos após a extinção do contrato de trabalho.",
+        "dez anos para os trabalhadores urbanos e rurais, até o limite de dois anos após a extinção do contrato de trabalho.",
+        "dez anos para os trabalhadores urbanos e rurais, até o limite de um ano após a extinção do contrato de trabalho."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Créditos trabalhistas: prescrição de 5 anos, até o limite de 2 anos após o fim do contrato.",
+        "raciocinio": "Saiu do emprego? Você tem 2 anos para entrar com a ação e pode cobrar os últimos 5 anos de créditos. Vale igual para urbanos e rurais desde a EC 28/2000.",
+        "pegadinha": "B acerta os 5 anos, mas reduz o limite após o fim do contrato para 1 ano; são 2.",
+        "base": "CF/88, art. 7º, XXIX"
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q84",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.2.3",
+      "topico": "Ordem social na CF",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 84,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Acerca da ordem social prevista na Constituição Federal de 1988 (CF), julgue os itens a seguir.\nI As condutas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados.\nII Aos maiores de sessenta e cinco anos é garantida a gratuidade dos transportes coletivos urbanos.\nIII Os índios são partes legítimas para ingressar em juízo em defesa de seus direitos, devendo o Ministério Público intervir em todos os atos do processo.\nAssinale a opção correta.",
+      "alternativas": [
+        "Apenas o item I está certo.",
+        "Apenas os itens I e II estão certos.",
+        "Apenas os itens II e III estão certos.",
+        "Apenas os itens I e III estão certos.",
+        "Todos os itens estão certos."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Os três itens copiam a CF: sanção ambiental independe de reparação, transporte gratuito aos maiores de 65 e índios em juízo com intervenção do MP.",
+        "raciocinio": "I é o art. 225, § 3º (responsabilidades penal, administrativa e civil independentes). II é o art. 230, § 2º. III é o art. 232.",
+        "pegadinha": "II assusta quem lembra dos 60 anos do Estatuto da Pessoa Idosa, mas a gratuidade constitucional no transporte coletivo urbano é para maiores de 65.",
+        "base": "CF/88, art. 225, § 3º; art. 230, § 2º; art. 232"
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q85",
+      "materia": "constitucional",
+      "editalRef": "constitucional.3",
+      "topico": "Elegibilidade do militar",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 85,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Segundo a CF, é elegível o militar alistável, o qual",
+      "alternativas": [
+        "poderá afastar-se da atividade, se tiver menos de vinte anos de serviço.",
+        "não precisará afastar-se da atividade, se tiver menos de três anos de serviço.",
+        "não precisará afastar-se da atividade, se tiver menos de cinco anos de serviço.",
+        "precisará afastar-se da atividade, se tiver menos de dez anos de serviço.",
+        "poderá afastar-se da atividade, se tiver menos de quinze anos de serviço."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Militar alistável é elegível: com menos de 10 anos de serviço, deve afastar-se da atividade.",
+        "raciocinio": "O art. 14, § 8º, divide em dois: menos de dez anos, afasta-se; mais de dez, é agregado pela autoridade superior e, se eleito, passa automaticamente para a inatividade.",
+        "pegadinha": "As demais trocam “deverá” por “poderá” ou inventam prazos (3, 5, 15, 20 anos). O afastamento é obrigatório, não opcional.",
+        "base": "CF/88, art. 14, § 8º, I"
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q88",
+      "materia": "administrativo",
+      "editalRef": "administrativo.5.2",
+      "topico": "Indisponibilidade do interesse público",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 88,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "O dever de a administração gerir, conservar e velar pelos bens públicos em prol da coletividade advém do princípio da",
+      "alternativas": [
+        "indisponibilidade.",
+        "razoabilidade.",
+        "eficiência.",
+        "confiança.",
+        "autotutela."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Indisponibilidade do interesse público: o administrador cuida de bens que não são dele e por isso deve conservá-los.",
+        "raciocinio": "O gestor é como um síndico: administra o patrimônio do condomínio, mas não pode doá-lo nem abandoná-lo. Bens e interesses pertencem à coletividade.",
+        "pegadinha": "E (autotutela) é o poder de rever os próprios atos (anular ou revogar), não o dever de zelar pelos bens públicos."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q89",
+      "materia": "administrativo",
+      "editalRef": "administrativo.5.2",
+      "topico": "Princípio da especialidade",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 89,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A necessidade de ser expressamente indicada na lei a atividade a ser exercida, descentralizadamente, pela entidade da administração indireta evidencia a obediência ao princípio",
+      "alternativas": [
+        "do controle.",
+        "da impessoalidade.",
+        "da reserva legal.",
+        "da especialidade.",
+        "da segurança jurídica."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Especialidade: a lei que cria a entidade da administração indireta fixa sua finalidade, e ela não pode se desviar dela.",
+        "raciocinio": "Uma autarquia criada para cuidar do meio ambiente não pode passar a explorar loterias. A lei amarra a entidade à atividade para a qual foi criada.",
+        "pegadinha": "C (reserva legal) lembra “exigir lei”, mas o foco é a definição da atividade específica da entidade descentralizada: isso é especialidade.",
+        "base": "CF/88, art. 37, XIX e XX"
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q90",
+      "materia": "administrativo",
+      "editalRef": "administrativo.4.1",
+      "topico": "Poder regulamentar",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 90,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "O ato por meio do qual o presidente da República expede normas administrativas necessárias à execução da lei é denominado",
+      "alternativas": [
+        "decreto.",
+        "regulamento.",
+        "instrução normativa.",
+        "portaria.",
+        "resolução."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "O Presidente regulamenta a lei por decreto: o decreto é a forma do ato; o regulamento, o conteúdo.",
+        "raciocinio": "A CF diz que cabe ao Presidente “expedir decretos e regulamentos para sua fiel execução”. O ato que ele assina é o decreto, que veicula o regulamento. Portaria, resolução e instrução normativa são de autoridades inferiores.",
+        "pegadinha": "B (regulamento) é tentador, mas regulamento é o conteúdo normativo; o ato formal do Chefe do Executivo que o expede é o decreto.",
+        "base": "CF/88, art. 84, IV"
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q91",
+      "materia": "administrativo",
+      "editalRef": "administrativo.3",
+      "topico": "Atos gerais",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 91,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Os atos administrativos que regulam quantidade indeterminada de pessoas em idêntica situação jurídica são classificados como",
+      "alternativas": [
+        "compostos.",
+        "enunciativos.",
+        "vinculados.",
+        "gerais.",
+        "constitutivos."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Atos gerais têm destinatários indeterminados na mesma situação; atos individuais têm destinatários certos.",
+        "raciocinio": "Um regulamento com regras para todos os motoristas é geral; a nomeação de João é individual. O critério é quem o ato atinge.",
+        "pegadinha": "C (vinculados) mede a liberdade do administrador, não os destinatários. Um ato geral pode ser vinculado ou discricionário."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcro22-ag-ce-q92",
+      "materia": "administrativo",
+      "editalRef": "administrativo.12",
+      "topico": "Natureza do cargo de delegado",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 92,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "O cargo de delegado de polícia tem natureza jurídica de",
+      "alternativas": [
+        "gestor de segurança pública.",
+        "militar.",
+        "colaborador.",
+        "agente político.",
+        "servidor público."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Delegado de polícia é servidor público, ocupante de cargo efetivo, e não agente político.",
+        "raciocinio": "Agentes políticos formam a vontade superior do Estado (chefes do Executivo, parlamentares, ministros). O delegado entra por concurso, em cargo efetivo de carreira, sob regime estatutário.",
+        "pegadinha": "D atrai porque a Lei 12.830/2013 diz que suas funções têm natureza jurídica, mas isso não transforma o delegado em agente político.",
+        "base": "CF/88, art. 144, § 4º; Lei 12.830/2013, art. 2º"
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcro22-ag-ce-q94",
+      "materia": "administrativo",
+      "editalRef": "administrativo.8",
+      "topico": "Teoria do órgão",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-RO",
+        "ano": 2022,
+        "cargo": "Agente de Polícia",
+        "numero": 94,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A manifestação da vontade do Estado por meio de uma unidade que congrega atribuições exercidas pelos agentes públicos que a integram corresponde à teoria",
+      "alternativas": [
+        "da imputação.",
+        "da responsabilidade.",
+        "do órgão.",
+        "da representação.",
+        "da outorga."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Teoria do órgão: a vontade do agente é atribuída à pessoa jurídica por meio do órgão que ele integra.",
+        "raciocinio": "O Estado age pelos órgãos como o corpo age pelos membros: quando a mão assina, é a pessoa que assina. Por isso o ato do agente é atribuído ao próprio Estado.",
+        "pegadinha": "A (imputação) descreve o efeito da teoria, mas o nome consagrado é teoria do órgão. D (representação) foi superada: tratava o Estado como incapaz com tutor."
+      },
+      "dificuldade": 2
+    }
+  ]
+}

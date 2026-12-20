@@ -1,0 +1,1678 @@
+{
+  "arquivo": "pcpb21-agente-investigacao",
+  "descricao": "PC-PB 2021 (aplicada em 2022) – Agente de Investigação – Conhecimentos Gerais e Específicos (Cebraspe)",
+  "textos": {
+    "T1": {
+      "titulo": "Texto CG1A1-I",
+      "texto": "O estreitamento das relações entre instituições policiais e comunidade como um todo, em determinado espaço geográfico, se coloca como uma forma eficaz de enfrentamento do sentimento generalizado de medo, de insegurança e de descrédito em relação à segurança pessoal e coletiva. Esse modo de responder ao problema da violência e da criminalidade de forma preventiva e com a participação da sociedade tem recebido denominações diferenciadas, tais como polícia comunitária, policiamento comunitário, polícia interativa, polícia cidadã, polícia amiga, polícia solidária, não havendo consenso quanto à melhor nomenclatura. No entanto, há o reconhecimento de todos que adotaram essas experiências quanto à sua efetividade na prevenção da violência; prova disso é que seu uso tem sido muito corrente nos dias atuais.\n\nPodemos definir polícia comunitária como um processo pelo qual a comunidade e a polícia compartilham informações e valores de maneiras mais intensas, objetivando promover maior segurança e o bem-estar da coletividade. A Constituição Federal de 1988 foi a primeira a apresentar um capítulo específico sobre segurança pública, no qual se encontra o artigo 144. Nessa perspectiva, ao incorporar a segurança pública na Carta Magna, o legislador instituiu um status de direito fundamental a essa matéria. Assim, o Estado é o principal garantidor da segurança pública, mas a responsabilidade recai sobre todos; consequentemente, em observância aos conceitos e aos princípios da filosofia de polícia comunitária, o cidadão passa a ser parceiro da organização policial, envolvendo-se na identificação de problemas, apontando prioridades e indicando soluções com relação à segurança pública, em uma perspectiva cidadã.\n\nSeverino da Costa Simão. Polícia comunitária no Brasil: contribuições para democratizar a segurança pública. Internet: <www.cchla.ufpb.br> (com adaptações)."
+    }
+  },
+  "questoes": [
+    {
+      "id": "pcpb21-ai-cg-q01",
+      "materia": "portugues",
+      "editalRef": "portugues.1",
+      "topico": "Interpretação de texto",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 1,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T1",
+      "enunciado": "De acordo com o texto CG1A1-I, o estreitamento das relações entre as instituições policiais e a comunidade",
+      "alternativas": [
+        "potencializa a sensação de segurança de um do modo geral.",
+        "atua na recuperação da credibilidade social quanto à necessidade da segurança pública.",
+        "ameniza o sentimento generalizado de medo, mas não reduz a criminalidade.",
+        "ajuda a responder a demandas específicas de segurança pública de forma efetiva.",
+        "contribui para reduzir a carga de trabalho dos agentes policiais."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "O texto diz que a aproximação polícia–comunidade é forma eficaz de enfrentar o medo e tem efetividade reconhecida na prevenção.",
+        "raciocinio": "O autor apresenta a polícia comunitária como resposta preventiva e efetiva à violência, com o cidadão apontando problemas e prioridades. Isso é responder a demandas de segurança de forma efetiva.",
+        "pegadinha": "A letra C contradiz o texto: ele fala em efetividade na prevenção da violência, sem dizer que a criminalidade não cai. A e E trazem ideias que o texto não menciona."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-cg-q02",
+      "materia": "portugues",
+      "editalRef": "portugues.2",
+      "topico": "Tipologia textual",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 2,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T1",
+      "enunciado": "Com relação à tipologia, o texto CG1A1-I é predominantemente",
+      "alternativas": [
+        "injuntivo.",
+        "dissertativo.",
+        "narrativo.",
+        "informativo.",
+        "descritivo."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Texto que defende uma ideia com argumentos (tese + justificativas) é dissertativo.",
+        "raciocinio": "O autor sustenta que a polícia comunitária é eficaz e fundamenta isso com a CF/88 e com a ideia de responsabilidade de todos. É argumentação, não relato nem instrução.",
+        "pegadinha": "\"Informativo\" é tentador porque há dados (art. 144, nomes do modelo), mas eles servem de apoio à tese. A tipologia clássica predominante é a dissertativa."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpb21-ai-cg-q03",
+      "materia": "portugues",
+      "editalRef": "portugues.1",
+      "topico": "Interpretação de texto",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 3,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T1",
+      "enunciado": "Depreende-se do texto CG1A1-I que o conceito de polícia comunitária implica",
+      "alternativas": [
+        "a harmonia dos valores éticos da sociedade com os da polícia.",
+        "a garantia de segurança coletiva pautada na parceria entre polícia e sociedade.",
+        "a corresponsabilização dos cidadãos pelos atos praticados pela polícia.",
+        "a busca pelo bem-estar coletivo no trabalho conjunto da polícia e da sociedade.",
+        "a transferência da responsabilidade pela segurança pública do Estado para a sociedade."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "O texto define polícia comunitária como compartilhamento entre comunidade e polícia para promover segurança e bem-estar da coletividade.",
+        "raciocinio": "A definição do 2º parágrafo junta três peças: trabalho conjunto (polícia + comunidade), objetivo de maior segurança e bem-estar coletivo. A letra D repete exatamente essa ideia.",
+        "pegadinha": "A letra B fala em \"garantia\" de segurança: o texto só diz \"objetivando promover\". E está errada porque o Estado continua o principal garantidor."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-cg-q04",
+      "materia": "portugues",
+      "editalRef": "portugues.5.7",
+      "topico": "Crase facultativa",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 4,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T1",
+      "enunciado": "No texto CG1A1-I, é de uso facultativo o sinal indicativo de crase empregado no trecho\nI “em relação à segurança pessoal e coletiva” (primeiro período do primeiro parágrafo).\nII “quanto à melhor nomenclatura” (penúltimo período do primeiro parágrafo).\nIII “quanto à sua efetividade” (último período do primeiro parágrafo).\nIV “com relação à segurança pública” (último período do segundo parágrafo).\nAssinale a opção correta.",
+      "alternativas": [
+        "Apenas o item I está certo.",
+        "Apenas o item II está certo.",
+        "Apenas o item III está certo.",
+        "Apenas o item IV está certo.",
+        "Todos os itens estão certos."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Antes de pronome possessivo feminino singular (sua, minha), o artigo é opcional; logo, a crase é facultativa.",
+        "raciocinio": "Em \"quanto à sua efetividade\", dá para dizer \"quanto a sua efetividade\" ou \"quanto à sua\": o artigo antes de \"sua\" é opcional. Nos outros, o artigo antes de \"segurança\" e \"melhor\" é necessário.",
+        "pegadinha": "Não confunda \"em relação à\" com caso facultativo: \"relação a\" + \"a segurança\" exige o artigo, então a crase é obrigatória."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-cg-q05",
+      "materia": "portugues",
+      "editalRef": "portugues.6.2",
+      "topico": "Substituição de gerúndio",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 5,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T1",
+      "enunciado": "A correção gramatical e os sentidos do texto CG1A1-I seriam mantidos se o gerúndio “objetivando” (primeiro período do segundo parágrafo) fosse substituído por",
+      "alternativas": [
+        "com o objetivo de.",
+        "que objetiva.",
+        "os quais objetivam.",
+        "às quais objetivam.",
+        "onde o objetivo é."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "\"Objetivando promover\" exprime finalidade; a troca certa é uma locução de finalidade: \"com o objetivo de promover\".",
+        "raciocinio": "Quem objetiva é o processo de compartilhar (comunidade e polícia). \"Com o objetivo de\" mantém a ideia de finalidade sem criar problema de concordância ou referência.",
+        "pegadinha": "\"Que objetiva\" muda o referente (passaria a ligar-se a \"maneiras\" ou outro termo, com concordância errada). \"Os quais/às quais\" e \"onde\" trazem erros de concordância, regência ou uso."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-cg-q06",
+      "materia": "portugues",
+      "editalRef": "portugues.5.4",
+      "topico": "Emprego da vírgula",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 6,
+        "gabarito": "definitivo"
+      },
+      "textoId": "T1",
+      "enunciado": "Sem prejuízo da coerência, da coesão e da correção gramatical do texto CG1A1-I, poderia ser eliminada a vírgula empregada no trecho",
+      "alternativas": [
+        "“Assim, o Estado é o principal garantidor da segurança pública” (último período do segundo parágrafo).",
+        "“ao incorporar a segurança pública na Carta Magna, o legislador instituiu um status de direito fundamental a essa matéria” (penúltimo período do segundo parágrafo).",
+        "“consequentemente, em observância aos conceitos e aos princípios da filosofia de polícia comunitária” (último período do segundo parágrafo).",
+        "“com relação à segurança pública, em uma perspectiva cidadã” (último período do segundo parágrafo).",
+        "“o cidadão passa a ser parceiro da organização policial, envolvendo-se na identificação de problemas” (último período do segundo parágrafo)."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Adjunto adverbial curto no fim da frase pode vir com ou sem vírgula.",
+        "raciocinio": "\"Em uma perspectiva cidadã\" é um adjunto adverbial no fim do período, na ordem direta; a vírgula ali é opcional. Nas demais, a vírgula separa conector deslocado, oração reduzida anteposta ou oração adverbial, e retirá-la prejudica a clareza.",
+        "pegadinha": "A letra A engana porque \"Assim\" é curto, mas aqui ele é conector conclusivo no início; sem a vírgula, poderia ser lido como \"desse modo\" (modo), mudando o sentido."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pcpb21-ai-cg-q07",
+      "materia": "portugues",
+      "editalRef": "portugues.7",
+      "topico": "Padrão ofício e fechos",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 7,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Com base no Manual de Redação da Presidência da República, julgue os itens que se seguem, relativos a correspondência oficial.\nI A nomenclatura e a diagramação próprias do padrão ofício devem ser adotadas na elaboração tanto de um memorando quanto de um aviso.\nII Nos casos em que não for usado para o encaminhamento de documentos, o expediente deve conter a seguinte estrutura: introdução, desenvolvimento e conclusão.\nIII O fecho indicado para uma correspondência oficial cujo destinatário seja uma autoridade de hierarquia inferior ou igual à do signatário é Atenciosamente.\nAssinale a opção correta.",
+      "alternativas": [
+        "Apenas o item I está certo.",
+        "Apenas o item III está certo.",
+        "Apenas os itens I e II estão certos.",
+        "Apenas os itens II e III estão certos.",
+        "Todos os itens estão certos."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "No MRPR (3ª ed.), aviso, memorando e ofício seguem um só padrão: o padrão ofício.",
+        "raciocinio": "I: o Manual unificou a diagramação. II: texto que não só encaminha documentos tem introdução, desenvolvimento e conclusão. III: \"Atenciosamente\" vale para mesma hierarquia ou inferior; \"Respeitosamente\" para superior.",
+        "pegadinha": "Quem estudou a edição antiga do Manual pode achar que memorando tem formato próprio. Desde 2018 não tem: tudo é padrão ofício.",
+        "base": "Manual de Redação da Presidência da República, 3ª ed. (2018): padrão ofício, partes do documento e fechos."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-cg-q08",
+      "materia": "portugues",
+      "editalRef": "portugues.7",
+      "topico": "Pronomes de tratamento",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 8,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "No corpo do texto de uma correspondência oficial dirigida a uma autoridade de postos militares, exceto oficial-general das Forças Armadas, deve-se usar o pronome de tratamento",
+      "alternativas": [
+        "Vossa Reverência.",
+        "Vossa Magnificência.",
+        "Vossa Excelência.",
+        "Vossa Senhoria.",
+        "Vossa Eminência."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Oficial-general recebe Vossa Excelência; as demais patentes militares recebem Vossa Senhoria.",
+        "raciocinio": "O Manual reserva \"Excelência\" às altas autoridades, entre elas os oficiais-generais. Para os demais postos militares, o tratamento é \"Senhoria\", como para particulares e outras autoridades.",
+        "pegadinha": "Vossa Excelência é a armadilha: só se aplica ao oficial-general, justamente a exceção da pergunta. Magnificência é para reitor; Eminência e Reverência, para religiosos.",
+        "base": "Manual de Redação da Presidência da República, 3ª ed. (2018): pronomes de tratamento."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpb21-ai-cg-q09",
+      "materia": "matematica",
+      "editalRef": "matematica.14",
+      "topico": "União e interseção de conjuntos",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 9,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Um grupo de 90 pessoas foi considerado suspeito de um crime cometido em um local onde várias pessoas têm acesso. Desse grupo, 20 tinham álibi e foram liberadas, as demais ficaram detidas. Após uma investigação mais profunda, todos os detidos tiveram seus nomes inscritos em pelo menos uma de duas listas: a primeira com os nomes das pessoas que tiveram suas impressões digitais colhidas na cena do crime; a segunda com os nomes das pessoas que tinham motivos para cometer o crime. Ao final, verificou-se que a primeira lista tinha 41 nomes e a segunda, 35 nomes.\n\nA partir dessa situação hipotética, e considerando que todos os nomes das pessoas detidas aparecem em pelo menos uma das listas e que um mesmo nome pode aparecer nas duas listas, é correto afirmar que exatamente",
+      "alternativas": [
+        "35 nomes aparecem somente na segunda lista.",
+        "33 nomes aparecem somente na segunda lista.",
+        "31 nomes aparecem somente na segunda lista.",
+        "27 nomes aparecem somente na segunda lista.",
+        "29 nomes aparecem somente na segunda lista."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "n(A∪B) = n(A) + n(B) − n(A∩B). Depois, \"só B\" = n(B) − n(A∩B).",
+        "raciocinio": "Detidos: 90 − 20 = 70. Interseção: 41 + 35 − 70 = 6. Só na segunda lista: 35 − 6 = 29.",
+        "pegadinha": "A letra A usa o total da segunda lista (35), esquecendo os 6 nomes que estão nas duas listas."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpb21-ai-cg-q10",
+      "materia": "matematica",
+      "editalRef": "matematica.13",
+      "topico": "Probabilidade com tabela",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 10,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "residência | homem | mulher\nJoão Pessoa | 75 | 83\noutras cidades da Paraíba | 20 | 30\noutros estados | 15 | 17\n\nA tabela acima mostra os resultados de uma pesquisa feita em um Shopping Center em João Pessoa sobre o local de residência de seus frequentadores, na qual foram entrevistadas 240 pessoas. Todas as fichas das 240 pessoas entrevistadas foram colocadas em um fichário.\nNessa situação, se uma das fichas for retirada aleatoriamente do fichário, a probabilidade da ficha corresponder a uma mulher residente na Paraíba é",
+      "alternativas": [
+        "inferior a 0,35.",
+        "superior a 0,36 e inferior a 0,42.",
+        "superior a 0,56.",
+        "superior a 0,43 e inferior a 0,49.",
+        "superior a 0,50 e inferior a 0,55."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Probabilidade = casos favoráveis ÷ total. \"Residente na Paraíba\" inclui João Pessoa e as outras cidades do estado.",
+        "raciocinio": "Mulheres na Paraíba: 83 (João Pessoa) + 30 (outras cidades) = 113. Probabilidade: 113 ÷ 240 ≈ 0,47, entre 0,43 e 0,49.",
+        "pegadinha": "Quem conta só \"outras cidades da Paraíba\" ou só João Pessoa (83/240 ≈ 0,35) erra: João Pessoa também fica na Paraíba."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpb21-ai-cg-q11",
+      "materia": "matematica",
+      "editalRef": "matematica.11.2",
+      "topico": "Tabela-verdade da condicional",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 11,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A seguir, são apresentadas as primeiras três colunas da tabela-verdade da proposição lógica P ⇒ (Q ∨ R), em que são utilizados os conectivos lógicos usuais e as letras maiúsculas representam proposições lógicas.\n\nP | Q | R\nV | V | V\nV | V | F\nV | F | V\nV | F | F\nF | V | V\nF | V | F\nF | F | V\nF | F | F\n\nA partir dessas informações, assinale a opção que apresenta corretamente os valores V ou F da última coluna da tabela-verdade, listados de cima para baixo.",
+      "alternativas": [
+        "V  V  V  V  F  F  F  F",
+        "V  V  F  V  F  V  V  F",
+        "V  V  V  F  V  V  V  V",
+        "V  V  V  F  V  F  V  F",
+        "V  V  V  V  V  F  F  F"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "A condicional só é falsa quando o antecedente é V e o consequente é F (\"Vera Fischer\").",
+        "raciocinio": "Q ∨ R só é F quando Q e R são F (linhas 4 e 8). A condicional fica F apenas onde P é V e Q ∨ R é F: a linha 4. Todas as outras dão V.",
+        "pegadinha": "Na linha 8 Q ∨ R também é F, mas P é F; antecedente falso deixa a condicional verdadeira. Por isso a D, que põe F nas linhas pares, erra."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpb21-ai-cg-q15",
+      "materia": "constitucional",
+      "editalRef": "constitucional.6",
+      "topico": "Sistemas e formas de governo",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 15,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Tendo em vista que as características de sistemas de governo, formas de governo e formas de Estado se entrelaçam e geram combinações bastante conhecidas entre as nações ocidentais, assinale a opção correta a esse respeito.",
+      "alternativas": [
+        "O parlamentarismo está atrelado a regimes republicanos com a participação da população na escolha do chefe de governo.",
+        "O semipresidencialismo une características do presidencialismo e do parlamentarismo; por isso, nesse sistema, o presidente é eleito pelo povo em caráter simbólico e com poderes limitados.",
+        "No presidencialismo, ocorre o acúmulo das funções de chefe de Estado e de chefe de governo em um único indivíduo.",
+        "No parlamentarismo, o chefe de Estado pode dissolver o parlamento, bem como nomear e demitir o primeiro-ministro.",
+        "No presidencialismo, o Poder Executivo é legitimado pelo Poder Legislativo."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Presidencialismo: o presidente é, ao mesmo tempo, chefe de Estado e chefe de governo.",
+        "raciocinio": "No Brasil, o Presidente representa o país lá fora (chefe de Estado) e comanda a administração (chefe de governo). Em regimes parlamentaristas essas funções se separam: rei ou presidente de um lado, primeiro-ministro do outro.",
+        "pegadinha": "A letra A erra porque há parlamentarismo em monarquias (Reino Unido, Espanha). A E inverte: quem depende da confiança do Legislativo é o governo parlamentarista.",
+        "base": "CF/88, art. 76 (Poder Executivo exercido pelo Presidente) e art. 84 (atribuições de chefe de Estado e de governo)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-cg-q16",
+      "materia": "constitucional",
+      "editalRef": "constitucional.10",
+      "topico": "Polícia civil e Constituição estadual",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 16,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Acerca da polícia civil, prevalece no STF o entendimento de que as Constituições dos estados podem",
+      "alternativas": [
+        "dar foro especial a delegado de polícia.",
+        "conferir status de carreira jurídica a delegado de polícia, com independência funcional.",
+        "estabelecer que o cargo de chefe de polícia seja ocupado por delegado de polícia em qualquer nível da carreira.",
+        "equiparar delegado-chefe a secretário de Estado.",
+        "vincular vencimentos de delegados de polícia a percentual do subsídio de juízes ou promotores."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "A CF diz que a polícia civil é dirigida por delegado de carreira; o estado pode exigir isso para o chefe de polícia.",
+        "raciocinio": "A Constituição estadual pode reforçar o que o art. 144, § 4º, já prevê: chefia nas mãos de delegado de carreira. O STF, porém, derruba vantagens que a CF não dá: foro especial, independência funcional, equiparações e vinculações.",
+        "pegadinha": "A letra E é tentadora para quem lembra de pleitos de carreira, mas a CF proíbe vincular ou equiparar remunerações no serviço público (art. 37, XIII).",
+        "base": "CF/88, art. 144, § 4º; art. 37, XIII."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pcpb21-ai-cg-q17",
+      "materia": "direitos_humanos",
+      "editalRef": "direitos_humanos.2.3",
+      "topico": "Direitos humanos na CF/88",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 17,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Os direitos humanos são garantidos na Constituição Federal de 1988 (CF) como direitos civis, políticos, econômicos, sociais e culturais a todos os cidadãos. Visando garantir a cidadania e a dignidade humana, por exemplo, a CF estabelece princípios como o",
+      "alternativas": [
+        "do interesse superior da criança e o da prioridade absoluta, que reconhecem crianças, adolescentes e jovens como pessoas em desenvolvimento e que devem ter os direitos garantidos com prioridade absoluta.",
+        "da autodeterminação dos povos e o da não-intervenção, que asseguram livremente o desenvolvimento econômico, social e cultural do Brasil, não admitindo qualquer espécie de interferência nos assuntos internos de outros Estados.",
+        "democrático e o republicano, ligando-os à ideia de soberania popular e à forma de governo escolhida pelo Estado brasileiro.",
+        "da igualdade e o do devido processo legal, que prevê a igualdade a todos, assegurando a regularidade do procedimento, o contraditório, a ampla defesa e a igualdade entre as partes.",
+        "da legalidade e o do acesso ao Poder Judiciário, segundo os quais a pessoa pode fazer tudo o que a lei não proíbe e nenhuma lesão pode ser subtraída da apreciação do Poder Judiciário."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "O art. 227 da CF garante a crianças, adolescentes e jovens seus direitos com absoluta prioridade, por serem pessoas em desenvolvimento.",
+        "raciocinio": "A letra A liga corretamente o princípio à sua finalidade: proteção integral e prioridade para quem está em desenvolvimento. É expressão direta de cidadania e dignidade humana.",
+        "pegadinha": "A letra E erra no detalhe: o art. 5º, XXXV, protege contra lesão ou ameaça a direito. A C foi contestada em recurso, mas a banca manteve a A.",
+        "base": "CF/88, art. 227, caput."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-ce-q21",
+      "materia": "penal",
+      "editalRef": "penal.2",
+      "topico": "Crime preterdoloso",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 21,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Quando o agente pratica o crime com determinado dolo, mas, por culpa sobressai um resultado mais grave do que o esperado, ocorre",
+      "alternativas": [
+        "erro de tipo.",
+        "erro de execução.",
+        "crime preterdoloso.",
+        "concorrência de culpa.",
+        "erro de proibição."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Preterdolo = dolo no antecedente + culpa no consequente.",
+        "raciocinio": "O agente quer um resultado (ex.: lesão) e, por culpa, provoca outro mais grave (ex.: morte), como na lesão corporal seguida de morte. Pelo resultado agravador ele só responde se o causou ao menos culposamente.",
+        "pegadinha": "Erro de execução (aberratio ictus) é errar o alvo, atingindo pessoa diversa; não trata de resultado mais grave por culpa.",
+        "base": "CP, art. 19; art. 129, § 3º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpb21-ai-ce-q22",
+      "materia": "penal",
+      "editalRef": "penal.7",
+      "topico": "Corrupção passiva x ativa",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 22,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Considere que A seja parado em uma barreira policial e que um policial militar B, ao ver nos documentos de A que o veículo está com inúmeras multas vencidas, sugira que A lhe pague um valor simbólico para poder continuar a viagem. Se B receber de A um valor em reais e, por isso, não realizar a apreensão do veículo, é correto afirmar que, nessa situação,",
+      "alternativas": [
+        "A pratica corrupção ativa e B pratica concussão.",
+        "A e B praticam corrupção ativa.",
+        "A pratica corrupção ativa, e B, corrupção passiva.",
+        "A e B praticam corrupção passiva.",
+        "B pratica corrupção passiva, sendo a conduta de A atípica."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Corrupção ativa só tem os verbos \"oferecer\" e \"prometer\". Quem apenas paga o que o funcionário pediu não a comete.",
+        "raciocinio": "B solicitou a vantagem: corrupção passiva (art. 317). A não ofereceu nem prometeu nada, só atendeu ao pedido; a conduta não se encaixa no art. 333 e é atípica.",
+        "pegadinha": "A letra C parece lógica (\"um corrompe, outro é corrompido\"), mas não há bilateralidade obrigatória. Concussão (A) exigiria exigência com intimidação, não mera sugestão.",
+        "base": "CP, art. 317 e art. 333."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-ce-q23",
+      "materia": "penal",
+      "editalRef": "penal.7",
+      "topico": "Peculato e insignificância",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 23,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "X, servidor público, pega, da repartição pública em que trabalha, cinco caixas com 50 canetas esferográficas, cujo valor é de R$ 40,00 cada uma, antes de encerrar o expediente, aproveitando-se de que era o último a sair da sala e de que não havia mais ninguém no local.\nNessa situação hipotética, a conduta praticada por X é caracterizada como",
+      "alternativas": [
+        "concussão.",
+        "peculato.",
+        "atípica, em razão da insignificância da conduta.",
+        "furto.",
+        "corrupção ativa."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Funcionário que se apropria de bem público ou o subtrai valendo-se da facilidade do cargo comete peculato.",
+        "raciocinio": "X usou sua condição de servidor (acesso à sala, último a sair) para levar bens da repartição. Isso é peculato, não furto comum.",
+        "pegadinha": "A letra C cai na armadilha da insignificância: pela Súmula 599 do STJ, ela não se aplica a crimes contra a administração pública.",
+        "base": "CP, art. 312, caput e § 1º; Súmula 599/STJ."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpb21-ai-ce-q25",
+      "materia": "penal",
+      "editalRef": "penal.4",
+      "topico": "Instigação ao suicídio de menor de 14",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 25,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "B é um adolescente de 13 anos com sérios problemas de autoestima, o que o conduz a um estado de depressão. A, maior de idade, sabendo das condições de B e interessado na fortuna de que este é destinatário, instiga-o a se matar, convencendo-o de que o paraíso seria muito melhor para ele do que a situação atual. B, em razão disso, suicida-se.\nNessa situação hipotética, a conduta de A é considerada",
+      "alternativas": [
+        "homicídio simples.",
+        "induzimento ao suicídio na forma simples.",
+        "atípica, haja vista não ter praticado nenhum ato executório.",
+        "induzimento ao suicídio na forma qualificada.",
+        "homicídio qualificado."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Se a vítima de induzimento ou instigação ao suicídio tem menos de 14 anos e morre, o agente responde por homicídio.",
+        "raciocinio": "O art. 122, § 7º, manda tratar o caso como homicídio. A agiu por interesse na herança (motivo torpe), então o homicídio é qualificado.",
+        "pegadinha": "A letra D é a pegadinha: o \"induzimento qualificado\" não existe aqui porque a lei desloca o fato para o art. 121. E o motivo torpe afasta o homicídio simples.",
+        "maisDetalhes": "Desde a Lei 14.344/2022 (posterior à prova), o homicídio contra menor de 14 anos também é qualificado por si só (CP, art. 121, § 2º, IX). Isso reforça o gabarito: hoje haveria duas qualificadoras, o motivo torpe e a idade da vítima.",
+        "base": "CP, art. 122, § 7º; art. 121, § 2º, I."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pcpb21-ai-ce-q26",
+      "materia": "penal",
+      "editalRef": "penal.2",
+      "topico": "Imputabilidade e embriaguez",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 26,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Pode excluir a imputabilidade penal",
+      "alternativas": [
+        "a paixão.",
+        "a embriaguez acidental causada por substância análoga ao álcool.",
+        "a emoção.",
+        "a embriaguez voluntária causada pelo álcool.",
+        "a embriaguez culposa causada pelo álcool."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Só a embriaguez completa por caso fortuito ou força maior (acidental) pode isentar de pena.",
+        "raciocinio": "Emoção, paixão e embriaguez voluntária ou culposa não excluem a imputabilidade (art. 28). Já a embriaguez acidental completa, por álcool ou substância análoga, pode tirar a capacidade de entender e isentar de pena.",
+        "pegadinha": "A letra E confunde \"culposa\" com \"acidental\": quem bebe demais sem querer se embriagar age com culpa, e isso não exclui a imputabilidade.",
+        "base": "CP, art. 28, I e II, e § 1º."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpb21-ai-ce-q27",
+      "materia": "penal",
+      "editalRef": "penal.5",
+      "topico": "Imunidade no furto contra idoso",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 27,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A, com 35 anos de idade, em razão de seu vício, entra na casa de B, seu pai, que tem 62 anos de idade, arrombando a porta, utilizando violência contra o objeto e levando a televisão que se encontra no interior da residência.\nNessa situação hipotética, a conduta de A",
+      "alternativas": [
+        "é punível por furto simples.",
+        "é punível por furto qualificado.",
+        "é punível por furto em concurso com dano.",
+        "não é punível em razão da relação de parentesco entre A e B.",
+        "é punível por roubo."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "A imunidade entre pai e filho nos crimes patrimoniais não vale se a vítima tem 60 anos ou mais.",
+        "raciocinio": "O pai tem 62 anos, então o art. 183, III, afasta a isenção do art. 181. O arrombamento da porta é rompimento de obstáculo: furto qualificado.",
+        "pegadinha": "A letra D esquece a exceção do idoso. A E erra porque a violência foi contra a coisa (porta), não contra a pessoa; sem isso, não há roubo.",
+        "base": "CP, art. 155, § 4º, I; art. 181, II; art. 183, III."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-ce-q28",
+      "materia": "penal",
+      "editalRef": "penal.6",
+      "topico": "Violação sexual mediante fraude",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 28,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "O médico dermatologista que, sem necessidade e aproveitando-se da confiança da paciente, apalpa a vítima em suas regiões íntimas, pratica",
+      "alternativas": [
+        "estupro.",
+        "assédio sexual.",
+        "estupro de vulnerável.",
+        "violação sexual mediante fraude.",
+        "importunação sexual."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Ato libidinoso obtido por fraude, que impede a livre manifestação da vítima, é violação sexual mediante fraude.",
+        "raciocinio": "A paciente aceita o toque achando que é exame médico. O médico usa essa confiança (fraude) para praticar ato libidinoso, sem violência nem grave ameaça.",
+        "pegadinha": "Estupro exige violência ou grave ameaça. Importunação sexual (E) é o ato libidinoso sem anuência, sem o engano que marca a fraude.",
+        "base": "CP, art. 215."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-ce-q30",
+      "materia": "penal",
+      "editalRef": "penal.4",
+      "topico": "Difamação e exceção da verdade",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 30,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A comenta a vida sexual de B com diversas pessoas, expondo fatos que B entende como reprováveis socialmente. Entretanto, os fatos são verdadeiros, podendo A, inclusive, prová-los. Nessa situação hipotética, A",
+      "alternativas": [
+        "não praticou conduta imputável alguma, em razão de os fatos serem verdadeiros.",
+        "praticou calúnia.",
+        "praticou difamação.",
+        "praticou injúria.",
+        "praticou importunação sexual."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Difamação é imputar fato ofensivo à reputação, seja ele verdadeiro ou falso.",
+        "raciocinio": "A espalhou fatos concretos que mancham a reputação de B. Na difamação a verdade do fato não importa; a exceção da verdade só cabe se o ofendido for funcionário público e a ofensa disser respeito às funções.",
+        "pegadinha": "A letra A cai no mito de que \"se é verdade, não é crime\". Isso vale para a calúnia (fato criminoso falso), não para a difamação.",
+        "base": "CP, art. 139, caput e parágrafo único."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpb21-ai-ce-q32",
+      "materia": "penal",
+      "editalRef": "penal.7",
+      "topico": "Crime omissivo próprio",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 32,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Considera-se crime omissivo próprio",
+      "alternativas": [
+        "a corrupção passiva.",
+        "a violação de sigilo funcional.",
+        "o emprego irregular de verbas ou rendas públicas.",
+        "a condescendência criminosa.",
+        "a concussão."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Omissivo próprio é aquele em que o próprio tipo descreve um \"deixar de\" fazer.",
+        "raciocinio": "Condescendência criminosa: \"deixar o funcionário, por indulgência, de responsabilizar subordinado...\". O verbo nuclear já é uma omissão.",
+        "pegadinha": "Violação de sigilo (B) é \"revelar\" e concussão é \"exigir\": verbos de ação. Corrupção passiva também é comissiva (solicitar, receber, aceitar).",
+        "base": "CP, art. 320."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpb21-ai-ce-q33",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.2",
+      "topico": "Finalidade do inquérito policial",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 33,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "O inquérito policial tem por finalidade",
+      "alternativas": [
+        "apurar elemento de autoria e materialidade de um crime.",
+        "definir qual é o juízo competente para processar e julgar a ação penal.",
+        "impedir a prática de novos crimes.",
+        "averiguar a necessidade de prisão do autor do crime.",
+        "apreender objetos pertencentes a vítimas ou utilizados na prática de crimes."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "O IP serve para apurar a infração penal e sua autoria, dando base à ação penal.",
+        "raciocinio": "Pense no IP como a coleta de peças do quebra-cabeça: o que aconteceu (materialidade) e quem fez (autoria). Apreensão e prisão são ferramentas que podem aparecer no caminho, não o objetivo.",
+        "pegadinha": "A letra E descreve uma diligência possível do IP (art. 6º, II), não sua finalidade. Prevenir crimes (C) é função da polícia ostensiva.",
+        "base": "CPP, art. 4º, caput."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpb21-ai-ce-q34",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.3",
+      "topico": "Acareação",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 34,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A acareação como instrumento de provas",
+      "alternativas": [
+        "é destinada a elucidar provas técnicas.",
+        "não é admissível na fase policial.",
+        "é exclusiva do Ministério Público.",
+        "pode ser determinada de ofício pelo juízo.",
+        "é admitida exclusivamente nos crimes dolosos contra a vida."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "A acareação confronta pessoas que divergiram em suas declarações e pode ser determinada pelo juiz, até de ofício.",
+        "raciocinio": "Quando dois depoimentos se contradizem sobre fato relevante, o juiz pode colocá-los frente a frente para esclarecer. Ele pode fazer isso por iniciativa própria, para dirimir dúvida relevante.",
+        "pegadinha": "A letra B está errada: o delegado também pode fazer acareações no inquérito (art. 6º, VI). E a acareação trata de declarações, não de provas técnicas (A).",
+        "base": "CPP, arts. 229 e 230; art. 6º, VI; art. 156, II."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-ce-q35",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.4",
+      "topico": "Prisão preventiva",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 35,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A prisão preventiva",
+      "alternativas": [
+        "pode ser decretada pela autoridade policial.",
+        "pode ser decretada nos crimes culposos.",
+        "tem como limite máximo de prisão 30 dias, prorrogável por igual período.",
+        "não pode ser decretada nos crimes contra a ordem econômica.",
+        "pode ser revogada a requerimento do Ministério Público."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "O juiz pode revogar a preventiva de ofício ou a pedido das partes, inclusive do MP.",
+        "raciocinio": "A preventiva dura enquanto houver motivo. Se o motivo some, o juiz revoga, por iniciativa própria ou a pedido de qualquer parte. O MP, como parte, pode pedir.",
+        "pegadinha": "A letra C descreve prazo de prisão temporária em crime hediondo, não da preventiva, que não tem prazo fixo. O delegado só representa pela preventiva, não a decreta (A).",
+        "base": "CPP, art. 316; art. 311; art. 312; art. 313, I."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpb21-ai-ce-q36",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.2",
+      "topico": "Notícia-crime anônima",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 36,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Um delegado de polícia recebeu uma carta anônima na qual se comunicava a ocorrência de um crime praticado por uma pessoa cuja identificação era feita apenas pela respectiva alcunha, não sendo especificadas as características dessa pessoa, autora do crime.\nNo que se refere a essa situação hipotética, assinale a opção correta.",
+      "alternativas": [
+        "A autoridade policial não poderá instaurar inquérito policial em decorrência da origem anônima da notitia criminis.",
+        "A autoridade policial não poderá mandar instaurar inquérito policial em decorrência da falta de identificação do autor do crime.",
+        "Independentemente da origem da delação criminal, da falta de identificação do autor do crime, e da natureza do crime, a autoridade policial tem o dever de instaurar inquérito policial, sob pena de prevaricação.",
+        "Verificada a procedência das informações, a autoridade policial poderá mandar instaurar inquérito policial caso se trate de crime cuja natureza da ação penal seja pública incondicionada.",
+        "A autoridade policial não poderá mandar instaurar inquérito policial sem a existência de prova material da ocorrência do ato criminoso."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Denúncia anônima não basta sozinha para abrir IP, mas autoriza averiguação prévia; confirmada a procedência, o IP pode ser instaurado.",
+        "raciocinio": "O delegado faz diligências preliminares para checar a informação. Se ela se confirma e o crime é de ação pública incondicionada, ele instaura o inquérito de ofício. Não saber o nome do autor é justamente o que o IP vai apurar.",
+        "pegadinha": "A letra C erra ao dizer \"independentemente da natureza do crime\": em ação condicionada ou privada, o IP depende de representação ou requerimento da vítima.",
+        "base": "CPP, art. 5º, I e §§ 3º a 5º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-ce-q38",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.3",
+      "topico": "Busca domiciliar",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 38,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Uma autoridade policial instaurou inquérito para apurar a prática de crime de peculato, de corrupção ativa e de associação criminosa por agentes de determinado órgão público. Para reunir provas das condutas delitivas e da autoria, a autoridade policial pretende proceder à busca e apreensão dos documentos e equipamentos eletrônicos que se encontram na residência de um dos investigados.\nConsiderando essa situação hipotética, assinale a opção correta.",
+      "alternativas": [
+        "A autoridade policial poderá proceder pessoalmente a diligência na residência do investigado, independentemente de autorização judicial e/ou do seu morador, desde que o faça durante o dia.",
+        "A autoridade policial poderá proceder a pessoalmente a diligência na residência do investigado, independentemente de autorização judicial e/ou do seu morador, a qualquer hora do dia ou da noite.",
+        "A diligência somente poderá ser cumprida mediante autorização da autoridade judiciária competente, que mandará expedir o respectivo mandado de busca e apreensão a ser cumprido durante o dia.",
+        "A autoridade policial poderá mandar expedir o mandado de busca e apreensão que deve ser cumprido pelos agentes de polícia, que só poderão cumprir a diligência durante o dia.",
+        "A diligência poderá ser cumprida pelos agentes de polícia a qualquer hora do dia, independentemente de mandado judicial ou policial."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Sem flagrante, desastre, socorro ou consentimento, só se entra em casa durante o dia e com ordem judicial.",
+        "raciocinio": "Fora das exceções da CF, a casa só pode ser invadida com determinação judicial e de dia. Por isso o delegado precisa representar ao juiz pelo mandado de busca e apreensão.",
+        "pegadinha": "A letra A lembra o art. 241 do CPP (busca pessoal pelo delegado), mas esse trecho não foi recepcionado pela CF/88, que exige ordem judicial (cláusula de reserva de jurisdição).",
+        "base": "CF/88, art. 5º, XI; CPP, arts. 240, 241 e 245."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpb21-ai-ce-q39",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.2",
+      "topico": "Valor probatório do IP",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 39,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A respeito do valor probatório do inquérito policial, assinale a opção correta.",
+      "alternativas": [
+        "As provas orais colhidas exclusivamente na fase policial são capazes de justificar o provimento condenatório.",
+        "Todas as provas colhidas na fase policial possuem o mesmo valor probatório daquelas colhidas na fase processual, e são suficientes para justificar o provimento condenatório.",
+        "As provas colhidas na fase policial possuem valor relativo, tendo em vista que não se submetem ao contraditório, à ampla defesa e não são colhidas pela autoridade judicial.",
+        "A valoração do inquérito policial fica a critério do juiz sentenciante, que, de acordo com as circunstâncias apresentadas em cada caso, poderá condenar o acusado com base em provas colhidas exclusivamente na fase policial.",
+        "As provas colhidas na fase policial servem exclusivamente para justificar a admissibilidade da ação penal, pois as características do inquérito tornam as provas imprestáveis para justificar o provimento condenatório."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Elementos do IP têm valor relativo: o juiz não pode condenar só com base neles, salvo provas cautelares, não repetíveis e antecipadas.",
+        "raciocinio": "O IP é inquisitivo, sem contraditório. Por isso o que ele traz ajuda, mas precisa ser confirmado em juízo. Pense nele como um rascunho que o processo passa a limpo.",
+        "pegadinha": "A letra E exagera ao dizer que são \"imprestáveis\": eles podem reforçar a prova judicial, e perícias e provas cautelares do IP valem plenamente.",
+        "base": "CPP, art. 155, caput."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-ce-q40",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.4",
+      "topico": "Flagrante e perseguição",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 40,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Gustavo subtraiu para si a motocicleta de Pedro, que se encontrava estacionada no centro da cidade de João Pessoa. Ao avistar o infrator conduzindo a sua motocicleta, Pedro deu alarde e, imediatamente, Osvaldo, um transeunte que passava pelo local e dois policiais militares que presenciaram o fato seguiram em perseguição ao infrator.\nConsiderando essa situação hipotética, assinale a opção correta.",
+      "alternativas": [
+        "Caso alcance o autor do crime, Osvaldo não poderá efetuar a prisão em flagrante.",
+        "A prisão em flagrante poderá ser executada a qualquer tempo por qualquer agente da polícia civil, ainda que não tenha presenciado o fato, desde que o infrator ainda esteja na posse do res furtiva.",
+        "A prisão em flagrante poderá ser executada pelos policiais militares ainda que decorrido o limite de 24 horas da ocorrência do fato, desde que não tenha cessado a perseguição.",
+        "A prisão em flagrante só pode ser efetuada pelo delegado de polícia.",
+        "Por ter presenciado o crime, Osvaldo poderá prender em flagrante delito o autor do crime, a qualquer tempo, ainda que tenha cessado a perseguição."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "No flagrante impróprio, o que importa é a perseguição contínua logo após o crime; não existe limite de 24 horas.",
+        "raciocinio": "Enquanto a perseguição não for interrompida, o flagrante continua, mesmo que dure mais de um dia. A ideia de \"24 horas\" é mito popular.",
+        "pegadinha": "A letra E erra porque, cessada a perseguição, acaba o flagrante. A A também erra: qualquer do povo pode prender em flagrante; policiais devem.",
+        "base": "CPP, art. 301; art. 302, III; art. 290, § 1º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-ce-q41",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.4",
+      "topico": "Representação pela preventiva",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 41,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Um delegado de polícia instaurou inquérito para apurar um crime de extorsão mediante sequestro, e as provas até então colhidas indicaram que a autoria do crime recaía sobre um indivíduo estrangeiro. As investigações mostraram que o estrangeiro responde por outros crimes e que está com passagem aérea marcada para regressar ao seu país de origem.\nConsiderando essa situação hipotética, assinale a opção correta.",
+      "alternativas": [
+        "O delegado de polícia poderá efetuar a prisão preventiva do indivíduo estrangeiro, independentemente de ordem judicial.",
+        "O delegado de polícia poderá representar à autoridade judiciária competente requisitando a decretação da prisão preventiva do indivíduo estrangeiro.",
+        "A inexistência de flagrante delito impede a custódia preventiva do indivíduo estrangeiro.",
+        "O delegado de polícia poderá efetuar a prisão do indivíduo estrangeiro e, em seguida, requerer a autoridade judiciária que decrete a sua prisão temporária.",
+        "O delegado de polícia poderá prender o indivíduo estrangeiro para averiguação e mantê-lo custodiado até obter a ordem de prisão preventiva."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Fora do flagrante, delegado não prende por conta própria: ele representa ao juiz pela prisão preventiva.",
+        "raciocinio": "Há indícios de autoria e risco de fuga (passagem marcada), o que justifica a preventiva para assegurar a aplicação da lei penal. Quem decreta é o juiz, provocado pela representação do delegado.",
+        "pegadinha": "A letra E descreve a \"prisão para averiguação\", que não existe no nosso ordenamento. A D inverte a ordem: primeiro a ordem judicial, depois a prisão.",
+        "base": "CPP, arts. 311 e 312; CF/88, art. 5º, LXI."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpb21-ai-ce-q42",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.2",
+      "topico": "Características do inquérito policial",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 42,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "No que se refere ao inquérito policial, julgue os itens a seguir.\nI A falta de indicação do tipo penal supostamente praticado pelo indiciado não provoca a nulidade das investigações nem do relatório conclusivo emitido nos autos do inquérito pela autoridade policial.\nII Os atos ilegais praticados pela autoridade policial no decorrer do inquérito policial ficam sujeitos a revisão da autoridade judiciária competente.\nIII Todo investigado tem direito de produzir provas capazes de comprovar a sua inocência e impedir o seu indiciamento em sede de investigação policial.\nIV Todo investigado tem direito de receber da autoridade policial informações relacionadas a investigações policiais em curso contra si.\nAssinale a opção correta.",
+      "alternativas": [
+        "Apenas os itens I e II estão certos.",
+        "Apenas os itens I e III estão certos.",
+        "Apenas os itens II e IV estão certos.",
+        "Apenas os itens II, III e IV estão certos.",
+        "Todos os itens estão certos."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "O IP é procedimento inquisitivo e informativo: falhas nele não anulam a ação, mas ilegalidades podem ser corrigidas pelo Judiciário.",
+        "raciocinio": "I: o delegado não precisa fixar a classificação jurídica, quem a define é o MP na denúncia. II: abusos no IP são controláveis por habeas corpus e pelo juiz. III e IV falham porque o IP não tem contraditório.",
+        "pegadinha": "O item IV seduz por lembrar a Súmula Vinculante 14, mas ela garante ao defensor acesso ao que já está documentado, não informação sobre diligências em andamento.",
+        "base": "CPP, art. 14; art. 20; Súmula Vinculante 14."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pcpb21-ai-ce-q43",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.3",
+      "topico": "Ônus da prova, confissão e prova ilícita",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 43,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A respeito das provas no processo penal, julgue os itens a seguir.\nI Nas ações penais em que o acusado nega a autoria do crime que lhe fora imputado, o ônus probante incumbe à acusação.\nII A confissão do acusado prestada em interrogatório perante a autoridade judiciária constitui prova suficiente para assegurar o seu provimento condenatório.\nIII Nos crimes cometidos mediante destruição de obstáculo, a falta do exame de corpo de delito impede o provimento condenatório.\nIV As provas documentais obtidas em decorrência de interceptação telefônica ilegal são consideradas provas ilícitas por derivação.\nAssinale a opção correta.",
+      "alternativas": [
+        "Apenas os itens I e II estão certos.",
+        "Apenas os itens I e IV estão certos.",
+        "Apenas os itens II e III estão certos.",
+        "Apenas os itens I, II e III estão certos.",
+        "Todos os itens estão certos."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Quem acusa prova a autoria; confissão não vale sozinha; prova derivada de prova ilícita também é ilícita.",
+        "raciocinio": "I: o ônus de provar a autoria é da acusação (art. 156). IV: documentos obtidos a partir de grampo ilegal são frutos da árvore envenenada (art. 157, § 1º).",
+        "pegadinha": "O item II engana: mesmo em juízo, a confissão precisa ser confrontada com as demais provas (art. 197). O III erra porque a falta do laudo não impede a condenação pelo crime em si.",
+        "base": "CPP, art. 156; art. 157, § 1º; art. 197; arts. 158, 167 e 171."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-ce-q44",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.4",
+      "topico": "Prisões cautelares",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 44,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "No que se refere à prisão cautelar, julgue os itens a seguir.\nI A prisão em flagrante não impede que o autor do crime responda ao processo em liberdade.\nII O descumprimento de medidas cautelares por parte do acusado pode viabilizar a decretação da sua prisão preventiva.\nIII A prisão temporária é uma espécie de prisão cautelar admissível na fase policial e judicial.\nIV É inadmissível a conversão da prisão em flagrante de crime afiançável em prisão preventiva.\nAssinale a opção correta.",
+      "alternativas": [
+        "Apenas o item I está certo.",
+        "Apenas os itens I e II estão certos.",
+        "Apenas os itens II e III estão certos.",
+        "Apenas os itens I, III e IV estão certos.",
+        "Apenas os itens II, III e IV estão certos."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Prisão temporária só existe na investigação; flagrante pode virar liberdade provisória; descumprir cautelar pode levar à preventiva.",
+        "raciocinio": "I: após o flagrante, o juiz pode conceder liberdade provisória (art. 310, III). II: art. 282, § 4º, e art. 312, § 1º. III erra: a temporária é só para o inquérito. IV erra: crime afiançável também admite conversão, se presentes os requisitos.",
+        "pegadinha": "O item III é a armadilha: a temporária serve \"quando imprescindível para as investigações do inquérito\", não cabe na fase judicial.",
+        "base": "CPP, art. 282, § 4º; art. 310, II e III; art. 312, § 1º; Lei 7.960/1989, art. 1º, I."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-ce-q46",
+      "materia": "penal",
+      "editalRef": "penal.9",
+      "topico": "Lei do racismo",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 46,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Assinale a opção correta com base no disposto na Lei n.º 7.716/1989.",
+      "alternativas": [
+        "O crime descrito no art. 20 dessa lei independe de elemento subjetivo especial (especial fim de agir) consistente na finalidade de menosprezar ou discriminar a vítima.",
+        "É constitucional a proibição à celebração de contrato de sociedade empresária com a administração pública, com base na condenação de diretor, gerente ou empregado por crime de racismo.",
+        "O crime de racismo é inafiançável e insuscetível de graça ou anistia.",
+        "No caso de o crime descrito no art. 20 ser praticado por intermédio de meios de comunicação social, o juiz, ouvido o Ministério Público, pode determinar de ofício a interdição das respectivas mensagens ou páginas de informação na rede mundial de computadores.",
+        "Em caso de condenação de servidor público por crime de racismo, é efeito automático da condenação a perda do cargo ou da função pública."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "No racismo praticado por meio de comunicação, o juiz, ouvido o MP ou a pedido dele, pode mandar retirar páginas da internet, até antes do inquérito.",
+        "raciocinio": "O § 3º do art. 20 dá ao juiz medidas rápidas para cortar a divulgação: recolher material, cessar transmissões e interditar páginas na internet. Basta ouvir o MP; não precisa de pedido.",
+        "pegadinha": "A letra C troca as garantias: racismo é inafiançável e imprescritível (CF, art. 5º, XLII). \"Graça ou anistia\" é regra dos hediondos. Em E, os efeitos não são automáticos (art. 18).",
+        "maisDetalhes": "A Lei 14.532/2023 (posterior à prova) mudou a redação do § 3º do art. 20 e criou o art. 2º-A (injúria racial). O poder do juiz de, ouvido o MP, mandar interditar mensagens e páginas na internet foi mantido, então o gabarito continua válido.",
+        "base": "Lei 7.716/1989, art. 20, §§ 2º e 3º, III; art. 18; CF/88, art. 5º, XLII."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pcpb21-ai-ce-q47",
+      "materia": "penal",
+      "editalRef": "penal.13",
+      "topico": "Efeitos da condenação por organização criminosa",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 47,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A respeito das organizações criminosas e infrações penais correlatas, assinale a opção correta considerada a jurisprudência dos tribunais de superposição.",
+      "alternativas": [
+        "Para o processamento e o julgamento de infrações penais relativas a organizações criminosas armadas, milícias privadas e infrações conexas, admite-se, por resolução do tribunal de justiça ou do tribunal regional federal, de forma incidental, a designação do chamado “juiz sem rosto”.",
+        "O crime de impedir ou, de qualquer forma, embaraçar investigação de infração penal que envolva organização criminosa abrange condutas praticadas durante o inquérito policial, mas não durante o processo penal, quando não há mais investigação, por força da vedação à analogia in malam partem.",
+        "Se houver indícios suficientes de que o funcionário público integra organização criminosa, poderá o juiz determinar seu afastamento cautelar do cargo, emprego ou função, com  prejuízo da remuneração, quando a medida se fizer necessária à investigação ou instrução processual.",
+        "Os meios de obtenção de prova previstos na Lei n.º 12.850/2013 não se aplicam à investigação de qualquer infração penal, mas apenas àquelas que envolvam organização criminosa.",
+        "São efeitos extrapenais automáticos da condenação definitiva por organização criminosa a perda do cargo, função, emprego ou mandato eletivo do funcionário público e a interdição para o exercício de cargo ou função pública pelo prazo de oito anos a partir do cumprimento integral da pena."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Condenado por organização criminosa, o funcionário público perde o cargo e fica 8 anos proibido de exercer função pública após cumprir a pena.",
+        "raciocinio": "O art. 2º, § 6º, da Lei 12.850 prevê esses efeitos de forma automática, decorrentes do trânsito em julgado; o juiz não precisa fundamentá-los especificamente, como exige o art. 92 do CP.",
+        "pegadinha": "A letra C troca um detalhe: o afastamento cautelar é \"sem prejuízo da remuneração\". A B erra porque, para o STJ, o embaraço também alcança a fase do processo.",
+        "base": "Lei 12.850/2013, art. 2º, §§ 1º, 5º e 6º."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pcpb21-ai-ce-q48",
+      "materia": "penal",
+      "editalRef": "penal.13",
+      "topico": "Colaboração premiada",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 48,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A respeito das organizações criminosas e infrações penais correlatas, assinale a opção correta com base na jurisprudência dos tribunais de superposição.",
+      "alternativas": [
+        "A colaboração premiada, inserida no ordenamento jurídico brasileiro pela Lei n.º 12.850/2013, constitui uma modalidade de justiça penal negociada, em oposição à justiça penal conflitiva.",
+        "Nos depoimentos que prestar, o colaborador deverá renunciar, na presença de seu defensor, ao direito ao silêncio, mas não estará sujeito ao compromisso legal de dizer a verdade.",
+        "É privativa do Ministério Público a legitimidade para oferecer e negociar acordos de colaboração premiada, considerada a titularidade exclusiva da ação penal pública.",
+        "O papel do Poder Judiciário em relação ao acordo de colaboração premiada não se restringe ao exame de sua regularidade, legalidade e voluntariedade.",
+        "Após ser beneficiado por perdão ou não denunciado como resultado de acordo de colaboração premiada, o colaborador poderá ser ouvido em juízo a requerimento das partes, mas não por iniciativa da autoridade judicial."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Na homologação, o juiz analisa regularidade, legalidade e voluntariedade, e também a adequação dos benefícios e dos resultados.",
+        "raciocinio": "Desde o Pacote Anticrime (Lei 13.964/2019), o § 7º do art. 4º amplia o controle judicial: o juiz confere também se os benefícios cabem na lei e se os resultados são os previstos. Por isso o papel do juiz não se limita àqueles três pontos.",
+        "pegadinha": "A letra A erra no histórico: já havia colaboração premiada antes de 2013 (ex.: Lei 8.072/1990, Lei 9.807/1999). Em C, o STF admite que o delegado também celebre acordo (ADI 5508).",
+        "base": "Lei 12.850/2013, art. 4º, §§ 7º, 12 e 14 (redação da Lei 13.964/2019)."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pcpb21-ai-ce-q49",
+      "materia": "penal",
+      "editalRef": "penal.8",
+      "topico": "Rol dos crimes hediondos",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 49,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A respeito dos crimes hediondos e dos crimes a eles equiparados, assinale a opção correta.",
+      "alternativas": [
+        "O recrudescimento da resposta penal aos crimes hediondos e aos a eles equiparados decorre de mandado de criminalização que pode ser classificado como norma constitucional de eficácia contida.",
+        "Embora o ordenamento jurídico brasileiro tenha adotado o sistema legal de definição dos crimes hediondos, a Lei n.º 13.964/2019 inseriu na legislação pátria a chamada cláusula salvatória, em atenção à crítica doutrinária à redação original da Lei n.º 8.072/1990.",
+        "Os crimes hediondos têm como elemento comum o emprego de violência ou grave ameaça à pessoa, o qual não está previsto, contudo, para os crimes equiparados aos hediondos.",
+        "Consideram-se hediondos os crimes de genocídio, associação para o genocídio e incitação ao genocídio.",
+        "Os crimes tipificados no Código Penal Militar com equivalente na legislação penal comum (crimes militares impróprios) estão incluídos no rol de crimes hediondos."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "São hediondos os crimes de genocídio dos arts. 1º, 2º e 3º da Lei 2.889/1956: genocídio, associação e incitação.",
+        "raciocinio": "O Brasil usa o sistema legal: é hediondo o que a lei lista. O parágrafo único do art. 1º da Lei 8.072 inclui expressamente os arts. 1º (genocídio), 2º (associação) e 3º (incitação) da Lei 2.889.",
+        "pegadinha": "A letra B inventa uma \"cláusula salvatória\" que a Lei 13.964/2019 não criou. A A erra: o mandado do art. 5º, XLIII, depende de lei, por isso é de eficácia limitada.",
+        "base": "Lei 8.072/1990, art. 1º, parágrafo único, I; Lei 2.889/1956, arts. 1º a 3º; CF/88, art. 5º, XLIII."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pcpb21-ai-ce-q51",
+      "materia": "penal",
+      "editalRef": "penal.19",
+      "topico": "Estatuto do Desarmamento no STJ",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 51,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A respeito da Lei n.º 10.826/2003 (Estatuto do Desarmamento) e observada a jurisprudência do Superior Tribunal de Justiça, assinale a opção correta.",
+      "alternativas": [
+        "O crime de disparo de arma de fogo (art. 15) é crime de perigo concreto.",
+        "A abolitio criminis temporária prevista nos arts. 30, 31 e 32  abarcava, originalmente, tanto a posse de arma de fogo de uso permitido quanto a de arma de fogo de uso restrito ou equiparado.",
+        "Por constituir crime de perigo abstrato, a conduta de portar ou de possuir arma de fogo é considerada típica, mesmo que demonstrada por laudo pericial a inaptidão da arma de fogo para o disparo.",
+        "A regra prevista nos arts. 30 e 32 não alcança os crimes de posse ilegal de arma de fogo praticados sob a vigência da Lei n.º 9.437/1997.",
+        "Aplica-se o princípio da consunção aos delitos de posse ilegal de arma de fogo e disparo de arma em via pública, mesmo quando praticados em momentos diversos e em contextos distintos."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "O prazo para regularizar ou entregar armas (abolitio temporária) valeu, no início, para armas de uso permitido e restrito; depois de 23/10/2005, só para as de uso permitido.",
+        "raciocinio": "O STJ entende que, na redação original, os arts. 30 a 32 abrangiam qualquer arma de posse. Com as prorrogações posteriores, o benefício ficou restrito às armas de uso permitido (Súmula 513/STJ).",
+        "pegadinha": "A letra C engana: o crime é de perigo abstrato, mas, se o laudo prova que a arma não dispara, o STJ reconhece crime impossível e a conduta é atípica.",
+        "base": "Lei 10.826/2003, arts. 12, 14, 15, 16, 30 a 32; Súmula 513/STJ."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pcpb21-ai-ce-q52",
+      "materia": "processo_penal",
+      "editalRef": "processo_penal.2",
+      "topico": "Identificação criminal",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 52,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "No que concerne à identificação criminal, assinale a opção correta.",
+      "alternativas": [
+        "Se consideradas insuficientes para identificar o indiciado, as cópias dos documentos de identificação apresentados não deverão ser juntadas aos autos do inquérito, ou outra forma de investigação.",
+        "O civilmente identificado não será, em nenhuma hipótese, submetido à identificação criminal.",
+        "Por despacho da autoridade policial, a identificação criminal considerada essencial à investigação poderá incluir a coleta de material biológico para a obtenção de perfil genético.",
+        "Decorridos 20 anos do cumprimento da pena, será automática a exclusão do perfil genético do condenado dos bancos de dados.",
+        "No caso de não oferecimento da denúncia, ou de sua rejeição, ou absolvição, é facultado ao indiciado ou ao réu, após o arquivamento definitivo do inquérito, ou trânsito em julgado da sentença, requerer a retirada da identificação fotográfica do inquérito ou processo, desde que apresente provas de sua identificação civil."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Arquivado o IP, rejeitada a denúncia ou absolvido o réu, ele pode pedir a retirada da foto dos autos, provando sua identificação civil.",
+        "raciocinio": "É a literalidade do art. 7º da Lei 12.037/2009. Quem foi investigado e não acabou condenado pode limpar o registro fotográfico, desde que mostre documento civil.",
+        "pegadinha": "A letra C troca a autoridade: identificação criminal essencial à investigação depende de despacho do juiz, não do delegado. Na D, a exclusão após 20 anos depende de requerimento.",
+        "maisDetalhes": "A Lei 15.295/2025 (posterior à prova) ampliou a coleta de perfil genético: ela passa a ser obrigatória nos casos do art. 3º, IV e VII (recebimento de denúncia por certos crimes graves) e em certos flagrantes (art. 5º, §§ 1º e 2º). O gabarito não muda: a letra C continua errada porque a hipótese do inciso IV depende de despacho judicial, e o art. 7º não foi alterado.",
+        "base": "Lei 12.037/2009, art. 3º, IV e parágrafo único; art. 5º; art. 7º; art. 7º-A, II."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-ce-q53",
+      "materia": "penal",
+      "editalRef": "penal.10",
+      "topico": "Abuso de autoridade",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 53,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A respeito dos crimes de abuso de autoridade (Lei n.º 13.869/2019), assinale a opção correta.",
+      "alternativas": [
+        "A pena privativa de liberdade pode ser substituída por proibição de exercer, pelo prazo de 1 a 3 anos, funções de natureza policial ou militar no município onde tiver sido praticado o crime e naquele em que residir ou trabalhar a vítima.",
+        "O reconhecimento de causa legal de exclusão de ilicitude na sentença penal faz coisa julgada nos âmbitos cível e administrativo-disciplinar.",
+        "A sentença penal condenatória tem por efeito tornar certa a obrigação de indenizar o dano causado pelo crime, devendo o juiz, a requerimento do ofendido ou do Ministério Público, fixar na sentença o valor mínimo da reparação.",
+        "A configuração de crime de abuso de autoridade independe de elemento subjetivo especial do tipo.",
+        "Constitui crime de abuso de autoridade induzir ou instigar pessoa a praticar infração penal com o fim de capturá-la em flagrante delito, fora das hipóteses previstas em lei e ressalvadas as situações de flagrante esperado, retardado, prorrogado ou diferido."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Sentença penal que reconhece legítima defesa, estado de necessidade, estrito cumprimento do dever ou exercício regular de direito faz coisa julgada no cível e no disciplinar.",
+        "raciocinio": "O art. 8º da Lei 13.869 protege o agente que agiu amparado por excludente: reconhecida no crime, ela não pode ser rediscutida nas esferas cível e administrativa.",
+        "pegadinha": "A letra C acrescenta o MP: a lei fala só em requerimento do ofendido. A D erra porque a lei exige finalidade específica (prejudicar, beneficiar, capricho). A pena de proibição da letra A foi vetada.",
+        "base": "Lei 13.869/2019, art. 1º, § 1º; art. 4º, I; art. 5º (inciso III vetado); art. 8º."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pcpb21-ai-ce-q56",
+      "materia": "penal",
+      "editalRef": "penal.16",
+      "topico": "Procedimento da Lei de Drogas",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 56,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Em relação aos crimes relacionados a drogas e ao procedimento especial regido pela Lei n.º 11.343/2006, assinale a opção correta.",
+      "alternativas": [
+        "Os imóveis rurais e urbanos nos quais forem localizadas culturas ilegais de plantas psicotrópicas serão expropriados, sem indenização ao proprietário, e serão destinados à reforma agrária e a programas de habitação popular.",
+        "Descobertas as plantações ilícitas, estas serão imediatamente destruídas pelo delegado de polícia, sendo guardada amostra para o exame pericial e vedada a utilização de queimada.",
+        "A ausência de laudo toxicológico definitivo acarreta a absolvição do acusado, por falta de comprovação da materialidade do crime de tráfico, sendo inadmitida a possibilidade de comprovação da materialidade por laudo de constatação provisório.",
+        "O inquérito policial será concluído no prazo de 30 dias se o indiciado estiver preso, e de 90 dias, quando solto, vedada a renovação do prazo.",
+        "O perito que subscrever o laudo de constatação ficará impedido de participar da elaboração do laudo definitivo."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Terra com plantação ilegal de psicotrópicos é expropriada sem indenização e vai para reforma agrária e habitação popular.",
+        "raciocinio": "É o confisco previsto no art. 243 da CF, que a Lei de Drogas repete no art. 32, § 4º. A ideia é que o dono perca a terra usada para o cultivo ilícito.",
+        "pegadinha": "A letra B erra no fim: a lei admite queimada, com cautelas ambientais (art. 32, § 3º). A D erra porque os prazos podem ser duplicados pelo juiz (art. 51, parágrafo único).",
+        "base": "CF/88, art. 243; Lei 11.343/2006, art. 32, caput, §§ 3º e 4º; art. 50, § 2º; art. 51."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-ce-q57",
+      "materia": "informatica",
+      "editalRef": "informatica.10.2",
+      "topico": "Dados de staging",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 57,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Em big data, os dados que são intermediários entre o início e o fim do processo são os dados",
+      "alternativas": [
+        "de destino.",
+        "transacionais.",
+        "de análise.",
+        "de staging.",
+        "de origem."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Staging é a área intermediária onde os dados ficam entre a extração da origem e a carga no destino.",
+        "raciocinio": "Pense numa cozinha: os ingredientes chegam (origem), são lavados e cortados na bancada (staging) e só depois vão para o prato (destino). Na bancada, o dado é tratado e padronizado.",
+        "pegadinha": "\"Transacionais\" descreve dados de operações do dia a dia (vendas, cadastros), geralmente a origem do processo, não a etapa intermediária."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-ce-q59",
+      "materia": "informatica",
+      "editalRef": "informatica.3.1",
+      "topico": "Modelo OSI: camada de enlace",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 59,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A camada do modelo OSI que tem como objetivo a transformação do canal de transmissão em uma linha livre de erros é a camada de",
+      "alternativas": [
+        "apresentação.",
+        "rede.",
+        "transporte.",
+        "sessão.",
+        "enlace de dados."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "A camada de enlace (2) detecta e corrige erros do meio físico, entregando quadros confiáveis entre nós vizinhos.",
+        "raciocinio": "A camada física só envia bits, que podem chegar trocados. O enlace organiza os bits em quadros, confere com códigos de verificação e faz a linha bruta parecer livre de erros para a camada de cima.",
+        "pegadinha": "Transporte (C) também controla erros, mas fim a fim, entre origem e destino. A transformação do canal num enlace confiável entre nós adjacentes é papel da camada 2."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-ce-q61",
+      "materia": "informatica",
+      "editalRef": "informatica.3.1",
+      "topico": "OSI x TCP/IP",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 61,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Assinale a opção em que são apresentadas as camadas de rede presentes tanto no modelo OSI como no TCP/IP.",
+      "alternativas": [
+        "enlace, transporte e sessão",
+        "enlace, transporte e aplicação",
+        "Internet, transporte e apresentação",
+        "transporte, sessão e apresentação",
+        "física, Internet e sessão"
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Sessão e apresentação só existem no OSI; \"Internet\" é nome do TCP/IP. Enlace, transporte e aplicação aparecem nos dois.",
+        "raciocinio": "OSI tem 7 camadas: física, enlace, rede, transporte, sessão, apresentação e aplicação. O TCP/IP mais detalhado tem física, enlace, internet, transporte e aplicação. Sobram em comum enlace, transporte e aplicação.",
+        "pegadinha": "Qualquer opção com sessão ou apresentação está errada, porque o TCP/IP as absorve na camada de aplicação."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-ce-q63",
+      "materia": "informatica",
+      "editalRef": "informatica.10.2",
+      "topico": "Chave estrangeira",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 63,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Em um banco de dados relacional, o atributo que estabelece a relação de uma entidade com a chave primária de outra entidade é",
+      "alternativas": [
+        "o relacionamento.",
+        "a chave estrangeira.",
+        "a tupla.",
+        "a chave secundária.",
+        "a integridade referencial."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Chave estrangeira é o campo de uma tabela que aponta para a chave primária de outra.",
+        "raciocinio": "Na tabela de boletins de ocorrência, o campo \"cpf_investigado\" aponta para a tabela de pessoas: é chave estrangeira. É ela que permite cruzar as tabelas.",
+        "pegadinha": "Integridade referencial (E) é a regra que garante que a chave estrangeira aponte para algo existente, não o atributo em si. Tupla é uma linha da tabela."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpb21-ai-ce-q64",
+      "materia": "informatica",
+      "editalRef": "informatica.3.1",
+      "topico": "Rede local (LAN)",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 64,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Uma rede de comunicação que permite a conexão de computadores para compartilhamento de recursos, como impressoras, é denominada rede",
+      "alternativas": [
+        "pessoal.",
+        "interligada.",
+        "metropolitana.",
+        "de longa distância.",
+        "local."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "LAN (rede local) liga computadores de uma mesma área, como um escritório, para compartilhar recursos.",
+        "raciocinio": "A impressora do setor usada por todas as máquinas da delegacia é o exemplo típico de recurso numa rede local.",
+        "pegadinha": "Rede pessoal (PAN) liga dispositivos de uma só pessoa a curtíssima distância (ex.: Bluetooth), não é a rede típica de compartilhamento de impressoras."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpb21-ai-ce-q67",
+      "materia": "informatica",
+      "editalRef": "informatica.3.1",
+      "topico": "Classificação de sistemas para nuvem",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 67,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Quando não possui nenhuma característica incompatível com a computação em nuvem, o sistema classifica-se como",
+      "alternativas": [
+        "incompatível com a nuvem.",
+        "compatível com a nuvem.",
+        "pronto para a nuvem.",
+        "otimizado para a nuvem.",
+        "alinhado com a nuvem."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Pela classificação cobrada, sistema sem nenhuma característica incompatível com a nuvem é \"pronto para a nuvem\" (cloud ready).",
+        "raciocinio": "A escala vai de incompatível, a compatível (roda na nuvem com ajustes), a pronto (nada impede a migração) e otimizado (projetado para tirar proveito dela). Sem nenhum impedimento, o sistema está pronto.",
+        "pegadinha": "\"Compatível\" é a mais tentadora, mas indica que o sistema funciona na nuvem, não que esteja livre de todas as incompatibilidades.",
+        "maisDetalhes": "Classificação pouco padronizada: houve pedido de anulação sustentando que \"compatível com a nuvem\" também seria aceitável. A banca manteve o gabarito \"pronto para a nuvem\"."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "pcpb21-ai-ce-q69",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.1",
+      "topico": "Natureza da contabilidade",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 69,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Segundo a teoria contábil contemporânea, a contabilidade é mais adequadamente classificada como uma",
+      "alternativas": [
+        "metodologia.",
+        "técnica.",
+        "arte.",
+        "prática.",
+        "ciência."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "A contabilidade é ciência social: tem objeto próprio (o patrimônio), princípios e método.",
+        "raciocinio": "Ela estuda e controla o patrimônio das entidades com princípios próprios. Escrituração e demonstrações são técnicas usadas por essa ciência.",
+        "pegadinha": "\"Técnica\" é a armadilha clássica: escriturar é técnica contábil, mas a contabilidade em si é classificada como ciência social."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpb21-ai-ce-q70",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.1",
+      "topico": "Objeto da contabilidade",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 70,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A contabilidade tem por objeto",
+      "alternativas": [
+        "o registro dos eventos que afetam o patrimônio.",
+        "o sistema de contas.",
+        "a divulgação de informações úteis ao usuário.",
+        "as entidades contábeis em geral.",
+        "o patrimônio das entidades."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Objeto = patrimônio; finalidade = fornecer informação útil; técnica = registro, escrituração.",
+        "raciocinio": "Para não confundir, pergunte: sobre o que a contabilidade trabalha? Sobre o patrimônio (bens, direitos e obrigações) das entidades.",
+        "pegadinha": "A letra C traz a finalidade (objetivo) da contabilidade, não o objeto. A letra A descreve uma técnica (escrituração)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpb21-ai-ce-q73",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.7",
+      "topico": "Lançamento de terceira fórmula",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 73,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Uma entidade liquidou uma obrigação incorrendo em juros moratórios por atraso; a obrigação foi paga por débito na conta corrente da entidade. Nessa situação, assinale a opção que apresenta corretamente o lançamento contábil de terceira fórmula que melhor reflete o fato descrito.",
+      "alternativas": [
+        "D – Fornecedores\nC – Bancos conta movimento\nC – Juros passivos a transcorrer",
+        "D – Fornecedores\nD – Bancos conta movimento\nC – Despesa com juros",
+        "D – Contas a pagar\nD – Despesa com juros\nC – Bancos conta movimento",
+        "D – Obrigações a pagar\nD – Juros passivos a transcorrer\nC – Bancos conta movimento",
+        "D – Contas a pagar\nC – Bancos conta movimento\nC – Despesa com juros"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Terceira fórmula = dois débitos e um crédito. Pagar dívida com juros de mora: debita a obrigação e a despesa de juros, credita bancos.",
+        "raciocinio": "A dívida some do passivo (débito em contas a pagar), os juros de atraso são despesa do período (débito) e o dinheiro sai do banco (crédito pelo total).",
+        "pegadinha": "A letra D usa \"juros passivos a transcorrer\", conta de juros antecipados (a apropriar), que não serve para juros de mora já incorridos e pagos."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-ce-q74",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.7",
+      "topico": "Custo de aquisição de estoques",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 74,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Uma empresa varejista, tributada pelo lucro presumido, adquiriu mercadorias no montante de R$ 100 mil, com incidência de 16% de ICMS e 10% de IPI; a nota fiscal de compra somou R$ 110 mil e a empresa adquirente não é contribuinte do IPI. Se essas são as únicas informações relevantes para fins contábeis, então o valor líquido do estoque contabilizado é de",
+      "alternativas": [
+        "R$ 84.000.",
+        "R$  94.000.",
+        "R$ 126.000.",
+        "R$ 100.000.",
+        "R$ 110.000."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Tributo recuperável sai do custo do estoque; tributo não recuperável entra no custo.",
+        "raciocinio": "O varejista não recupera o IPI (não é contribuinte), então ele fica no custo: R$ 110 mil. O ICMS é recuperável na revenda: tira-se 16% de R$ 100 mil = R$ 16 mil. Estoque: 110.000 − 16.000 = R$ 94.000.",
+        "pegadinha": "A letra A (R$ 84 mil) desconta também o IPI, que para quem não é contribuinte vira custo. Lucro presumido afeta PIS/Cofins, não o crédito de ICMS.",
+        "base": "NBC TG 16 (CPC 16) – Estoques, itens 10 e 11."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "pcpb21-ai-ce-q77",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.9",
+      "topico": "Balanço patrimonial",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 77,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "A situação patrimonial de uma entidade em dado momento é relatada",
+      "alternativas": [
+        "pelo balanço patrimonial.",
+        "pela demonstração de resultado do exercício.",
+        "pela demonstração dos fluxos de caixa.",
+        "pelo ativo.",
+        "pelo patrimônio líquido."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "O balanço patrimonial é a \"fotografia\" do patrimônio numa data: ativo, passivo e patrimônio líquido.",
+        "raciocinio": "DRE e DFC são \"filmes\": mostram o que aconteceu ao longo de um período. A posição em um momento é o balanço.",
+        "pegadinha": "Ativo e patrimônio líquido (D e E) são partes do balanço, não o relatório que apresenta a situação patrimonial inteira.",
+        "base": "Lei 6.404/1976, art. 178; NBC TG 26 (CPC 26)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "pcpb21-ai-ce-q80",
+      "materia": "contabilidade",
+      "editalRef": "contabilidade.11",
+      "topico": "Normas de perícia contábil",
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-PB",
+        "ano": 2022,
+        "cargo": "Agente de Investigação",
+        "numero": 80,
+        "gabarito": "definitivo"
+      },
+      "enunciado": "Segundo a Resolução n.º 1.328/2011 do Conselho Federal de Contabilidade, os peritos contadores, no exercício de suas atividades profissionais, devem observar, no mínimo, as normas",
+      "alternativas": [
+        "NBC-TG e NBC-PI.",
+        "NBC-PA e NBC-PI.",
+        "NBC-PP e NBC-TP.",
+        "NBC-TG e NBC-TA.",
+        "NBC-TI e NBC-TP."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Perito contador segue a norma profissional do perito (NBC PP) e a norma técnica de perícia (NBC TP).",
+        "raciocinio": "A estrutura das NBCs separa normas profissionais (P) e técnicas (T). Para perícia, a sigla é P: PP (profissional do perito) e TP (técnica de perícia).",
+        "pegadinha": "NBC TA é de auditoria e NBC PA, do auditor independente; NBC TG é a norma geral das demonstrações. Nenhuma é específica de perícia.",
+        "base": "Resolução CFC 1.328/2011 (estrutura das NBC)."
+      },
+      "dificuldade": 2
+    }
+  ]
+}

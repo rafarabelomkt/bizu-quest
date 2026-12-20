@@ -1,0 +1,1406 @@
+{
+  "arquivo": "ineditas-informatica-investigacao",
+  "descricao": "Questões inéditas – Informática aplicada à investigação (PC-TO, itens 4 a 12)",
+  "questoes": [
+    {
+      "id": "info-inv-01",
+      "materia": "informatica",
+      "editalRef": "informatica.4.1",
+      "topico": "IPv4 e IPv6",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção correta acerca dos endereços IPv4 e IPv6.",
+      "alternativas": [
+        "O IPv6 eliminou o uso de portas lógicas, pois cada aplicação passa a receber seu próprio endereço IP.",
+        "O endereço IPv4 tem 128 bits e é escrito em notação hexadecimal.",
+        "O endereço IPv6 tem 128 bits e costuma ser representado em oito grupos hexadecimais separados por dois-pontos.",
+        "O endereço IPv6 tem 64 bits, exatamente o dobro do tamanho do IPv4.",
+        "O endereço IPv4 192.168.10.5 é público e, sozinho, identifica um único assinante na internet."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "IPv4 tem 32 bits (ex.: 200.150.10.1); IPv6 tem 128 bits, em hexadecimal (ex.: 2001:db8::1).",
+        "raciocinio": "O IPv4 acabou ficando pequeno para tantos aparelhos. O IPv6 aumentou muito o \"número da rua\": 128 bits dão endereços de sobra. Mas as portas continuam existindo: o prédio mudou de numeração, os apartamentos seguem lá.",
+        "pegadinha": "192.168.x.x é faixa privada, de uso interno (como o ramal de um escritório): não aparece na internet nem identifica assinante.",
+        "maisDetalhes": "Faixas privadas IPv4: 10.0.0.0/8, 172.16.0.0/12 e 192.168.0.0/16. Elas são reaproveitadas em milhões de redes domésticas e corporativas, por isso não servem para identificar alguém fora daquela rede."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-inv-02",
+      "materia": "informatica",
+      "editalRef": "informatica.4.1",
+      "topico": "CGNAT e porta lógica",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em resposta a ofício, uma rede social informou que o acesso suspeito partiu do IPv4 público 177.20.30.40, em 10/3/2026, às 14h05min32s (UTC). A operadora desse IP comunicou que, naquele instante, o endereço era compartilhado por centenas de clientes por meio de CGNAT. Para que a operadora consiga individualizar o assinante, a informação adicional mais relevante a ser obtida junto à rede social é",
+      "alternativas": [
+        "a porta lógica de origem utilizada na conexão.",
+        "o IMEI do aparelho, que toda rede social é obrigada a registrar.",
+        "a porta 443 do servidor de destino, que identifica o cliente.",
+        "o endereço MAC da placa de rede do aparelho do suspeito.",
+        "o nome de domínio (DNS) do servidor da rede social acessado."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "No CGNAT, vários clientes saem com o mesmo IP público; quem os diferencia é a porta lógica de origem, junto com data e hora exatas (com fuso).",
+        "raciocinio": "CGNAT é um condomínio com um endereço só: o IP é o endereço do prédio, e a porta de origem é o número do apartamento. Sem a porta, a operadora só sabe que foi \"alguém do condomínio\".",
+        "pegadinha": "A porta 443 é a do servidor (HTTPS) e é igual para todo mundo que acessa o site. O que individualiza é a porta de ORIGEM, do lado do cliente.",
+        "maisDetalhes": "O MAC não atravessa a internet (fica na rede local) e redes sociais não são obrigadas a registrar IMEI. Por isso, requisições bem feitas pedem: IP, porta de origem, data, hora com segundos e fuso (UTC)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-03",
+      "materia": "informatica",
+      "editalRef": "informatica.4.2",
+      "topico": "DNS, HTTP, SMTP e IMAP",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção correta a respeito de protocolos usados na Internet.",
+      "alternativas": [
+        "O HTTPS dispensa certificado digital, pois a segurança decorre apenas do uso da porta 443.",
+        "O SMTP é o protocolo usado pelo cliente para ler e sincronizar as mensagens guardadas na caixa postal.",
+        "O IMAP é o protocolo de envio de mensagens entre servidores de correio eletrônico.",
+        "O HTTP cifra, por padrão, o conteúdo das páginas transmitidas pela porta 80.",
+        "O DNS traduz nomes de domínio, como www.exemplo.com.br, nos endereços IP correspondentes."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "DNS = \"agenda de contatos\" da internet: troca nome por número IP.",
+        "raciocinio": "Você digita um nome fácil; o computador precisa do IP (o endereço do prédio). O DNS faz essa consulta. SMTP envia e-mail; IMAP lê e sincroniza; HTTP transporta páginas sem cifra; HTTPS é HTTP protegido por TLS.",
+        "pegadinha": "SMTP e IMAP costumam ser trocados: SMTP é o \"carteiro que leva\" (envio); IMAP é a \"caixa postal que você consulta\" (leitura)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-inv-04",
+      "materia": "informatica",
+      "editalRef": "informatica.4.2",
+      "topico": "Portas de correio eletrônico",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Ao configurar um programa de correio eletrônico, o servidor do órgão informou: envio pela porta 587, com STARTTLS, e recebimento pela porta 993. Assinale a opção correta.",
+      "alternativas": [
+        "A porta 587 corresponde ao IMAP sem criptografia, e a 993, ao SMTP com TLS.",
+        "A porta 587 é usada para submissão de mensagens via SMTP, e a 993, para IMAP sobre TLS (IMAPS).",
+        "As duas portas pertencem ao POP3, protocolo que mantém as mensagens sincronizadas entre vários dispositivos.",
+        "A porta 993 é a do HTTPS, usada pelo webmail, e a 587 é a do DNS.",
+        "O IMAP apaga obrigatoriamente as mensagens do servidor após baixá-las, ao contrário do POP3."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Envio: SMTP (25 entre servidores; 587 para o usuário enviar). Leitura: IMAP (143; 993 com TLS) ou POP3 (110; 995 com TLS).",
+        "raciocinio": "Pense na porta como o guichê de um prédio público: cada serviço atende num número fixo. O 587 é o guichê de \"postar carta\"; o 993 é o de \"consultar a caixa postal\" com segurança.",
+        "pegadinha": "Quem costuma apagar do servidor depois de baixar é o POP3. O IMAP sincroniza: a mensagem fica no servidor e aparece igual no celular e no computador.",
+        "maisDetalhes": "Portas mais cobradas: HTTP 80, HTTPS 443, DNS 53, SMTP 25/587 (465 com TLS implícito), POP3 110/995, IMAP 143/993, SSH 22, FTP 21."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-05",
+      "materia": "informatica",
+      "editalRef": "informatica.4.2",
+      "topico": "O que o HTTPS protege",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um investigado acessa, pela rede de sua operadora e sem VPN, o endereço https://forum-exemplo.com/topico/123. Considerando o funcionamento padrão do HTTPS, assinale a opção correta.",
+      "alternativas": [
+        "No HTTPS, a criptografia ocorre apenas dentro do servidor; no trajeto, os dados seguem em texto claro.",
+        "Por usar HTTPS, o acesso não gera registro de acesso a aplicação no servidor do fórum.",
+        "A operadora consegue ler o conteúdo das mensagens postadas no fórum, pois o TLS cifra apenas as senhas.",
+        "A operadora pode saber o IP do servidor acessado, mas o conteúdo e o caminho \"/topico/123\" trafegam cifrados pelo TLS.",
+        "O HTTPS oculta da operadora até o IP de destino, do mesmo modo que a rede Tor."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "HTTPS = HTTP dentro de um \"envelope lacrado\" (TLS): protege o conteúdo no caminho, mas não esconde para qual IP você está indo.",
+        "raciocinio": "É como mandar uma carta lacrada: o carteiro (operadora) vê o endereço do destinatário (IP), mas não lê o que está dentro, nem a \"página\" exata pedida. Quem esconde o destino é VPN ou Tor.",
+        "pegadinha": "HTTPS não é anonimato: o site recebe o IP de quem acessa e pode registrar data, hora e porta normalmente."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-inv-06",
+      "materia": "informatica",
+      "editalRef": "informatica.4.3",
+      "topico": "Rede Tor",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um site que recebeu ameaças registrou o IP de origem do acesso. Consulta pública indica que esse IP pertence a um nó de saída da rede Tor. Assinale a opção correta.",
+      "alternativas": [
+        "Tor e proxy comum são equivalentes: um único intermediário que conhece, ao mesmo tempo, a origem e o destino.",
+        "Por ter usado Tor, o autor só poderia ter acessado sites .onion, e não sites comuns.",
+        "O IP registrado é o do computador do autor, pois o Tor apenas cifra o conteúdo sem alterar a origem aparente.",
+        "O IP registrado é o do último retransmissor (nó de saída), e o roteamento em camadas por vários nós dificulta chegar ao IP real do usuário.",
+        "O responsável pelo nó de saída é necessariamente o autor das ameaças."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "No Tor, o tráfego passa por vários nós (entrada, meio e saída), em camadas de criptografia; o site enxerga só o IP do nó de saída.",
+        "raciocinio": "É como passar um bilhete por três pessoas, cada uma só sabendo de quem recebeu e para quem entregou. Quem recebe o bilhete no fim só vê o último mensageiro, não quem escreveu.",
+        "pegadinha": "Dono de nó de saída é voluntário que retransmite tráfego de milhares de pessoas: o IP aponta para ele, mas isso não o torna autor.",
+        "maisDetalhes": "O Tor serve tanto para acessar sites comuns (saindo pelo nó de saída) quanto serviços .onion, que ficam dentro da própria rede. Na investigação, o IP de nó Tor costuma ser um beco sem saída, e outras pistas ganham peso: horários, contas, erros de segurança do autor."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-07",
+      "materia": "informatica",
+      "editalRef": "informatica.4.3",
+      "topico": "VPN e proxy",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção correta acerca de VPN e proxy.",
+      "alternativas": [
+        "Proxy e VPN alteram o IMEI do aparelho para dificultar a investigação.",
+        "Ao usar VPN, o site acessado passa a ver, em regra, o IP do servidor da VPN, e não o IP do usuário.",
+        "A VPN torna o usuário absolutamente anônimo e impossível de identificar em qualquer hipótese.",
+        "Proxy é um tipo de antivírus instalado no navegador para bloquear códigos maliciosos.",
+        "A VPN impede que o provedor de conexão registre que o usuário se conectou à internet."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "VPN cria um túnel cifrado até um servidor intermediário; para o site, quem acessa é esse servidor.",
+        "raciocinio": "É como enviar sua carta para um escritório que a reenvia com o endereço dele. O destinatário vê o escritório. Mas a sua operadora ainda vê que você se conectou (ao servidor da VPN) e registra a conexão.",
+        "pegadinha": "VPN não é invisibilidade: o provedor da VPN pode ter registros, e a operadora registra a conexão. \"Impossível identificar em qualquer hipótese\" é exagero típico de alternativa errada."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-inv-08",
+      "materia": "informatica",
+      "editalRef": "informatica.4.4",
+      "topico": "Registro de acesso a aplicação",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção que apresenta corretamente um registro de acesso a aplicações de internet, nos termos do Marco Civil da Internet.",
+      "alternativas": [
+        "O conteúdo das mensagens privadas trocadas pelo usuário dentro do aplicativo.",
+        "O nome, a filiação e o endereço do assinante.",
+        "A lista de sites visitados pelo assinante, guardada pelo provedor de conexão por seis meses.",
+        "As datas e horas de início e término da conexão do assinante, sua duração e o IP atribuído ao terminal.",
+        "O conjunto de informações referentes à data e hora de uso de determinada aplicação a partir de determinado endereço IP."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Registro de conexão = quando você \"entrou na internet\" e com qual IP. Registro de acesso a aplicação = quando usou um app/site, de qual IP.",
+        "raciocinio": "Conexão é a portaria do condomínio (operadora): anota entrada, saída e IP. Aplicação é a loja que você visitou (rede social, e-mail): anota data, hora e IP de cada uso.",
+        "pegadinha": "A alternativa A descreve registro de CONEXÃO. E o provedor de conexão é proibido de guardar registros de acesso a aplicações (lista de sites).",
+        "base": "Lei 12.965/2014, art. 5º, VI e VIII; art. 14."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-09",
+      "materia": "informatica",
+      "editalRef": "informatica.4.4",
+      "topico": "Fuso horário (UTC) na requisição",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma plataforma estrangeira informou que o acesso criminoso ocorreu em 5/1/2026, às 02:15:40 (UTC), a partir do IP 200.10.20.30, porta de origem 51234. A operadora brasileira responsável pelo IP registra seus eventos no horário de Brasília (UTC−3). Assinale a opção correta.",
+      "alternativas": [
+        "Deve-se requisitar à operadora o evento de 4/1/2026, às 23:15:40 (horário de Brasília), mantendo o IP e a porta informados.",
+        "O fuso é irrelevante, pois um IP público pertence ao mesmo cliente durante todo o dia.",
+        "Deve-se requisitar o evento de 5/1/2026, às 02:15:40, pois todas as operadoras são legalmente obrigadas a registrar em UTC.",
+        "Basta informar a data, sem a hora, porque a porta lógica, sozinha, identifica o assinante.",
+        "Deve-se requisitar à operadora o evento de 5/1/2026, às 05:15:40, pois o horário de Brasília está três horas à frente do UTC."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "UTC−3 significa que Brasília está 3 horas ATRÁS do UTC: subtraia 3 horas (e, se passar da meia-noite, volte um dia).",
+        "raciocinio": "02:15 UTC menos 3 horas dá 23:15 do dia anterior em Brasília. Um erro de fuso aponta para outro cliente, porque IP e porta são reaproveitados o tempo todo, como vaga de estacionamento rotativo.",
+        "pegadinha": "Somar 3 horas é o erro clássico. Também é errado achar que IP é fixo: em CGNAT e IP dinâmico, o mesmo IP muda de dono em minutos.",
+        "maisDetalhes": "Por isso a requisição deve trazer data, hora com segundos, fuso (UTC ou indicação expressa) e porta de origem. Tocantins usa o mesmo horário de Brasília (UTC−3), sem horário de verão desde 2019.",
+        "base": "Lei 12.965/2014, art. 5º, VI e VIII (registros incluem data e hora)."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-inv-10",
+      "materia": "informatica",
+      "editalRef": "informatica.4.5",
+      "topico": "Cabeçalho de e-mail",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Ao examinar o cabeçalho completo de um e-mail de extorsão, o investigador encontra vários campos \"Received:\". Assinale a opção correta.",
+      "alternativas": [
+        "O cabeçalho completo só pode ser visualizado pelo provedor; o destinatário não tem acesso a ele.",
+        "O campo \"From:\" é a informação mais confiável sobre a origem, pois não pode ser forjado pelo remetente.",
+        "Cada servidor no caminho acrescenta um \"Received:\" no topo; lidos de baixo para cima, o mais inferior tende a ser o mais próximo da origem.",
+        "O primeiro \"Received:\" (o mais acima) sempre indica o computador do remetente.",
+        "O campo \"Message-ID\" revela o IP do remetente e dispensa a análise dos demais campos."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Os \"Received:\" funcionam como carimbos de agências do correio: o mais novo fica em cima; a origem está lá embaixo.",
+        "raciocinio": "Cada servidor que repassa a mensagem carimba por cima. Então o de cima é o último (o seu servidor) e o de baixo é o primeiro da viagem. Lê-se de baixo para cima.",
+        "pegadinha": "O \"From:\" é como o remetente escrito à mão no envelope: qualquer um escreve o que quiser. Por isso não é prova de origem.",
+        "maisDetalhes": "Outros campos úteis: \"Return-Path\", \"Date\", \"Message-ID\" e os resultados de SPF/DKIM/DMARC (\"Authentication-Results\"), que indicam se o servidor podia enviar em nome daquele domínio. Os carimbos mais de baixo também podem ser falsificados pelo remetente; confie mais nos acrescentados por servidores que você controla ou conhece. Em webmails, o IP do usuário muitas vezes nem aparece: aí se requisita ao provedor."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-inv-11",
+      "materia": "informatica",
+      "editalRef": "informatica.5.1",
+      "topico": "Disponibilidade",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um ataque distribuído de negação de serviço (DDoS) deixou fora do ar, por várias horas, o sistema on-line de registro de ocorrências, sem que nenhum dado fosse lido ou alterado. Nessa situação, o princípio de segurança da informação violado foi o da",
+      "alternativas": [
+        "confidencialidade.",
+        "integridade.",
+        "disponibilidade.",
+        "autenticidade.",
+        "irretratabilidade."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Disponibilidade = a informação ou o sistema está acessível para quem tem direito, quando precisa.",
+        "raciocinio": "Nada vazou (confidencialidade ok) e nada foi mexido (integridade ok). O problema é que o \"balcão\" ficou fechado: ninguém conseguia usar. Isso é disponibilidade.",
+        "pegadinha": "Confidencialidade é o erro comum por ser \"ataque hacker\". Mas DDoS não lê dados: ele entope o sistema com tráfego até derrubar."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-inv-12",
+      "materia": "informatica",
+      "editalRef": "informatica.5.2",
+      "topico": "Autenticação multifator",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um policial acessa o sistema corporativo digitando sua senha e, em seguida, um código de seis dígitos gerado por aplicativo autenticador instalado no seu celular. Assinale a opção correta.",
+      "alternativas": [
+        "Combinam-se algo que você sabe (senha) e algo que você possui (celular com o aplicativo), o que caracteriza autenticação multifator.",
+        "O código do aplicativo é fator biométrico, da categoria \"algo que você é\".",
+        "Com a autenticação multifator, torna-se dispensável usar senha forte, pois o sistema fica invulnerável.",
+        "Digitar duas senhas diferentes, em sequência, é exemplo clássico de autenticação multifator.",
+        "Trata-se de dois fatores da mesma categoria (algo que você sabe), razão pela qual não há autenticação multifator."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "MFA exige fatores de categorias diferentes: algo que você sabe, algo que você possui, algo que você é.",
+        "raciocinio": "É como a porta com chave e cadeado de segredo: o ladrão precisa roubar a chave E descobrir o segredo. Senha (sabe) + celular com o app (possui) = duas categorias.",
+        "pegadinha": "Duas senhas são duas coisas da mesma categoria (sabe): continua sendo um fator só, repetido."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-inv-13",
+      "materia": "informatica",
+      "editalRef": "informatica.5.2",
+      "topico": "Assinatura digital",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção correta a respeito da assinatura digital baseada em certificado digital emitido no âmbito da ICP-Brasil.",
+      "alternativas": [
+        "Assinatura digital é a imagem digitalizada da assinatura manuscrita inserida em um arquivo PDF.",
+        "O certificado digital é emitido pelo próprio titular, sem participação de autoridade certificadora.",
+        "A assinatura digital garante a confidencialidade do documento, impedindo sua leitura por terceiros.",
+        "O signatário assina com a sua chave pública, e qualquer pessoa verifica a assinatura com a chave privada dele.",
+        "A assinatura digital garante autenticidade, integridade e não repúdio: qualquer alteração posterior no documento faz a verificação falhar."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Assinar = usar a SUA chave privada; conferir = usar a sua chave pública. Garante autoria, integridade e não repúdio, mas não sigilo.",
+        "raciocinio": "É um lacre com seu brasão pessoal: só você tem o carimbo (chave privada), qualquer um reconhece o brasão (chave pública), e se mexerem no documento o lacre \"quebra\".",
+        "pegadinha": "Assinatura digital não esconde o conteúdo: o documento assinado pode ser lido por todos. Sigilo exige cifrar com a chave pública do destinatário.",
+        "maisDetalhes": "O certificado digital é emitido por uma autoridade certificadora credenciada, que confirma que aquela chave pública pertence àquela pessoa, como um cartório que reconhece a firma. Imagem escaneada de assinatura é só uma figura: não tem proteção criptográfica."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-14",
+      "materia": "informatica",
+      "editalRef": "informatica.5.3",
+      "topico": "Criptografia assimétrica",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Ana deseja enviar a Bruno, pela internet, um arquivo que somente Bruno consiga abrir, utilizando criptografia assimétrica. Para isso, Ana deve cifrar o arquivo com",
+      "alternativas": [
+        "a chave privada de Ana.",
+        "a chave pública de Bruno.",
+        "a chave privada de Bruno.",
+        "a chave pública de Ana.",
+        "uma chave simétrica divulgada no site de Bruno, para que qualquer pessoa a conheça."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Para sigilo: cifra-se com a chave PÚBLICA do destinatário; só a chave PRIVADA dele abre.",
+        "raciocinio": "A chave pública de Bruno é um cadeado aberto que ele distribui a todos: qualquer um tranca a caixa. Só Bruno tem a chave (privada) que destranca.",
+        "pegadinha": "Cifrar com a própria chave privada (alternativa A) é o mecanismo da assinatura: qualquer um com a chave pública de Ana conseguiria abrir. Prova autoria, não dá sigilo."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-15",
+      "materia": "informatica",
+      "editalRef": "informatica.5.3",
+      "topico": "Funções de hash",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção correta acerca de funções de hash criptográficas, como o SHA-256.",
+      "alternativas": [
+        "O MD5 é hoje recomendado como mais seguro que o SHA-256, por produzir resumo mais curto.",
+        "A partir do hash, é possível reconstruir o arquivo original, desde que se conheça a chave utilizada.",
+        "Arquivos de tamanhos diferentes geram hashes de tamanhos proporcionais ao volume de dados.",
+        "A alteração de um único caractere no arquivo gera um hash completamente diferente, e o SHA-256 sempre produz um resumo de 256 bits.",
+        "Hash é modalidade de criptografia simétrica, pois usa a mesma chave para cifrar e decifrar."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Hash = impressão digital do arquivo: tamanho fixo, mão única e muda totalmente com qualquer alteração.",
+        "raciocinio": "De uma foto de 1 KB ou de um disco de 1 TB, o SHA-256 sempre devolve 64 caracteres hexadecimais (256 bits). Mudou uma vírgula, muda a \"digital\" inteira. E não dá para recriar o arquivo a partir dela.",
+        "pegadinha": "Hash não usa chave e não se \"decifra\": é caminho só de ida, como reconhecer alguém pela digital sem conseguir montar a pessoa a partir dela.",
+        "maisDetalhes": "O MD5 (128 bits) e o SHA-1 têm colisões conhecidas (dois arquivos diferentes com o mesmo hash), por isso não são recomendados sozinhos para segurança. Em perícia, é comum registrar SHA-256, às vezes junto com outros."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-16",
+      "materia": "informatica",
+      "editalRef": "informatica.5.3",
+      "topico": "Simétrica x assimétrica",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção correta a respeito de criptografia simétrica e assimétrica.",
+      "alternativas": [
+        "Na assimétrica, a chave privada deve ser enviada a todos os interlocutores para que possam cifrar mensagens.",
+        "O AES é exemplo de algoritmo assimétrico, e o RSA, de algoritmo simétrico.",
+        "A criptografia simétrica utiliza um par de chaves matematicamente relacionadas, uma pública e outra privada.",
+        "Na simétrica, a mesma chave cifra e decifra, o que exige meio seguro de compartilhá-la; por isso, protocolos como o TLS usam técnicas assimétricas para estabelecer uma chave simétrica de sessão.",
+        "A assimétrica é mais rápida que a simétrica, motivo pelo qual é preferida para cifrar grandes volumes de dados."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Simétrica: uma chave só (rápida, mas difícil de entregar com segurança). Assimétrica: par pública/privada (resolve a entrega, mas é lenta). Na prática, combinam-se.",
+        "raciocinio": "É como combinar o segredo de um cofre: usa-se o \"cadeado público\" (assimétrica) só para trocar, com segurança, a chave do cofre; depois tudo anda rápido com essa chave única (simétrica).",
+        "pegadinha": "A pegadinha é inverter os exemplos: AES é simétrico; RSA é assimétrico. E a assimétrica é a mais lenta."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-inv-17",
+      "materia": "informatica",
+      "editalRef": "informatica.5.4",
+      "topico": "Worm",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O código malicioso que se propaga automaticamente pela rede, explorando vulnerabilidades e enviando cópias de si mesmo a outros computadores, sem precisar se anexar a outro arquivo nem ser executado pelo usuário, é denominado",
+      "alternativas": [
+        "vírus.",
+        "worm.",
+        "trojan.",
+        "keylogger.",
+        "spyware."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Worm (verme) se espalha sozinho pela rede; vírus precisa de um \"hospedeiro\" (arquivo) e de alguém que o execute.",
+        "raciocinio": "O vírus é como uma gripe que só passa se alguém pegar no objeto contaminado. O worm anda sozinho de casa em casa, entrando por janelas abertas (vulnerabilidades).",
+        "pegadinha": "Vírus é a resposta tentadora porque é o nome \"genérico\" popular, mas a marca dele é depender de arquivo hospedeiro e de execução."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-inv-18",
+      "materia": "informatica",
+      "editalRef": "informatica.5.4",
+      "topico": "Tipos de malware",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção correta a respeito de códigos maliciosos.",
+      "alternativas": [
+        "Botnet é um único computador infectado que cifra arquivos e exige resgate.",
+        "Keylogger é o código malicioso que sequestra dados e exige pagamento em criptoativos.",
+        "Ransomware é o programa que se limita a exibir propaganda indesejada.",
+        "Spyware é o nome dado ao conjunto de computadores zumbis controlados remotamente pelo atacante.",
+        "Trojan (cavalo de troia) é programa que aparenta ser legítimo ou útil, mas executa funções maliciosas sem o conhecimento do usuário."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Trojan = presente de grego (parece útil, esconde ataque). Ransomware = sequestro com resgate. Botnet = rede de zumbis. Keylogger = grava teclas. Spyware = espiona.",
+        "raciocinio": "Associe ao nome: \"ransom\" é resgate; \"bot\" é robô (vários robôs = rede); \"key\" é tecla; \"spy\" é espião; Troia é o cavalo que entrou na cidade como presente.",
+        "pegadinha": "As erradas trocam as definições entre si: o examinador pega a descrição certa e cola no nome errado. Confira nome por nome.",
+        "maisDetalhes": "Botnets costumam ser usadas para ataques DDoS e envio de spam, sob comando de um servidor central (comando e controle)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-19",
+      "materia": "informatica",
+      "editalRef": "informatica.6.1",
+      "topico": "Smishing",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma pessoa recebe SMS informando que seus \"pontos do cartão vencem hoje\", com link para uma página idêntica à do banco, que solicita senha e dados do cartão. Esse golpe é denominado",
+      "alternativas": [
+        "smishing.",
+        "vishing.",
+        "pharming.",
+        "ransomware.",
+        "whaling."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Smishing = phishing por SMS (SMS + phishing). Vishing = por voz (ligação).",
+        "raciocinio": "O nome entrega o canal: S de SMS, V de voz. O resto é o mesmo truque do phishing: isca com urgência e página falsa para \"pescar\" dados.",
+        "pegadinha": "Pharming não depende de link recebido: ele adultera a resolução de nomes (DNS) e leva a vítima ao site falso mesmo quando ela digita o endereço certo."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-inv-20",
+      "materia": "informatica",
+      "editalRef": "informatica.6.1",
+      "topico": "Variações de phishing",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção correta acerca de engenharia social e variações de phishing.",
+      "alternativas": [
+        "A engenharia social é ataque puramente tecnológico, que exige conhecimento avançado de programação.",
+        "Vishing é o golpe aplicado por meio de mensagens de texto (SMS).",
+        "Spear phishing é o phishing direcionado a alvo específico, com mensagem personalizada a partir de informações sobre a vítima.",
+        "Pharming depende de a vítima clicar em link recebido por e-mail e não envolve manipulação de DNS.",
+        "Whaling é o envio em massa de e-mails genéricos para milhões de destinatários aleatórios."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Spear = arpão: mira em uma pessoa específica, com mensagem sob medida. Whaling = arpão para \"baleia\" (alto executivo, autoridade).",
+        "raciocinio": "Phishing comum é rede de arrasto: joga para todo mundo. Spear phishing estuda a vítima (nome do chefe, cargo, rotina) para a isca parecer real.",
+        "pegadinha": "Whaling não é envio em massa: é o oposto, focado em \"peixe grande\". E engenharia social explora a confiança das pessoas, não código."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-21",
+      "materia": "informatica",
+      "editalRef": "informatica.6.2",
+      "topico": "SIM swap",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma vítima perde, de repente, o sinal da linha do celular. Horas depois, descobre que suas contas de aplicativo de mensagens e de banco foram acessadas com códigos de verificação enviados por SMS. Assinale a opção correta.",
+      "alternativas": [
+        "A melhor medida preventiva é usar o SMS como único segundo fator de autenticação.",
+        "O golpe é tecnicamente impossível em linhas que utilizam eSIM.",
+        "O quadro é típico de SIM swap: o criminoso obtém a transferência da linha da vítima para um chip sob seu controle e passa a receber os SMS de verificação.",
+        "Trata-se de clonagem de IMEI, que somente ocorre se o criminoso tiver acesso físico ao aparelho.",
+        "O quadro indica ransomware, que cifra o chip e exige resgate."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "No SIM swap, o golpista \"muda o endereço\" da sua linha para outro chip; quem recebe as ligações e SMS passa a ser ele.",
+        "raciocinio": "Perder o sinal do nada é o sintoma: a linha foi ativada em outro chip, muitas vezes com ajuda de engenharia social ou fraude na operadora. Com o número, ele recebe os códigos e entra nas contas.",
+        "pegadinha": "eSIM também pode ser transferido para outro aparelho via operadora. Por isso o melhor é não depender só de SMS: use app autenticador e PIN de bloqueio do chip."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-22",
+      "materia": "informatica",
+      "editalRef": "informatica.6.2",
+      "topico": "Golpe do falso parente (Pix)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um criminoso, passando-se pelo filho da vítima em aplicativo de mensagens, com a foto do filho no perfil, convence-a a fazer um Pix de R$ 3.000 para \"pagar uma conta urgente\". Considerando o Código Penal, assinale a opção correta.",
+      "alternativas": [
+        "Configura fraude eletrônica (art. 171, § 2º-A), já que a vítima, induzida em erro por meio de aplicativo de mensagens, entregou ela mesma o valor.",
+        "Configura apenas invasão de dispositivo informático (art. 154-A), já que houve uso de aplicativo.",
+        "É fato atípico, pois a própria vítima consentiu com a transferência.",
+        "Configura roubo, porque a urgência alegada equivale a grave ameaça.",
+        "Configura furto mediante fraude por meio eletrônico (art. 155, § 4º-B), pois o dinheiro saiu da conta da vítima sem que ela soubesse quem o receberia."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Estelionato: a vítima, enganada, entrega o bem. Furto mediante fraude: a fraude só distrai, e o próprio criminoso subtrai.",
+        "raciocinio": "Aqui foi a vítima que apertou \"enviar\" no Pix, acreditando falar com o filho. A mentira veio por aplicativo de mensagens, meio expressamente previsto na fraude eletrônica.",
+        "pegadinha": "O furto mediante fraude eletrônica serve quando o criminoso tira o dinheiro (ex.: usa a senha capturada e transfere ele mesmo). O \"consentimento\" da vítima foi viciado pelo engano, então não exclui o crime.",
+        "maisDetalhes": "Na fraude eletrônica, a pena é de reclusão de 4 a 8 anos e multa, aumentada se usado servidor fora do Brasil (§ 2º-B) e se a vítima é idosa ou vulnerável (§ 4º). Pelo CPP, art. 70, § 4º, o estelionato por transferência de valores é processado no domicílio da vítima.",
+        "base": "CP, art. 171, § 2º-A (redação dada pela Lei 15.397/2026) e art. 155, § 4º-B."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-inv-23",
+      "materia": "informatica",
+      "editalRef": "informatica.6.3",
+      "topico": "Deepfake: conceito e indícios",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção correta acerca de deepfakes.",
+      "alternativas": [
+        "Só é possível produzir deepfake de alguém tendo acesso físico ao celular dessa pessoa.",
+        "Deepfake de voz ainda é inviável com a tecnologia atual; só existem deepfakes de vídeo.",
+        "A ausência de falhas visuais perceptíveis comprova que o vídeo é autêntico.",
+        "Metadados e o contexto de publicação são inúteis na verificação de possíveis deepfakes.",
+        "São conteúdos sintéticos gerados ou manipulados por inteligência artificial que imitam rosto ou voz de pessoa real; falhas de sincronia labial, iluminação incoerente e contornos borrados do rosto são possíveis indícios."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Deepfake = rosto, corpo ou voz de alguém recriados por IA. Indícios ajudam, mas a ausência deles não prova autenticidade.",
+        "raciocinio": "A IA aprende com fotos, vídeos e áudios públicos da pessoa, então não precisa do celular dela. Olhe boca x som, piscadas, sombras, bordas do rosto, e cheque a origem do arquivo.",
+        "pegadinha": "Achar que \"não vi defeito, então é verdadeiro\" é o erro: deepfakes bons não mostram falhas a olho nu. Confirme por fonte ou canal independente."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-24",
+      "materia": "informatica",
+      "editalRef": "informatica.6.3",
+      "topico": "Deepfake em chamada",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um servidor recebe chamada de vídeo em que o \"diretor\" do órgão pede, com urgência, o envio de dados sigilosos de uma investigação. Rosto e voz parecem idênticos aos do diretor. A conduta mais adequada é",
+      "alternativas": [
+        "enviar apenas parte dos dados, para testar se o pedido é legítimo.",
+        "confirmar a solicitação por canal independente e previamente conhecido, como o ramal oficial do diretor, antes de qualquer providência.",
+        "perguntar, na própria chamada, se é realmente o diretor quem está falando.",
+        "remeter os dados por e-mail, em vez de pela chamada, pois o e-mail é sempre autêntico.",
+        "atender ao pedido, já que rosto e voz reconhecíveis comprovam a identidade do interlocutor."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Diante de pedido urgente e sensível, confirme por outro canal que você mesmo escolhe e já conhece.",
+        "raciocinio": "Se alguém liga dizendo ser do seu banco, você desliga e liga no número do cartão. Mesma lógica: o golpista controla a chamada, mas não controla o ramal oficial.",
+        "pegadinha": "Perguntar na própria chamada não adianta: quem está fingindo vai simplesmente confirmar. A verificação tem de sair do canal suspeito."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-inv-25",
+      "materia": "informatica",
+      "editalRef": "informatica.7.1",
+      "topico": "Metadados",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma fotografia encontrada no celular apreendido contém, embutidos no arquivo, dados EXIF com data e hora da captura, modelo do aparelho e coordenadas de GPS. Essas informações são exemplos de",
+      "alternativas": [
+        "código malicioso.",
+        "criptografia assimétrica.",
+        "hash.",
+        "metadados.",
+        "registros de conexão."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Metadados são \"dados sobre os dados\": informações que descrevem o arquivo, e não o conteúdo em si.",
+        "raciocinio": "A foto é o conteúdo; a etiqueta colada atrás dela (quando, com que câmera, onde) são os metadados. Podem ajudar a situar o fato no tempo e no espaço.",
+        "pegadinha": "Hash também é calculado a partir do arquivo, mas é só uma \"impressão digital\" para conferir integridade; não traz data, local ou aparelho."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-inv-26",
+      "materia": "informatica",
+      "editalRef": "informatica.7.1",
+      "topico": "Características da evidência digital",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção correta acerca da evidência digital.",
+      "alternativas": [
+        "Abrir os arquivos do celular apreendido apenas para \"dar uma olhada\" não altera nenhum dado do aparelho.",
+        "Metadados não podem ser alterados e, por isso, constituem prova absoluta.",
+        "Somente dados armazenados em computadores são evidências digitais; celulares e nuvem não se incluem.",
+        "É frágil e volátil, podendo ser alterada ou apagada com facilidade, inclusive remotamente; por isso, o exame deve ser feito, sempre que possível, em cópia fiel, preservando-se o original.",
+        "Por ser imaterial, dispensa o registro da cadeia de custódia."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Evidência digital é frágil: um clique muda datas de acesso, e um comando remoto pode apagar tudo. Preserve o original e trabalhe na cópia.",
+        "raciocinio": "É como uma pegada na areia molhada: basta pisar perto para estragar. Por isso se isola, se documenta, se tira cópia fiel com hash e se registra quem mexeu.",
+        "pegadinha": "Só \"dar uma olhada\" já altera registros do sistema (datas de último acesso, logs) e pode até disparar sincronizações. Metadados também podem ser editados."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-27",
+      "materia": "informatica",
+      "editalRef": "informatica.7.2",
+      "topico": "Apreensão de smartphone",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Durante prisão em flagrante, apreende-se smartphone ligado e desbloqueado. Assinale a conduta inicial mais adequada à preservação da evidência.",
+      "alternativas": [
+        "Navegar nas conversas para identificar comparsas antes de encaminhar o aparelho à perícia.",
+        "Isolá-lo das redes (modo avião ou embalagem de bloqueio de sinal), mantê-lo energizado, documentar o estado em que foi encontrado e encaminhá-lo à perícia com registro na cadeia de custódia.",
+        "Restaurar as configurações de fábrica para remover eventual código malicioso.",
+        "Devolvê-lo ao conduzido para que ele forneça a senha em outro momento.",
+        "Desligar o aparelho imediatamente, em qualquer caso, e retirar a bateria, se possível."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Celular apreendido: corte a comunicação (evita apagamento remoto), mantenha a energia (não perde o estado desbloqueado), documente e mande à perícia.",
+        "raciocinio": "Ligado e desbloqueado é ouro: desligar pode trancar tudo atrás da senha e da criptografia. Já deixar conectado permite que alguém apague o aparelho à distância. Modo avião ou bolsa de Faraday resolve.",
+        "pegadinha": "Navegar nas conversas altera dados e, sem autorização judicial, pode gerar nulidade da prova. Quem examina é a perícia, com ferramenta adequada.",
+        "maisDetalhes": "Bolsa de Faraday é uma embalagem que bloqueia sinais de rádio (celular, Wi-Fi, Bluetooth). Fotografar a tela e anotar hora, estado e quem manuseou ajuda a fechar a cadeia de custódia."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-28",
+      "materia": "informatica",
+      "editalRef": "informatica.7.2",
+      "topico": "Computador ligado e dados voláteis",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Ao cumprir mandado de busca, a equipe encontra computador ligado, com documento aberto e software de criptografia de disco ativo. Assinale a opção correta.",
+      "alternativas": [
+        "Os dados da memória RAM permanecem após o desligamento e podem ser coletados depois, em laboratório.",
+        "O agente deve instalar programas no computador para copiar os arquivos, já que isso não altera evidências.",
+        "A criptografia de disco não traz dificuldade, pois o cálculo de hash é capaz de decifrar qualquer conteúdo.",
+        "Desligá-lo puxando a tomada é sempre o procedimento mais adequado, pois \"congela\" o conteúdo do disco.",
+        "Antes do desligamento, pode ser essencial que perito capture dados voláteis, como o conteúdo da memória RAM e as conexões ativas, pois desligar pode fechar o volume cifrado e tornar os dados inacessíveis."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Dados voláteis (RAM, conexões, volume cifrado aberto) somem ao desligar: em máquina ligada, avalie a coleta \"ao vivo\" por perito antes.",
+        "raciocinio": "A memória RAM é como um quadro branco: apagou a luz, apagou o quadro. Se o disco está cifrado e aberto agora, desligar é trancar o cofre e jogar fora a chave.",
+        "pegadinha": "\"Puxar a tomada\" é regra antiga e não vale sempre: com criptografia ativa, pode destruir o acesso. E hash não decifra nada; só confere integridade."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-inv-29",
+      "materia": "informatica",
+      "editalRef": "informatica.7.3",
+      "topico": "Hash e integridade",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Na coleta, o perito calculou e registrou o hash SHA-256 da imagem forense de um disco rígido. Meses depois, a defesa questiona se o material foi alterado. Assinale a opção correta.",
+      "alternativas": [
+        "Basta recalcular o hash da imagem: se coincidir com o valor registrado na coleta, demonstra-se que o conteúdo não foi alterado.",
+        "O hash cifra a imagem forense, impedindo que a defesa a examine.",
+        "Se o novo hash for diferente, a divergência é normal, pois hashes mudam com o passar do tempo.",
+        "O registro do hash dispensa a documentação da cadeia de custódia.",
+        "O hash indica qual pessoa manipulou o arquivo e em que data."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Mesmo arquivo = mesmo hash, sempre. Hash igual ao da coleta mostra que nada mudou; hash diferente mostra alteração.",
+        "raciocinio": "É conferir a digital do arquivo hoje com a que foi registrada no dia da coleta. Bateu, é o mesmo arquivo, bit a bit.",
+        "pegadinha": "Hash não diz QUEM mexeu nem QUANDO: isso é papel da cadeia de custódia (registros de quem teve a posse). Um complementa o outro.",
+        "base": "CPP, arts. 158-A e 158-B (cadeia de custódia)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-30",
+      "materia": "informatica",
+      "editalRef": "informatica.7.3",
+      "topico": "Etapas da cadeia de custódia",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "De acordo com o Código de Processo Penal, a etapa da cadeia de custódia que consiste na descrição detalhada do vestígio conforme se encontra no local de crime ou no corpo de delito, e a sua posição na área de exames, podendo ser ilustrada por fotografias, filmagens ou croqui, denomina-se",
+      "alternativas": [
+        "reconhecimento.",
+        "isolamento.",
+        "fixação.",
+        "acondicionamento.",
+        "processamento."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Fixação = \"fotografar e descrever\" o vestígio exatamente como e onde foi achado, antes de mexer.",
+        "raciocinio": "Ordem lógica: reconhecer o que importa, isolar o local, fixar (descrever/fotografar), coletar, acondicionar, transportar, receber, processar (perícia), armazenar e descartar.",
+        "pegadinha": "Isolamento é cercar o local para ninguém alterar nada; ainda não é descrever o vestígio. Acondicionamento é embalar, depois da coleta.",
+        "base": "CPP, art. 158-B, III."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-31",
+      "materia": "informatica",
+      "editalRef": "informatica.7.3",
+      "topico": "Cadeia de custódia no CPP",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção correta à luz dos arts. 158-A a 158-F do Código de Processo Penal.",
+      "alternativas": [
+        "A cadeia de custódia inicia-se somente quando o vestígio chega ao instituto de criminalística.",
+        "O recipiente lacrado pode ser aberto por qualquer policial que participe da investigação, independentemente de justificativa.",
+        "A coleta dos vestígios deve ser feita preferencialmente por perito oficial, e é proibida a remoção de vestígios do local de crime antes da liberação pelo perito responsável, sob pena de configurar fraude processual.",
+        "Vestígio é apenas o material visível recolhido no local; o vestígio latente não integra o conceito legal.",
+        "Após a perícia, o material deve ser devolvido ao investigado, salvo determinação em contrário."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Cadeia de custódia começa já na preservação do local ou quando o vestígio é detectado; coleta preferencialmente por perito; após a perícia, o material volta à central de custódia.",
+        "raciocinio": "A lei quer que cada vestígio tenha \"prontuário\" desde o primeiro minuto até o descarte, como um pacote rastreado dos Correios: quem pegou, quando, onde e por quê.",
+        "pegadinha": "O vestígio pode ser visível ou latente (invisível a olho nu, como dados num disco). E o lacre só é aberto pelo perito que fará a análise ou por pessoa autorizada, com justificativa.",
+        "base": "CPP, art. 158-A, §§ 1º e 3º; art. 158-C, caput e § 2º; art. 158-D, § 3º; art. 158-F."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-inv-32",
+      "materia": "informatica",
+      "editalRef": "informatica.8.1",
+      "topico": "IMEI, SIM e eSIM",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção correta acerca de dispositivos móveis.",
+      "alternativas": [
+        "O IMEI identifica o aparelho celular, enquanto o chip (SIM) identifica a linha/assinante na operadora; trocar o chip não altera o IMEI do aparelho.",
+        "O IMEI fica gravado no chip e muda sempre que o usuário troca de operadora.",
+        "O eSIM é um chip físico removível, maior que o nano-SIM.",
+        "O IMEI identifica a Estação Rádio Base à qual o celular está conectado.",
+        "Aparelhos que aceitam dois chips nunca possuem mais de um IMEI."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "IMEI = \"chassi\" do aparelho. SIM/eSIM = \"placa\" da linha. Um é do celular, o outro é do assinante.",
+        "raciocinio": "Trocar o chip é como trocar a placa de um carro: o chassi (IMEI) continua o mesmo. Por isso o IMEI ajuda a achar aparelho roubado mesmo com outro chip.",
+        "pegadinha": "eSIM é o oposto de removível: é um chip embutido no aparelho, em que o perfil da operadora é baixado digitalmente. E celulares dual SIM costumam ter dois IMEIs."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-inv-33",
+      "materia": "informatica",
+      "editalRef": "informatica.8.1",
+      "topico": "Estação Rádio Base (ERB)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Dados fornecidos pela operadora revelaram que o celular do investigado esteve conectado a determinada Estação Rádio Base (ERB) no horário do crime. Assinale a opção correta.",
+      "alternativas": [
+        "ERB é o aplicativo de localização instalado no smartphone pelo fabricante.",
+        "Os dados de ERB revelam o conteúdo das conversas mantidas pelo investigado.",
+        "Somente há registro de conexão a ERB quando o usuário ativa o GPS do aparelho.",
+        "Esse dado indica a localização exata do aparelho, com precisão de poucos metros, equivalente à do GPS.",
+        "Esse dado indica que o aparelho estava na área de cobertura daquela antena (ou setor), o que é uma localização aproximada que pode abranger de centenas de metros a quilômetros."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "ERB é a torre/antena da operadora. Saber a ERB dá uma região aproximada, não um ponto exato.",
+        "raciocinio": "É como saber que alguém ouviu o sino de certa igreja: estava no bairro, não necessariamente na porta. Em cidade, a área é menor (muitas antenas); no campo, pode ter quilômetros.",
+        "pegadinha": "Precisão de metros é coisa de GPS. ERB funciona com ou sem GPS ligado, porque o celular sempre conversa com a torre para ter sinal."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-34",
+      "materia": "informatica",
+      "editalRef": "informatica.8.2",
+      "topico": "Cópias de segurança em nuvem",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O celular de um investigado foi destruído antes da apreensão. Assinale a opção correta.",
+      "alternativas": [
+        "Perdeu-se toda possibilidade de prova, pois dados de aplicativos de mensagens ficam armazenados exclusivamente no aparelho.",
+        "Cópias de segurança em nuvem podem conter conversas, fotos e contatos, e o acesso a esse conteúdo armazenado depende, em regra, de ordem judicial dirigida ao provedor.",
+        "O backup em nuvem fica armazenado na operadora de telefonia, que deve entregá-lo mediante simples ofício da autoridade policial.",
+        "A criptografia de ponta a ponta das mensagens impede a existência de qualquer cópia de segurança.",
+        "A nuvem só guarda dados enquanto o aparelho estiver ligado, de modo que nada resta após sua destruição."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Celular destruído não é fim da linha: backups em nuvem (contas Google, Apple, apps) podem guardar o conteúdo; acesso ao conteúdo exige ordem judicial.",
+        "raciocinio": "A nuvem é um cofre fora de casa: queimou a casa, o cofre do banco continua lá. Quem guarda é o provedor da conta (não a operadora de telefonia), e conteúdo privado só sai com ordem judicial.",
+        "pegadinha": "Ponta a ponta protege a mensagem no caminho; não proíbe backup. Alguns backups são até cifrados pelo usuário, mas existir backup é comum.",
+        "base": "Lei 12.965/2014, art. 7º, III, e art. 10, § 2º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-35",
+      "materia": "informatica",
+      "editalRef": "informatica.8.2",
+      "topico": "Geolocalização",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção correta a respeito da geolocalização de dispositivos móveis.",
+      "alternativas": [
+        "Os dados de localização gerados por aplicativos ficam armazenados apenas na operadora de telefonia.",
+        "Desligar o GPS impede qualquer forma de localização, ainda que aproximada, do aparelho.",
+        "O GPS depende da ERB para funcionar e não opera sem sinal da operadora.",
+        "A localização pode ser estimada por GPS, por ERB e por redes Wi-Fi próximas; registros de localização mantidos por contas de serviços on-line podem ser fonte de prova distinta dos dados da operadora.",
+        "Fotografias tiradas com o GPS ativado nunca armazenam coordenadas no arquivo."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Há várias fontes de localização: GPS (satélite), ERB (operadora), Wi-Fi, e o histórico guardado por apps e contas.",
+        "raciocinio": "O GPS ouve satélites; a operadora só ajuda a acelerar. Mesmo com GPS desligado, a ERB continua dando a região. E apps e contas podem guardar sua trilha por conta própria.",
+        "pegadinha": "Desligar o GPS não \"some\" com o aparelho: enquanto houver sinal de celular, a operadora sabe de qual antena ele está perto."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-inv-36",
+      "materia": "informatica",
+      "editalRef": "informatica.9.1",
+      "topico": "Operadores de busca",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Para localizar, no Google, apenas arquivos PDF hospedados em domínios gov.br que contenham a expressão exata boletim de ocorrência, a consulta adequada é",
+      "alternativas": [
+        "+boletim +ocorrência domain=gov.br type=pdf",
+        "\"boletim de ocorrência\" -site:gov.br -filetype:pdf",
+        "intitle:gov.br \"boletim\" & \"pdf\"",
+        "\"boletim de ocorrência\" site:gov.br filetype:pdf",
+        "boletim ocorrência link:gov.br pdf:true"
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Aspas = frase exata; site: = restringe ao domínio; filetype: = tipo de arquivo; hífen (-) = exclui.",
+        "raciocinio": "Pense em filtros de loja on-line: aspas fixam o nome exato do produto, site: escolhe a loja, filetype: escolhe o formato. Juntos, a busca fica cirúrgica.",
+        "pegadinha": "A alternativa com hífen faz o contrário: o \"-\" EXCLUI gov.br e PDF dos resultados.",
+        "maisDetalhes": "Outros operadores úteis em OSINT: intitle: (palavra no título), inurl: (palavra no endereço), OR (um ou outro), * (curinga). Ex.: site:instagram.com \"nome do alvo\"."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-inv-37",
+      "materia": "informatica",
+      "editalRef": "informatica.9.1",
+      "topico": "Busca reversa de imagem",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um perfil falso em rede social usa fotografias de terceira pessoa para aplicar golpes. Para descobrir onde mais essas imagens aparecem na internet e chegar à sua possível origem, a técnica mais adequada é",
+      "alternativas": [
+        "o comando ping, direcionado ao endereço do perfil.",
+        "a busca reversa de imagem, enviando a foto a ferramentas como Google Lens, TinEye ou Yandex.",
+        "o operador filetype:jpg seguido do nome do perfil falso.",
+        "a consulta WHOIS ao domínio da rede social.",
+        "o comando traceroute até o servidor da rede social."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Busca reversa de imagem: você pesquisa COM a foto, não com palavras, e o buscador mostra onde imagens iguais ou parecidas aparecem.",
+        "raciocinio": "É como mostrar a foto de alguém na vizinhança perguntando \"quem conhece?\". O buscador compara a imagem com bilhões de outras e mostra publicações mais antigas, que podem revelar o dono real.",
+        "pegadinha": "WHOIS mostra quem registrou o domínio (no caso, a própria rede social), e ping/traceroute testam conexão de rede: nenhum deles diz de onde veio a foto."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-38",
+      "materia": "informatica",
+      "editalRef": "informatica.9.1",
+      "topico": "Fotos em redes sociais e EXIF",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O investigador baixa, de uma rede social, foto publicada pelo investigado e verifica que o arquivo não contém metadados EXIF de data nem de localização. Assinale a opção correta.",
+      "alternativas": [
+        "Fotografias de celular nunca contêm metadados EXIF.",
+        "A falta de EXIF demonstra que a foto não foi tirada pelo investigado.",
+        "Converter a imagem para PDF permite recuperar as coordenadas de GPS removidas.",
+        "A ausência de metadados prova que a imagem foi gerada por inteligência artificial.",
+        "Muitas redes sociais removem metadados EXIF ao processar o envio; a verificação deve recorrer a outros meios, como busca reversa e análise de elementos da cena (placas, fachadas, sombras, clima)."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Rede social costuma \"limpar\" os metadados da foto no upload. Sem EXIF, a verificação usa o conteúdo da imagem e outras fontes.",
+        "raciocinio": "É como receber uma cópia de uma foto sem a etiqueta de trás: ela não diz mais quando nem onde foi tirada. Aí você investiga o que aparece nela: placas, idioma, sombra, vegetação.",
+        "pegadinha": "Ausência de EXIF não prova nada sobre autoria nem sobre IA: é só consequência do processamento da plataforma."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-inv-39",
+      "materia": "informatica",
+      "editalRef": "informatica.9.1",
+      "topico": "Preservação de conteúdo publicado",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma publicação ofensiva em rede social pode ser apagada pelo autor a qualquer momento. Assinale a providência mais adequada à preservação desse conteúdo.",
+      "alternativas": [
+        "Registrar o conteúdo com URL completa, data, hora e fuso, capturar a página (preferencialmente com ferramenta que gere hash) e requerer ao provedor a guarda dos registros de acesso, inclusive por prazo superior ao legal.",
+        "Comentar na publicação avisando que a polícia já está investigando o caso.",
+        "Pedir ao autor da publicação que a mantenha no ar até o fim da investigação.",
+        "Aguardar ordem judicial antes de qualquer registro, pois capturar conteúdo público é ilegal.",
+        "Fazer apenas captura de tela do celular, sem anotar URL, data ou hora."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Preservar é documentar o quê (conteúdo), onde (URL), quando (data, hora, fuso) e garantir integridade (hash), além de pedir ao provedor que guarde os registros.",
+        "raciocinio": "Print solto é como foto de cena sem endereço nem data: fácil de contestar. Com URL, horário e hash, a captura vira prova verificável. E o pedido de guarda segura o IP e a hora do autor no provedor.",
+        "pegadinha": "Avisar o autor (comentando ou pedindo) é entregar o jogo: ele apaga tudo. E conteúdo público pode ser registrado sem ordem judicial.",
+        "base": "Lei 12.965/2014, art. 15, § 2º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-40",
+      "materia": "informatica",
+      "editalRef": "informatica.10.1",
+      "topico": "Dados não estruturados",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção que apresenta somente exemplos de dados não estruturados.",
+      "alternativas": [
+        "Cadastro de veículos com placa, RENAVAM e proprietário.",
+        "Planilha de ocorrências com colunas fixas e tabela de banco de dados relacional.",
+        "Áudios de aplicativo de mensagens, fotografias e textos livres de depoimentos.",
+        "Tabela com CPF e nome de pessoas e extrato bancário organizado em colunas.",
+        "Registros de conexão em tabela com IP, data, hora e porta."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Estruturado = cabe em tabela com linhas e colunas definidas. Não estruturado = sem formato fixo: áudio, imagem, vídeo, texto livre.",
+        "raciocinio": "Dado estruturado é a gaveta de arquivo com fichas iguais; não estruturado é a caixa de sapato cheia de fotos, cartas e fitas. Ambos têm valor, mas o segundo dá mais trabalho para pesquisar.",
+        "pegadinha": "Registros de conexão parecem \"técnicos\", mas estão organizados em colunas fixas (IP, data, porta): são estruturados."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-inv-41",
+      "materia": "informatica",
+      "editalRef": "informatica.10.2",
+      "topico": "Chave primária e estrangeira",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em um banco de dados relacional de inquéritos, a tabela Pessoas usa o CPF como chave primária, e a tabela Ocorrências possui um campo que referencia esse CPF. Assinale a opção correta.",
+      "alternativas": [
+        "SQL é um tipo de código malicioso que ataca bancos de dados.",
+        "A chave primária pode se repetir em várias linhas da mesma tabela.",
+        "O campo da tabela Ocorrências que referencia o CPF da tabela Pessoas é chave estrangeira, o que permite relacionar (cruzar) as duas tabelas.",
+        "Bancos de dados relacionais não permitem cruzar informações de tabelas diferentes.",
+        "Chave estrangeira é a senha de acesso ao banco de dados."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Chave primária identifica cada linha sem repetir (como o CPF). Chave estrangeira é o \"apontamento\" para a chave de outra tabela, criando a ligação.",
+        "raciocinio": "É o número do processo carimbado em todos os documentos: com ele, você junta a ficha da pessoa com cada ocorrência em que ela aparece. Isso é o cruzamento.",
+        "pegadinha": "SQL é a linguagem usada para consultar bancos de dados. Existe o ataque \"SQL injection\", mas SQL em si não é malware."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-42",
+      "materia": "informatica",
+      "editalRef": "informatica.10.2",
+      "topico": "Análise de vínculos",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção correta acerca da análise de vínculos aplicada à investigação.",
+      "alternativas": [
+        "Representa pessoas, telefones, contas e endereços como entidades (nós) e as relações entre eles como ligações, o que ajuda a revelar estruturas, líderes e intermediários de um grupo.",
+        "Dispensa a qualidade dos dados de entrada, pois o software corrige automaticamente informações erradas.",
+        "A existência de ligação entre dois nós no diagrama prova, por si só, a participação de ambos no crime.",
+        "Somente é possível quando todos os dados estão em uma única tabela de banco de dados.",
+        "É técnica de criptografia usada para proteger comunicações policiais."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Análise de vínculos = transformar dados em um mapa de \"quem se liga a quem\" (nós e ligações).",
+        "raciocinio": "É o quadro de cortiça com fotos e barbante dos filmes, só que feito por software com milhares de dados: ligações, transferências, endereços em comum. O desenho mostra quem está no centro.",
+        "pegadinha": "Vínculo não é culpa: uma ligação para alguém só mostra contato. O diagrama orienta a investigação; a prova vem da análise do contexto."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-43",
+      "materia": "informatica",
+      "editalRef": "informatica.10.3",
+      "topico": "IA generativa e sigilo",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um servidor pretende colar trechos de inquérito sigiloso em ferramenta pública e gratuita de inteligência artificial generativa para obter um resumo. Assinale a opção correta.",
+      "alternativas": [
+        "Os resumos produzidos por IA são sempre exatos, o que dispensa conferência humana.",
+        "A IA generativa só produz textos copiados literalmente de fontes oficiais verificadas.",
+        "O uso de IA é proibido em qualquer hipótese na administração pública.",
+        "Não há risco algum, pois ferramentas de IA nunca armazenam o que é digitado.",
+        "Há risco de quebra de sigilo e de exposição de dados pessoais, pois o conteúdo pode ser armazenado pelo fornecedor e até usado para treinar o modelo; o adequado é usar ferramenta institucional autorizada ou não inserir dados sigilosos."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Colar dado sigiloso em IA pública é entregar o dado a terceiros. Use só ferramentas autorizadas pelo órgão e sempre confira o resultado.",
+        "raciocinio": "É como pedir a um desconhecido na rua para resumir o inquérito: o texto sai da sua mão e você não controla onde ele vai parar.",
+        "pegadinha": "\"Proibido em qualquer hipótese\" é exagero: a IA pode ser usada na rotina, com ferramentas e regras adequadas."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-inv-44",
+      "materia": "informatica",
+      "editalRef": "informatica.10.3",
+      "topico": "Alucinação de IA",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção correta a respeito dos modelos de linguagem usados em ferramentas de inteligência artificial generativa.",
+      "alternativas": [
+        "\"Alucinação\" é o termo técnico para a invasão do sistema de IA por terceiros.",
+        "Geram respostas prevendo sequências de palavras prováveis a partir de padrões aprendidos, podendo produzir informações falsas com aparência convincente, como citações de jurisprudência inexistente.",
+        "Consultam bancos de dados oficiais em tempo real antes de qualquer resposta, o que garante a exatidão do conteúdo.",
+        "Não reproduzem vieses, por se basearem exclusivamente em cálculos matemáticos.",
+        "Resposta escrita com segurança e boa redação é indicativo confiável de veracidade."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "IA generativa \"completa\" textos pelo que é provável, não pelo que é verdadeiro. Pode inventar fatos com toda a confiança (alucinação).",
+        "raciocinio": "É como alguém muito articulado que nunca diz \"não sei\": responde sempre, bonito e seguro, mesmo quando chuta. Por isso tudo deve ser conferido na fonte.",
+        "pegadinha": "Texto bem escrito não é sinônimo de verdade. E os vieses vêm dos dados de treino: a matemática reproduz o que aprendeu."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-inv-45",
+      "materia": "informatica",
+      "editalRef": "informatica.11.1",
+      "topico": "Blockchain",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção correta acerca da blockchain utilizada pelo Bitcoin.",
+      "alternativas": [
+        "As transações registradas podem ser apagadas pelo remetente a qualquer tempo.",
+        "Exibe, para cada endereço, o nome e o CPF do respectivo titular.",
+        "Funciona apenas em computadores desconectados da internet.",
+        "É um registro distribuído e público de transações, encadeadas em blocos; alterar um registro antigo exigiria refazer todos os blocos seguintes, o que confere alta resistência a adulterações.",
+        "É um banco de dados sigiloso, mantido e controlado pelo Banco Central do Brasil."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Blockchain = livro-caixa público, copiado em milhares de computadores, em que cada página (bloco) é \"costurada\" à anterior.",
+        "raciocinio": "Cada bloco carrega o hash do bloco anterior, como elos de corrente. Mexer num elo antigo quebra todos os seguintes, e as outras cópias denunciam a fraude.",
+        "pegadinha": "Público não quer dizer identificado: a blockchain mostra endereços e valores, mas não nome nem CPF."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-inv-46",
+      "materia": "informatica",
+      "editalRef": "informatica.11.1",
+      "topico": "Chaves e carteiras",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção correta a respeito de carteiras (wallets) e chaves de criptoativos.",
+      "alternativas": [
+        "Perdida a chave privada de uma carteira não custodial, o Banco Central pode gerar outra para o titular.",
+        "Cold wallet é a carteira mantida permanentemente conectada à internet.",
+        "Seed phrase é o nome técnico do endereço público usado para receber valores.",
+        "Quem detém a chave privada, ou a frase de recuperação (seed) que a gera, controla os criptoativos; o endereço, derivado da chave pública, pode ser divulgado para recebimento de valores.",
+        "A chave pública deve ser mantida em segredo, pois é ela que autoriza o gasto dos fundos."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Chave privada (ou seed) = a senha do cofre: quem tem, manda nos fundos. Endereço público = número da conta para receber.",
+        "raciocinio": "O endereço é como a chave Pix: você divulga para receber. A chave privada é a senha do banco, só que sem gerente para recuperar. Perdeu, perdeu; vazou, levaram.",
+        "pegadinha": "Ninguém \"reemite\" chave privada de carteira em que só você guarda as chaves: não há autoridade central. Cold wallet é justamente a offline (hot é a conectada).",
+        "maisDetalhes": "Para a investigação, apreender a seed (papel, arquivo, dispositivo hardware) pode significar apreender os criptoativos. Se a carteira for custodial (numa exchange), quem guarda as chaves é a corretora, que pode ser oficiada."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-47",
+      "materia": "informatica",
+      "editalRef": "informatica.11.1",
+      "topico": "Rastreabilidade de transações",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção correta acerca da rastreabilidade de transações com bitcoins.",
+      "alternativas": [
+        "O Bitcoin é totalmente anônimo, sendo impossível acompanhar o caminho dos valores.",
+        "O Bitcoin é pseudônimo: as transações entre endereços são públicas e rastreáveis, e o desafio é ligar endereço a pessoa, o que pode ocorrer quando os valores passam por corretora que exige identificação do cliente.",
+        "Os serviços de mistura (mixers) foram criados para facilitar a rastreabilidade pela polícia.",
+        "As corretoras (exchanges) não mantêm dados cadastrais de seus clientes.",
+        "Somente autoridades policiais têm acesso ao conteúdo da blockchain do Bitcoin."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Bitcoin não é anônimo, é pseudônimo: todo o caminho do dinheiro é visível; o que falta é o nome por trás do endereço.",
+        "raciocinio": "É como acompanhar um carro só pela placa por câmeras públicas: você vê todo o trajeto. Quando ele para num posto que pede documento (exchange com KYC), você descobre o motorista.",
+        "pegadinha": "Mixers misturam moedas de vários usuários justamente para DIFICULTAR o rastreio. E a blockchain do Bitcoin é aberta: qualquer pessoa consulta."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-48",
+      "materia": "informatica",
+      "editalRef": "informatica.11.1",
+      "topico": "Exchanges na investigação",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Vítima de extorsão pagou, em bitcoins, a endereço indicado pelo criminoso. A análise da blockchain mostra que os valores, após algumas transações, foram depositados em endereço pertencente a uma corretora (exchange) com atuação no Brasil. A providência mais útil para identificar o autor é",
+      "alternativas": [
+        "concluir pela impossibilidade de identificação, pois toda transação em blockchain é anônima.",
+        "apreender os computadores dos mineradores que validaram os blocos das transações.",
+        "requerer ao Banco Central o cancelamento da transação registrada na blockchain.",
+        "solicitar à \"rede Bitcoin\", por correio eletrônico, o estorno da transação.",
+        "buscar, pelas vias legais e com ordem judicial quando exigida, que a corretora forneça dados cadastrais, registros de acesso (IP, data e hora) e movimentações da conta ligada ao endereço de depósito, além de eventual bloqueio dos ativos."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "A exchange é a \"ponte\" entre o mundo cripto e o mundo real: ela identifica o cliente (KYC) e guarda IP, data e hora dos acessos.",
+        "raciocinio": "A blockchain mostrou para onde o dinheiro foi; a corretora sabe de quem é aquela conta. Com cadastro, IPs e horários, volta-se à investigação tradicional (operadora, endereço, pessoa).",
+        "pegadinha": "Ninguém \"estorna\" ou cancela transação confirmada na blockchain, nem o Banco Central nem os mineradores. O caminho é a corretora."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-inv-49",
+      "materia": "informatica",
+      "editalRef": "informatica.12.1",
+      "topico": "Prazos de guarda (Marco Civil)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo o Marco Civil da Internet, o administrador de sistema autônomo deve guardar os registros de conexão, e o provedor de aplicações de internet constituído como pessoa jurídica que exerça a atividade de forma organizada, profissionalmente e com fins econômicos deve guardar os registros de acesso a aplicações, respectivamente, pelo prazo de",
+      "alternativas": [
+        "1 ano e 6 meses.",
+        "5 anos e 1 ano.",
+        "1 ano e 1 ano.",
+        "3 meses e 6 meses.",
+        "6 meses e 1 ano."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Conexão: 1 ano (art. 13). Aplicação: 6 meses (art. 15).",
+        "raciocinio": "Macete: a \"portaria\" da internet (operadora, conexão) guarda por mais tempo, 1 ano; as \"lojas\" (aplicações) guardam metade, 6 meses. Em ambos os casos, a autoridade pode pedir guarda por prazo maior.",
+        "pegadinha": "Inverter os prazos é a armadilha clássica. Lembre: conexão = 1 ano; aplicação = 6 meses.",
+        "base": "Lei 12.965/2014, art. 13, caput, e art. 15, caput."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-inv-50",
+      "materia": "informatica",
+      "editalRef": "informatica.12.1",
+      "topico": "Guarda cautelar e ordem judicial",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Acerca dos registros de conexão e de acesso a aplicações de internet, assinale a opção correta, de acordo com o Marco Civil da Internet.",
+      "alternativas": [
+        "O requerimento judicial de fornecimento de registros dispensa a indicação do período ao qual eles se referem.",
+        "A autoridade policial pode requisitar diretamente ao provedor, sem ordem judicial, os registros de conexão do investigado.",
+        "A autoridade policial pode requerer cautelarmente que os registros de conexão sejam guardados por prazo superior ao legal, devendo, em 60 dias contados do requerimento, ingressar com o pedido de autorização judicial de acesso a eles.",
+        "O provedor de conexão deve guardar, pelo prazo de 6 meses, os registros de acesso a aplicações de seus clientes.",
+        "Os dados cadastrais de qualificação pessoal, filiação e endereço só podem ser obtidos mediante ordem judicial."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Polícia pode pedir direto ao provedor que GUARDE (preservar); para RECEBER os registros, precisa de ordem judicial, pedida em até 60 dias.",
+        "raciocinio": "É como pedir ao síndico que não apague a filmagem da portaria: isso pode ser pedido direto. Mas ver a filmagem identificada depende do juiz.",
+        "pegadinha": "Dados cadastrais (nome, filiação, endereço) são a exceção: autoridades administrativas com competência legal podem requisitá-los sem ordem judicial. E o provedor de conexão é proibido de guardar acessos a aplicações.",
+        "base": "Lei 12.965/2014, art. 10, §§ 1º e 3º; art. 13, §§ 2º, 3º e 5º; art. 14; art. 22, parágrafo único, III."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-inv-51",
+      "materia": "informatica",
+      "editalRef": "informatica.12.1",
+      "topico": "Dados cadastrais (Decreto 8.771/2016)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Com base no Decreto nº 8.771/2016, que regulamenta o Marco Civil da Internet, assinale a opção correta acerca do pedido de acesso a dados cadastrais por autoridades administrativas.",
+      "alternativas": [
+        "O decreto dispensa a motivação quando o pedido parte de autoridade policial.",
+        "A autoridade pode solicitar a lista de todos os clientes de um provedor em determinada cidade, sem individualizá-los.",
+        "O pedido deve indicar o fundamento legal de competência expressa para o acesso e a motivação, especificar os indivíduos cujos dados são requeridos e não pode ser coletivo genérico ou inespecífico.",
+        "Os dados cadastrais abrangem o conteúdo das comunicações privadas do usuário.",
+        "O provedor que não coleta dados cadastrais deve passar a coletá-los a partir do recebimento do pedido."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Dados cadastrais = filiação, endereço e qualificação pessoal (nome, prenome, estado civil e profissão). Pedido: com base legal, motivado, individualizado.",
+        "raciocinio": "A autoridade pode pedir a ficha de uma pessoa específica, explicando por quê e com base em qual lei. O que não pode é \"pescar de arrastão\" a lista de todo mundo.",
+        "pegadinha": "Provedor que não coleta dados cadastrais só precisa informar isso à autoridade, ficando desobrigado de fornecê-los. Conteúdo de comunicação não é dado cadastral.",
+        "base": "Decreto 8.771/2016, art. 11, caput e §§ 1º a 3º; Lei 12.965/2014, art. 10, § 3º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-52",
+      "materia": "informatica",
+      "editalRef": "informatica.12.2",
+      "topico": "LGPD e segurança pública",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção correta acerca da Lei Geral de Proteção de Dados Pessoais (LGPD) e da investigação criminal.",
+      "alternativas": [
+        "A LGPD não se aplica ao tratamento de dados realizado para fins exclusivos de segurança pública e de investigação e repressão de infrações penais, que deve ser regido por legislação específica, com medidas proporcionais e estritamente necessárias ao interesse público.",
+        "Pessoa jurídica de direito privado pode tratar livremente dados para fins exclusivos de segurança pública, sem qualquer restrição.",
+        "A LGPD proíbe a utilização de dados pessoais em inquéritos policiais.",
+        "Todo dado utilizado em investigação é considerado, por definição legal, dado anonimizado.",
+        "A LGPD aplica-se integralmente ao tratamento de dados feito pela polícia civil em investigação criminal, exigindo-se o consentimento do investigado."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Segurança pública e investigação penal (com fins exclusivos) ficam fora da LGPD e devem ter lei própria, proporcional e estritamente necessária.",
+        "raciocinio": "A LGPD é a regra geral do \"condomínio\" dos dados; investigação criminal tem \"regimento próprio\", porque não faria sentido pedir consentimento ao investigado.",
+        "pegadinha": "Ficar fora da LGPD não é \"vale tudo\": a lei manda observar proporcionalidade, necessidade e os direitos do titular. E o setor privado, em regra, não pode tratar esses dados (salvo sob tutela de pessoa jurídica de direito público).",
+        "base": "Lei 13.709/2018, art. 4º, III, \"a\" e \"d\", §§ 1º e 2º."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-53",
+      "materia": "informatica",
+      "editalRef": "informatica.12.2",
+      "topico": "Dado pessoal sensível",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Segundo a LGPD, constitui dado pessoal sensível",
+      "alternativas": [
+        "o endereço IP de servidor de uma empresa.",
+        "o número de inscrição de pessoa jurídica no CNPJ.",
+        "o nome completo e o endereço residencial do titular.",
+        "o número de telefone celular do titular.",
+        "o dado biométrico, como a impressão digital, quando vinculado a uma pessoa natural."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Sensível = dado que pode gerar discriminação: origem racial/étnica, religião, opinião política, filiação sindical, saúde, vida sexual, dado genético ou biométrico.",
+        "raciocinio": "Todo dado sensível é pessoal, mas nem todo pessoal é sensível. Nome e telefone são pessoais comuns; impressão digital, ligada a uma pessoa, é sensível.",
+        "pegadinha": "Nome e endereço são dados pessoais, mas não estão na lista de sensíveis. Dados de empresa (CNPJ, IP de servidor) nem são dados de pessoa natural.",
+        "base": "Lei 13.709/2018, art. 5º, I e II."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-inv-54",
+      "materia": "informatica",
+      "editalRef": "informatica.12.3",
+      "topico": "Art. 154-A após a Lei 14.155/2021",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Considerando a redação atual do art. 154-A do Código Penal, alterada pela Lei nº 14.155/2021, assinale a opção correta.",
+      "alternativas": [
+        "O tipo penal exige, para sua configuração, a violação indevida de mecanismo de segurança, como a quebra de senha.",
+        "Pune-se quem invade dispositivo informático de uso alheio, conectado ou não à rede, para obter, adulterar ou destruir dados sem autorização expressa ou tácita do usuário, ou para instalar vulnerabilidades e obter vantagem ilícita, com pena de reclusão de 1 a 4 anos e multa.",
+        "A pena prevista no caput é de detenção de 3 meses a 1 ano, e multa.",
+        "Só há crime se o dispositivo invadido estiver conectado à internet no momento da invasão.",
+        "A ação penal é sempre pública incondicionada, inclusive quando a vítima é particular."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Desde a Lei 14.155/2021, basta invadir dispositivo alheio sem autorização (não precisa \"quebrar\" segurança), e a pena subiu para reclusão de 1 a 4 anos.",
+        "raciocinio": "Antes, o celular sem senha ficava \"sem cadeado\" e a invasão podia nem ser crime. A lei tirou essa exigência: entrar sem autorização já basta, com ou sem rede.",
+        "pegadinha": "A alternativa A e a C trazem a redação ANTIGA da Lei 12.737/2012 (violação de mecanismo de segurança; detenção de 3 meses a 1 ano). Questão de prova adora misturar as duas.",
+        "base": "CP, art. 154-A, caput (redação dada pela Lei 14.155/2021); art. 154-B."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-inv-55",
+      "materia": "informatica",
+      "editalRef": "informatica.12.3",
+      "topico": "Ação penal na invasão de dispositivo",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um homem invade o celular da ex-companheira, sem autorização, e copia fotos e conversas privadas armazenadas no aparelho. Quanto à ação penal no crime de invasão de dispositivo informático praticado contra particular, assinale a opção correta.",
+      "alternativas": [
+        "É privada personalíssima.",
+        "É pública condicionada à requisição do Ministro da Justiça.",
+        "É pública incondicionada.",
+        "É pública condicionada à representação.",
+        "É privada exclusiva, mediante queixa-crime."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Invasão de dispositivo (art. 154-A): ação pública condicionada à representação, salvo contra a administração pública ou concessionárias de serviço público.",
+        "raciocinio": "A vítima particular decide se quer ver o caso investigado (representação); depois disso, quem toca a ação é o Ministério Público. Contra o Estado, não depende de ninguém.",
+        "pegadinha": "Pública incondicionada vale só quando o crime é contra a administração pública (qualquer Poder, qualquer esfera) ou contra empresas concessionárias de serviços públicos.",
+        "maisDetalhes": "Obter conteúdo de comunicações eletrônicas privadas pela invasão qualifica o crime (§ 3º: reclusão de 2 a 5 anos e multa), com aumento se houver divulgação a terceiros (§ 4º).",
+        "base": "CP, art. 154-B (incluído pela Lei 12.737/2012)."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-56",
+      "materia": "informatica",
+      "editalRef": "informatica.12.4",
+      "topico": "Convenção de Budapeste",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção correta acerca da Convenção sobre o Crime Cibernético (Convenção de Budapeste) no ordenamento brasileiro.",
+      "alternativas": [
+        "Trata exclusivamente da proteção de direitos autorais na internet.",
+        "Revogou expressamente o Marco Civil da Internet e a Lei nº 12.737/2012.",
+        "Veda a cooperação internacional para obtenção de provas eletrônicas, em respeito à soberania dos países.",
+        "Foi promulgada pelo Decreto nº 11.491/2023 e prevê, entre outros instrumentos, a conservação expedita de dados informáticos armazenados e uma rede de pontos de contato disponível 24 horas por dia, 7 dias por semana, para cooperação internacional.",
+        "Vigora no Brasil desde 2001, ano em que foi assinada em Budapeste."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Budapeste = tratado internacional sobre crimes cibernéticos e cooperação para obter provas eletrônicas; no Brasil, Decreto 11.491/2023.",
+        "raciocinio": "Crime na internet atravessa fronteiras em segundos. A Convenção cria uma \"linguagem comum\" entre países: crimes parecidos, preservação rápida de dados e contato 24/7 para pedir ajuda.",
+        "pegadinha": "Ela é de 2001, mas o Brasil só aderiu depois: aprovação pelo Congresso em 2021, ratificação em 2022, vigência para o Brasil em 1º/3/2023.",
+        "maisDetalhes": "A Convenção também prevê crimes como acesso ilegal (art. 2º), interceptação ilegal (art. 3º), interferência em dados (art. 4º) e em sistemas (art. 5º), fraude informática (art. 8º) e pornografia infantil (art. 9º), além de ordens de exibição, busca e apreensão de dados e coleta de dados de tráfego.",
+        "base": "Decreto 11.491/2023, art. 1º; Convenção, arts. 16 e 35."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-inv-57",
+      "materia": "informatica",
+      "editalRef": "informatica.12.4",
+      "topico": "Conservação expedita de dados",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Nos termos da Convenção de Budapeste, promulgada pelo Decreto nº 11.491/2023, a ordem de conservação expedita de dados informáticos armazenados, para permitir que as autoridades competentes obtenham sua divulgação, pode vigorar pelo período máximo de",
+      "alternativas": [
+        "60 dias, improrrogáveis.",
+        "90 dias, podendo a Parte prever sua renovação.",
+        "180 dias, podendo a Parte prever sua renovação.",
+        "1 ano, igual ao prazo de guarda de registros de conexão do Marco Civil.",
+        "30 dias, improrrogáveis."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Conservação expedita (art. 16): até 90 dias, renovável se a lei do país permitir.",
+        "raciocinio": "É um \"congela aí\" rápido: o provedor segura os dados enquanto a autoridade providencia a ordem formal de entrega. Noventa dias dão tempo para o trâmite.",
+        "pegadinha": "Os 60 dias aparecem no art. 29, mas como prazo MÍNIMO de conservação em pedidos de cooperação internacional, não como máximo do art. 16.",
+        "base": "Convenção de Budapeste (Decreto 11.491/2023), art. 16, item 2; art. 29, item 7."
+      },
+      "dificuldade": 3
+    }
+  ]
+}

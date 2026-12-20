@@ -1,0 +1,1406 @@
+{
+  "arquivo": "ineditas-matematica-rlm",
+  "descricao": "Questões inéditas – Matemática e Raciocínio Lógico (PC-TO 2026, estilo Cebraspe A–E)",
+  "questoes": [
+    {
+      "id": "mat-01",
+      "materia": "matematica",
+      "editalRef": "matematica.1",
+      "topico": "Números racionais e irracionais",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção que apresenta um número irracional.",
+      "alternativas": [
+        "0,4545...",
+        "√2 · √8",
+        "22/7",
+        "√0,09",
+        "√2 + √8"
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Irracional é o número que não pode ser escrito como fração de inteiros: dízima infinita e não periódica, como √2 e π.",
+        "raciocinio": "Simplifique antes de julgar: √2·√8 = √16 = 4; √0,09 = 0,3; 0,4545... é periódica (= 5/11); 22/7 já é fração. Sobra √2 + √8 = √2 + 2√2 = 3√2, que continua com raiz não exata.",
+        "pegadinha": "22/7 lembra π, mas é só uma aproximação: é fração de inteiros, logo racional. E √2·√8 parece irracional, mas o produto vira raiz exata.",
+        "maisDetalhes": "Por que multiplicar funciona e somar não? Raízes se multiplicam por dentro: √a·√b = √(ab). Como 2·8 = 16, a raiz fecha. Na soma não existe essa regra: √2 + √8 ≠ √10. O caminho é simplificar √8 = √(4·2) = 2√2 e somar termos semelhantes: 1√2 + 2√2 = 3√2. Um racional não nulo vezes um irracional (3 × √2) continua irracional. Dízima periódica é sempre racional, porque a repetição permite montar a fração geratriz."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "mat-02",
+      "materia": "matematica",
+      "editalRef": "matematica.1",
+      "topico": "Fração geratriz de dízima",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A fração geratriz da dízima periódica 0,1222... é",
+      "alternativas": [
+        "12/99",
+        "11/90",
+        "11/99",
+        "122/1000",
+        "12/90"
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Geratriz da dízima composta: (tudo até o período − parte que não repete) sobre noves (período) seguidos de zeros (anteperíodo).",
+        "raciocinio": "Em 0,1222..., o 1 não repete e o 2 repete. Numerador: 12 − 1 = 11. Denominador: um 9 (um algarismo no período) e um 0 (um algarismo antes dele) = 90. Logo, 11/90.",
+        "pegadinha": "12/99 seria 0,1212..., em que o “12” inteiro repete. Aqui só o 2 se repete; por isso o 1 exige o zero no denominador e sai do numerador.",
+        "maisDetalhes": "Por que funciona: chame x = 0,1222... Multiplique por 100: 100x = 12,222... Multiplique por 10: 10x = 1,222... As duas têm a mesma “cauda” infinita de 2. Subtraindo, ela some: 100x − 10x = 12,222... − 1,222... → 90x = 11 → x = 11/90. Os noves e zeros da regra nascem exatamente dessa subtração. Confira de cabeça: 11/90 = 9/90 + 2/90 = 0,1 + 0,0222... = 0,1222..."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-03",
+      "materia": "matematica",
+      "editalRef": "matematica.2",
+      "topico": "Volume e capacidade",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma caixa d’água em forma de paralelepípedo tem dimensões internas de 2 m × 1,5 m × 0,8 m. Cheia, ela comporta",
+      "alternativas": [
+        "24 litros",
+        "240 litros",
+        "2.400 litros",
+        "4.300 litros",
+        "24.000 litros"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "1 m³ = 1.000 litros (e 1 dm³ = 1 litro). Calcule o volume em m³ e multiplique por 1.000.",
+        "raciocinio": "Volume = comprimento × largura × altura. De cabeça: 2 × 1,5 = 3; 3 × 0,8 = 2,4 m³. Como em cada m³ cabem 1.000 litros, 2,4 × 1.000 = 2.400 L.",
+        "pegadinha": "4.300 L vem de somar as medidas (2 + 1,5 + 0,8 = 4,3) em vez de multiplicar. 240 e 24.000 são erros de conversão por um fator 10.",
+        "maisDetalhes": "Por que 1 m³ = 1.000 L? Um cubo de 1 m de lado tem 10 dm em cada aresta, logo 10 × 10 × 10 = 1.000 cubinhos de 1 dm³, e cada cubinho de 1 dm³ é exatamente 1 litro. Em volume, cada degrau da escada métrica vale ×1.000 (são três dimensões); em área, ×100; em comprimento, ×10. Truque mental: 0,8 = 8/10, então 3 × 0,8 = 24/10 = 2,4."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "mat-04",
+      "materia": "matematica",
+      "editalRef": "matematica.2",
+      "topico": "Conversão de horas decimais",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um plantão começou às 19h40 e durou 7,75 horas. Ele terminou às",
+      "alternativas": [
+        "2h55",
+        "3h15",
+        "3h25",
+        "3h55",
+        "4h15"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Parte decimal de hora não é minuto: multiplique por 60. 0,75 h = 0,75 × 60 = 45 min.",
+        "raciocinio": "7,75 h = 7 h + 3/4 de hora = 7 h 45 min. Some em etapas: 19h40 + 7 h = 2h40 (já no dia seguinte); 2h40 + 45 min = 3h25.",
+        "pegadinha": "Ler 7,75 h como 7 h 75 min (= 8 h 15 min) leva a 3h55. A hora tem 60 minutos, não 100; então 0,75 h é 45 min.",
+        "maisDetalhes": "O relógio é sexagesimal (base 60), enquanto o número 7,75 está em base 10. Por isso, 0,75 significa 75 centésimos de uma hora, ou seja, 3/4 de 60 minutos = 45 minutos. Atalhos úteis: 0,1 h = 6 min; 0,25 h = 15 min; 0,5 h = 30 min; 0,75 h = 45 min. Para somar horários de cabeça, passe pela meia-noite: das 19h40 até 0h00 são 4h20; do plantão de 7h45 ainda faltam 3h25, terminando às 3h25."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-05",
+      "materia": "matematica",
+      "editalRef": "matematica.3",
+      "topico": "Razão entre partes",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em uma delegacia, a razão entre o número de homens e o de mulheres no efetivo é de 5 para 3. Se o efetivo total é de 40 servidores, o número de mulheres é",
+      "alternativas": [
+        "8",
+        "12",
+        "15",
+        "24",
+        "25"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Razão 5:3 significa 5 + 3 = 8 partes iguais no total. Descubra o valor de uma parte e multiplique.",
+        "raciocinio": "Pense em grupos de 8 pessoas: em cada grupo, 5 homens e 3 mulheres. 40 ÷ 8 = 5 grupos. Mulheres: 5 grupos × 3 = 15 (e homens: 25).",
+        "pegadinha": "24 sai de fazer 3/5 de 40, como se 3/5 fosse fração do total. A razão compara homens com mulheres; mulheres são 3/8 do total.",
+        "maisDetalhes": "A razão 5:3 não diz quantas pessoas há, só a proporção entre os grupos. Se H/M = 5/3, então H = 5k e M = 3k para algum k. O total é 5k + 3k = 8k = 40, logo k = 5. Daí M = 3 · 5 = 15. Conferência rápida: 25/15 simplifica para 5/3. Esse k é exatamente o tamanho de uma “parte” — a mesma ideia da divisão proporcional."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "mat-06",
+      "materia": "matematica",
+      "editalRef": "matematica.3",
+      "topico": "Escala",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em um mapa na escala 1:50.000, a distância entre duas delegacias é de 6 cm. A distância real entre elas é de",
+      "alternativas": [
+        "30 m",
+        "300 m",
+        "3 km",
+        "30 km",
+        "300 km"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Escala 1:50.000: cada 1 cm no mapa vale 50.000 cm reais. Multiplique e depois converta: 100.000 cm = 1 km.",
+        "raciocinio": "6 × 50.000 = 300.000 cm. Como 1 km = 100.000 cm (1.000 m × 100 cm), 300.000 cm = 3 km. Atalho: nessa escala, 1 cm = 500 m; logo, 6 cm = 3.000 m.",
+        "pegadinha": "30 km ou 300 m vêm de errar a conversão de cm para km. De cm para m, divide-se por 100; de m para km, por 1.000.",
+        "maisDetalhes": "Escala é uma razão: medida no desenho / medida real, ambas na mesma unidade. 1:50.000 quer dizer que o real é 50.000 vezes maior. O cálculo é uma regra de três direta: 1 cm → 50.000 cm; 6 cm → x; x = 300.000 cm. A dificuldade costuma estar só na conversão. Transforme a escala numa frase útil antes: 50.000 cm = 500 m, então “cada centímetro do mapa vale meio quilômetro”. Com isso, 6 cm = 6 meios quilômetros = 3 km."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "mat-07",
+      "materia": "matematica",
+      "editalRef": "matematica.3.1",
+      "topico": "Divisão diretamente proporcional",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma gratificação de R$ 1.800,00 será dividida entre três equipes em partes diretamente proporcionais a 2, 3 e 4. A maior parte será de",
+      "alternativas": [
+        "R$ 400,00",
+        "R$ 600,00",
+        "R$ 720,00",
+        "R$ 800,00",
+        "R$ 900,00"
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Some os números da proporção para achar o total de partes; divida o valor por esse total e multiplique por cada número.",
+        "raciocinio": "2 + 3 + 4 = 9 partes. Cada parte vale 1.800 ÷ 9 = 200. A maior equipe tem 4 partes: 4 × 200 = 800. Confira: 400 + 600 + 800 = 1.800.",
+        "pegadinha": "R$ 600,00 é a parte da equipe de índice 3 (a do meio). R$ 900,00 é metade do total, sem relação com a proporção.",
+        "maisDetalhes": "Diretamente proporcional significa que a razão valor/índice é a mesma para todos: A/2 = B/3 = C/4 = k. Então A = 2k, B = 3k, C = 4k, e a soma 9k = 1.800 dá k = 200. O k é o “valor de uma parte”; por isso a soma dos índices vira o divisor. Conferir a soma no final é um seguro barato contra erro de conta."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "mat-08",
+      "materia": "matematica",
+      "editalRef": "matematica.3.1",
+      "topico": "Divisão inversamente proporcional",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "R$ 2.600,00 serão divididos entre três servidores em partes inversamente proporcionais ao número de faltas de cada um: 2, 3 e 4. Quem teve 4 faltas receberá",
+      "alternativas": [
+        "R$ 200,00",
+        "R$ 600,00",
+        "R$ 800,00",
+        "R$ 1.155,56",
+        "R$ 1.200,00"
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Inversamente proporcional a 2, 3 e 4 é o mesmo que diretamente proporcional a 1/2, 1/3 e 1/4. Multiplique pelo MMC para trabalhar com inteiros.",
+        "raciocinio": "MMC(2, 3, 4) = 12. Pesos: 12/2 = 6, 12/3 = 4, 12/4 = 3. Total: 13 partes. Cada parte: 2.600 ÷ 13 = 200. Quem faltou 4 vezes fica com 3 partes: R$ 600.",
+        "pegadinha": "R$ 1.155,56 é dividir diretamente proporcional (2.600 × 4/9): premia quem mais faltou. Inverso significa: mais faltas, menos dinheiro.",
+        "maisDetalhes": "Na divisão inversa, valor × índice é constante: A·2 = B·3 = C·4 = k. Isso equivale a A = k/2, B = k/3, C = k/4, ou seja, proporcional aos inversos. Frações são chatas, então multiplicamos os inversos pelo MMC 12, o que não altera a proporção (todos crescem na mesma razão): 6, 4 e 3. Agora é uma divisão direta comum: 13 partes de 200. Resultado: 1.200, 800 e 600. Confira: 1.200 × 2 = 800 × 3 = 600 × 4 = 2.400, constante."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-09",
+      "materia": "matematica",
+      "editalRef": "matematica.3.1",
+      "topico": "Divisão proporcional composta",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um prêmio de R$ 3.900,00 será repartido entre três agentes em partes diretamente proporcionais ao número de operações de que cada um participou (4, 6 e 9, respectivamente) e inversamente proporcionais ao número de faltas de cada um (2, 3 e 1, respectivamente). O agente que participou de 9 operações receberá",
+      "alternativas": [
+        "R$ 600,00",
+        "R$ 1.002,86",
+        "R$ 1.300,00",
+        "R$ 1.847,37",
+        "R$ 2.700,00"
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Direta com uma grandeza e inversa com outra: o peso de cada um é (índice direto) ÷ (índice inverso).",
+        "raciocinio": "Pesos: 4 ÷ 2 = 2; 6 ÷ 3 = 2; 9 ÷ 1 = 9. Total: 13 partes de 3.900 ÷ 13 = 300. O terceiro agente fica com 9 × 300 = R$ 2.700.",
+        "pegadinha": "R$ 1.002,86 vem de multiplicar operações por faltas (premiando quem falta). R$ 1.847,37 ignora as faltas. A grandeza inversa sempre entra dividindo.",
+        "maisDetalhes": "Diretamente proporcional a x significa multiplicar por x; inversamente proporcional a y significa multiplicar por 1/y. Combinando, o peso é x · (1/y) = x/y. Por isso cada agente vale operações ÷ faltas. Depois disso, é uma divisão direta simples: 2 + 2 + 9 = 13 partes. Note como o resultado faz sentido: o terceiro agente participou de mais operações e faltou menos, então merece a maior fatia. Confira: 600 + 600 + 2.700 = 3.900."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "mat-10",
+      "materia": "matematica",
+      "editalRef": "matematica.3.2",
+      "topico": "Regra de três inversa",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Seis agentes, trabalhando no mesmo ritmo, cumprem uma série de diligências em 8 dias. Com apenas 4 agentes, no mesmo ritmo, o mesmo serviço seria cumprido em",
+      "alternativas": [
+        "5 dias e 8 horas",
+        "6 dias",
+        "10 dias",
+        "12 dias",
+        "16 dias"
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Menos gente, mais dias: grandezas inversamente proporcionais. O produto agentes × dias (total de trabalho) fica constante.",
+        "raciocinio": "O serviço todo equivale a 6 × 8 = 48 “agente-dias”. Com 4 agentes: 48 ÷ 4 = 12 dias. Faz sentido: menos gente demora mais.",
+        "pegadinha": "5 dias e 8 horas monta a regra de três como direta (8 × 4 ÷ 6). Pergunte antes: com menos agentes, os dias aumentam ou diminuem?",
+        "maisDetalhes": "Em problemas de trabalho, o “tamanho” do serviço pode ser medido em agente-dias: 1 agente trabalhando 1 dia. O serviço todo custa 48 agente-dias, e isso não muda com a equipe. Por isso agentes × dias = constante, que é a definição de grandezas inversamente proporcionais. Na regra de três tradicional, você inverte a razão da grandeza inversa: 8/x = 4/6 → x = 12. O método dos agente-dias evita decorar quando inverter."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "mat-11",
+      "materia": "matematica",
+      "editalRef": "matematica.3.2",
+      "topico": "Regra de três composta",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Cinco escrivães, trabalhando 6 horas por dia, digitam 300 termos em 4 dias. Quantos dias 3 escrivães, trabalhando 8 horas por dia, no mesmo ritmo, levarão para digitar 480 termos?",
+      "alternativas": [
+        "4,8 dias",
+        "5 dias",
+        "5,12 dias",
+        "8 dias",
+        "cerca de 10,7 dias"
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Trabalho total = pessoas × horas/dia × dias, e ele é proporcional à produção. Calcule as homem-horas necessárias e divida pela capacidade diária.",
+        "raciocinio": "Antes: 5 × 6 × 4 = 120 homem-horas para 300 termos. 480 termos exigem 120 × 1,6 = 192 homem-horas. Por dia, a nova equipe faz 3 × 8 = 24. Dias: 192 ÷ 24 = 8.",
+        "pegadinha": "5,12 dias é tratar tudo como direto. Mais escrivães e mais horas por dia reduzem os dias (inversas); só a quantidade de termos aumenta os dias (direta).",
+        "maisDetalhes": "A regra de três composta fica fácil se você converter tudo em “quantidade de trabalho”. Escrivães × horas/dia × dias = total de homem-horas, e esse total é diretamente proporcional ao serviço (termos). Taxa: 120 homem-horas para 300 termos = 0,4 homem-hora por termo. 480 termos × 0,4 = 192 homem-horas. A equipe nova entrega 24 homem-horas por dia, então 192 ÷ 24 = 8 dias. No método tradicional: x = 4 × (5/3) × (6/8) × (480/300) = 8 — as grandezas inversas entram “de cabeça para baixo”."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "mat-12",
+      "materia": "matematica",
+      "editalRef": "matematica.3.3",
+      "topico": "Aumento e desconto sucessivos",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O preço de um equipamento sofreu um aumento de 20% e, no mês seguinte, um desconto de 20% sobre o novo valor. Em relação ao preço original, o preço final",
+      "alternativas": [
+        "diminuiu 4%",
+        "não se alterou",
+        "diminuiu 2%",
+        "aumentou 4%",
+        "diminuiu 20%"
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Porcentagens sucessivas se multiplicam, não se somam: aumento de p% é ×(1 + p/100); desconto, ×(1 − p/100).",
+        "raciocinio": "Use preço 100: com +20%, vai a 120. O desconto de 20% incide sobre 120, ou seja, tira 24: fica 96. Final 96 contra 100 inicial: queda de 4%.",
+        "pegadinha": "“+20% − 20% = 0” ignora que o desconto é calculado sobre uma base maior (120). Por isso ele tira mais do que o aumento colocou.",
+        "maisDetalhes": "Cada variação percentual age sobre o valor do momento, não sobre o original. Aumento de 20% = multiplicar por 1,2; desconto de 20% = multiplicar por 0,8. Final: 1,2 × 0,8 = 0,96, ou seja, 96% do original — 4% a menos. A ordem não importa (0,8 × 1,2 também dá 0,96). Atalho para o caso +p% e −p%: a perda é sempre p²/100 por cento; aqui, 20²/100 = 4%. Usar 100 como valor inicial é o melhor truque mental em porcentagem."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-13",
+      "materia": "matematica",
+      "editalRef": "matematica.3.3",
+      "topico": "Aumentos sucessivos",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O efetivo de uma unidade policial cresceu 10% em um ano e 20% no ano seguinte. O crescimento acumulado nos dois anos foi de",
+      "alternativas": [
+        "2%",
+        "30%",
+        "31%",
+        "32%",
+        "132%"
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Fatores se multiplicam: +10% é ×1,1 e +20% é ×1,2. O acumulado é o produto menos 1.",
+        "raciocinio": "Com efetivo 100: +10% → 110. Agora, 20% de 110 = 22 → 132. De 100 para 132: crescimento de 32%. Os 2% extras são o “juro sobre juro”: 20% dos 10 novos.",
+        "pegadinha": "30% é somar as taxas, como se a segunda incidisse sobre o efetivo original. 132% confunde o valor final (132% do inicial) com o crescimento.",
+        "maisDetalhes": "Por que não dá 30%? No segundo ano, a base já não é 100, é 110. Os 20% incidem também sobre os 10 que entraram no primeiro ano, gerando 2 a mais. Algebricamente: 1,1 × 1,2 = 1,32. Fórmula geral para dois aumentos a% e b%: acumulado = a + b + (a·b)/100 = 10 + 20 + 200/100 = 32%. É a mesma lógica dos juros compostos."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-14",
+      "materia": "matematica",
+      "editalRef": "matematica.3.3",
+      "topico": "Porcentagem reversa",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Após um desconto de 25%, um colete passou a custar R$ 180,00. O preço antes do desconto era de",
+      "alternativas": [
+        "R$ 135,00",
+        "R$ 205,00",
+        "R$ 225,00",
+        "R$ 240,00",
+        "R$ 250,00"
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Se tirei 25%, sobrou 75% do original. Então 180 é 75% do preço antigo: divida 180 por 0,75.",
+        "raciocinio": "75% = 3/4. Se 3/4 do preço valem 180, então 1/4 vale 60 e o preço inteiro, 4 × 60 = 240. Confira: 25% de 240 = 60; 240 − 60 = 180.",
+        "pegadinha": "R$ 225,00 é somar 25% de 180. Mas o desconto foi calculado sobre o preço antigo (maior), não sobre 180; por isso é preciso dividir, não somar.",
+        "maisDetalhes": "Desconto de 25% equivale a multiplicar o original por 0,75: P × 0,75 = 180. Para desfazer uma multiplicação, divide-se: P = 180 ÷ 0,75 = 240. Somar 25% de 180 usaria a base errada. Truque mental: troque porcentagens por frações simples (25% = 1/4, 20% = 1/5, 75% = 3/4) e raciocine em “pedaços”: 3 pedaços = 180, logo 1 pedaço = 60 e 4 pedaços = 240."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-15",
+      "materia": "matematica",
+      "editalRef": "matematica.3.3",
+      "topico": "Pontos percentuais",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A taxa de esclarecimento de crimes de uma delegacia passou de 40% para 50%. É correto afirmar que essa taxa aumentou",
+      "alternativas": [
+        "10%",
+        "20%",
+        "25%",
+        "50%",
+        "90%"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Diferença entre duas porcentagens é medida em pontos percentuais; variação relativa é a diferença dividida pelo valor inicial.",
+        "raciocinio": "De 40 para 50, a taxa subiu 10 pontos percentuais. Em termos relativos: 10 ÷ 40 = 1/4 = 25%. Como “aumentou x%” pede variação relativa, a resposta é 25%.",
+        "pegadinha": "10% confunde pontos percentuais com porcentagem. 20% divide pela taxa final (10 ÷ 50), mas a variação sempre se mede sobre o valor inicial.",
+        "maisDetalhes": "Pense na taxa como um número qualquer: se algo vai de 40 para 50, cresceu 10 unidades, que representam 10/40 = 25% do valor inicial. Quando esse número já é uma porcentagem, as 10 unidades se chamam pontos percentuais (p.p.). Assim: aumento de 10 p.p., equivalente a 25%. Jornais e bancas exploram muito essa confusão. Regra de bolso: variação percentual = (final − inicial) ÷ inicial."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-16",
+      "materia": "matematica",
+      "editalRef": "matematica.4",
+      "topico": "Equação do 1º grau com frações",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Do efetivo de uma delegacia, um terço está de férias, um quarto está de plantão e os 25 servidores restantes estão no expediente. O efetivo total é de",
+      "alternativas": [
+        "36",
+        "48",
+        "60",
+        "72",
+        "100"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Some as frações conhecidas, veja quanto do total sobra e iguale essa fração à quantidade restante.",
+        "raciocinio": "1/3 + 1/4 = 4/12 + 3/12 = 7/12. Sobram 5/12 do efetivo, que são 25 pessoas. Então 1/12 = 5 e o total (12/12) = 60. Confira: 20 de férias, 15 de plantão, 25 no expediente.",
+        "pegadinha": "100 aparece de quem ignora o 1/3 e trata os 25 como 1/4 do total. A fração restante é 5/12, não 1/4.",
+        "maisDetalhes": "Montando a equação: x − x/3 − x/4 = 25. Multiplicando tudo por 12 (o MMC) para sumir com os denominadores: 12x − 4x − 3x = 300 → 5x = 300 → x = 60. Multiplicar os dois lados pelo mesmo número mantém a igualdade, por isso o truque do MMC é legítimo. Mentalmente, o método das partes é mais rápido: pense no efetivo dividido em 12 pedaços; 4 estão de férias, 3 de plantão, e os 5 que sobram são 25 pessoas; logo, cada pedaço tem 5."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-17",
+      "materia": "matematica",
+      "editalRef": "matematica.4",
+      "topico": "Inequação do 2º grau",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A quantidade de números inteiros x que satisfazem a inequação x² − 5x − 6 < 0 é",
+      "alternativas": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Parábola com a > 0 (boca para cima) fica negativa entre as raízes. Ache as raízes e conte os inteiros estritamente entre elas.",
+        "raciocinio": "Raízes: dois números com soma 5 e produto −6 → 6 e −1. Como a parábola abre para cima, ela é negativa entre −1 e 6, sem incluir as raízes. Inteiros: 0, 1, 2, 3, 4, 5 → seis.",
+        "pegadinha": "8 inclui −1 e 6, mas nas raízes a expressão vale zero, e “< 0” exige negativo. Esquecer o zero na contagem dá 5.",
+        "maisDetalhes": "Por que “entre as raízes”? Com coeficiente de x² positivo, a parábola tem forma de U: corta o eixo em −1 e 6, fica abaixo dele (negativa) no meio e acima (positiva) fora. Achar raízes por soma e produto é ótimo para cálculo mental: em x² − Sx + P, procure dois números com soma S e produto P. Aqui, S = 5 e P = −6: 6 e −1. Teste rápido com x = 0: 0 − 0 − 6 = −6 < 0, confirmando que o meio é negativo. Já x = 6 dá 36 − 30 − 6 = 0, que não serve."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "mat-18",
+      "materia": "matematica",
+      "editalRef": "matematica.4",
+      "topico": "Inequação do 1º grau",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma corrida de táxi custa R$ 5,00 de bandeirada mais R$ 2,50 por quilômetro rodado. Com R$ 40,00, a maior distância que se pode percorrer é de",
+      "alternativas": [
+        "13 km",
+        "14 km",
+        "15 km",
+        "16 km",
+        "18 km"
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Monte custo fixo + custo variável ≤ dinheiro disponível; tire o fixo primeiro e só depois divida pelo preço por km.",
+        "raciocinio": "Separando a bandeirada: 40 − 5 = 35 reais para os quilômetros. 35 ÷ 2,5 = 14 km (pense: 2,5 cabe 4 vezes em 10; em 35 cabe 3,5 × 4 = 14).",
+        "pegadinha": "16 km vem de 40 ÷ 2,5, esquecendo que a bandeirada já consome R$ 5. 18 km soma a bandeirada em vez de subtraí-la.",
+        "maisDetalhes": "A inequação é 5 + 2,5x ≤ 40. Subtraindo 5 dos dois lados: 2,5x ≤ 35. Dividindo por 2,5 (número positivo, então o sinal se mantém): x ≤ 14. O custo tem uma parte fixa, cobrada mesmo com 0 km, e outra que cresce com a distância; por isso o fixo sai antes da divisão. Atenção: se você precisar multiplicar ou dividir uma inequação por número negativo, o sinal se inverte."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "mat-19",
+      "materia": "matematica",
+      "editalRef": "matematica.5",
+      "topico": "Sistema linear (carros e motos)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "No pátio de uma delegacia há carros e motos apreendidos, num total de 30 veículos e 100 rodas. O número de motos é",
+      "alternativas": [
+        "10",
+        "15",
+        "20",
+        "25",
+        "35"
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Suponha que todos sejam do tipo com menos rodas; as rodas que sobram revelam quantos são do outro tipo.",
+        "raciocinio": "Se os 30 fossem motos, seriam 60 rodas. Faltam 40. Cada troca de moto por carro acrescenta 2 rodas: 40 ÷ 2 = 20 carros. Logo, motos = 30 − 20 = 10.",
+        "pegadinha": "20 é o número de carros. O método das suposições entrega primeiro o outro tipo; releia o que se pede antes de marcar.",
+        "maisDetalhes": "Sistema: c + m = 30 e 4c + 2m = 100. Multiplicando a primeira por 2: 2c + 2m = 60. Subtraindo da segunda: 2c = 40, c = 20, m = 10. O método da suposição faz a mesma subtração de cabeça: “todos motos” corresponde a 2c + 2m = 60, e a diferença de 40 rodas só pode vir dos carros, que têm 2 rodas a mais cada. Confira: 20 × 4 + 10 × 2 = 80 + 20 = 100."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "mat-20",
+      "materia": "matematica",
+      "editalRef": "matematica.5",
+      "topico": "Sistema linear (transferência)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Gabriel e Lia têm, juntos, R$ 150,00. Se Gabriel der R$ 15,00 a Lia, os dois ficarão com quantias iguais. Gabriel tem",
+      "alternativas": [
+        "R$ 60,00",
+        "R$ 75,00",
+        "R$ 82,50",
+        "R$ 90,00",
+        "R$ 105,00"
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Quando um dá x ao outro e eles empatam, a diferença inicial era 2x: um perde x e o outro ganha x.",
+        "raciocinio": "Após a doação, cada um fica com 150 ÷ 2 = 75. Gabriel tinha 15 a mais que isso: 75 + 15 = 90 (e Lia, 75 − 15 = 60).",
+        "pegadinha": "R$ 82,50 supõe que a diferença inicial era 15. Mas dar 15 reduz Gabriel em 15 e aumenta Lia em 15: a distância entre eles cai 30.",
+        "maisDetalhes": "Sistema: G + L = 150 e G − 15 = L + 15, ou seja, G − L = 30. Somando as duas equações: 2G = 180, G = 90. O atalho do “estado final” é mais rápido: o total não muda com a doação, então no fim cada um tem a metade, 75. Basta desfazer a doação: Gabriel tinha 75 + 15 = 90. Pensar no estado final e voltar ao começo é uma estratégia valiosa para resolver de cabeça."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-21",
+      "materia": "matematica",
+      "editalRef": "matematica.6",
+      "topico": "Função afim",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O custo mensal C, em reais, de manutenção de uma frota é uma função afim do número x de viaturas, com C(10) = 3.500 e C(30) = 7.500. O custo fixo, isto é, C(0), é de",
+      "alternativas": [
+        "R$ 0,00",
+        "R$ 350,00",
+        "R$ 1.500,00",
+        "R$ 2.000,00",
+        "R$ 3.500,00"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Função afim f(x) = ax + b: a é a variação por unidade (taxa) e b é o valor quando x = 0 (parte fixa).",
+        "raciocinio": "De 10 para 30 viaturas (+20), o custo subiu 4.000. Cada viatura custa 4.000 ÷ 20 = 200. Com 10 viaturas, a parte variável é 2.000; o restante dos 3.500 é fixo: 1.500.",
+        "pegadinha": "R$ 0,00 supõe proporcionalidade direta. Mas 30 viaturas custam 7.500, não 3 × 3.500 = 10.500: existe uma parcela fixa.",
+        "maisDetalhes": "Na função afim, o gráfico é uma reta. A inclinação a = ΔC/Δx = (7.500 − 3.500)/(30 − 10) = 200 diz quanto o custo sobe por viatura. O b é onde a reta corta o eixo vertical: o custo mesmo sem viaturas (aluguel de garagem, por exemplo). De C(10) = 10a + b = 3.500, vem b = 3.500 − 2.000 = 1.500. Logo, C(x) = 200x + 1.500. Só quando b = 0 a função é linear e as grandezas são diretamente proporcionais."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-22",
+      "materia": "matematica",
+      "editalRef": "matematica.6",
+      "topico": "Função quadrática (máximo)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O lucro diário L, em reais, de uma oficina credenciada é dado por L(x) = −x² + 40x − 300, em que x é o número de veículos atendidos. O lucro máximo diário é de",
+      "alternativas": [
+        "R$ 20,00",
+        "R$ 100,00",
+        "R$ 300,00",
+        "R$ 400,00",
+        "R$ 500,00"
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Na parábola com a < 0, o máximo está no vértice: x_v = −b/(2a). Calcule x_v e substitua na função.",
+        "raciocinio": "x_v = −40 ÷ (2 · (−1)) = 20 veículos. L(20) = −400 + 800 − 300 = 100. O lucro máximo é R$ 100,00.",
+        "pegadinha": "20 é a quantidade de veículos que dá o lucro máximo (x do vértice), não o lucro. A pergunta pede o valor de L, o y do vértice.",
+        "maisDetalhes": "Por que o vértice? Com a = −1, a parábola tem forma de ∩: sobe, atinge o topo e desce. O topo fica no meio das raízes, por simetria. Raízes de x² − 40x + 300 = 0: soma 40 e produto 300 → 10 e 30. O meio é 20 — outra forma de achar x_v sem fórmula: a média das raízes. Depois basta calcular L(20) = 100. Alternativamente, y_v = −Δ/(4a) = −(1.600 − 1.200)/(−4) = 100."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-23",
+      "materia": "matematica",
+      "editalRef": "matematica.7",
+      "topico": "Princípio multiplicativo",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "O código de identificação de um armário de provas é formado por uma letra, escolhida entre A, B, C e D, seguida de dois algarismos distintos (de 0 a 9). O número de códigos possíveis é",
+      "alternativas": [
+        "23",
+        "40",
+        "324",
+        "360",
+        "400"
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Princípio multiplicativo: se as escolhas são feitas em etapas sucessivas, multiplique o número de opções de cada etapa.",
+        "raciocinio": "Letra: 4 opções. 1º algarismo: 10. 2º algarismo: 9 (não pode repetir o anterior). Total: 4 × 10 × 9 = 360.",
+        "pegadinha": "400 permite repetir algarismos (4 × 10 × 10). “Distintos” tira uma opção da segunda casa. Somar (4 + 10 + 9) não conta combinações.",
+        "maisDetalhes": "Imagine uma árvore: de cada uma das 4 letras saem 10 galhos (1º algarismo); de cada um desses saem 9 galhos (2º algarismo, sem repetir). O número de folhas da árvore é 4 × 10 × 9 = 360. É por isso que se multiplica: cada escolha de uma etapa combina com todas as da etapa seguinte. Somar só faria sentido para “uma coisa OU outra”, não para “uma coisa E depois outra”."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "mat-24",
+      "materia": "matematica",
+      "editalRef": "matematica.7",
+      "topico": "Combinação simples",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "De um grupo de 8 agentes, deseja-se formar uma equipe de 3 para uma operação, sem distinção de funções entre os escolhidos. O número de equipes diferentes é",
+      "alternativas": [
+        "24",
+        "56",
+        "112",
+        "336",
+        "512"
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Se a ordem dos escolhidos não importa (equipe, comissão), use combinação: o arranjo dividido pelo número de ordens possíveis do grupo.",
+        "raciocinio": "Escolhendo em sequência: 8 × 7 × 6 = 336. Mas a equipe {Ana, Bia, Caio} foi contada 3! = 6 vezes (ABC, ACB, BAC...). 336 ÷ 6 = 56.",
+        "pegadinha": "336 é o arranjo: serviria se houvesse cargos distintos (chefe, motorista, apoio). Como os três têm a mesma função, a ordem é irrelevante.",
+        "maisDetalhes": "Teste da troca: se trocar a ordem de dois escolhidos gera o mesmo resultado, a ordem não importa e é combinação. Fórmula: C(n, p) = n! / [p!(n − p)!]. Para cálculo mental, use a versão curta: C(8, 3) = (8 × 7 × 6) / (3 × 2 × 1). Simplifique antes de multiplicar: 6 / (3 × 2) = 1, sobra 8 × 7 = 56."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-25",
+      "materia": "matematica",
+      "editalRef": "matematica.7",
+      "topico": "Permutação com bloco",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Cinco policiais vão se sentar lado a lado em uma fileira de 5 cadeiras. Se dois deles, Ana e Bruno, devem ficar sempre juntos, o número de maneiras de organizá-los é",
+      "alternativas": [
+        "24",
+        "48",
+        "72",
+        "96",
+        "120"
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Elementos que devem ficar juntos viram um “bloco” único; permute os blocos e depois multiplique pelas ordens internas do bloco.",
+        "raciocinio": "Ana+Bruno formam um bloco. Agora há 4 “itens” para ordenar: 4! = 24. Dentro do bloco, AB ou BA: × 2. Total: 48.",
+        "pegadinha": "24 esquece que Ana e Bruno podem trocar de lugar entre si. 72 é o caso contrário (separados: 120 − 48).",
+        "maisDetalhes": "Colar os dois numa só peça garante a vizinhança: qualquer arranjo das 4 peças mantém Ana e Bruno lado a lado. Sem restrição, seriam 5! = 120. Repare: 48 é menos da metade, o que faz sentido, porque ficar juntos é uma exigência forte. Bônus: a pergunta “separados” se resolve pelo complementar: 120 − 48 = 72. Calcular o que não se quer e subtrair do total é uma técnica muito cobrada."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-26",
+      "materia": "matematica",
+      "editalRef": "matematica.7",
+      "topico": "Combinação com “pelo menos”",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Será formada uma comissão de 4 pessoas escolhidas entre 5 homens e 4 mulheres. O número de comissões com pelo menos uma mulher é",
+      "alternativas": [
+        "5",
+        "120",
+        "121",
+        "126",
+        "224"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "“Pelo menos um” costuma sair mais fácil pelo complementar: total de comissões menos as que não têm nenhuma mulher.",
+        "raciocinio": "Total: C(9, 4) = 126. Sem mulheres (só homens): C(5, 4) = 5. Com pelo menos uma mulher: 126 − 5 = 121.",
+        "pegadinha": "224 fixa “uma mulher” (4 opções) e completa com 3 de 8 (56): conta a mesma comissão várias vezes, uma para cada mulher que poderia ser “a fixa”.",
+        "maisDetalhes": "“Pelo menos uma mulher” abrange 1, 2, 3 ou 4 mulheres — quatro casos para somar. O oposto (“nenhuma mulher”) é um caso só, por isso o complementar economiza conta. C(9, 4) de cabeça: (9 × 8 × 7 × 6)/(4 × 3 × 2 × 1); 8/(4 × 2) = 1 e 6/3 = 2, sobra 9 × 7 × 2 = 126. Conferência pelos casos: 1 mulher: 4 × C(5,3) = 40; 2: C(4,2) × C(5,2) = 60; 3: C(4,3) × 5 = 20; 4: 1. Soma: 121."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "mat-27",
+      "materia": "matematica",
+      "editalRef": "matematica.8",
+      "topico": "Termo geral da PA",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em um treinamento físico, um agente faz 10 flexões no 1º dia e, a cada dia, faz 3 flexões a mais que no dia anterior. No 15º dia, ele fará",
+      "alternativas": [
+        "42",
+        "45",
+        "52",
+        "55",
+        "57"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Na PA, a_n = a_1 + (n − 1)·r: do 1º ao n-ésimo termo há n − 1 “saltos” de razão r.",
+        "raciocinio": "Do dia 1 ao dia 15 há 14 aumentos de 3 flexões: 14 × 3 = 42. Somando às 10 iniciais: 52.",
+        "pegadinha": "55 conta 15 aumentos, mas o 1º dia não teve aumento. É como postes numa cerca: 15 postes, 14 vãos.",
+        "maisDetalhes": "O termo geral vem direto da definição: a_2 = a_1 + r, a_3 = a_1 + 2r, ..., a_15 = a_1 + 14r. O número de razões somadas é sempre a posição menos 1, porque o primeiro termo já está dado sem acréscimo. Errar esse “menos 1” é o erro número um em PA. Para não cair, teste a fórmula num caso pequeno: no dia 2, deveria dar 13 = 10 + 1 × 3. Confere."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "mat-28",
+      "materia": "matematica",
+      "editalRef": "matematica.8",
+      "topico": "Soma da PA",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A soma dos 20 primeiros termos da progressão aritmética (3, 7, 11, 15, ...) é",
+      "alternativas": [
+        "790",
+        "820",
+        "860",
+        "1.580",
+        "1.640"
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Soma da PA = (primeiro + último) × n ÷ 2: os pares equidistantes das pontas têm sempre a mesma soma.",
+        "raciocinio": "Último termo: a20 = 3 + 19 × 4 = 79. Pares das pontas: 3 + 79 = 82, 7 + 75 = 82... São 10 pares de 82: 820.",
+        "pegadinha": "1.640 esquece de dividir por 2. 860 usa a20 = 3 + 20 × 4 = 83: o erro de usar “n” em vez de “n − 1”.",
+        "maisDetalhes": "O truque de Gauss: escreva a soma de frente para trás e de trás para frente e some as duas linhas termo a termo. Cada coluna dá 3 + 79 = 82, e há 20 colunas: 2S = 20 × 82, logo S = 820. Isso funciona porque, ao andar uma casa da esquerda (+4) e uma da direita (−4), a soma do par não muda. Mentalmente: 20 termos formam 10 pares; 10 × 82 = 820."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-29",
+      "materia": "matematica",
+      "editalRef": "matematica.8",
+      "topico": "Progressão geométrica",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um boato se espalha assim: no 1º ciclo, 2 pessoas o conhecem; em cada ciclo seguinte, cada pessoa que acabou de ouvi-lo conta para 3 pessoas novas. O número de pessoas que ouvem o boato pela primeira vez no 5º ciclo é",
+      "alternativas": [
+        "30",
+        "54",
+        "162",
+        "242",
+        "486"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Na PG, a_n = a_1 · q^(n − 1): cada ciclo multiplica pela razão, e do 1º ao 5º termo são 4 multiplicações.",
+        "raciocinio": "Ciclos: 2 → 6 → 18 → 54 → 162. Cada pessoa nova gera 3, então a razão é 3. No 5º ciclo: 2 × 3⁴ = 2 × 81 = 162.",
+        "pegadinha": "242 é o total acumulado nos 5 ciclos; a pergunta quer só os novos do 5º ciclo. 486 usa expoente 5 em vez de 4.",
+        "maisDetalhes": "Na PA soma-se a razão; na PG multiplica-se. Como o 1º ciclo já está dado, até o 5º ocorrem 4 multiplicações por 3: 3⁴ = 81. Daí, 2 × 81 = 162. O crescimento é explosivo: no 10º ciclo seriam 2 × 3⁹ = 39.366 pessoas novas. A soma dos n primeiros termos é S = a1(qⁿ − 1)/(q − 1) = 2(243 − 1)/2 = 242, exatamente o distrator que confunde “novos” com “total”."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-30",
+      "materia": "matematica",
+      "editalRef": "matematica.9",
+      "topico": "Proposição lógica",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção que apresenta uma proposição, isto é, uma sentença que pode ser julgada, de forma inequívoca, como verdadeira ou falsa.",
+      "alternativas": [
+        "Que horas começa o plantão?",
+        "Apresente-se ao delegado imediatamente.",
+        "Ele é o escrivão mais antigo da delegacia.",
+        "x + 3 = 10",
+        "Palmas é a capital do Tocantins."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Proposição é frase declarativa, com sujeito definido, que admite um, e só um, valor: V ou F. Pergunta, ordem e sentença aberta não são proposições.",
+        "raciocinio": "Pergunta e ordem não se julgam V ou F. “Ele” e “x” são variáveis: o valor depende de quem é ele ou de quanto vale x (sentenças abertas). Só “Palmas é a capital do Tocantins” tem valor definido (V).",
+        "pegadinha": "“x + 3 = 10” parece matemática “séria”, mas sem saber x não dá para julgar. A Cebraspe trata sentença aberta como não proposição.",
+        "maisDetalhes": "Teste rápido: dá para responder “isso é verdade” ou “isso é mentira”? “Que horas começa?” — não faz sentido. “Apresente-se!” — ordem não é verdadeira nem falsa. “Ele é o escrivão mais antigo” — depende de quem é “ele”; o sujeito é indeterminado. “x + 3 = 10” só vira proposição se x for fixado ou quantificado (“existe x tal que...”). Exclamações e frases sem verbo também ficam de fora. Repare que a proposição não precisa ser verdadeira: “Palmas é a capital de Goiás” também é proposição (falsa)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "mat-31",
+      "materia": "matematica",
+      "editalRef": "matematica.9",
+      "topico": "Verdade e mentira",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Três suspeitos — Alex, Bruno e Caio — são interrogados sobre um furto cometido por um único deles. Alex diz: “Foi o Bruno.” Bruno diz: “Não fui eu.” Caio diz: “Não fui eu.” Sabendo que apenas um dos três diz a verdade, o autor do furto é",
+      "alternativas": [
+        "Caio.",
+        "Alex.",
+        "Bruno.",
+        "Alex ou Bruno, sem como decidir entre eles.",
+        "impossível de determinar com essas informações."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Teste cada hipótese de culpado e conte quantas falas ficam verdadeiras; só serve a hipótese que respeita a condição dada (exatamente uma verdade).",
+        "raciocinio": "Se fosse Alex: Bruno e Caio dizem a verdade (2) — não serve. Se fosse Bruno: Alex e Caio dizem a verdade (2) — não serve. Se fosse Caio: só Bruno diz a verdade (1). Culpado: Caio.",
+        "pegadinha": "Bruno é o tentador porque Alex o acusa, mas, se ele fosse culpado, haveria duas verdades. Não confie no conteúdo das falas: teste as hipóteses.",
+        "maisDetalhes": "Com um único culpado, há só 3 hipóteses, então testar todas é rápido e seguro. Tabelinha mental — para cada culpado, V ou F em cada fala: Alex culpado: A(F) B(V) C(V). Bruno culpado: A(V) B(F) C(V). Caio culpado: A(F) B(V) C(F). Só a última linha tem exatamente uma verdade. Atalho: as falas de Alex e Bruno são contraditórias (“foi o Bruno” × “não fui eu”), então exatamente uma delas é verdadeira. Como só há uma verdade, Caio mente: foi ele."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "mat-32",
+      "materia": "matematica",
+      "editalRef": "matematica.10",
+      "topico": "Validade de argumentos",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção que apresenta um argumento válido.",
+      "alternativas": [
+        "Se o carro foi furtado, o alarme disparou. O alarme disparou. Logo, o carro foi furtado.",
+        "Se o carro foi furtado, o alarme disparou. O carro não foi furtado. Logo, o alarme não disparou.",
+        "O suspeito estava armado ou estava drogado. Ele estava armado. Logo, não estava drogado.",
+        "Se o carro foi furtado, o alarme disparou. Logo, se o alarme disparou, o carro foi furtado.",
+        "Se o carro foi furtado, o alarme disparou. O alarme não disparou. Logo, o carro não foi furtado."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Argumento válido: é impossível as premissas serem verdadeiras e a conclusão falsa. Com “se P, então Q”, negar Q permite negar P (modus tollens).",
+        "raciocinio": "Se o furto sempre dispara o alarme e o alarme não disparou, não pode ter havido furto. Já o alarme disparar pode ter outra causa (A), e não haver furto não impede o alarme (B).",
+        "pegadinha": "C parece válido, mas o “ou” da lógica é inclusivo: estar armado não exclui estar drogado. Só o “ou... ou...” exclusivo permitiria essa conclusão.",
+        "maisDetalhes": "Para testar validade, procure um contraexemplo: um cenário com premissas verdadeiras e conclusão falsa. A: o alarme disparou por causa de um gato, sem furto — premissas V, conclusão F (falácia de afirmar o consequente). B: mesmo cenário (falácia de negar o antecedente). C: armado e drogado ao mesmo tempo. D: a recíproca de uma condicional não é equivalente a ela. Em E não existe contraexemplo: se o carro tivesse sido furtado, o alarme teria disparado, contradizendo a segunda premissa."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-33",
+      "materia": "matematica",
+      "editalRef": "matematica.10",
+      "topico": "Encadeamento de condicionais",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Considere as premissas: “Se Ana participa da operação, então Bia participa”; “Se Bia participa, então Caio não participa”; “Caio participou da operação”. Dessas premissas, conclui-se corretamente que",
+      "alternativas": [
+        "Ana não participou.",
+        "Ana participou.",
+        "Bia participou e Ana não participou.",
+        "Bia participou.",
+        "Ana e Bia participaram."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Comece pelo fato certo (premissa simples) e volte pelas condicionais usando modus tollens: se o consequente é falso, o antecedente também é.",
+        "raciocinio": "Caio participou, então “Caio não participa” é falso. Pela 2ª premissa, Bia não pode ter participado. Bia não participou; então, pela 1ª, Ana também não participou.",
+        "pegadinha": "Quem começa pela 1ª premissa supõe que Ana participou, mas nada garante isso. O ponto de partida seguro é sempre a afirmação simples: “Caio participou”.",
+        "maisDetalhes": "Em cadeias de condicionais, a informação flui assim: A → B → ~C. Se C é verdade (Caio participou), ~C é falso, e uma condicional verdadeira com consequente falso exige antecedente falso: B é falso. Repetindo, A é falso. É como dominós derrubados para trás. Uma condicional nunca permite ir do consequente verdadeiro para o antecedente, mas sempre permite ir do consequente falso para o antecedente falso."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-34",
+      "materia": "matematica",
+      "editalRef": "matematica.10",
+      "topico": "Dedução com disjunção exclusiva",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Sobre um assalto, a perícia apurou: “Ou o crime ocorreu às 22 h, ou ocorreu às 23 h” (exatamente uma das opções); “Se ocorreu às 22 h, o vigia viu o assaltante”; “Se o vigia viu o assaltante, ele acionou a polícia”; “O vigia não acionou a polícia”. Com base nessas informações, é correto concluir que",
+      "alternativas": [
+        "o crime ocorreu às 23 h, e o vigia não viu o assaltante.",
+        "o crime ocorreu às 22 h.",
+        "o vigia viu o assaltante, mas não acionou a polícia.",
+        "o crime ocorreu às 23 h, e o vigia viu o assaltante.",
+        "o crime não ocorreu às 22 h nem às 23 h."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Parta do fato simples, aplique modus tollens nas condicionais de trás para frente e feche com a disjunção exclusiva.",
+        "raciocinio": "Não acionou → não viu (senão teria acionado). Não viu → não foi às 22 h (senão teria visto). Como foi exatamente às 22 h ou às 23 h, foi às 23 h, e o vigia não viu.",
+        "pegadinha": "A alternativa “às 23 h, e o vigia viu” acerta o horário, mas contradiz a 3ª premissa: quem viu teria acionado a polícia.",
+        "maisDetalhes": "Estrutura: (A ⊻ B), A → V, V → L, ~L. Passo 1: ~L com V → L dá ~V (modus tollens). Passo 2: ~V com A → V dá ~A. Passo 3: na disjunção exclusiva, exatamente uma é verdadeira; se A é falsa, B é verdadeira. A conclusão completa é B ∧ ~V. Das 16 combinações de V/F para as quatro proposições, só uma deixa todas as premissas verdadeiras — por isso a conclusão é única e segura."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "mat-35",
+      "materia": "matematica",
+      "editalRef": "matematica.11.1",
+      "topico": "Proposições simples e linhas",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Considere a proposição: “Se João é agente e Maria não é escrivã, então Pedro é delegado ou Ana é perita.” A tabela-verdade dessa proposição composta tem",
+      "alternativas": [
+        "4 linhas",
+        "8 linhas",
+        "16 linhas",
+        "32 linhas",
+        "64 linhas"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "A tabela-verdade tem 2ⁿ linhas, em que n é o número de proposições simples distintas. O “não” modifica uma proposição, mas não cria outra.",
+        "raciocinio": "Proposições simples: João é agente; Maria é escrivã; Pedro é delegado; Ana é perita. São 4 (o “não” só nega a segunda). Linhas: 2⁴ = 16.",
+        "pegadinha": "32 linhas conta “Maria não é escrivã” como proposição nova. A negação usa a mesma proposição simples “Maria é escrivã”.",
+        "maisDetalhes": "Cada proposição simples pode ser V ou F. Com 1 proposição, 2 casos; com 2, cada caso da primeira combina com 2 da segunda: 4; com 3, 8; com 4, 16. É o princípio multiplicativo aplicado a V/F: 2 × 2 × 2 × 2. Conectivos (e, ou, se...então, se e somente se) e o “não” não acrescentam linhas; eles apenas determinam o valor da proposição composta em cada linha."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "mat-36",
+      "materia": "matematica",
+      "editalRef": "matematica.11.2",
+      "topico": "Condicional falsa",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Sabe-se que é falsa a proposição “Se o delegado autorizou, então a operação foi realizada”. Conclui-se, então, que",
+      "alternativas": [
+        "o delegado não autorizou e a operação foi realizada.",
+        "o delegado não autorizou e a operação não foi realizada.",
+        "o delegado autorizou e a operação foi realizada.",
+        "a operação foi realizada, independentemente da autorização.",
+        "o delegado autorizou e a operação não foi realizada."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "A condicional “se P, então Q” só é falsa num caso: P verdadeiro e Q falso (a promessa foi quebrada).",
+        "raciocinio": "Pense numa promessa: “se você autorizar, a operação sai”. Ela só é quebrada se houve autorização e a operação não saiu. Em todos os outros casos, a promessa não foi desmentida.",
+        "pegadinha": "“Não autorizou e não foi realizada” parece contradizer a frase, mas aí a condicional é verdadeira: sem autorização, a promessa nem foi posta à prova.",
+        "maisDetalhes": "Tabela da condicional P → Q: V V → V; V F → F; F V → V; F F → V. Só a segunda linha é falsa. Por isso, saber que a condicional é falsa determina tudo: P = V e Q = F. Esse é também o motivo pelo qual a negação de “se P, então Q” é “P e não Q”. Macete famoso: “Vera Fischer é falsa” (V → F = F)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "mat-37",
+      "materia": "matematica",
+      "editalRef": "matematica.11.2",
+      "topico": "Tautologia",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Assinale a opção que apresenta uma tautologia, isto é, uma proposição composta que é verdadeira em todas as linhas da sua tabela-verdade.",
+      "alternativas": [
+        "(P ∧ Q) → P",
+        "P → (P ∧ Q)",
+        "(P ∨ Q) → P",
+        "P ∧ ~P",
+        "(P → Q) → (Q → P)"
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "A condicional só é falsa com antecedente V e consequente F. Se o antecedente V obriga o consequente a ser V, é tautologia.",
+        "raciocinio": "Em (P ∧ Q) → P, o antecedente só é V quando P e Q são ambos V; nesse caso, P é V. Logo, nunca ocorre V → F: é sempre verdadeira.",
+        "pegadinha": "P → (P ∧ Q) parece parecida, mas falha com P = V e Q = F: V → F. P ∧ ~P é contradição (sempre falsa), o oposto de tautologia.",
+        "maisDetalhes": "Em vez de montar a tabela inteira, procure a única linha que derruba uma condicional: antecedente V e consequente F. (P ∧ Q) → P: para o antecedente ser V, P precisa ser V; impossível derrubar, tautologia. P → (P ∧ Q): P = V e Q = F derruba. (P ∨ Q) → P: P = F e Q = V derruba. (P → Q) → (Q → P): P = F e Q = V torna P → Q verdadeira e Q → P falsa — derruba. P ∧ ~P é sempre falsa. Essa caça ao contraexemplo é bem mais rápida que a tabela completa."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-38",
+      "materia": "matematica",
+      "editalRef": "matematica.11.2",
+      "topico": "Contagem de linhas verdadeiras",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Na tabela-verdade da proposição (P ∨ Q) → R, a quantidade de linhas em que a proposição é verdadeira é",
+      "alternativas": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Conte as linhas falsas (mais fáceis) e subtraia do total: a condicional é falsa só quando o antecedente é V e o consequente é F.",
+        "raciocinio": "São 8 linhas. Falsa exige R = F (4 linhas) e P ∨ Q = V. Entre essas 4, só P = Q = F torna P ∨ Q falso; sobram 3 linhas falsas. Verdadeiras: 8 − 3 = 5.",
+        "pegadinha": "4 conta só as linhas com R verdadeiro, esquecendo que, com P ∨ Q falso, a condicional também é verdadeira (antecedente falso).",
+        "maisDetalhes": "Estratégia do complementar: (P ∨ Q) → R só é falsa quando P ∨ Q é V e R é F. R = F fixa metade das linhas: 4. Dentre elas, P ∨ Q é V em 3 (VV, VF, FV) e F em 1 (FF). Logo, 3 linhas falsas e 5 verdadeiras. Detalhando as verdadeiras: as 4 linhas com R = V (consequente verdadeiro sempre salva a condicional) e a linha P = F, Q = F, R = F (antecedente falso)."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "mat-39",
+      "materia": "matematica",
+      "editalRef": "matematica.11.3",
+      "topico": "Contrapositiva",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A proposição “Se o suspeito é culpado, então ele estava na cena do crime” é logicamente equivalente a",
+      "alternativas": [
+        "Se o suspeito não estava na cena do crime, então ele não é culpado.",
+        "Se o suspeito não é culpado, então ele não estava na cena do crime.",
+        "Se o suspeito estava na cena do crime, então ele é culpado.",
+        "O suspeito é culpado e estava na cena do crime.",
+        "O suspeito é culpado ou não estava na cena do crime."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Contrapositiva: “se P, então Q” equivale a “se não Q, então não P”. Inverta a ordem e negue as duas partes.",
+        "raciocinio": "Se todo culpado esteve na cena, quem não esteve na cena não pode ser culpado. É a mesma informação vista pelo outro lado.",
+        "pegadinha": "“Se não é culpado, não estava na cena” só nega as partes, sem inverter. Um inocente pode ter passado pela cena; essa frase diz outra coisa.",
+        "maisDetalhes": "Há três “parentes” da condicional P → Q: recíproca (Q → P), inversa (~P → ~Q) e contrapositiva (~Q → ~P). Apenas a contrapositiva é equivalente. Recíproca e inversa são equivalentes entre si, mas não à original. Teste com um inocente que esteve na cena (P = F, Q = V): a original é V, mas a recíproca “se estava, é culpado” fica F. Um único caso que diferencia já basta para mostrar que não há equivalência."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "mat-40",
+      "materia": "matematica",
+      "editalRef": "matematica.11.3",
+      "topico": "Condicional como disjunção",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A proposição “Se Ana estuda, então ela é aprovada” é logicamente equivalente a",
+      "alternativas": [
+        "Ana estuda e é aprovada.",
+        "Ana estuda ou não é aprovada.",
+        "Se Ana é aprovada, então ela estuda.",
+        "Ana não estuda e é aprovada.",
+        "Ana não estuda ou é aprovada."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "P → Q equivale a ~P ∨ Q: nega-se o antecedente, troca-se “se...então” por “ou” e mantém-se o consequente.",
+        "raciocinio": "A condicional só falha com “estuda e não é aprovada”. A frase “não estuda ou é aprovada” também só falha quando as duas partes são falsas: estuda e não é aprovada. Mesma única linha falsa; logo, equivalentes.",
+        "pegadinha": "“Ana estuda ou não é aprovada” troca o lado da negação: equivale a “se é aprovada, então estuda”, a recíproca, que não é equivalente.",
+        "maisDetalhes": "Macete do “NeyMar”: NEga a primeira, MAntém a segunda e troca o “se...então” por “ou”. Por que funciona: uma condicional é verdadeira se o antecedente for falso ou se o consequente for verdadeiro — é exatamente a leitura de ~P ∨ Q. Comparando tabelas: P → Q é F apenas em (V, F); ~P ∨ Q também é F apenas quando ~P = F e Q = F, isto é, P = V e Q = F. Proposições com as mesmas linhas V/F são equivalentes."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-41",
+      "materia": "matematica",
+      "editalRef": "matematica.11.3",
+      "topico": "Bicondicional",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A proposição “O alarme toca se, e somente se, a porta é aberta” é logicamente equivalente a",
+      "alternativas": [
+        "Se o alarme toca, então a porta é aberta.",
+        "Ou o alarme toca, ou a porta é aberta, mas não ambos.",
+        "Se o alarme toca, a porta é aberta, ou, se a porta é aberta, o alarme toca.",
+        "Se o alarme não toca, então a porta não é aberta.",
+        "Se o alarme toca, a porta é aberta, e, se a porta é aberta, o alarme toca."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "P ↔ Q significa “se P, então Q” E “se Q, então P”: as duas direções valem ao mesmo tempo.",
+        "raciocinio": "“Se e somente se” amarra os dois lados: o alarme toca sempre que a porta abre e só quando ela abre. Isso exige as duas condicionais unidas por “e”. Com “ou”, bastaria uma direção.",
+        "pegadinha": "A versão com “ou” entre as condicionais é uma tautologia: sempre verdadeira. A do “ou... ou..., mas não ambos” é justamente a negação da bicondicional.",
+        "maisDetalhes": "A bicondicional é verdadeira quando P e Q têm o mesmo valor (ambos V ou ambos F). Cada condicional sozinha cobre só metade disso: P → Q proíbe (V, F) e Q → P proíbe (F, V). Juntas, por “e”, proíbem as duas combinações diferentes, ficando só os casos iguais — exatamente P ↔ Q. Já o “ou exclusivo” é verdadeiro justamente quando os valores são diferentes; por isso, é a negação. “Se o alarme não toca, a porta não é aberta” equivale a “se a porta é aberta, o alarme toca”: só uma das direções."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "mat-42",
+      "materia": "matematica",
+      "editalRef": "matematica.11.4",
+      "topico": "Negação da conjunção",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A negação da proposição “O agente é pontual e dedicado” é",
+      "alternativas": [
+        "O agente não é pontual e não é dedicado.",
+        "O agente não é pontual ou não é dedicado.",
+        "O agente não é pontual ou é dedicado.",
+        "O agente é pontual ou dedicado.",
+        "Se o agente não é pontual, então ele não é dedicado."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "De Morgan: ~(P ∧ Q) ≡ ~P ∨ ~Q. Para negar o “e”, negue as duas partes e troque o “e” por “ou”.",
+        "raciocinio": "Para desmentir “é pontual e dedicado”, basta falhar em uma das qualidades: não ser pontual, ou não ser dedicado (ou ambos). Isso é um “ou”.",
+        "pegadinha": "“Não é pontual e não é dedicado” exige falhar nas duas, mais do que o necessário. É o erro clássico de negar o “e” mantendo o “e”.",
+        "maisDetalhes": "Pense numa exigência de edital: “ter CNH e diploma”. Quem não cumpre a exigência? Quem não tem CNH ou não tem diploma — basta faltar um. Por isso a negação do “e” é um “ou”. Do mesmo modo, a negação do “ou” é um “e”: ~(P ∨ Q) ≡ ~P ∧ ~Q. A tabela confirma: P ∧ Q é V em uma só linha (V, V); a negação deve ser V nas outras três, exatamente onde ~P ∨ ~Q é V."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "mat-43",
+      "materia": "matematica",
+      "editalRef": "matematica.11.4",
+      "topico": "Negação da condicional",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A negação da proposição “Se o réu confessou, então ele será condenado” é",
+      "alternativas": [
+        "O réu confessou e não será condenado.",
+        "Se o réu não confessou, então ele não será condenado.",
+        "O réu não confessou e será condenado.",
+        "Se o réu confessou, então ele não será condenado.",
+        "O réu não confessou ou não será condenado."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "~(P → Q) ≡ P ∧ ~Q. Mantém-se o antecedente, troca-se “se...então” por “e” e nega-se o consequente.",
+        "raciocinio": "Para desmentir “se confessou, será condenado”, é preciso mostrar o caso que quebra a regra: confessou e, mesmo assim, não será condenado.",
+        "pegadinha": "“Se confessou, então não será condenado” parece negar, mas continua sendo condicional e não descreve o único caso que derruba a original. Negação de condicional nunca é condicional.",
+        "maisDetalhes": "A condicional P → Q só é falsa em P = V e Q = F. Logo, sua negação deve ser verdadeira exatamente nessa linha e falsa nas outras: é a conjunção P ∧ ~Q. Macete “MANÉ”: MAntém a primeira E Nega a segunda. Repare também que ~(P → Q) ≡ ~(~P ∨ Q) ≡ P ∧ ~Q por De Morgan, já que P → Q equivale a ~P ∨ Q."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-44",
+      "materia": "matematica",
+      "editalRef": "matematica.11.4",
+      "topico": "Negação de proposição composta",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A negação da proposição “Pedro estuda ou trabalha, e não viaja” é",
+      "alternativas": [
+        "Pedro não estuda ou não trabalha, e viaja.",
+        "Pedro não estuda e não trabalha, e viaja.",
+        "Se Pedro estuda ou trabalha, então ele não viaja.",
+        "Pedro não estuda ou não trabalha, ou viaja.",
+        "Pedro não estuda nem trabalha, ou viaja."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Negue por camadas com De Morgan: o conectivo principal (“e”) vira “ou”, e cada parte é negada; dentro dela, o “ou” vira “e”.",
+        "raciocinio": "Estrutura: (P ∨ Q) ∧ ~R. Negando: ~(P ∨ Q) ∨ R. E ~(P ∨ Q) = ~P ∧ ~Q, “não estuda nem trabalha”. Resultado: “não estuda nem trabalha, ou viaja”.",
+        "pegadinha": "“Não estuda ou não trabalha, e viaja” nega as partes, mas mantém os conectivos. De Morgan exige trocar os dois: o “e” externo e o “ou” interno.",
+        "maisDetalhes": "Passo a passo: a vírgula antes de “e não viaja” mostra que o conectivo principal é o “e”, ligando (estuda ou trabalha) a (não viaja). 1) ~(A ∧ B) = ~A ∨ ~B. 2) ~A = ~(P ∨ Q) = ~P ∧ ~Q (“nem estuda nem trabalha”). 3) ~B = ~(~R) = R (“viaja”). Junte: (~P ∧ ~Q) ∨ R. Essa negação também equivale a “se Pedro estuda ou trabalha, então viaja” (~X ∨ R ≡ X → R); a alternativa condicional erra por dizer “não viaja”."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "mat-45",
+      "materia": "matematica",
+      "editalRef": "matematica.11.5",
+      "topico": "Diagramas: todo e algum",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Considere verdadeiras as proposições: “Todo perito é servidor público” e “Algum servidor público é professor”. A partir delas, é necessariamente verdadeiro que",
+      "alternativas": [
+        "algum professor é servidor público.",
+        "algum perito é professor.",
+        "todo servidor público é perito.",
+        "nenhum perito é professor.",
+        "algum perito não é professor."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Desenhe os conjuntos e só aceite a conclusão que aparece em TODOS os desenhos possíveis compatíveis com as premissas.",
+        "raciocinio": "Peritos ficam dentro de servidores. Professores cruzam os servidores, mas podem ou não tocar nos peritos. Só uma coisa é garantida: se algum servidor é professor, então algum professor é servidor (a mesma interseção).",
+        "pegadinha": "“Algum perito é professor” pode acontecer, mas não é obrigatório: os professores podem estar só na parte dos servidores que não são peritos.",
+        "maisDetalhes": "Em diagramas lógicos, “necessariamente” significa “em todo desenho possível”. Desenho 1: círculo dos peritos dentro dos servidores e o dos professores cortando os servidores longe dos peritos — nenhum perito é professor. Desenho 2: o dos professores cortando também os peritos — algum perito é professor. Como as duas situações são possíveis, nem “algum perito é professor” nem “nenhum perito é professor” são garantidas. Já “algum S é R” e “algum R é S” falam do mesmo pedaço (S ∩ R não vazio); por isso, uma implica a outra."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-46",
+      "materia": "matematica",
+      "editalRef": "matematica.11.5",
+      "topico": "Diagramas: nenhum",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Considere verdadeiras as proposições: “Nenhum corrupto é honesto” e “Todo membro da corregedoria é honesto”. Conclui-se, necessariamente, que",
+      "alternativas": [
+        "nenhum membro da corregedoria é corrupto.",
+        "algum honesto é corrupto.",
+        "todo honesto é membro da corregedoria.",
+        "algum corrupto é membro da corregedoria.",
+        "todo corrupto é membro da corregedoria."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Se A está inteiro dentro de B, e B não tem nada em comum com C, então A também não tem nada em comum com C.",
+        "raciocinio": "Desenhe o círculo dos honestos; o da corregedoria fica dentro dele. O dos corruptos fica totalmente fora dos honestos. Logo, corregedoria e corruptos nunca se encontram.",
+        "pegadinha": "“Todo honesto é membro da corregedoria” inverte o “todo”: as premissas põem a corregedoria dentro dos honestos, não o contrário. Pode haver honestos fora dela.",
+        "maisDetalhes": "Visualize: um círculo grande H (honestos), um círculo menor K (corregedoria) dentro de H e um círculo C (corruptos) separado de H. Como K está inteiro em H e H não toca C, K não toca C: nenhum membro da corregedoria é corrupto (e, equivalentemente, nenhum corrupto é da corregedoria). As demais alternativas exigem interseções que as premissas proíbem ou inclusões que elas não garantem. É o silogismo clássico: “Nenhum C é H; todo K é H; logo, nenhum K é C”."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-47",
+      "materia": "matematica",
+      "editalRef": "matematica.12",
+      "topico": "Negação de “todo”",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A negação da proposição “Todo policial é corajoso” é",
+      "alternativas": [
+        "Algum policial não é corajoso.",
+        "Nenhum policial é corajoso.",
+        "Algum policial é corajoso.",
+        "Todo policial não é corajoso.",
+        "Quem não é policial não é corajoso."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "A negação de “todo A é B” é “algum A não é B”: para derrubar uma regra geral, basta um contraexemplo.",
+        "raciocinio": "Para provar que “todo policial é corajoso” é falsa, você não precisa mostrar que nenhum é corajoso; basta apontar um policial que não seja. Isso é “algum policial não é corajoso”.",
+        "pegadinha": "“Nenhum policial é corajoso” é o contrário extremo, não a negação. Se metade for corajosa, “todo” e “nenhum” são falsas ao mesmo tempo.",
+        "maisDetalhes": "A negação precisa ter sempre o valor oposto ao da original. “Todo” e “nenhum” podem ser ambas falsas (alguns corajosos, outros não); então não se negam: são contrárias. Pares de negação: “todo A é B” × “algum A não é B”; “nenhum A é B” × “algum A é B”. Em símbolos: ~(∀x)(P(x) → C(x)) ≡ (∃x)(P(x) ∧ ~C(x)). O quantificador troca (todo ↔ algum) e a propriedade é negada."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "mat-48",
+      "materia": "matematica",
+      "editalRef": "matematica.12",
+      "topico": "Valoração com quantificadores",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Considere o conjunto U = {1, 2, 3, 4, 5, 6} e, para x em U, os predicados P(x): “x é par” e Q(x): “x > 3”. Assinale a única proposição verdadeira.",
+      "alternativas": [
+        "Para todo x em U, se x é par, então x > 3.",
+        "Existe x em U tal que x é par e x não é maior que 3.",
+        "Para todo x em U, se x > 3, então x é par.",
+        "Para todo x em U, se x não é par, então x não é maior que 3.",
+        "Não existe x em U tal que x é par e x > 3."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "“Para todo” cai com um único contraexemplo; “existe” se confirma com um único exemplo. Procure-os rapidamente em U.",
+        "raciocinio": "A: 2 é par e não é > 3 — falsa. B: o 2 serve de exemplo — verdadeira. C: 5 > 3 e é ímpar — falsa. D: o 5 também derruba. E: 4 é par e > 3 — falsa.",
+        "pegadinha": "A parece verdadeira porque 4 e 6 a satisfazem, mas “para todo” exige todos os pares de U, e o 2 a derruba.",
+        "maisDetalhes": "Universais (∀) se comportam como um “e” gigante: P(1) e P(2) e ... — basta um caso falso para tudo ser falso. Existenciais (∃) funcionam como um “ou” gigante: basta um caso verdadeiro. Repare que B é exatamente a negação de A: ~∀x(P → Q) ≡ ∃x(P ∧ ~Q). Por isso, sendo uma falsa, a outra é necessariamente verdadeira. O mesmo raciocínio liga C e D: D é a contrapositiva de C dentro do quantificador, por isso as duas caem juntas com o número 5."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "mat-49",
+      "materia": "matematica",
+      "editalRef": "matematica.13",
+      "topico": "Probabilidade com dois dados",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Dois dados comuns e honestos, de seis faces, são lançados. A probabilidade de que a soma dos resultados seja 7 é",
+      "alternativas": [
+        "1/36",
+        "1/12",
+        "1/11",
+        "1/6",
+        "7/36"
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Probabilidade = casos favoráveis ÷ casos possíveis, contando resultados igualmente prováveis: os 36 pares ordenados (dado 1, dado 2).",
+        "raciocinio": "Possíveis: 6 × 6 = 36. Somam 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) = 6 pares. Probabilidade: 6/36 = 1/6.",
+        "pegadinha": "1/11 trata as somas de 2 a 12 como igualmente prováveis, mas a soma 7 tem 6 combinações e a soma 2, só uma. Só os pares ordenados são equiprováveis.",
+        "maisDetalhes": "Imagine os dados com cores diferentes, um azul e um vermelho: (azul 3, vermelho 4) é diferente de (azul 4, vermelho 3). Por isso há 36 resultados, todos com a mesma chance. Contar (3,4) e (4,3) como um só faria a lista de casos deixar de ser equiprovável. Curiosidade útil: 7 é a soma mais provável com dois dados, porque, para qualquer resultado do 1º dado, existe exatamente um valor do 2º que completa 7. Daí a probabilidade ser 1/6 direto."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-50",
+      "materia": "matematica",
+      "editalRef": "matematica.13",
+      "topico": "Retirada sem reposição",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma gaveta contém 6 coletes: 4 de tamanho M e 2 de tamanho G. Retiram-se, ao acaso e sem reposição, 2 coletes. A probabilidade de ambos serem de tamanho M é",
+      "alternativas": [
+        "1/5",
+        "1/3",
+        "2/5",
+        "4/9",
+        "2/3"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Eventos em sequência: multiplique as probabilidades, atualizando a gaveta após cada retirada (sem reposição, o total e os favoráveis diminuem).",
+        "raciocinio": "1º colete M: 4/6 = 2/3. Sobram 5 coletes, 3 deles M: 3/5. Ambos: 2/3 × 3/5 = 6/15 = 2/5.",
+        "pegadinha": "4/9 = (2/3)² supõe devolver o colete à gaveta. Sem reposição, a segunda retirada tem um M e um colete a menos.",
+        "maisDetalhes": "Pela contagem: pares possíveis C(6, 2) = 15; pares só de M: C(4, 2) = 6; probabilidade 6/15 = 2/5. Pela sequência: 4/6 × 3/5. Os dois métodos concordam porque a ordem das retiradas não muda o conjunto de coletes tirados. Truque mental: simplifique cruzado antes de multiplicar — em 4/6 × 3/5, o 3 com o 6 vira 1/2; então 4/2 × 1/5 = 2/5."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "mat-51",
+      "materia": "matematica",
+      "editalRef": "matematica.13",
+      "topico": "Probabilidade de “pelo menos um”",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Três testemunhas, de forma independente, tentam reconhecer um suspeito. As probabilidades de reconhecimento são de 50%, 30% e 20%, respectivamente. A probabilidade de que pelo menos uma delas reconheça o suspeito é de",
+      "alternativas": [
+        "3%",
+        "28%",
+        "47%",
+        "72%",
+        "100%"
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "P(pelo menos um) = 1 − P(nenhum). Com eventos independentes, P(nenhum) é o produto das probabilidades de falha.",
+        "raciocinio": "Falhas: 50%, 70% e 80%. Nenhuma reconhece: 0,5 × 0,7 × 0,8 = 0,28. Pelo menos uma: 1 − 0,28 = 0,72 = 72%.",
+        "pegadinha": "100% vem de somar 50 + 30 + 20, contando em dobro os casos em que duas ou três reconhecem. Eventos que podem ocorrer juntos não se somam.",
+        "maisDetalhes": "“Pelo menos uma” engloba muitos casos (só a 1ª, só a 2ª, a 1ª e a 3ª...). O oposto — “nenhuma” — é um caso só, e a independência permite multiplicar: 0,5 × 0,7 = 0,35; 0,35 × 0,8 = 0,28. Logo, 72%. Note que 47% é a chance de exatamente uma reconhecer, e 3% (0,5 × 0,3 × 0,2) é a de todas reconhecerem. A soma direta só vale para eventos mutuamente exclusivos; com chances maiores, ela até passaria de 100%, o que é absurdo."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "mat-52",
+      "materia": "matematica",
+      "editalRef": "matematica.13",
+      "topico": "Probabilidade condicional",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em uma delegacia, 60% dos boletins de ocorrência registram furtos e 40%, roubos. São esclarecidos 10% dos furtos e 30% dos roubos. Sorteando-se ao acaso um boletim de caso esclarecido, a probabilidade de que ele se refira a um roubo é de",
+      "alternativas": [
+        "12%",
+        "30%",
+        "40%",
+        "50%",
+        "aproximadamente 66,7%"
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Probabilidade condicional: restrinja o universo ao que foi dado (esclarecidos) e veja que fração dele é roubo. Use 100 boletins para tudo virar contagem.",
+        "raciocinio": "Em 100 boletins: 60 furtos, dos quais 6 esclarecidos; 40 roubos, dos quais 12 esclarecidos. Esclarecidos: 18. Roubos entre eles: 12/18 = 2/3 ≈ 66,7%.",
+        "pegadinha": "30% é a chance de um roubo ser esclarecido, a pergunta inversa. 12% é a chance de o boletim ser roubo e esclarecido, sem restringir aos esclarecidos.",
+        "maisDetalhes": "A pergunta fixa uma informação: o boletim sorteado é de caso esclarecido. Então o universo deixa de ser os 100 boletins e passa a ser só os 18 esclarecidos. Em fórmula: P(roubo | esclarecido) = P(roubo e esclarecido) ÷ P(esclarecido) = 0,12 ÷ 0,18 = 2/3. Inverter a condição é o erro mais comum: P(esclarecido | roubo) = 30% é outra pergunta. Trabalhar com uma população concreta de 100 elimina a confusão e cabe de cabeça."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "mat-53",
+      "materia": "matematica",
+      "editalRef": "matematica.14",
+      "topico": "União de dois conjuntos",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em um grupo de 40 agentes, 25 praticam tiro esportivo, 20 praticam defesa pessoal e 8 praticam as duas atividades. O número de agentes que não praticam nenhuma das duas é",
+      "alternativas": [
+        "0",
+        "3",
+        "8",
+        "12",
+        "37"
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B): quem pratica as duas foi contado duas vezes e precisa ser descontado uma vez.",
+        "raciocinio": "Praticam alguma: 25 + 20 − 8 = 37. Nenhuma: 40 − 37 = 3. Pelos “só”: só tiro, 17; só defesa, 12; ambas, 8 → 37.",
+        "pegadinha": "Somar 25 + 20 = 45 passa de 40 e leva a marcar 0. O excesso vem dos 8 contados duas vezes; descontando-os, sobram 3 fora.",
+        "maisDetalhes": "Desenhe dois círculos que se cruzam. Comece sempre pela interseção: 8. Só tiro: 25 − 8 = 17. Só defesa: 20 − 8 = 12. Dentro dos círculos: 17 + 8 + 12 = 37. Fora: 40 − 37 = 3. Começar pelo meio evita contar alguém duas vezes, que é o motivo de a fórmula ter o “− n(A ∩ B)”."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "mat-54",
+      "materia": "matematica",
+      "editalRef": "matematica.14",
+      "topico": "União de três conjuntos",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em uma pesquisa com 100 servidores sobre três cursos de capacitação, verificou-se que 45 fizeram o curso A, 40 o curso B e 35 o curso C; 15 fizeram A e B, 10 fizeram A e C e 12 fizeram B e C; e 5 fizeram os três. O número de servidores que não fizeram nenhum dos três cursos é",
+      "alternativas": [
+        "0",
+        "5",
+        "12",
+        "17",
+        "22"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Inclusão–exclusão: some os conjuntos, subtraia as interseções duplas e some de volta a tripla. Ou preencha o diagrama de dentro para fora.",
+        "raciocinio": "Fizeram algum: 45 + 40 + 35 − 15 − 10 − 12 + 5 = 120 − 37 + 5 = 88. Nenhum: 100 − 88 = 12.",
+        "pegadinha": "17 esquece de somar de volta os 5 do centro. O centro foi somado três vezes e subtraído três vezes nas interseções: ficou zerado.",
+        "maisDetalhes": "Pelo diagrama, de dentro para fora: centro (A, B e C) = 5. Só A e B: 15 − 5 = 10; só A e C: 10 − 5 = 5; só B e C: 12 − 5 = 7. Só A: 45 − 10 − 5 − 5 = 25; só B: 40 − 10 − 7 − 5 = 18; só C: 35 − 5 − 7 − 5 = 18. Total: 25 + 18 + 18 + 10 + 5 + 7 + 5 = 88. Fora: 12. A fórmula compensa contagens: quem fez os três entrou +3 na soma dos conjuntos, −3 nas interseções duplas e precisa do +1 final para ser contado uma vez."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "mat-55",
+      "materia": "matematica",
+      "editalRef": "matematica.15",
+      "topico": "MMC em problema de encontros",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Três viaturas fazem rondas e passam pela praça central a cada 12, 18 e 30 minutos, respectivamente. Às 8 h, as três passaram juntas pela praça. Elas voltarão a passar juntas, pela primeira vez, às",
+      "alternativas": [
+        "8 h 06 min",
+        "9 h",
+        "10 h",
+        "11 h",
+        "12 h"
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Eventos periódicos voltam a coincidir após o MMC dos períodos: o menor número que é múltiplo de todos eles.",
+        "raciocinio": "Fatore: 12 = 2²·3; 18 = 2·3²; 30 = 2·3·5. MMC = 2²·3²·5 = 180 min = 3 h. Às 8 h + 3 h = 11 h.",
+        "pegadinha": "8 h 06 min usa o MDC (6), o maior divisor comum, não o múltiplo. 9 h soma os períodos (60 min), mas 60 não é múltiplo de 18.",
+        "maisDetalhes": "Cada viatura passa nos múltiplos do seu período: a 1ª em 12, 24, 36...; a 2ª em 18, 36, 54...; a 3ª em 30, 60, 90... Elas se encontram num tempo que esteja nas três listas, ou seja, um múltiplo comum; o primeiro encontro é o menor deles. Na fatoração, o MMC pega cada primo com o maior expoente que aparece: 2², 3² e 5. Conferência mental: 180 é múltiplo de 30 (×6), de 18 (×10) e de 12 (×15)."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "mat-56",
+      "materia": "matematica",
+      "editalRef": "matematica.15",
+      "topico": "Determinante do produto",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Sejam as matrizes A = [1 2; 3 4] e B = [0 1; 1 0], em que os elementos de cada linha estão separados por espaço e as linhas, por ponto e vírgula. O determinante da matriz produto A · B é",
+      "alternativas": [
+        "−4",
+        "−2",
+        "0",
+        "2",
+        "10"
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Teorema de Binet: det(A · B) = det(A) · det(B). Não é preciso multiplicar as matrizes.",
+        "raciocinio": "det A = 1·4 − 2·3 = −2. det B = 0·0 − 1·1 = −1. det(A·B) = (−2)·(−1) = 2.",
+        "pegadinha": "−2 é só o det A. Multiplicar por B troca as colunas de A, e trocar duas colunas inverte o sinal do determinante: −2 vira 2.",
+        "maisDetalhes": "Conferindo pelo produto: A · B = [2 1; 4 3] (multiplicar por B à direita troca as colunas de A). det = 2·3 − 1·4 = 6 − 4 = 2. O teorema de Binet economiza a multiplicação: basta multiplicar os determinantes. Em matriz 2×2, det = (produto da diagonal principal) − (produto da diagonal secundária). O 10 aparece de quem soma os produtos das diagonais em vez de subtrair."
+      },
+      "dificuldade": 2
+    }
+  ]
+}

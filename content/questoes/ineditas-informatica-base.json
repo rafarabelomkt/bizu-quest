@@ -1,0 +1,1363 @@
+{
+  "arquivo": "ineditas-informatica-base",
+  "descricao": "Questões inéditas – Informática básica (Windows, Microsoft 365, Internet, e-mail, backup) – estilo Cebraspe A–E",
+  "questoes": [
+    {
+      "id": "info-base-01",
+      "materia": "informatica",
+      "editalRef": "informatica.1.1",
+      "topico": "Atalho para bloquear o Windows",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um escrivão precisa sair rapidamente da mesa e quer impedir que outras pessoas usem o computador, mantendo abertos todos os programas e documentos em que estava trabalhando. No Windows 10 ou 11, o atalho de teclado adequado para isso é",
+      "alternativas": [
+        "Win + D.",
+        "Alt + F4.",
+        "Win + L.",
+        "Ctrl + Shift + Esc.",
+        "Win + E."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Win + L bloqueia a sessão: tudo continua aberto, mas só volta quem souber a senha, o PIN ou a biometria.",
+        "raciocinio": "Pense no L de \"lock\" (trancar). É como trancar a porta da sala com tudo lá dentro: nada é fechado, só fica inacessível até você destrancar.",
+        "pegadinha": "Win + D só mostra a área de trabalho, sem proteger nada. Alt + F4 fecha a janela ativa, e o trabalho aberto pode se perder."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-base-02",
+      "materia": "informatica",
+      "editalRef": "informatica.1.1",
+      "topico": "Mostrar a área de trabalho",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "No Windows 11, um usuário quer, com um único atalho, ocultar todas as janelas abertas para ver a área de trabalho e, ao pressionar o mesmo atalho novamente, trazer as janelas de volta como estavam. Esse atalho é",
+      "alternativas": [
+        "Win + M.",
+        "Win + D.",
+        "Win + Tab.",
+        "Alt + Tab.",
+        "Win + seta para baixo."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Win + D funciona como um interruptor: mostra a área de trabalho e, pressionado de novo, restaura as janelas.",
+        "raciocinio": "D de \"desktop\". Primeiro toque: tudo some da frente. Segundo toque: tudo volta ao lugar. É o mesmo atalho para ir e voltar.",
+        "pegadinha": "Win + M também minimiza tudo, mas repetir Win + M não restaura: para isso é Win + Shift + M. Win + Tab abre a Visão de Tarefas."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-03",
+      "materia": "informatica",
+      "editalRef": "informatica.1.1",
+      "topico": "Histórico da área de transferência",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um agente copiou, em sequência, um número de boletim de ocorrência, um endereço e um nome. Agora quer colar o número do boletim, copiado primeiro, sem precisar copiá-lo de novo. No Windows 10 ou 11, o recurso que permite isso é acionado por",
+      "alternativas": [
+        "Ctrl + V, que sempre exibe uma lista com tudo o que foi copiado no dia.",
+        "Ctrl + Shift + V, que abre a lixeira da área de transferência.",
+        "Win + Shift + S, que guarda todos os textos copiados.",
+        "Win + V, que abre o histórico da área de transferência, desde que o recurso esteja ativado.",
+        "Win + Tab, que mostra os textos copiados em cada área de trabalho virtual."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Win + V abre o histórico da área de transferência: uma lista com os itens copiados recentemente, para escolher qual colar.",
+        "raciocinio": "O Ctrl + V comum só cola o último item copiado. O Win + V é como uma gaveta com vários recortes guardados: você abre e escolhe qual quer usar.",
+        "pegadinha": "Ctrl + V não mostra lista nenhuma: cola só o último item. Win + Shift + S serve para capturar uma parte da tela.",
+        "maisDetalhes": "Na primeira vez em que se pressiona Win + V, o Windows oferece ativar o recurso. Também é possível ativar em Configurações > Sistema > Área de Transferência. Itens podem ser fixados para não sumirem quando o computador é reiniciado."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-04",
+      "materia": "informatica",
+      "editalRef": "informatica.1.1",
+      "topico": "Gerenciador de Tarefas",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um programa travou e o usuário quer abrir DIRETAMENTE o Gerenciador de Tarefas do Windows 11 para encerrá-lo, sem passar por nenhuma tela intermediária. O atalho correto é",
+      "alternativas": [
+        "Ctrl + Alt + Del.",
+        "Ctrl + Shift + Esc.",
+        "Alt + Tab.",
+        "Win + R.",
+        "Win + I."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Ctrl + Shift + Esc abre o Gerenciador de Tarefas direto, sem escala.",
+        "raciocinio": "É o atalho de \"voo direto\" para o Gerenciador. Lá você seleciona o programa travado e clica em Finalizar tarefa.",
+        "pegadinha": "Ctrl + Alt + Del também leva ao Gerenciador, mas antes abre uma tela azul com opções (bloquear, trocar usuário, sair). Não é direto."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-base-05",
+      "materia": "informatica",
+      "editalRef": "informatica.1.1",
+      "topico": "Captura de tela",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Para registrar em um relatório apenas uma parte da tela de um sistema, um servidor deseja selecionar com o mouse a área a ser capturada, que vai para a área de transferência. No Windows 10 e 11, o atalho que abre diretamente essa captura de área é",
+      "alternativas": [
+        "Win + Shift + S.",
+        "Win + L.",
+        "Ctrl + Shift + Esc.",
+        "Win + P.",
+        "Alt + F4."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Win + Shift + S abre a barra de captura: você escolhe a área com o mouse e a imagem vai para a área de transferência.",
+        "raciocinio": "Pense no S de \"screenshot\". Depois é só colar (Ctrl + V) no Word, no e-mail ou no Paint.",
+        "pegadinha": "Win + P é para projetar a tela em outro monitor, não para capturar. Win + L bloqueia o computador."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-base-06",
+      "materia": "informatica",
+      "editalRef": "informatica.1.1",
+      "topico": "Atalhos do Windows 11",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Acerca de atalhos de teclado no Windows 11, assinale a opção correta.",
+      "alternativas": [
+        "Alt + F4 minimiza a janela ativa para a barra de tarefas.",
+        "Win + E abre o aplicativo Configurações.",
+        "Win + R bloqueia a sessão do usuário.",
+        "Win + seta para cima minimiza a janela ativa.",
+        "Win + Tab abre a Visão de Tarefas, na qual se podem ver as janelas abertas e criar áreas de trabalho virtuais."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Win + Tab abre a Visão de Tarefas: mostra as janelas abertas e permite criar e trocar de áreas de trabalho virtuais.",
+        "raciocinio": "As áreas de trabalho virtuais são como mesas diferentes no mesmo escritório: uma para o trabalho, outra para estudo. Win + Tab é a vista de cima de todas elas.",
+        "pegadinha": "Alt + F4 fecha (não minimiza). Win + E abre o Explorador de Arquivos; Configurações é Win + I. Win + seta para cima maximiza. Win + R abre o Executar."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-07",
+      "materia": "informatica",
+      "editalRef": "informatica.1.2",
+      "topico": "Arrastar e soltar no Explorador",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "No Explorador de Arquivos do Windows 11, sem pressionar nenhuma tecla, um usuário arrastou com o mouse o arquivo laudo.pdf da pasta C:\\Relatorios para a unidade E: (um pendrive). Em seguida, também sem pressionar teclas, arrastou o arquivo oficio.docx de C:\\Relatorios para a pasta C:\\Arquivo. Nessa situação,",
+      "alternativas": [
+        "os dois arquivos foram movidos, deixando de existir em C:\\Relatorios.",
+        "os dois arquivos foram copiados, permanecendo também em C:\\Relatorios.",
+        "laudo.pdf foi movido e oficio.docx foi copiado.",
+        "laudo.pdf foi copiado e oficio.docx foi movido.",
+        "foram criados atalhos para os dois arquivos nos destinos."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Arrastar sem teclas: para OUTRA unidade, copia; dentro da MESMA unidade, move.",
+        "raciocinio": "O Windows supõe que, se você leva algo para outro disco (pendrive), quer uma cópia de segurança. Se só muda de pasta no mesmo disco, quer reorganizar, então move.",
+        "pegadinha": "Achar que arrastar sempre move. O destino manda: C: para E: copia; C: para C: move. Atalho só é criado com Alt (ou Ctrl + Shift) ao arrastar.",
+        "maisDetalhes": "Para forçar o comportamento: segure Ctrl ao soltar para copiar; Shift para mover; Alt para criar atalho. O ícone ao lado do cursor indica o que vai acontecer (Copiar para, Mover para, Criar link)."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-base-08",
+      "materia": "informatica",
+      "editalRef": "informatica.1.2",
+      "topico": "Exclusão permanente",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "No Explorador de Arquivos do Windows 10 ou 11, ao selecionar um arquivo do disco local e pressionar Shift + Delete, o usuário",
+      "alternativas": [
+        "envia o arquivo para a Lixeira, de onde ele poderá ser restaurado.",
+        "renomeia o arquivo.",
+        "exclui o arquivo permanentemente, sem enviá-lo à Lixeira, após confirmação.",
+        "cria uma cópia oculta do arquivo na mesma pasta.",
+        "compacta o arquivo em formato ZIP."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Shift + Delete apaga sem passar pela Lixeira: o arquivo não poderá ser restaurado por ela.",
+        "raciocinio": "Delete sozinho joga o papel no cesto (Lixeira): dá para pegar de volta. Com Shift, é como passar direto no triturador. Por isso o Windows pede confirmação.",
+        "pegadinha": "Confundir com Delete simples, que manda para a Lixeira. Renomear é F2."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-base-09",
+      "materia": "informatica",
+      "editalRef": "informatica.1.2",
+      "topico": "Compactação de arquivos",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Acerca da compactação de arquivos no Windows 10 e 11, assinale a opção correta.",
+      "alternativas": [
+        "O Windows só consegue abrir arquivos .zip se houver um programa de terceiros instalado.",
+        "Compactar um arquivo sempre reduz seu tamanho pela metade, qualquer que seja o tipo.",
+        "Ao criar uma pasta compactada, o Windows apaga automaticamente os arquivos originais.",
+        "O Windows cria pastas compactadas .zip sem programa adicional, mas arquivos que já são comprimidos, como fotos JPEG e vídeos MP4, costumam diminuir pouco.",
+        "Toda pasta .zip criada pelo Windows é protegida automaticamente por senha."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "O Windows compacta em ZIP nativamente. O ganho depende do tipo: texto encolhe bem; JPEG e MP4, que já vêm comprimidos, quase nada.",
+        "raciocinio": "É como tentar espremer uma mala já fechada a vácuo: não sobra ar para tirar. Arquivos de texto e planilhas têm muita \"folga\" e diminuem bastante.",
+        "pegadinha": "Não existe redução fixa de 50%. E compactar não apaga os originais: o Windows cria o .zip e mantém os arquivos de origem.",
+        "maisDetalhes": "No Windows 11, clique com o botão direito no arquivo e escolha Compactar para arquivo ZIP (no Windows 10: Enviar para > Pasta compactada). Para extrair, use Extrair Tudo. A compactação nativa do Windows não cria ZIP com senha."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-10",
+      "materia": "informatica",
+      "editalRef": "informatica.1.2",
+      "topico": "Permissões NTFS: negar prevalece",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em uma pasta NTFS de um servidor, o grupo Investigadores tem a permissão Modificar como Permitir, e o grupo Estagiarios tem a permissão Gravar marcada como Negar, ambas atribuídas diretamente na pasta. João pertence aos dois grupos. Nessa situação, João",
+      "alternativas": [
+        "terá Modificar, porque prevalece sempre a permissão mais ampla.",
+        "não terá nenhum acesso à pasta, nem para leitura.",
+        "terá a permissão do grupo ao qual foi adicionado primeiro.",
+        "terá Controle Total, pois a soma de dois grupos amplia os direitos.",
+        "poderá abrir e ler os arquivos, mas não poderá gravar neles, porque a negação explícita prevalece sobre a permissão."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Permissões de grupos se somam, mas uma negação explícita vence uma permissão explícita. Só o que foi negado fica bloqueado.",
+        "raciocinio": "Modificar inclui ler e gravar. O \"Negar Gravar\" corta só a gravação, como um crachá que abre o prédio todo, menos uma sala específica. A leitura continua liberada.",
+        "pegadinha": "Achar que Negar bloqueia tudo. Ele bloqueia só o item negado (Gravar). E a regra não é \"vence o mais amplo\": aqui vence o Negar.",
+        "maisDetalhes": "Regra prática: 1) permissões de vários grupos se acumulam; 2) Negar explícito ganha de Permitir explícito; 3) permissão explícita (dada direto no objeto) ganha da herdada da pasta-mãe. Por isso a Microsoft recomenda usar Negar com moderação."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-base-11",
+      "materia": "informatica",
+      "editalRef": "informatica.1.2",
+      "topico": "Permissões NTFS básicas",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Nas propriedades de uma pasta em volume NTFS, guia Segurança, o Windows oferece permissões básicas. Para que um usuário possa, além de ler, alterar e excluir arquivos, também modificar as permissões da pasta e assumir a sua propriedade, deve-se conceder a ele",
+      "alternativas": [
+        "Leitura.",
+        "Leitura e execução.",
+        "Gravar.",
+        "Modificar.",
+        "Controle total."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Só o Controle total permite mexer nas permissões e assumir a propriedade. Modificar permite ler, alterar e excluir, mas não isso.",
+        "raciocinio": "Pense numa sala: Leitura é entrar e olhar; Modificar é mexer e jogar coisas fora; Controle total é ter a chave mestra e decidir quem mais entra.",
+        "pegadinha": "Modificar é a mais tentadora porque já permite excluir. Mas alterar permissões e assumir propriedade é exclusivo do Controle total."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-12",
+      "materia": "informatica",
+      "editalRef": "informatica.1.3",
+      "topico": "Perfil de rede",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um policial conecta o notebook funcional ao Wi-Fi gratuito de uma lanchonete. Nas configurações de rede do Windows 11, a escolha mais segura de perfil para essa rede é",
+      "alternativas": [
+        "Privada, pois permite que outros dispositivos da rede encontrem o notebook.",
+        "Domínio, que é o perfil padrão para qualquer rede Wi-Fi aberta.",
+        "Privada, pois desativa o firewall e acelera a conexão.",
+        "Pública, pois criptografa automaticamente todo o tráfego, como uma VPN.",
+        "Pública, pois o dispositivo fica oculto para os demais aparelhos da rede."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Em rede que você não controla (lanchonete, aeroporto), use o perfil Público: o computador não fica visível para os outros aparelhos.",
+        "raciocinio": "Privada é para casa ou trabalho, onde você confia nos vizinhos de rede e quer compartilhar impressora e pastas. Em lugar público, é melhor ficar \"invisível\".",
+        "pegadinha": "O perfil Público não vira VPN nem criptografa tudo: ele só esconde o computador na rede e restringe compartilhamentos."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-13",
+      "materia": "informatica",
+      "editalRef": "informatica.1.3",
+      "topico": "Windows Update: horário ativo",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um servidor trabalha das 8h às 18h e não quer que o Windows 11 reinicie sozinho para concluir atualizações nesse período. Em Windows Update, ele deve configurar",
+      "alternativas": [
+        "o Horário ativo, informando o período em que costuma usar o computador.",
+        "a Desfragmentação de unidades.",
+        "o Modo de economia de energia da bateria.",
+        "a Limpeza de disco.",
+        "o Histórico de arquivos."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Horário ativo diz ao Windows quando você usa o PC, para ele não reiniciar automaticamente nesse intervalo.",
+        "raciocinio": "É como avisar o porteiro: \"não faça manutenção no elevador no horário de pico\". As atualizações continuam, mas o reinício automático fica para fora desse horário.",
+        "pegadinha": "Histórico de arquivos é backup; Limpeza de disco libera espaço. Nenhum deles controla reinicialização por atualização."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-base-14",
+      "materia": "informatica",
+      "editalRef": "informatica.1.3",
+      "topico": "Contas de usuário e UAC",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma servidora usa no Windows 11 uma conta do tipo Padrão e tenta instalar um programa que faz alterações no sistema. Nesse caso, o comportamento esperado é que",
+      "alternativas": [
+        "o programa seja instalado normalmente, pois qualquer conta pode alterar o sistema.",
+        "o Windows bloqueie a ação sem oferecer alternativa, pois contas Padrão nunca podem instalar nada.",
+        "o Windows exija a troca da conta local por uma conta Microsoft.",
+        "a conta seja convertida automaticamente em Administrador.",
+        "o Controle de Conta de Usuário (UAC) peça as credenciais de uma conta de administrador para autorizar a ação."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Conta Padrão não altera o sistema sozinha: o UAC pede usuário e senha de um administrador para liberar.",
+        "raciocinio": "É como um funcionário que precisa da assinatura do chefe para uma compra. A ação não é proibida; ela exige autorização de quem tem poder.",
+        "pegadinha": "Contas Padrão podem sim instalar, desde que alguém com conta de administrador autorize no aviso do UAC. Nada é convertido automaticamente.",
+        "maisDetalhes": "Para um administrador, o UAC mostra só um botão de consentimento (Sim/Não). Para uma conta Padrão, pede credenciais de administrador. Usar conta Padrão no dia a dia é boa prática de segurança: um malware executado por você também fica sem poderes de administrador."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-15",
+      "materia": "informatica",
+      "editalRef": "informatica.1.3",
+      "topico": "Projetar tela (Win + P)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Ao ligar um projetor ao notebook com Windows 11, um delegado quer usar o projetor como uma continuação da tela, para mostrar slides nele enquanto mantém outros programas na tela do notebook. Após pressionar Win + P, ele deve escolher",
+      "alternativas": [
+        "Somente tela do PC.",
+        "Duplicar.",
+        "Estender.",
+        "Somente segunda tela.",
+        "Bloquear tela."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Estender transforma as duas telas em uma área de trabalho maior, cada uma mostrando coisas diferentes.",
+        "raciocinio": "Duplicar é espelho: as duas telas mostram o mesmo. Estender é como juntar duas mesas: você arrasta janelas de uma para a outra.",
+        "pegadinha": "Duplicar é a mais tentadora, mas mostraria no projetor exatamente o que está no notebook, sem separar conteúdos."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-base-16",
+      "materia": "informatica",
+      "editalRef": "informatica.2.1",
+      "topico": "Recuos de parágrafo",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "No Word do Microsoft 365, em referências bibliográficas é comum que a primeira linha do parágrafo fique alinhada à margem esquerda e as demais linhas fiquem mais para a direita. Esse efeito é obtido com o recuo",
+      "alternativas": [
+        "de primeira linha.",
+        "deslocado.",
+        "à direita.",
+        "espelhado.",
+        "de espaçamento antes."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Recuo deslocado: a primeira linha fica na margem e as outras entram. Recuo de primeira linha é o contrário.",
+        "raciocinio": "Imagine a primeira linha \"saindo para fora\" e as outras recuadas, como numa lista de verbetes. No Word, fica em Parágrafo > Especial > Deslocamento.",
+        "pegadinha": "Recuo de primeira linha empurra só a primeira linha para dentro, como o início de parágrafo de redação. É o oposto do pedido."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-17",
+      "materia": "informatica",
+      "editalRef": "informatica.2.1",
+      "topico": "Tabulação decimal",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em um documento do Word, um servidor digitou, em linhas diferentes, os valores 1.250,5 e 37,25 e 980,125 e quer que fiquem perfeitamente alinhados pela vírgula, um embaixo do outro. O tipo de tabulação mais adequado é a",
+      "alternativas": [
+        "tabulação à esquerda.",
+        "tabulação centralizada.",
+        "tabulação à direita.",
+        "tabulação decimal.",
+        "tabulação de barra."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "A tabulação decimal alinha números pelo separador decimal (a vírgula, no padrão brasileiro).",
+        "raciocinio": "Como os números têm quantidades diferentes de casas depois da vírgula, só a decimal põe todas as vírgulas na mesma coluna, como numa nota fiscal.",
+        "pegadinha": "A tabulação à direita alinha o fim dos números. Com casas decimais diferentes, as vírgulas ficariam desencontradas.",
+        "maisDetalhes": "A tabulação de barra não alinha texto: ela desenha uma linha vertical na posição. As tabulações são definidas clicando na régua ou em Parágrafo > Tabulação."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-18",
+      "materia": "informatica",
+      "editalRef": "informatica.2.1",
+      "topico": "Quebra de seção e orientação",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em um relatório de 10 páginas no Word, todas em orientação Retrato, apenas a página 5, que contém uma tabela larga, deve ficar em Paisagem. O procedimento correto é",
+      "alternativas": [
+        "inserir quebras de página (Ctrl + Enter) antes e depois da tabela e mudar a orientação: só a página 5 será afetada.",
+        "inserir quebras de seção do tipo Próxima Página antes e depois do conteúdo da página 5 e alterar a orientação apenas dessa nova seção.",
+        "inserir uma quebra de coluna e, em seguida, ativar Margens Espelhadas.",
+        "salvar a página 5 em outro arquivo, pois o Word não admite orientações diferentes no mesmo documento.",
+        "ativar Páginas Pares e Ímpares Diferentes no cabeçalho."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Orientação, margens e cabeçalhos valem por seção. Para mudar só uma parte, isole-a com quebras de seção.",
+        "raciocinio": "Seção é como um \"capítulo de configuração\". Com quebra de seção antes e depois, a página 5 vira uma seção própria e pode ser Paisagem sem mexer nas outras.",
+        "pegadinha": "Quebra de página só pula para a próxima página. Como tudo continua na mesma seção, mudar a orientação afetaria o documento inteiro.",
+        "maisDetalhes": "Caminho: Layout > Quebras > Quebras de Seção > Próxima Página. Depois, com o cursor dentro da seção, Layout > Orientação > Paisagem. Se o cabeçalho tiver de ser diferente, desmarque Vincular ao Anterior."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-base-19",
+      "materia": "informatica",
+      "editalRef": "informatica.2.1",
+      "topico": "Estilos e sumário",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Para que o Word gere automaticamente o sumário de um manual, com os números de página atualizáveis, o usuário deve",
+      "alternativas": [
+        "aplicar negrito e fonte maior aos títulos, pois o Word reconhece títulos pela aparência.",
+        "salvar o arquivo como modelo (.dotx), pois somente modelos geram sumário.",
+        "inserir uma quebra de seção antes de cada título.",
+        "digitar os títulos no cabeçalho de cada página.",
+        "aplicar estilos de título (Título 1, Título 2 etc.) aos títulos e usar Referências > Sumário."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "O sumário automático é montado a partir dos estilos de título. Sem estilo, o Word não sabe o que é título.",
+        "raciocinio": "O estilo é uma etiqueta invisível: \"isto é título nível 1\". O sumário lê essas etiquetas. Só deixar o texto grande e em negrito não cria a etiqueta.",
+        "pegadinha": "Negrito e fonte maior mudam só a aparência. Modelo (.dotx) serve para reaproveitar formatação em novos documentos, não para gerar sumário.",
+        "maisDetalhes": "Bônus: alterar o estilo Título 1 muda de uma vez todos os títulos daquele nível. Se o texto mudar, clique no sumário e use Atualizar Sumário."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-20",
+      "materia": "informatica",
+      "editalRef": "informatica.2.1",
+      "topico": "Cabeçalho na primeira página",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em um documento do Word, o cabeçalho com o brasão deve aparecer em todas as páginas, exceto na capa (primeira página). Sem criar novas seções, o recurso adequado é marcar, nas opções de Cabeçalho e Rodapé, a opção",
+      "alternativas": [
+        "Primeira Página Diferente.",
+        "Páginas Pares e Ímpares Diferentes.",
+        "Vincular ao Anterior.",
+        "Marca d'Água.",
+        "Margens Espelhadas."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Primeira Página Diferente permite um cabeçalho próprio (ou vazio) só na primeira página.",
+        "raciocinio": "É o recurso feito para capas: a página 1 ganha cabeçalho independente, que você deixa em branco, e as demais seguem com o brasão.",
+        "pegadinha": "Vincular ao Anterior só faz sentido entre seções diferentes, e o enunciado proíbe criar seções. Pares e ímpares é para frente e verso."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-base-21",
+      "materia": "informatica",
+      "editalRef": "informatica.2.1",
+      "topico": "Exportar para PDF",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um escrivão terminou um ofício no Word do Microsoft 365 e precisa gerar uma versão em PDF para anexar a um sistema. Uma forma correta de fazer isso, no próprio Word, é",
+      "alternativas": [
+        "Inserir > Objeto > PDF.",
+        "Arquivo > Exportar > Criar Documento PDF/XPS.",
+        "Revisão > Comparar > PDF.",
+        "Layout > Quebras > PDF.",
+        "Exibir > Modo de Leitura."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "O Word gera PDF direto: Arquivo > Exportar > Criar PDF/XPS ou Arquivo > Salvar como, tipo PDF.",
+        "raciocinio": "Exportar é \"salvar em outro formato\". O documento original (.docx) continua existindo; o PDF é uma cópia pronta para envio e difícil de alterar.",
+        "pegadinha": "Modo de Leitura só muda a forma de ver o documento na tela. Não gera arquivo nenhum."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-base-22",
+      "materia": "informatica",
+      "editalRef": "informatica.2.1",
+      "topico": "Quebras de linha, página e coluna",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "No Word, acerca das teclas e combinações usadas na digitação, assinale a opção correta.",
+      "alternativas": [
+        "Enter insere uma quebra de linha sem iniciar novo parágrafo.",
+        "Ctrl + Enter insere uma quebra de seção contínua.",
+        "Shift + Enter insere uma quebra de linha manual, sem iniciar novo parágrafo.",
+        "Shift + Enter insere uma quebra de página.",
+        "Ctrl + Shift + Enter cria um novo parágrafo com o estilo Título 1."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Shift + Enter quebra a linha sem criar parágrafo novo. Enter cria parágrafo; Ctrl + Enter, quebra de página.",
+        "raciocinio": "O parágrafo é a \"caixa\" que guarda recuo e espaçamento. Shift + Enter desce a linha dentro da mesma caixa; Enter abre uma caixa nova.",
+        "pegadinha": "Ctrl + Enter não é quebra de seção: é quebra de página. Ctrl + Shift + Enter é quebra de coluna, não aplica estilo."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-base-23",
+      "materia": "informatica",
+      "editalRef": "informatica.2.2",
+      "topico": "Referência absoluta",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em uma planilha do Excel, a célula B1 contém um percentual de reajuste. Na célula C2 foi digitada a fórmula =A2*$B$1. Se C2 for copiada para C5, a fórmula em C5 será",
+      "alternativas": [
+        "=A2*$B$1",
+        "=A5*$B$4",
+        "=A5*$B$1",
+        "=C5*$B$1",
+        "=A5*B4"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "O $ \"trava\" a referência: $B$1 não muda ao copiar. Sem $, a referência anda junto com a fórmula.",
+        "raciocinio": "De C2 para C5 a fórmula desceu 3 linhas. A2 não tem $, então anda 3 linhas: vira A5. $B$1 é um endereço fixo, como dizer ao Excel \"esse endereço não anda\".",
+        "pegadinha": "Pensar que $B$1 vira $B$4. O $ antes da letra trava a coluna e o $ antes do número trava a linha: com os dois, nada muda."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-base-24",
+      "materia": "informatica",
+      "editalRef": "informatica.2.2",
+      "topico": "Referência mista",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "No Excel, a célula D3 contém a fórmula =$A3*B$1. Essa célula foi copiada e colada na célula F6. A fórmula resultante em F6 é",
+      "alternativas": [
+        "=$A6*D$1",
+        "=$C6*D$1",
+        "=$A6*D$4",
+        "=$A3*B$1",
+        "=$C6*D$4"
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Referência mista: o $ trava só a parte que vem logo depois dele. $A trava a coluna; $1 trava a linha.",
+        "raciocinio": "De D3 para F6: 2 colunas à direita e 3 linhas abaixo. $A3: coluna presa, linha anda 3, vira $A6. B$1: coluna anda 2 (B para D), linha presa, vira D$1.",
+        "pegadinha": "=$C6*D$1 erra ao mover a coluna A, que está travada pelo $. =$A6*D$4 erra ao mover a linha 1, também travada."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-base-25",
+      "materia": "informatica",
+      "editalRef": "informatica.2.2",
+      "topico": "Tecla F4 e referências",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "No Excel para Windows, ao editar a fórmula =B2*C1, um usuário posicionou o cursor sobre a referência C1 e pressionou F4 três vezes seguidas. A fórmula passou a ser",
+      "alternativas": [
+        "=B2*$C$1",
+        "=B2*C$1",
+        "=B2*$C1",
+        "=$B$2*$C$1",
+        "=B2*C1"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "F4 alterna a referência em ciclo: C1, $C$1, C$1, $C1 e volta para C1.",
+        "raciocinio": "Conte os toques: 1º trava tudo ($C$1); 2º trava só a linha (C$1); 3º trava só a coluna ($C1); 4º solta tudo. Três toques: $C1.",
+        "pegadinha": "=B2*C$1 seria o resultado de dois toques. E F4 só mexe na referência onde está o cursor, não em B2."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-26",
+      "materia": "informatica",
+      "editalRef": "informatica.2.2",
+      "topico": "CONT.SE",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em uma planilha do Excel, o intervalo B2:B9 contém, nesta ordem: 6,5; 7; 8,2; 7; 5; 9,1; o texto faltou; e 6,9. O resultado da fórmula =CONT.SE(B2:B9;\">=7\") é",
+      "alternativas": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "8"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "CONT.SE conta quantas células atendem ao critério. Ele conta, não soma.",
+        "raciocinio": "Critério: maior ou igual a 7. Passam 7; 8,2; 7 e 9,1, ou seja, 4 células. O 7 entra por causa do \"igual\". O 6,9 fica de fora, e o texto faltou não atende a um critério numérico.",
+        "pegadinha": "Quem esquece o \"igual\" de >= descarta os dois 7 e marca 2. Quem confunde com CONT.VALORES conta todas as 8 células preenchidas."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-27",
+      "materia": "informatica",
+      "editalRef": "informatica.2.2",
+      "topico": "SOMASE",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Considere a planilha do Excel em que A2:A7 contém as cidades Palmas, Gurupi, Palmas, Araguaína, Palmas, Gurupi e B2:B7 contém, respectivamente, os valores 120, 80, 200, 150, 30 e 70. O resultado de =SOMASE(A2:A7;\"Palmas\";B2:B7) é",
+      "alternativas": [
+        "3",
+        "150",
+        "320",
+        "350",
+        "650"
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "SOMASE soma os valores de um intervalo somente nas linhas em que outro intervalo atende ao critério.",
+        "raciocinio": "As linhas com Palmas têm 120, 200 e 30. Somando: 350. É como um caixa que soma só as notas de uma cidade.",
+        "pegadinha": "3 é a quantidade de vezes em que Palmas aparece (isso seria CONT.SE). 650 é a soma de tudo, ignorando o critério."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-28",
+      "materia": "informatica",
+      "editalRef": "informatica.2.2",
+      "topico": "SE com E",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "No Excel, B2 contém 7 (nota) e C2 contém 70 (frequência, em %). Considere a fórmula =SE(E(B2>=6;C2>=75);\"Aprovado\";SE(B2>=6;\"Recuperação\";\"Reprovado\")). O resultado será",
+      "alternativas": [
+        "Aprovado",
+        "#VALOR!",
+        "Reprovado",
+        "VERDADEIRO",
+        "Recuperação"
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "E só é VERDADEIRO se TODAS as condições forem verdadeiras. Se o primeiro SE falha, o Excel passa para o SE de dentro.",
+        "raciocinio": "Nota 7 >= 6: sim. Frequência 70 >= 75: não. Com um \"não\", E dá FALSO, então não é Aprovado. No SE de dentro, B2>=6 é verdadeiro: Recuperação.",
+        "pegadinha": "Marcar Aprovado porque a nota passou. Com E, basta uma condição falsa para tudo ser falso. Se fosse OU, aí sim daria Aprovado."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-base-29",
+      "materia": "informatica",
+      "editalRef": "informatica.2.2",
+      "topico": "PROCV aproximado",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma tabela de descontos no Excel tem, em A2:A5, os limites 0, 1000, 5000 e 10000 (em ordem crescente) e, em B2:B5, os descontos 0%, 5%, 10% e 15%, respectivamente. O resultado de =PROCV(7500;A2:B5;2;VERDADEIRO) é",
+      "alternativas": [
+        "0%",
+        "5%",
+        "10%",
+        "15%",
+        "#N/D"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Com VERDADEIRO, o PROCV faz correspondência aproximada: pega o maior valor que seja menor ou igual ao procurado.",
+        "raciocinio": "7500 não existe na coluna A. O maior limite que não passa de 7500 é 5000, cuja linha traz 10%. Funciona como faixa de imposto: você cai na faixa em que já entrou.",
+        "pegadinha": "15% seria \"arredondar para cima\", mas o PROCV nunca pula para o limite seguinte (10000). #N/D só sairia com FALSO (correspondência exata).",
+        "maisDetalhes": "Para a busca aproximada funcionar, a primeira coluna precisa estar em ordem crescente. Com FALSO (ou 0), o PROCV exige valor idêntico e devolve #N/D se não encontrar."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-base-30",
+      "materia": "informatica",
+      "editalRef": "informatica.2.2",
+      "topico": "PROCX",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em uma planilha do Excel, a coluna A (A2:A50) contém nomes de servidores e a coluna B (B2:B50), as respectivas matrículas. Deseja-se obter o NOME do servidor de matrícula 1034, exibindo Não localizado caso a matrícula não exista. A fórmula correta é",
+      "alternativas": [
+        "=PROCV(1034;A2:B50;1;FALSO)",
+        "=PROCX(1034;A2:A50;B2:B50;\"Não localizado\")",
+        "=PROCX(A2:A50;B2:B50;1034)",
+        "=PROCV(1034;B2:B50;-1;FALSO)",
+        "=PROCX(1034;B2:B50;A2:A50;\"Não localizado\")"
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "PROCX: o que procurar; onde procurar; o que devolver; e, opcionalmente, o que mostrar se não achar.",
+        "raciocinio": "Procuramos 1034 nas matrículas (B) e queremos o nome (A). O PROCX aceita devolver uma coluna à esquerda, coisa que o PROCV não faz, e já usa correspondência exata por padrão.",
+        "pegadinha": "A opção com A2:A50 como segundo argumento inverte as colunas: procuraria 1034 entre os nomes e mostraria Não localizado. O PROCV não aceita índice negativo."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-31",
+      "materia": "informatica",
+      "editalRef": "informatica.2.2",
+      "topico": "MÉDIA com texto, vazio e zero",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "No Excel, A1 contém 10, A2 está vazia, A3 contém 20, A4 contém o texto x e A5 contém 0. O resultado de =MÉDIA(A1:A5) é",
+      "alternativas": [
+        "6",
+        "7,5",
+        "10",
+        "15",
+        "#VALOR!"
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "MÉDIA ignora células vazias e textos dentro do intervalo, mas conta o zero como número.",
+        "raciocinio": "Números válidos: 10, 20 e 0. Soma 30, dividida por 3: dá 10. O zero é um valor de verdade (nota zero conta na média); a célula vazia é \"sem nota\".",
+        "pegadinha": "6 divide 30 por 5, como se vazio e texto fossem zero. 15 divide por 2, descartando o zero. O texto no intervalo não gera #VALOR!."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-base-32",
+      "materia": "informatica",
+      "editalRef": "informatica.2.2",
+      "topico": "DIATRABALHOTOTAL",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "No Excel, A1 contém 01/06/2026 (segunda-feira), A2 contém 12/06/2026 (sexta-feira) e A3 contém 04/06/2026, um feriado (quinta-feira). O resultado de =DIATRABALHOTOTAL(A1;A2;A3) é",
+      "alternativas": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "DIATRABALHOTOTAL conta os dias úteis entre duas datas, incluindo as duas pontas, tirando sábados, domingos e os feriados informados.",
+        "raciocinio": "De 01/06 a 12/06 são duas semanas completas de segunda a sexta: 10 dias úteis, contando o primeiro e o último dia. Tirando o feriado de 04/06, sobram 9.",
+        "pegadinha": "10 esquece o feriado do terceiro argumento. 12 conta todos os dias corridos, inclusive o fim de semana; 11 é a simples subtração A2 - A1."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-base-33",
+      "materia": "informatica",
+      "editalRef": "informatica.2.2",
+      "topico": "CONCAT e ARRUMAR",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "No Excel, a célula A2 contém o texto Palmas com dois espaços antes e dois espaços depois da palavra, e B2 contém TO. O resultado de =CONCAT(ARRUMAR(A2);\"-\";B2) é",
+      "alternativas": [
+        "Palmas-TO",
+        "  Palmas  -TO",
+        "Palmas - TO",
+        "PalmasTO",
+        "#VALOR!"
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "ARRUMAR tira espaços do começo e do fim (e deixa só um entre palavras). CONCAT junta os textos na ordem dada.",
+        "raciocinio": "Primeiro ARRUMAR limpa A2 e deixa \"Palmas\". Depois o CONCAT cola \"Palmas\", \"-\" e \"TO\", sem acrescentar espaços: Palmas-TO.",
+        "pegadinha": "O CONCAT não coloca espaço sozinho: \"Palmas - TO\" só sairia se o separador fosse \" - \". E com ARRUMAR os espaços originais somem."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-34",
+      "materia": "informatica",
+      "editalRef": "informatica.2.2",
+      "topico": "HOJE e data fixa",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um escrivão quer registrar, em uma célula do Excel, a data de recebimento de um ofício, de modo que ela NÃO mude nos dias seguintes. Acerca disso, assinale a opção correta.",
+      "alternativas": [
+        "Digitar =HOJE() é o adequado, pois a função grava a data do dia em que foi digitada e não muda mais.",
+        "Ctrl + ; insere a data atual como valor fixo, enquanto =HOJE() é recalculada e mostrará a data do dia em que a planilha for aberta ou recalculada.",
+        "Ctrl + ; e =HOJE() têm exatamente o mesmo efeito.",
+        "A função =AGORA() grava a data de forma permanente, ao contrário de =HOJE().",
+        "O Excel não aceita datas digitadas, apenas datas geradas por funções."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "HOJE() é dinâmica: sempre mostra a data atual. Ctrl + ; carimba a data do momento como valor fixo.",
+        "raciocinio": "HOJE() é como um relógio de parede: amanhã mostrará amanhã. Ctrl + ; é um carimbo de protocolo: fica a data do dia em que você carimbou.",
+        "pegadinha": "Achar que =HOJE() \"congela\" a data. Ela é recalculada. AGORA() também é dinâmica e ainda traz a hora."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-35",
+      "materia": "informatica",
+      "editalRef": "informatica.2.2",
+      "topico": "Deslocamento e seleção no Excel",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Acerca de deslocamento e seleção no Excel para Windows, assinale a opção correta.",
+      "alternativas": [
+        "Ctrl + Espaço seleciona a linha inteira da célula ativa.",
+        "Shift + Espaço seleciona a coluna inteira da célula ativa.",
+        "Ctrl + Home leva à última célula preenchida da planilha.",
+        "Em uma coluna com dados contínuos, Ctrl + seta para baixo leva à última célula preenchida desse bloco.",
+        "Ctrl + Page Down volta para a planilha anterior."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Ctrl + seta \"salta\" até a borda do bloco de dados naquela direção.",
+        "raciocinio": "Em vez de descer linha por linha numa lista de 5.000 registros, Ctrl + seta para baixo pula direto para o fim do bloco. É o elevador expresso da planilha.",
+        "pegadinha": "Ctrl + Espaço seleciona a COLUNA e Shift + Espaço, a LINHA (é fácil inverter). Ctrl + Home vai para A1; Ctrl + Page Down vai para a PRÓXIMA planilha."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-36",
+      "materia": "informatica",
+      "editalRef": "informatica.2.2",
+      "topico": "Filtro e classificação",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em uma lista de ocorrências no Excel, um analista aplicou o Filtro (AutoFiltro) na coluna Cidade, mostrando apenas Gurupi. Sobre as linhas das demais cidades, é correto afirmar que elas",
+      "alternativas": [
+        "foram excluídas definitivamente da planilha.",
+        "ficaram ocultas, sem ser apagadas, e voltam a aparecer quando o filtro é limpo.",
+        "foram movidas para uma nova planilha.",
+        "foram classificadas para o final da lista.",
+        "foram convertidas em comentários."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Filtrar esconde linhas que não atendem ao critério; não apaga nada.",
+        "raciocinio": "É como uma lente que mostra só o que interessa. Tirando a lente (Limpar Filtro), tudo reaparece. Para reordenar a lista, o recurso é outro: Classificar.",
+        "pegadinha": "Confundir filtro com exclusão ou com classificação. Classificar muda a ordem das linhas; filtrar só esconde temporariamente."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-base-37",
+      "materia": "informatica",
+      "editalRef": "informatica.2.2",
+      "topico": "Validação de dados",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Para impedir erros de digitação na coluna Situação de uma planilha, um servidor quer que o usuário escolha apenas entre Em andamento, Concluído e Arquivado, por meio de uma lista suspensa na célula. No Excel, o recurso adequado é",
+      "alternativas": [
+        "Formatação Condicional.",
+        "Validação de Dados, permitindo Lista.",
+        "Classificar de A a Z.",
+        "Tabela Dinâmica.",
+        "Congelar Painéis."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Validação de Dados limita o que pode ser digitado; a opção Lista cria a setinha com as opções.",
+        "raciocinio": "É como um formulário com caixa de seleção: em vez de digitar livre (e errar \"Concluido\" sem acento), a pessoa escolhe. Fica em Dados > Validação de Dados > Permitir: Lista.",
+        "pegadinha": "Formatação Condicional só muda a aparência da célula conforme o valor. Ela não impede digitar algo errado."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-base-38",
+      "materia": "informatica",
+      "editalRef": "informatica.2.2",
+      "topico": "Atualizar tabela dinâmica",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um analista criou uma tabela dinâmica a partir de uma base de ocorrências no Excel. Depois, corrigiu alguns valores na base, mas a tabela dinâmica continuou mostrando os totais antigos. Para que ela reflita as correções, ele deve",
+      "alternativas": [
+        "apagar e recriar a tabela dinâmica, pois ela nunca pode ser atualizada.",
+        "pressionar F9, que recalcula fórmulas e atualiza automaticamente todas as tabelas dinâmicas.",
+        "aplicar Validação de Dados à base.",
+        "desfazer as correções com Ctrl + Z.",
+        "usar o comando Atualizar da tabela dinâmica."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Tabela dinâmica guarda um \"retrato\" dos dados. Mudou a base? Clique em Atualizar.",
+        "raciocinio": "Ela trabalha com uma cópia em memória (cache), não ao vivo. É como uma foto da base: para ver a cena nova, tire outra foto, ou seja, Atualizar (Alt + F5).",
+        "pegadinha": "F9 recalcula fórmulas comuns, mas não atualiza tabelas dinâmicas. Recriar funciona, mas é desnecessário.",
+        "maisDetalhes": "O comando fica na guia Análise de Tabela Dinâmica > Atualizar (ou clique com o botão direito na tabela > Atualizar). Também dá para configurar a tabela para atualizar sempre que o arquivo for aberto."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-39",
+      "materia": "informatica",
+      "editalRef": "informatica.2.2",
+      "topico": "Importação com Power Query",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Todo mês, uma delegacia recebe um arquivo CSV de um sistema e precisa remover as mesmas colunas e corrigir os mesmos formatos antes de analisar os dados no Excel. A forma mais eficiente de automatizar isso é",
+      "alternativas": [
+        "usar Dados > Obter Dados (Power Query), que registra as etapas de transformação e permite reaplicá-las com o comando Atualizar.",
+        "usar Validação de Dados, que importa e limpa arquivos CSV.",
+        "copiar e colar manualmente, pois o Excel não importa arquivos CSV.",
+        "criar uma Formatação Condicional que apaga colunas desnecessárias.",
+        "usar o Power Query, que altera e sobrescreve o arquivo CSV original a cada atualização."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Power Query (Obter e Transformar Dados) importa e limpa dados gravando cada passo, para repetir tudo com um clique.",
+        "raciocinio": "É como gravar uma receita: na primeira vez você mostra os passos; nos meses seguintes, troca os ingredientes (o CSV novo) e manda Atualizar.",
+        "pegadinha": "O Power Query não mexe no arquivo de origem: ele lê o CSV e entrega o resultado tratado no Excel. Validação de Dados não importa nada."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-40",
+      "materia": "informatica",
+      "editalRef": "informatica.2.2",
+      "topico": "Escolha de gráfico",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um analista quer mostrar, em um único gráfico do Excel, a participação de cada tipo de ocorrência (furto, roubo, estelionato etc.) no total registrado em um ano, isto é, quanto cada fatia representa do todo. O tipo de gráfico mais indicado é",
+      "alternativas": [
+        "Linhas.",
+        "Dispersão (XY).",
+        "Pizza.",
+        "Radar.",
+        "Superfície."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Pizza (setores) mostra partes de um todo: cada fatia é a fração de um único total.",
+        "raciocinio": "Pense numa pizza de verdade: o disco inteiro é o total do ano e cada fatia, um tipo de crime. O tamanho da fatia já mostra a proporção.",
+        "pegadinha": "Linhas servem para mostrar evolução ao longo do tempo. Dispersão relaciona duas variáveis numéricas. Nenhum dos dois mostra \"fatia do total\"."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-base-41",
+      "materia": "informatica",
+      "editalRef": "informatica.2.3",
+      "topico": "Modo de exibição do apresentador",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Em uma palestra, um delegado quer que o público veja apenas os slides projetados, enquanto ele, no notebook, vê também as anotações, o próximo slide e o tempo decorrido. No PowerPoint, o recurso adequado é",
+      "alternativas": [
+        "Classificação de Slides.",
+        "Modo de Exibição de Leitura.",
+        "Slide Mestre.",
+        "Estrutura de Tópicos.",
+        "Modo de Exibição do Apresentador."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "O Modo do Apresentador mostra anotações e o próximo slide só para quem apresenta; o projetor exibe apenas o slide.",
+        "raciocinio": "É como um ponto eletrônico de apresentador de TV: só você ouve (vê) as dicas, o público vê só o palco.",
+        "pegadinha": "Classificação de Slides serve para ver miniaturas e reorganizar a ordem. Slide Mestre é para padronizar o visual. Nenhum dos dois é para apresentar."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-42",
+      "materia": "informatica",
+      "editalRef": "informatica.2.3",
+      "topico": "Iniciar apresentação",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "No PowerPoint para Windows, com o slide 8 selecionado, o atalho que inicia a apresentação a partir desse slide, e não do primeiro, é",
+      "alternativas": [
+        "F5.",
+        "Shift + F5.",
+        "Ctrl + F5.",
+        "F7.",
+        "Alt + F4."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "F5 apresenta desde o início; Shift + F5 apresenta a partir do slide atual.",
+        "raciocinio": "O Shift aqui significa \"daqui em diante\". Útil para retomar a palestra de onde parou, sem passar de novo pelos sete primeiros slides.",
+        "pegadinha": "F5 sozinho sempre começa do slide 1. F7 abre a verificação ortográfica; Alt + F4 fecha o programa."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-base-43",
+      "materia": "informatica",
+      "editalRef": "informatica.2.3",
+      "topico": "Slide Mestre",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um servidor precisa trocar o logotipo e a fonte dos títulos em todos os 40 slides de uma apresentação, de uma só vez. No PowerPoint, o recurso mais adequado é",
+      "alternativas": [
+        "o Slide Mestre, em Exibir > Slide Mestre.",
+        "a Classificação de Slides.",
+        "as Transições.",
+        "o Modo de Exibição de Leitura.",
+        "as Anotações."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "O Slide Mestre é o molde de todos os slides: mudou ali, muda em todos que usam aquele layout.",
+        "raciocinio": "É como o papel timbrado da repartição: você troca o timbre na matriz uma vez, e todas as folhas impressas passam a sair com o novo.",
+        "pegadinha": "Transições são efeitos de passagem entre slides; Classificação de Slides só reorganiza a ordem. Nenhum altera o visual em massa."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-base-44",
+      "materia": "informatica",
+      "editalRef": "informatica.2.3",
+      "topico": "Vincular x incorporar (Excel no PowerPoint)",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um analista colou em um slide do PowerPoint um gráfico criado no Excel e quer entender as opções de integração. Assinale a opção correta.",
+      "alternativas": [
+        "Um gráfico incorporado se atualiza sozinho sempre que a planilha original é alterada.",
+        "Um objeto vinculado continua mostrando os dados atualizados mesmo que a planilha de origem seja apagada.",
+        "Colado como imagem, o gráfico pode ter seus dados editados no Excel pelo slide.",
+        "Se colado com vínculo, alterações na planilha de origem podem ser refletidas no slide; se incorporado, o slide guarda uma cópia própria dos dados, independente do arquivo original.",
+        "O PowerPoint não permite inserir conteúdo vindo do Excel ou do Word."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Vínculo = ligação com o arquivo de origem (atualiza). Incorporação = cópia guardada dentro do slide (independente).",
+        "raciocinio": "Vincular é como um atalho para a planilha: muda lá, muda aqui. Incorporar é tirar uma xerox editável e guardar na pasta: a original pode mudar, a xerox não.",
+        "pegadinha": "Achar que o incorporado se atualiza sozinho. Ele é independente. E o vinculado depende do arquivo de origem: apagado ou movido, a atualização falha.",
+        "maisDetalhes": "Para vincular: copie no Excel e, no PowerPoint, use Página Inicial > Colar > Colar Especial > Colar vínculo (ou as opções de colar com vínculo). A integração com o Word também existe: um documento com estilos Título 1 e Título 2 pode virar slides em Novo Slide > Slides da Estrutura de Tópicos."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-base-45",
+      "materia": "informatica",
+      "editalRef": "informatica.3.1",
+      "topico": "Intranet",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Acerca de intranet, assinale a opção correta.",
+      "alternativas": [
+        "A intranet é uma rede privada de uma organização que utiliza as mesmas tecnologias da Internet, como TCP/IP, HTTP e navegadores, com acesso restrito.",
+        "A intranet é sinônimo de deep web.",
+        "A intranet não pode ser acessada por navegadores, apenas por programas próprios.",
+        "A intranet é uma rede pública, aberta a qualquer usuário da Internet.",
+        "A intranet dispensa o protocolo TCP/IP."
+      ],
+      "correta": 0,
+      "logica": {
+        "regra": "Intranet é uma \"Internet particular\": mesmas tecnologias, mas uso restrito à organização.",
+        "raciocinio": "Pense no portal interno da Polícia Civil: abre no navegador, tem páginas e links, mas só quem está na rede da instituição (ou autorizado, como via VPN) consegue entrar.",
+        "pegadinha": "Não confunda com deep web, que é o conteúdo da Internet não indexado por buscadores. Extranet é quando a intranet é aberta a parceiros externos autorizados."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-base-46",
+      "materia": "informatica",
+      "editalRef": "informatica.3.1",
+      "topico": "Modelos de serviço em nuvem",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma secretaria contrata uma assinatura que permite aos servidores usar editor de textos, planilhas e e-mail pelo navegador, sem instalar nem manter servidores próprios, cabendo ao fornecedor cuidar da infraestrutura e das atualizações do software. Esse modelo de computação em nuvem é o",
+      "alternativas": [
+        "IaaS (infraestrutura como serviço).",
+        "PaaS (plataforma como serviço).",
+        "SaaS (software como serviço).",
+        "on-premises (local).",
+        "P2P (par a par)."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "SaaS: você usa o programa pronto pela Internet; o fornecedor cuida de todo o resto.",
+        "raciocinio": "É como andar de táxi: você só usa o serviço. No IaaS você \"aluga o carro\" (servidores) e dirige; no PaaS recebe o carro com motorista e você só cuida do seu código.",
+        "pegadinha": "IaaS fornece servidores e armazenamento virtuais, e a organização ainda instala e mantém os programas. PaaS é para quem desenvolve aplicativos."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-47",
+      "materia": "informatica",
+      "editalRef": "informatica.3.1",
+      "topico": "Navegação anônima/InPrivate",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Acerca da navegação privada (anônima ou InPrivate) em navegadores como Chrome e Edge, assinale a opção correta.",
+      "alternativas": [
+        "Ela oculta a navegação do provedor de Internet e da rede da empresa.",
+        "Ela impede que os sites saibam o endereço IP do usuário.",
+        "Ao fechar as janelas privadas, o navegador descarta histórico, cookies e dados de formulários daquela sessão, mas a atividade ainda pode ser vista por sites, empregador e provedor.",
+        "Ela apaga também os arquivos baixados durante a sessão.",
+        "Ela funciona como antivírus, bloqueando qualquer site malicioso."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Modo privado só evita rastros NO SEU COMPUTADOR. Para a rede e para os sites, você continua visível.",
+        "raciocinio": "É como conversar num lugar público e depois não anotar nada no diário: em casa não fica registro, mas quem estava por perto viu e ouviu.",
+        "pegadinha": "Achar que esconde do provedor ou muda o IP. Isso exige recursos como VPN ou Tor. Arquivos baixados continuam salvos no computador."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-48",
+      "materia": "informatica",
+      "editalRef": "informatica.3.1",
+      "topico": "Deep web e dark web",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Acerca de deep web e dark web, assinale a opção correta.",
+      "alternativas": [
+        "Deep web e dark web são sinônimos e designam apenas conteúdos ilegais.",
+        "Internet banking e webmail fazem parte da dark web.",
+        "A dark web é a parte da Internet indexada pelo Google, acessível por qualquer navegador comum.",
+        "O acesso à deep web exige sempre o navegador Tor.",
+        "A deep web reúne conteúdos não indexados pelos buscadores comuns, como caixas de e-mail e áreas restritas de sistemas; a dark web é uma pequena parte dela, que exige software específico, como o Tor, para ser acessada."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Deep web = o que o buscador não encontra (fica atrás de login, por exemplo). Dark web = parte escondida que exige software específico, como o Tor.",
+        "raciocinio": "Pense num iceberg: a ponta é a web indexada. A parte submersa é a deep web (seu e-mail, o sistema do banco). No fundo está a dark web, só alcançável com ferramenta própria.",
+        "pegadinha": "Seu webmail é deep web, não dark web, e abre em navegador comum. E a dark web não é ilegal por definição, embora abrigue muitos crimes."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-49",
+      "materia": "informatica",
+      "editalRef": "informatica.3.2",
+      "topico": "Para, Cc e Cco",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Ana enviou um e-mail colocando Bruno no campo Para, Carla no campo Cc e Davi no campo Cco. Em seguida, Carla usou a opção Responder a Todos. Nessa situação,",
+      "alternativas": [
+        "Bruno e Carla sabem que Davi recebeu a mensagem.",
+        "Davi recebe a resposta de Carla, pois estava entre os destinatários originais.",
+        "Davi vê que Bruno e Carla receberam a mensagem, mas Bruno e Carla não veem Davi; a resposta de Carla vai para Ana e Bruno, e não para Davi.",
+        "Carla não pode usar Responder a Todos, porque havia um destinatário em Cco.",
+        "Davi não vê os demais destinatários, pois quem está em Cco recebe uma mensagem sem cabeçalho."
+      ],
+      "correta": 2,
+      "logica": {
+        "regra": "Quem está em Cco recebe a mensagem, mas fica invisível para os demais. Por isso, fica fora do Responder a Todos.",
+        "raciocinio": "Cco é a cópia oculta: Davi \"assiste escondido\". Ele vê Para e Cc normalmente, mas ninguém sabe que ele está lá, então ninguém responde para ele.",
+        "pegadinha": "Pensar que Davi recebe a resposta. O Responder a Todos usa só os endereços visíveis (remetente, Para e Cc), e Davi não aparece neles.",
+        "maisDetalhes": "Boa prática: em mensagens para muitas pessoas que não se conhecem, use Cco para não expor os endereços de todos."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-base-50",
+      "materia": "informatica",
+      "editalRef": "informatica.3.2",
+      "topico": "Encaminhar x responder",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um servidor recebeu um e-mail com um arquivo anexado e precisa repassar a mensagem, COM o anexo, para um colega que não estava entre os destinatários. A opção mais adequada é",
+      "alternativas": [
+        "Responder, que reenvia o anexo ao remetente.",
+        "Encaminhar, que inclui a mensagem original e seus anexos para novos destinatários.",
+        "Responder a Todos, que inclui o colega automaticamente.",
+        "Marcar como não lida.",
+        "Mover para a Caixa de Saída."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Encaminhar repassa a mensagem com os anexos para quem você escolher. Responder volta ao remetente e, por padrão, sem anexos.",
+        "raciocinio": "Encaminhar é como passar o envelope inteiro adiante. Responder é escrever uma resposta a quem mandou: o anexo não volta para quem já o tem.",
+        "pegadinha": "Responder a Todos só alcança quem já estava na conversa. O colega não estava, então não seria incluído."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-base-51",
+      "materia": "informatica",
+      "editalRef": "informatica.3.3",
+      "topico": "Operadores de busca",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "No Google, um servidor fez a pesquisa: \"polícia civil\" site:to.gov.br filetype:pdf -concurso. Espera-se que essa busca retorne",
+      "alternativas": [
+        "páginas de qualquer site que contenham a palavra concurso ou a palavra site.",
+        "arquivos PDF do domínio to.gov.br que contenham a expressão exata polícia civil e não contenham a palavra concurso.",
+        "páginas que contenham polícia ou civil, em qualquer ordem, inclusive com a palavra concurso.",
+        "somente imagens do domínio to.gov.br.",
+        "arquivos PDF de qualquer domínio que contenham a palavra concurso."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Aspas = frase exata; site: = só aquele domínio; filetype: = tipo de arquivo; sinal de menos = exclui o termo.",
+        "raciocinio": "Cada operador é um filtro. Aspas exigem as palavras juntas e na ordem; site:to.gov.br limita ao governo do Tocantins; filetype:pdf mostra só PDF; -concurso tira resultados com essa palavra.",
+        "pegadinha": "O sinal de menos colado à palavra exclui o termo, não o inclui. Sem as aspas, a busca aceitaria as palavras separadas e em qualquer ordem."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-base-52",
+      "materia": "informatica",
+      "editalRef": "informatica.3.4",
+      "topico": "Cadeado e HTTPS",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Ao acessar um site que exibe o endereço iniciado por https:// e o ícone de cadeado no navegador, o usuário pode concluir corretamente que",
+      "alternativas": [
+        "o site é legítimo e não pode ser falso (phishing).",
+        "a senha digitada nunca poderá ser descoberta, ainda que o site seja falso.",
+        "o computador do usuário está livre de vírus.",
+        "o site não armazena nenhum dado pessoal.",
+        "a comunicação entre o navegador e o servidor está criptografada, o que não garante, por si só, que o site seja confiável."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "HTTPS e cadeado indicam conexão criptografada com aquele site. Não atestam que o site é honesto.",
+        "raciocinio": "É como um carro-forte: o transporte é seguro, mas se o destino for o endereço de um golpista, o dinheiro chega direitinho a ele. Golpistas também usam HTTPS.",
+        "pegadinha": "Achar que cadeado = site confiável. Sites de phishing frequentemente têm HTTPS. Confira sempre o endereço exato."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-53",
+      "materia": "informatica",
+      "editalRef": "informatica.3.5",
+      "topico": "Tipos de backup",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Uma delegacia faz backup completo no domingo e backups incrementais de segunda a quinta-feira. Na sexta-feira pela manhã, o disco falhou. Para restaurar os dados até a última cópia, será necessário usar",
+      "alternativas": [
+        "apenas o backup incremental de quinta-feira.",
+        "apenas o backup completo de domingo.",
+        "o backup completo de domingo e somente o incremental de quinta-feira.",
+        "o backup completo de domingo e todos os incrementais, de segunda a quinta-feira, na ordem.",
+        "apenas os incrementais de segunda a quinta-feira, sem o completo."
+      ],
+      "correta": 3,
+      "logica": {
+        "regra": "Incremental copia só o que mudou desde o último backup de qualquer tipo. Para restaurar: o completo e TODOS os incrementais em sequência.",
+        "raciocinio": "Cada incremental é um capítulo novo da história: segunda só tem o que mudou na segunda, terça só o da terça. Para ler a história toda, você precisa do livro-base (completo) e de todos os capítulos.",
+        "pegadinha": "\"Completo + só o último\" vale para o backup diferencial, que acumula tudo desde o último completo. No incremental, faltariam as mudanças de segunda a quarta.",
+        "maisDetalhes": "Resumo: completo = tudo; diferencial = tudo desde o último completo (cresce a cada dia, restauração rápida); incremental = só desde o último backup (cópia rápida e pequena, restauração mais trabalhosa)."
+      },
+      "dificuldade": 3
+    },
+    {
+      "id": "info-base-54",
+      "materia": "informatica",
+      "editalRef": "informatica.3.5",
+      "topico": "Regra 3-2-1",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "A regra 3-2-1, recomendada para cópias de segurança, orienta manter",
+      "alternativas": [
+        "3 senhas diferentes, 2 antivírus e 1 firewall.",
+        "3 cópias dos dados, em 2 tipos de mídia diferentes, com 1 cópia fora do local (por exemplo, na nuvem ou em outro prédio).",
+        "3 backups por dia, 2 por semana e 1 por mês.",
+        "3 discos no mesmo computador, 2 pendrives e 1 impressora.",
+        "3 usuários com acesso, 2 administradores e 1 auditor."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "3 cópias, 2 mídias diferentes, 1 fora do local.",
+        "raciocinio": "Não deixe todos os ovos na mesma cesta: se um incêndio atinge a delegacia, a cópia guardada em outro lugar (ou na nuvem) salva os dados.",
+        "pegadinha": "As demais opções misturam números com temas que nada têm a ver com backup. A regra trata de cópias, mídias e localização."
+      },
+      "dificuldade": 1
+    },
+    {
+      "id": "info-base-55",
+      "materia": "informatica",
+      "editalRef": "informatica.3.5",
+      "topico": "Sincronização em nuvem x backup",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um servidor mantém a pasta Documentos sincronizada com um serviço de armazenamento em nuvem, como o OneDrive. Sobre essa situação, assinale a opção correta.",
+      "alternativas": [
+        "A sincronização impede qualquer perda de dados, mesmo que o arquivo seja excluído ou criptografado por ransomware.",
+        "Arquivos sincronizados nunca ocupam espaço na nuvem.",
+        "O serviço de nuvem dispensa senha e autenticação.",
+        "Arquivos mantidos somente on-line podem ser abertos sem conexão com a Internet.",
+        "A sincronização replica as alterações e exclusões feitas em um dispositivo para os demais, por isso, sozinha, não substitui um backup com versões guardadas."
+      ],
+      "correta": 4,
+      "logica": {
+        "regra": "Sincronizar é espelhar: o que você apaga ou estraga aqui é apagado ou estragado lá também.",
+        "raciocinio": "Sincronização é como um espelho: se você rasga a foto, a imagem no espelho também aparece rasgada. Backup é uma cópia guardada em outro lugar, do jeito que estava.",
+        "pegadinha": "Achar que nuvem sincronizada é backup completo. Recursos como lixeira e histórico de versões ajudam, mas têm limites de prazo e não substituem uma política de backup."
+      },
+      "dificuldade": 2
+    },
+    {
+      "id": "info-base-56",
+      "materia": "informatica",
+      "editalRef": "informatica.5.1",
+      "topico": "Integridade",
+      "fonte": {
+        "tipo": "inedita"
+      },
+      "enunciado": "Um laudo armazenado em um sistema foi alterado por uma pessoa não autorizada, que mudou um valor numérico sem que ninguém percebesse. O princípio da segurança da informação diretamente violado foi a",
+      "alternativas": [
+        "disponibilidade.",
+        "integridade.",
+        "confidencialidade.",
+        "irretratabilidade.",
+        "usabilidade."
+      ],
+      "correta": 1,
+      "logica": {
+        "regra": "Integridade é a garantia de que a informação não foi alterada indevidamente.",
+        "raciocinio": "O laudo continua acessível (disponibilidade ok) e não necessariamente foi vazado (confidencialidade ok). O problema é que o conteúdo foi adulterado: quebra de integridade.",
+        "pegadinha": "Confidencialidade trata de quem pode VER. Aqui o problema é quem pôde MUDAR. Disponibilidade seria o sistema fora do ar."
+      },
+      "dificuldade": 1
+    }
+  ]
+}
