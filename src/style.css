@@ -273,3 +273,69 @@ textarea.caixa { width: 100%; border: 0; border-radius: 16px; background: #fff; 
 .texto-corpo p + p { margin-top: 10px; }
 #toast { position: fixed; left: 50%; top: calc(var(--seg-top) + 14px); transform: translate(-50%, -20px); background: var(--txt); color: #fff; font-size: 14px; font-weight: 500; padding: 11px 16px; border-radius: 20px; opacity: 0; transition: all .35s cubic-bezier(.2, .9, .3, 1.1); z-index: 120; pointer-events: none; max-width: 90vw; text-align: center; }
 #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+/* ───── Céu do dia (Início): inspirado no app Tempo ───── */
+#app { position: relative; }
+#app > .pg { position: relative; z-index: 1; }
+.ceu { position: absolute; left: 0; right: 0; top: 0; height: 470px; overflow: hidden; z-index: 0; pointer-events: none; animation: ceuEntra .9s ease both; -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent); mask-image: linear-gradient(180deg, #000 55%, transparent); }
+@keyframes ceuEntra { from { opacity: 0; } }
+.ceu > * { position: absolute; }
+.ceu .tinta, .ceu .veu { inset: 0; }
+.ceu[data-fase=amanhecer] .tinta { background: linear-gradient(180deg, #5b82c4 0%, #8fadde 50%, #c9d3e6 82%, #e6d6cf 100%); }
+.ceu[data-fase=manha] .tinta { background: linear-gradient(180deg, #3b7dcf 0%, #67a0de 52%, #a6c9ec 100%); }
+.ceu[data-fase=dia] .tinta { background: linear-gradient(180deg, #3a7ccd 0%, #69a2e0 52%, #a7cbee 100%); }
+.ceu[data-fase=tarde] .tinta { background: linear-gradient(180deg, #4278c6 0%, #78a1d9 55%, #b9cbe4 86%, #d6d3d6 100%); }
+.ceu[data-fase=por] .tinta { background: linear-gradient(180deg, #3b4479 0%, #66689f 42%, #a88ea8 74%, #d3b1a6 100%); }
+.ceu[data-fase=noite] .tinta { background: linear-gradient(180deg, #19203b 0%, #252d4d 50%, #363d5d 100%); }
+
+/* Tempo: um véu cinza por cima da cor da hora */
+.ceu .veu { opacity: 0; }
+.ceu[data-tempo=nuvens] .veu { opacity: .06; background: #8fa0b4; }
+.ceu[data-tempo=nublado] .veu { opacity: .35; background: linear-gradient(180deg, #677891, #94a3b4); }
+.ceu[data-tempo=neblina] .veu { opacity: .45; background: linear-gradient(180deg, #8a949f, #b4bcc5); }
+.ceu[data-tempo=chuva] .veu { opacity: .5; background: linear-gradient(180deg, #4b5667, #6f7b8a); }
+.ceu[data-tempo=tempestade] .veu { opacity: .6; background: linear-gradient(180deg, #333b49, #4f5867); }
+.ceu[data-fase=noite][data-tempo] .veu { background: #141a30; }
+.ceu[data-fase=noite][data-tempo=limpo] .veu { opacity: 0; }
+
+/* Luz do sol entrando pela borda: brilho + raios girando devagar (o sol não aparece) */
+.ceu .luz { width: 0; height: 0; }
+.ceu .luz .bloom { position: absolute; left: -380px; top: -380px; width: 760px; height: 760px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, .55) 0%, rgba(255, 255, 255, .3) 8%, rgba(255, 255, 255, .12) 20%, transparent 42%); }
+.ceu .luz .raios { position: absolute; left: -520px; top: -520px; width: 1040px; height: 1040px; border-radius: 50%; opacity: .4;
+  background: repeating-conic-gradient(from 8deg, rgba(255, 255, 255, .14) 0deg 3deg, transparent 3deg 14deg, rgba(255, 255, 255, .07) 14deg 17deg, transparent 17deg 30deg);
+  -webkit-mask-image: radial-gradient(circle, #000 4%, rgba(0, 0, 0, .4) 22%, transparent 50%); mask-image: radial-gradient(circle, #000 4%, rgba(0, 0, 0, .4) 22%, transparent 50%);
+  filter: blur(7px); }
+.ceu[data-fase=amanhecer] .luz .bloom, .ceu[data-fase=tarde] .luz .bloom { background: radial-gradient(circle, rgba(255, 252, 246, .5) 0%, rgba(255, 248, 238, .26) 9%, rgba(255, 244, 232, .1) 22%, transparent 42%); }
+.ceu .luz.fraca { opacity: .3; }
+.ceu .brilho-por { left: -30%; right: -30%; bottom: -200px; height: 480px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 214, 190, .35), rgba(255, 190, 170, .12) 55%, transparent); }
+
+/* Estrelas finas e piscando */
+.ceu .estrelas, .ceu .estrelas2 { top: 0; left: 0; width: 1px; height: 1px; border-radius: 50%; }
+.ceu .estrelas, .ceu .estrelas2 { opacity: .55; }
+
+/* Nuvens: textura desenhada que desliza devagar e sem emenda */
+.ceu .nuvens { left: 0; top: 0; width: 200%; height: 78%; opacity: .45; }
+.ceu .nuvens canvas { width: 100%; height: 100%; display: block; filter: blur(2.5px); }
+.ceu .nuvens canvas.fiapos { height: 60%; transform: skewY(-9deg) translateY(30px); opacity: .7; filter: blur(2.5px); }
+.ceu[data-tempo=nublado] .nuvens, .ceu[data-tempo=chuva] .nuvens, .ceu[data-tempo=tempestade] .nuvens { height: 100%; opacity: .5; }
+.ceu[data-fase=noite] .nuvens { opacity: .22; }
+
+/* Chuva, relâmpago e neblina */
+.ceu .gota { top: -40px; width: 1.2px; background: linear-gradient(180deg, transparent, rgba(225, 232, 245, .45)); transform: rotate(8deg); animation: cair linear infinite; animation-duration: 1.4s !important; }
+@keyframes cair { to { transform: translate(-130px, 960px) rotate(8deg); } }
+.ceu .raio { display: none; }
+.ceu .nevoa { left: -40%; width: 180%; height: 160px; border-radius: 50%; background: rgba(240, 243, 246, .3); filter: blur(30px); }
+
+/* Início sobre o céu: textos brancos e listas de vidro, como os blocos do Tempo */
+html.com-ceu .fade { display: none; }
+html.com-ceu .topo .nome, html.com-ceu .heroi .lt { color: #fff; }
+html.com-ceu .heroi .sub { color: rgba(255, 255, 255, .88); }
+html.com-ceu .heroi .lt, html.com-ceu .heroi .sub, html.com-ceu .topo .nome { text-shadow: 0 1px 14px rgba(0, 20, 60, .25); }
+html.com-ceu .dias-btn { background: rgba(255, 255, 255, .2); color: rgba(255, 255, 255, .95); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+html.com-ceu .mbarras i { background: rgba(255, 255, 255, .3); }
+html.com-ceu .mbarras b { background: #fff; }
+.topo .nome, .heroi .lt, .heroi .sub, .dias-btn, .mbarras i, .st { transition: color .6s, background-color .6s; }
+
+/* Barra de baixo: sólida o bastante para o texto de trás não aparecer */
+.dock .glass { background: linear-gradient(180deg, rgba(255, 255, 255, .96), rgba(250, 250, 252, .92)); backdrop-filter: blur(30px) saturate(180%); -webkit-backdrop-filter: blur(30px) saturate(180%); }

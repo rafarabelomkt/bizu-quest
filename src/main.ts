@@ -1,6 +1,6 @@
 import './style.css';
 import { QUESTOES, QUESTAO, MATERIA, MATERIAS, fonteTexto, type Questao, type MateriaId } from './content';
-import { db, kvGet, kvSet, exportar, importar, diaLocal, somaDias, diaParaData, type Marca, type Tentativa } from './db';
+import { db, kvGet, kvSet, exportar, importar, diaLocal, somaDias, diaParaData, type Marca, type Tentativa, limparTesteSeVirou } from './db';
 import {
   hoje, montarRonda, registrarResposta, marcarDepois, questaoAquecimento, painel, sequencia, diaDe,
   modoDiaRuim, modoFolga, voltarNormal, jogarPraFrente, falhouDoisDias, registrarRelato, atualizarProntidaoHoje,
@@ -11,6 +11,7 @@ import { frasesFimDeRonda, type ResultadoRonda } from './frases';
 import { ic } from './icones';
 import { rosca, legenda, colunas, linha, minilinha, COR, type Fatia, type DiaCol } from './graficos';
 import { nuvemLigada, ultimoBackupNuvem, ligarNuvem, desligarNuvem, salvarNaNuvem, restaurarDaNuvem, aparelhoVazio } from './nuvem';
+import { montarCeu } from './ceu';
 import { BARALHOS, paraHoje, responderCartao, resumo, jaViu, type Baralho, type Cartao } from './cartoes';
 
 const app = document.getElementById('app')!;
@@ -62,6 +63,7 @@ let emRonda = false;
 
 function tela(conteudo: HTMLElement, aba?: Aba) {
   document.querySelectorAll('.shbg').forEach((x) => x.remove());
+  document.documentElement.classList.remove('com-ceu');
   app.innerHTML = '';
   app.append(conteudo);
   abaAtual = aba ?? 'sub';
@@ -182,7 +184,8 @@ async function telaInicio() {
   const plantao = await aplicarSemana();
   const hj = await hoje();
   const c = h('div', 'pg');
-  const hora = new Date().getHours();
+  const horaTeste = new URLSearchParams(location.search).get('hora');
+  const hora = horaTeste ? Number(horaTeste) : new Date().getHours();
   const saud = hora < 12 ? 'Bom dia' : hora < 18 ? 'Boa tarde' : 'Boa noite';
   const total = Math.max(1, Math.ceil(hj.alvo / 5));
   const feitas = Math.min(total, Math.floor(hj.feitas / 5));
@@ -262,6 +265,12 @@ async function telaInicio() {
   }
 
   tela(c, 'inicio');
+  montarCeu().then((ceu) => {
+    if (!app.contains(c)) return;
+    app.querySelector('.ceu')?.remove();
+    app.prepend(ceu);
+    document.documentElement.classList.add('com-ceu');
+  });
   setTimeout(() => c.querySelectorAll('.mbarras b').forEach((b, i) => { if (i < feitas) setTimeout(() => b.classList.add('ok'), i * 140); }), 300);
 }
 
@@ -1247,11 +1256,18 @@ async function iniciar() {
       if (abaAtual === 'inicio' && !emRonda) location.reload();
     });
   }
-  abertura();
+  await limparTesteSeVirou();
+  // App aberto virando a meia-noite: apaga o teste e recomeça limpo.
+  setInterval(async () => { if (!emRonda && await limparTesteSeVirou()) location.reload(); }, 60000);
+  const prm = new URLSearchParams(location.search);
+  if (!prm.has('sem')) abertura();
   await telaInicio();
+  const abaTeste = prm.get('aba');
+  if (abaTeste === 'evo' || abaTeste === 'tar') ir(abaTeste);
   salvarNaNuvem();
-  document.addEventListener('visibilitychange', () => {
+  document.addEventListener('visibilitychange', async () => {
     if (document.hidden) { salvarNaNuvem(); return; }
+    if (await limparTesteSeVirou()) { location.reload(); return; }
     if (!document.hidden && abaAtual === 'inicio' && !emRonda && document.querySelector('.topo') && !document.querySelector('.shbg')) telaInicio();
   });
 }

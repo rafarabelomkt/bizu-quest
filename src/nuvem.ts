@@ -1,6 +1,6 @@
 // Backup automático: guarda o progresso num gist SECRETO do GitHub da própria pessoa.
 // A chave fica só neste aparelho (localStorage), fora do backup, com permissão apenas de "gist".
-import { db, exportar, importar } from './db';
+import { db, exportar, importar, emTeste } from './db';
 
 const API = 'https://api.github.com';
 const DESCRICAO = 'Bizu Quest · backup automático (não apagar)';
@@ -72,7 +72,7 @@ export function desligarNuvem() {
 let enviando: Promise<void> | null = null;
 /** Envia o progresso. Silencioso: se estiver sem internet, tenta na próxima vez. */
 export function salvarNaNuvem(forcar = false): Promise<void> {
-  if (!nuvemLigada() || !navigator.onLine) return Promise.resolve();
+  if (!nuvemLigada() || !navigator.onLine || emTeste()) return Promise.resolve(); // teste de hoje não vai pra nuvem
   const ult = Number(localStorage.getItem(K_ULTIMO) ? Date.parse(localStorage.getItem(K_ULTIMO)!) : 0);
   if (!forcar && Date.now() - ult < INTERVALO) return Promise.resolve();
   if (enviando) return enviando;

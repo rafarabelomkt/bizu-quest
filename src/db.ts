@@ -100,3 +100,17 @@ export async function importar(json: string): Promise<void> {
     await db.kv.bulkPut(d.kv || []);
   });
 }
+
+// ── Dia de teste ──
+// Tudo o que for feito antes deste dia é teste: na primeira abertura a partir dele,
+// o progresso é apagado uma vez só. O backup na nuvem também só começa neste dia.
+export const COMECA_DE_VERDADE = '2026-12-21';
+const K_LIMPO = 'bizu.teste-limpo';
+export const emTeste = () => diaLocal() < COMECA_DE_VERDADE;
+/** Apaga o teste se o dia já virou. Devolve true se apagou. */
+export async function limparTesteSeVirou(): Promise<boolean> {
+  if (emTeste() || localStorage.getItem(K_LIMPO)) return false;
+  await Promise.all([db.tentativas, db.cartoes, db.contas, db.dias, db.kv, db.redacoes].map((t) => t.clear()));
+  localStorage.setItem(K_LIMPO, '1');
+  return true;
+}
