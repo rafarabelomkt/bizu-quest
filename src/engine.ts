@@ -273,6 +273,8 @@ export async function montarRonda(tipo: TipoRonda, n = 5, so?: MateriaId): Promi
 
   // 0) Socorro: perguntas didáticas do que você disse não saber, misturadas aqui (até 2 por missão).
   const travadas = new Set((await socorros()).map((s) => s.qid)); // a original só volta depois da trilha
+  // Questão que acabou de aparecer como ensino (com a regra antes) descansa 3 dias antes de vir como nova.
+  for (const t of await db.tentativas.where('at').above(+agora - 3 * 86400000).toArray()) if (t.qid.startsWith('soc-b-')) travadas.add(t.qid.slice(6));
   for (const s of await doSocorro(2, so)) { escolhidas.push(s); usadas.add(s.q.id); }
 
   // 1) Revisões vencidas: primeiro o que você errou com certeza, depois o mais atrasado.
@@ -353,12 +355,13 @@ async function errosConsecutivos(): Promise<number> {
 
 /** Aquecimento "fácil-difícil": 1 questão um pouco acima do seu nível, na matéria em que você vai melhor. */
 export async function questaoAquecimento(excluir: Set<string>): Promise<Questao | null> {
+  const travadas = new Set((await socorros()).map((s) => s.qid));
   const nv = await niveis();
   const cartoes = new Map((await db.cartoes.toArray()).map((c) => [c.qid, c]));
   const fortes = MATERIAS.map((m) => ({ m: m.id, n: nv[m.id] ?? nivelPadrao })).sort((a, b) => b.n - a.n);
   for (const { m, n } of fortes) {
     const alvo = Math.min(3, n + 0.5);
-    const pool = QUESTOES.filter((q) => q.materia === m && !excluir.has(q.id) && !cartoes.has(q.id) && !q.texto);
+    const pool = QUESTOES.filter((q) => q.materia === m && !excluir.has(q.id) && !cartoes.has(q.id) && !travadas.has(q.id) && !q.texto);
     if (pool.length) return embaralhar(pool).sort((a, b) => Math.abs(a.dificuldade - alvo) - Math.abs(b.dificuldade - alvo))[0];
   }
   return null;
