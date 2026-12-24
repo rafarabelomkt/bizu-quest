@@ -57,4 +57,25 @@ for (const file of files) {
   }
 }
 console.log(`\n${files.length} arquivo(s), ${total} questões, ${errors} erro(s), ${warnings} aviso(s).`);
+
+// Perguntas do socorro (content/socorro/*.txt): @ref|título, > ponto da aula, ? pergunta | certa | errada | errada | errada | porquê
+const socDir = join(root, 'content', 'socorro');
+let soc = 0;
+for (const f of readdirSync(socDir).filter((x) => x.endsWith('.txt'))) {
+  let chave = '';
+  readFileSync(join(socDir, f), 'utf8').split('\n').forEach((l, i) => {
+    const onde = `linha ${i + 1}`;
+    if (!l.trim()) return;
+    if (l[0] === '@') { chave = l.slice(1).split('|')[0].trim(); if (chave.startsWith('=') ? !ids.has(chave.slice(1)) : !/^[a-z_]+(\.\d+)+$/.test(chave)) err(f, onde, `chave desconhecida: ${chave}`); }
+    else if (l[0] === '>') { if (!chave) err(f, onde, 'ponto sem @assunto antes'); }
+    else if (l[0] === '?') {
+      soc++;
+      const p = l.slice(1).split(' | ').map((x) => x.trim());
+      if (!chave) err(f, onde, 'pergunta sem @assunto antes');
+      if (p.length !== 6 || p.some((x) => !x)) err(f, onde, 'precisa de 6 campos separados por " | "');
+      else if (new Set(p.slice(1, 5)).size !== 4) err(f, onde, 'alternativas repetidas');
+    } else err(f, onde, 'linha precisa começar com @, > ou ?');
+  });
+}
+console.log(`${soc} perguntas do socorro.`);
 process.exit(errors ? 1 : 0);

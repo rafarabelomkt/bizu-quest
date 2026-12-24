@@ -22,6 +22,7 @@ export interface Questao {
   correta: number;
   logica: { regra: string; raciocinio: string; pegadinha: string; maisDetalhes?: string; base?: string };
   dificuldade: 1 | 2 | 3;
+  saiba?: string; // só nas perguntas do socorro: o que precisa saber antes de responder
 }
 export interface Materia { id: MateriaId; nome: string; curto: string; naProva: number; cor: string }
 

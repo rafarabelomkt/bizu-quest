@@ -3,6 +3,8 @@ import { fsrs, createEmptyCard, Rating, type Grade, type Card } from 'ts-fsrs';
 import { db, kvGet, kvSet, diaLocal, somaDias, diffDias, diaParaData, type Marca, type Tentativa, type CartaoFsrs, type Dia } from './db';
 import { QUESTOES, QUESTAO, MATERIAS, MATERIA, TOPICOS_PRINCIPAIS, topoRef, type Questao, type MateriaId } from './content';
 
+import { doSocorro, registrarSocorro, socorros, ehDidatica } from './socorro';
+
 export const DATA_PROVA = '2027-04-25';
 export const RETA_FINAL = '2027-04-18'; // última semana: carga cai, só revisão
 export const MINIMO_DIA_BOM = 10;       // 2 rondas mantêm a sequência ("dia ruim")
@@ -147,19 +149,20 @@ export async function registrarRelato(texto: string): Promise<void> {
 
 type Niveis = Partial<Record<MateriaId, number>>;
 export async function niveis(): Promise<Niveis> { return kvGet<Niveis>('niveis', {}); }
-const nivelPadrao = 1.6;
+const nivelPadrao = 2.1;
+const NIVEL_MIN = 1.5;
 
 /**
- * Regra dos 85%: sobe devagar quando acerta e desce mais quando erra.
- * Equilíbrio: 0,05 × acertos = 0,28 × erros  →  ~85% de acerto.
+ * Sobe devagar quando acerta e desce mais quando erra.
+ * Equilíbrio: 0,05 × acertos = 0,2 × erros  →  ~80% de acerto. Nunca desce de 1,5: quem ensina do zero é o socorro.
  */
 async function ajustarNivel(m: MateriaId, acertou: boolean, marca: Marca, rapido: boolean) {
   const n = await niveis();
-  let v = n[m] ?? nivelPadrao;
+  let v = Math.max(NIVEL_MIN, n[m] ?? nivelPadrao);
   if (acertou && marca !== 'chutei') v += rapido ? 0.07 : 0.04;
   else if (acertou) v -= 0.05;
-  else v -= 0.28;
-  n[m] = Math.max(1, Math.min(3, v));
+  else v -= 0.2;
+  n[m] = Math.max(NIVEL_MIN, Math.min(3, v));
   await kvSet('niveis', n);
 }
 
@@ -180,7 +183,8 @@ export async function registrarResposta(r: Resposta): Promise<number> {
   });
   await atualizarCartao(r.q.id, acertou, r.marca, r.ms);
   const rapido = r.ms < tempoEsperado(r.q) * 0.6;
-  await ajustarNivel(r.q.materia, acertou, r.marca, rapido);
+  if (!ehDidatica(r.q.id)) await ajustarNivel(r.q.materia, acertou, r.marca, rapido);
+  await registrarSocorro(r.q.id, r.tipo, acertou);
   await contarFeita(true);
   return id;
 }
@@ -199,6 +203,7 @@ function tempoEsperado(q: Questao): number {
 }
 
 async function atualizarCartao(qid: string, acertou: boolean, marca: Marca, ms: number, refazer = false) {
+  if (ehDidatica(qid)) return; // a trilha do socorro tem controle próprio
   const now = new Date();
   const existente = await db.cartoes.get(qid);
   let base: Card = existente?.card ?? createEmptyCard<Card>(now);
@@ -225,7 +230,7 @@ async function atualizarCartao(qid: string, acertou: boolean, marca: Marca, ms: 
 // ───────────────────────── Escolha das questões ─────────────────────────
 
 export type TipoRonda = 'normal' | 'erros';
-export interface ItemRonda { q: Questao; tipo: Tentativa['tipo'] }
+export interface ItemRonda { q: Questao; tipo: Tentativa['tipo']; rotulo?: string }
 
 function embaralhar<T>(a: T[]): T[] {
   const b = a.slice();
@@ -261,16 +266,20 @@ export async function montarRonda(tipo: TipoRonda, n = 5, so?: MateriaId): Promi
     return erros.slice(0, n).map((c) => ({ q: QUESTAO.get(c.qid)!, tipo: 'erros' as const }));
   }
 
-  const hora = agora.getHours();
-  const noite = hora >= 21 || hora < 5;
   const reta = diaLocal(agora) >= RETA_FINAL;
 
+  // 0) Socorro: perguntas didáticas do que você disse não saber, misturadas aqui (até 2 por missão).
+  const travadas = new Set((await socorros()).map((s) => s.qid)); // a original só volta depois da trilha
+  for (const s of await doSocorro(2, so)) { escolhidas.push(s); usadas.add(s.q.id); }
+
   // 1) Revisões vencidas: primeiro o que você errou com certeza, depois o mais atrasado.
-  const vencidas = cartoes.filter((c) => +new Date(c.card.due) <= +agora && QUESTAO.has(c.qid))
+  // Uma questão nunca volta antes de 3 dias (fora do caderno de erros), para não ficar repetindo.
+  const descansou = (c: CartaoFsrs) => !c.card.last_review || +agora - +new Date(c.card.last_review) > 3 * 86400000;
+  const vencidas = cartoes.filter((c) => +new Date(c.card.due) <= +agora && QUESTAO.has(c.qid) && !travadas.has(c.qid) && !usadas.has(c.qid) && (reta || descansou(c)))
     .map((c) => ({ c, prio: (c.ultimaMarca === 'certeza' && !c.ultimoAcerto ? 3 : !c.ultimoAcerto ? 2 : 1) + (+agora - +new Date(c.card.due)) / 86400000 / 7 }))
     .sort((a, b) => b.prio - a.prio);
-  const novasDisponiveis = QUESTOES.filter((q) => !cartaoDe.has(q.id) && (!so || q.materia === so));
-  const maxRev = noite || reta || novasDisponiveis.length === 0 ? n : vencidas.length > 40 ? 3 : 2;
+  const novasDisponiveis = QUESTOES.filter((q) => !cartaoDe.has(q.id) && !travadas.has(q.id) && !usadas.has(q.id) && (!so || q.materia === so));
+  const maxRev = reta || novasDisponiveis.length === 0 ? n - escolhidas.length : vencidas.length > 25 ? 2 : 1;
   for (const { c } of vencidas.slice(0, maxRev)) {
     escolhidas.push({ q: QUESTAO.get(c.qid)!, tipo: 'revisao' });
     usadas.add(c.qid);
@@ -295,11 +304,11 @@ export async function montarRonda(tipo: TipoRonda, n = 5, so?: MateriaId): Promi
       if (!candidatas.length) break;
       const m = candidatas.map((mm) => ({ mm, def: w[mm.id] - (cont[mm.id] || 0) / total + Math.random() * 0.02 }))
         .sort((a, b) => b.def - a.def)[0].mm;
-      const nivel = errosSeguidos >= 3 ? 1 : nv[m.id] ?? nivelPadrao;
+      const nivel = errosSeguidos >= 4 ? NIVEL_MIN : Math.max(NIVEL_MIN, nv[m.id] ?? nivelPadrao);
       const pool = novasDisponiveis.filter((q) => q.materia === m.id && !usadas.has(q.id));
+      const nota = (x: Questao) => Math.min(4, topicoVisto[topoRef(x.editalRef)] || 0) * 0.4 + Math.abs(x.dificuldade - nivel);
       const q = embaralhar(pool).sort((a, b) =>
-        (topicoVisto[topoRef(a.editalRef)] || 0) - (topicoVisto[topoRef(b.editalRef)] || 0) ||
-        Math.abs(a.dificuldade - nivel) - Math.abs(b.dificuldade - nivel))[0];
+        nota(a) - nota(b))[0];
       // Questões do mesmo texto de Português entram juntas (até 2), para não reler o texto à toa.
       escolhidas.push({ q, tipo: 'nova' });
       usadas.add(q.id);
@@ -311,7 +320,7 @@ export async function montarRonda(tipo: TipoRonda, n = 5, so?: MateriaId): Promi
 
   // 3) Nada vencido e nada novo? Revisão antecipada do que está mais perto de ser esquecido.
   if (escolhidas.length < n) {
-    const extra = cartoes.filter((c) => !usadas.has(c.qid) && QUESTAO.has(c.qid))
+    const extra = cartoes.filter((c) => !usadas.has(c.qid) && !travadas.has(c.qid) && QUESTAO.has(c.qid))
       .map((c) => ({ c, r: scheduler.get_retrievability(c.card, agora, false) as number }))
       .sort((a, b) => a.r - b.r);
     for (const { c } of extra.slice(0, n - escolhidas.length)) escolhidas.push({ q: QUESTAO.get(c.qid)!, tipo: 'revisao' });
@@ -363,7 +372,7 @@ export interface Painel {
 }
 
 export async function painel(): Promise<Painel> {
-  const ts = await db.tentativas.toArray();
+  const ts = (await db.tentativas.toArray()).filter((t) => t.tipo !== 'socorro'); // didáticas não inflam a nota
   const porMateria: StatMateria[] = [];
   const acertosPorTopicoDia = new Map<string, Set<string>>();
   for (const t of ts) {

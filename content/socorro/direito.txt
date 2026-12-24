@@ -1,0 +1,523 @@
+@administrativo.1|Estado, governo e administração
+> Estado é o "dono da casa": tem povo, território e poder próprio. O Tocantins faz parte dele.
+> Governo é quem manda agora e escolhe o rumo. Muda a cada eleição.
+> Administração pública é quem executa: servidores, delegacias, escolas. Troca o governo, ela continua trabalhando.
+? Quem escolhe as prioridades do estado depois de eleito? | Governo | Administração pública | Território | Servidor concursado | Governo decide o rumo. A administração executa.
+? A delegacia que atende a população todo dia faz parte de quê? | Administração pública | Governo eleito | Poder Legislativo | Território | Ela executa o serviço, seja qual for o governo.
+? São elementos do Estado: | povo, território e governo soberano | prefeito, vereador e juiz | leis, multas e impostos | polícia, escola e hospital | Sem povo, território e governo soberano não há Estado.
+? O estado cria uma autarquia para cuidar do trânsito. Isso é: | descentralização | desconcentração | privatização | delegação de lei | Nasceu outra pessoa jurídica: descentralizou.
+? A secretaria se divide em departamentos. Isso é: | desconcentração | descentralização | concessão | extinção | Continua a mesma pessoa, só repartida por dentro.
+@administrativo.2|O que é Direito Administrativo
+> É o ramo do Direito que cuida da administração pública: servidores, atos, contratos e serviços.
+> Ele nasce de algumas fontes. A principal é a lei.
+> Também ajudam a jurisprudência (decisões dos tribunais), a doutrina (livros) e os costumes.
+? Qual é a principal fonte do Direito Administrativo? | A lei | O costume | A opinião do chefe | O contrato | A administração só faz o que a lei permite. Por isso a lei vem primeiro.
+? Jurisprudência é: | o conjunto de decisões dos tribunais no mesmo sentido | o livro de um professor | uma lei nova | o hábito dos servidores | Juris = decisões repetidas dos tribunais. Livro é doutrina.
+? O costume pode contrariar a lei? | Não | Sim, sempre | Sim, se for antigo | Só no município | O costume ajuda onde a lei cala, mas não passa por cima dela.
+? A opinião dos estudiosos do Direito se chama: | doutrina | jurisprudência | súmula | costume | Doutrina é livro; jurisprudência é tribunal.
+? Súmula vinculante obriga: | juízes e administração pública | só o STF | só os advogados | ninguém | Vinculante quer dizer que todos eles têm que seguir.
+@administrativo.3|Ato administrativo
+> Ato administrativo é a administração falando oficialmente: uma multa, uma nomeação, uma licença.
+> Todo ato tem 5 peças: COmpetência, FInalidade, FOrma, Motivo e OBjeto. Macete: COFIFOMOB.
+> Ato ILEGAL se anula. Ato legal, mas que deixou de ser bom, se revoga.
+? Um guarda aplica uma multa. Isso é: | um ato administrativo | uma lei | uma sentença | um contrato | É a administração decidindo um caso, com força sobre o particular.
+? O ato tem um defeito de legalidade. A administração deve: | anular | revogar | premiar | ignorar | Ilegal = anula. Inconveniente = revoga.
+? O ato é legal, mas deixou de ser útil. A administração pode: | revogar | anular | pedir ao juiz que condene | transformar em lei | Revogar é por conveniência. Só a própria administração revoga.
+@administrativo.4|Poderes da administração
+> Para trabalhar, a administração tem poderes. Hierárquico: chefe dá ordem e fiscaliza quem está abaixo.
+> Disciplinar: punir servidor ou quem tem contrato com ela. Regulamentar: detalhar a lei por decreto.
+> Poder de polícia: limitar o particular pelo bem de todos, como interditar um bar perigoso.
+? A vigilância fecha um restaurante sujo. Que poder é esse? | De polícia | Disciplinar | Hierárquico | Regulamentar | Limitou um particular pelo bem de todos: poder de polícia.
+? O servidor leva suspensão por faltar sem motivo. Que poder é esse? | Disciplinar | De polícia | Regulamentar | Legislativo | Punir quem é "de dentro" é poder disciplinar.
+? O governador faz um decreto que detalha uma lei. Que poder é esse? | Regulamentar | Disciplinar | Hierárquico | De polícia | Regulamentar = explicar como cumprir a lei, sem criar obrigação nova.
+@administrativo.4.2|Uso e abuso do poder
+> Abuso de poder tem duas formas. Excesso: o agente vai além do que podia.
+> Desvio: o agente podia fazer, mas fez com a intenção errada.
+> Exemplo de desvio: remover um servidor só por vingança.
+? O chefe remove um servidor por vingança. Isso é: | desvio de poder | excesso de poder | poder disciplinar | ato perfeito | Ele podia remover, mas a finalidade foi errada: desvio.
+? O fiscal que só podia multar decide demolir a loja. Isso é: | excesso de poder | desvio de poder | poder hierárquico | autotutela | Foi além da competência: excesso.
+@administrativo.5|Princípios da administração
+> O art. 37 da Constituição traz o LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência.
+> A base de tudo são dois pilares: o interesse público vale mais que o particular, e o servidor não é dono do que é público.
+> Há também princípios que não estão no LIMPE, como razoabilidade e autotutela.
+? O prefeito coloca o próprio nome na placa da obra. Que princípio ele fere? | Impessoalidade | Eficiência | Publicidade | Continuidade | A obra é do município, não da pessoa.
+? "O servidor só faz o que a lei permite." Isso é: | legalidade | moralidade | eficiência | publicidade | Particular faz o que a lei não proíbe. Servidor, só o que ela permite.
+? A administração corrige o próprio ato errado sem ir ao juiz. Isso é: | autotutela | impessoalidade | publicidade | especialidade | É a Súmula 473 do STF: ela mesma anula ou revoga.
+@administrativo.6|Responsabilidade civil do Estado
+> Se um agente público, trabalhando, causa dano a alguém, o Estado paga.
+> A vítima não precisa provar culpa. Basta provar o que aconteceu, o dano e a ligação entre os dois. Isso é responsabilidade objetiva.
+> Depois, o Estado cobra do servidor, mas aí precisa provar dolo ou culpa. É a ação de regresso.
+? A viatura bate no carro de um morador. A vítima cobra de quem? | Do Estado | Do policial, direto | Da seguradora do policial | De ninguém | O STF diz: a ação é contra o Estado.
+? Na responsabilidade objetiva, a vítima precisa provar culpa? | Não | Sim, sempre | Só se for rico | Só no crime | Basta fato, dano e nexo.
+? Para cobrar do servidor depois, o Estado precisa provar: | dolo ou culpa | só o dano | nada | que ele é efetivo | No regresso a responsabilidade é subjetiva.
+@administrativo.7|Serviços públicos
+> Serviço público é o que o Estado garante a todos: água, transporte, segurança.
+> Ele pode fazer sozinho ou passar para uma empresa, por concessão ou permissão.
+> Não pode parar: é o princípio da continuidade. Mas pode cortar por falta de pagamento, com aviso prévio.
+? Rodovia com pedágio cuidada por empresa é exemplo de: | concessão | desapropriação | multa | nomeação | O serviço continua público, e a empresa executa.
+? O princípio que diz que o serviço não pode parar é: | continuidade | hierarquia | tipicidade | anterioridade | Continuidade = continua funcionando.
+? A tarifa barata para todos poderem usar segue o princípio da: | modicidade | continuidade | impessoalidade | autotutela | Módico quer dizer preço acessível.
+? Na concessão, quem continua dono do serviço? | O Estado | A empresa | O usuário | O banco | O Estado passa só a execução, não a titularidade.
+? O serviço pode ser cortado por falta de pagamento? | Sim, com aviso prévio, em regra | Nunca | Sim, sem aviso | Só com ordem do juiz | A lei permite, desde que avise antes e respeite o interesse coletivo.
+@administrativo.8|Organização administrativa
+> Desconcentrar é dividir por dentro: criar secretarias e delegacias. A pessoa jurídica é a mesma.
+> Descentralizar é passar para outra pessoa: uma autarquia, como o INSS.
+> Administração direta: União, estados, DF e municípios. Indireta: autarquias, fundações, empresas públicas e sociedades de economia mista.
+? O estado cria uma nova delegacia. Isso é: | desconcentração | descentralização | privatização | concessão | Dividiu por dentro: órgão novo, mesma pessoa.
+? O INSS é uma: | autarquia, da administração indireta | secretaria, da administração direta | empresa privada | ONG | Tem personalidade própria: é indireta.
+? Um órgão, como uma delegacia, tem personalidade jurídica própria? | Não | Sim | Só se for grande | Só na capital | Órgão é parte do corpo. Quem responde é o Estado.
+@administrativo.9|Controle da administração
+> Alguém precisa fiscalizar o poder público. Pode ser ela mesma, o Judiciário ou o Legislativo.
+> Ela mesma pode anular e revogar. O juiz só anula o que é ilegal, não troca a escolha do administrador.
+> O Legislativo fiscaliza o dinheiro com a ajuda do Tribunal de Contas.
+? O juiz pode revogar um ato só porque achou inconveniente? | Não | Sim | Só no TO | Só com multa | O juiz olha a legalidade. Conveniência é da administração.
+? Quem ajuda o Congresso a fiscalizar o dinheiro público? | O Tribunal de Contas da União | O STF | A Polícia Federal | O Banco Central | O TCU auxilia no controle externo.
+@administrativo.9.4|Improbidade administrativa
+> Improbidade é desonestidade de quem lida com o que é público. A lei é a 8.429/1992.
+> São três tipos: enriquecer ilicitamente, causar prejuízo ao erário e ferir princípios.
+> Desde 2021 só existe com dolo, isto é, de propósito. Descuido não é improbidade.
+? O servidor erra uma conta por descuido e causa prejuízo. É improbidade? | Não, porque faltou dolo | Sim, sempre | Sim, se for concursado | Só se for reincidente | Hoje improbidade exige intenção.
+? Receber propina para liberar uma obra é improbidade que: | gera enriquecimento ilícito | só fere princípio | não existe mais | é crime de trânsito | Ele ganhou vantagem indevida: é o tipo mais grave.
+@administrativo.10|Processo administrativo
+> É o caminho que a administração segue para decidir. A lei federal é a 9.784/1999.
+> A pessoa tem direito de saber, se defender e recorrer.
+> A administração tem 5 anos para anular um ato que beneficiou alguém de boa-fé.
+? Qual o prazo para anular ato favorável a quem está de boa-fé? | 5 anos | 1 ano | 10 anos | 30 dias | Depois de 5 anos, a situação fica como está.
+? Pode ser delegado a outra pessoa: | assinar um documento de rotina | decidir recurso administrativo | editar ato normativo | matéria de competência exclusiva | Não se delega o CE-NO-RA: competência exclusiva, normas e recursos.
+? Pode ser delegada a decisão de recurso administrativo? | Não | Sim, sempre | Sim, por telefone | Só ao estagiário | Não se delega: ato normativo, recurso e matéria exclusiva.
+? Quem trabalhou como perito no caso pode decidir o processo? | Não, está impedido | Sim | Sim, se quiser | Só com testemunha | Quem já participou não é neutro.
+? O processo administrativo pode começar: | a pedido ou por iniciativa da administração | só a pedido | só por ordem judicial | só por lei | A administração não precisa esperar alguém pedir.
+@administrativo.11|Licitações
+> Licitação é a disputa para vender ou prestar serviço ao governo. A lei é a 14.133/2021.
+> As modalidades são cinco: pregão, concorrência, concurso, leilão e diálogo competitivo.
+> Às vezes não há disputa. Inexigível: é impossível competir. Dispensável: até dava, mas a lei libera.
+? O governo quer contratar um cantor famoso específico. Isso é caso de: | inexigibilidade | pregão | leilão | concurso | Só existe um. Não há com quem competir.
+? Para comprar bens e serviços comuns, usa-se: | pregão | leilão | concurso | diálogo competitivo | Pregão é para o que é comum, de prateleira.
+? Leilão serve para o governo: | vender bens | comprar canetas | contratar servidor | fazer obra | No leilão ele vende a quem paga mais.
+? Dá para ter concorrência, mas a lei permite não licitar. É: | dispensa | inexigibilidade | leilão | pregão | Dispensa: daria, mas não precisa. Inexigível: nem dá.
+? Uma enchente destruiu a ponte e a obra é urgente. É caso de: | dispensa por emergência | inexigibilidade | leilão | concurso | Há várias empresas, mas não há tempo.
+@administrativo.12|Agente público
+> Agente público é qualquer pessoa que exerce função pública, até sem salário, como o mesário.
+> Servidor ocupa cargo. Empregado público segue a CLT. Político é eleito ou nomeado para mandar.
+> A Constituição traz regras sobre mandato, reintegração e acúmulo de cargos.
+? O mesário da eleição é agente público? | Sim, enquanto exerce a função | Não, pois não recebe | Só se for concursado | Só no segundo turno | Exerceu função pública, é agente público.
+? O servidor demitido volta por decisão do juiz. Isso se chama: | reintegração | reversão | promoção | remoção | Demissão anulada = reintegração.
+@administrativo.13|Cargo, emprego e função
+> Cargo efetivo: entra por concurso e pode virar estável.
+> Cargo em comissão: livre nomeação e exoneração, para direção, chefia e assessoramento.
+> Função de confiança: também é de chefia, mas só para quem já é servidor efetivo.
+? Quem pode ter função de confiança? | Só servidor efetivo | Qualquer pessoa | Só parente | Só político | Função de confiança é para quem já é da casa.
+? Cargo em comissão pode ser ocupado por quem não fez concurso? | Sim | Não | Só com ordem do juiz | Só por 30 dias | É de livre nomeação, com um mínimo reservado a servidores de carreira.
+? Função de confiança serve para: | direção, chefia e assessoramento | qualquer trabalho | limpeza | substituir concurso | As duas, função e comissão, são só para essas atividades.
+? Quem ocupa emprego público segue, em regra: | a CLT | o estatuto dos servidores | nenhuma regra | o Código Penal | Cargo: estatuto. Emprego: CLT.
+? O cargo em comissão pode ser perdido: | a qualquer momento, sem processo | só por sentença | só após 3 anos | nunca | É de livre nomeação e livre exoneração.
+@constitucional.1|Constituição e princípios fundamentais
+> A Constituição é a lei maior. Todas as outras têm que caber dentro dela.
+> Fundamentos da República (art. 1º), SO-CI-DI-VA-PLU: SOberania, CIdadania, DIgnidade, VAlores do trabalho e PLUralismo político.
+> Objetivos (art. 3º) começam com verbo: construir, garantir, erradicar, promover.
+? Uma lei comum contraria a Constituição. O que vale? | A Constituição | A lei mais nova | A lei mais longa | As duas | Ela está no topo.
+? "Erradicar a pobreza" é: | objetivo da República | fundamento da República | princípio internacional | crime | Começa com verbo: é objetivo.
+? "Dignidade da pessoa humana" é: | fundamento da República | objetivo da República | cláusula de contrato | poder | Está no SO-CI-DI-VA-PLU.
+@constitucional.1.2|Poder constituinte
+> Originário: cria uma Constituição nova, do zero. Não tem limites jurídicos.
+> Derivado: mexe na que já existe, por emenda, e tem limites.
+> Decorrente: é o dos estados, que fazem suas próprias Constituições. Cláusula pétrea não pode ser abolida.
+? O Tocantins fez sua Constituição estadual usando o poder: | decorrente | originário | ilimitado | judiciário | Decorre da Constituição Federal.
+? Pode haver emenda para acabar com o voto secreto? | Não, é cláusula pétrea | Sim, com maioria simples | Sim, por decreto | Sim, por plebiscito | Voto direto, secreto, universal e periódico é cláusula pétrea.
+@constitucional.2|Eficácia das normas
+> Norma plena: já funciona toda, sem precisar de lei.
+> Norma contida: já funciona, mas uma lei pode diminuir. Exemplo: liberdade de profissão.
+> Norma limitada: só funciona direito depois que vier uma lei.
+? "É livre o exercício de profissão, atendidas as qualificações da lei." Essa norma é: | contida | limitada | programática | sem efeito | Já vale, mas a lei pode restringir, como o exame da OAB.
+? A norma que depende de lei para funcionar é: | limitada | plena | contida | absoluta | Limitada = está esperando a lei.
+? Norma que já vale por inteiro e a lei não pode reduzir: | plena | contida | limitada | programática | Plena: funciona sozinha, do jeito que está.
+? "O direito de greve do servidor será exercido nos termos de lei específica." Essa norma é: | limitada | plena | contida | sem valor | Ela espera a lei para funcionar por completo.
+? Falta a lei e o direito fica travado. O remédio é: | mandado de injunção | habeas corpus | habeas data | ação popular | Mandado de injunção é para falta de norma.
+@constitucional.3|Direitos e garantias fundamentais
+> O art. 5º é a lista das suas proteções contra o poder do Estado.
+> Casa é inviolável. Exceções a qualquer hora: flagrante, desastre ou socorro. Com ordem do juiz, só de dia.
+> Os remédios: habeas corpus (ir e vir), habeas data (seus dados), mandado de segurança (direito líquido e certo), injunção (falta de lei) e ação popular (cidadão contra ato lesivo).
+? Com mandado do juiz, a polícia entra na casa em que horário? | Durante o dia | A qualquer hora | Só de madrugada | Só aos domingos | Ordem judicial: de dia. Flagrante: qualquer hora.
+? Você quer corrigir um dado seu num banco público e negaram. Usa: | habeas data | habeas corpus | ação popular | mandado de injunção | Data = dados sobre você.
+? Alguém está preso ilegalmente. Usa: | habeas corpus | habeas data | ação popular | referendo | Corpus = corpo, liberdade de ir e vir.
+? Quem pode propor ação popular? | O cidadão, com título de eleitor | Só o promotor | Qualquer empresa | Só o delegado | Precisa ser cidadão, com direitos políticos.
+@constitucional.4|Organização do Estado
+> O Brasil é uma federação: União, estados, DF e municípios, todos autônomos.
+> Autônomo não é soberano. Soberana é só a República.
+> Cada um faz leis sobre certos assuntos. Direito Penal e Processual é só da União (art. 22).
+? O Tocantins pode criar um crime novo por lei estadual? | Não, é da União | Sim | Só para trânsito | Só com plebiscito | Direito Penal é competência privativa da União.
+? Os municípios são: | autônomos | soberanos | parte do Judiciário | territórios | Têm autonomia, não soberania.
+? Competência privativa da União pode ser delegada aos estados? | Sim, por lei complementar | Não, nunca | Sim, por decreto | Sim, por acordo verbal | Privativa pode ser delegada; exclusiva, não.
+? Na competência concorrente, a União faz: | as normas gerais | todas as normas | só os decretos | nada | A União dá a regra geral, e o estado completa.
+@constitucional.5|Servidores na Constituição
+> Concurso vale até 2 anos e pode ser prorrogado 1 vez, por igual período.
+> Estabilidade vem com 3 anos de exercício e avaliação aprovada.
+> Regra: não acumular cargos. Exceções: 2 de professor; 1 de professor e 1 técnico ou científico; 2 da saúde.
+? Quanto tempo de exercício para a estabilidade? | 3 anos | 2 anos | 5 anos | 6 meses | Art. 41: três anos, mais avaliação.
+? Pode acumular dois cargos de professor? | Sim, se os horários combinarem | Não | Só no mesmo colégio | Só sem salário | É uma das exceções.
+? Validade do concurso: | até 2 anos, prorrogável uma vez | 5 anos | 1 ano sem prorrogação | sem prazo | Pode ser 2 + 2.
+@constitucional.6|Poder Executivo
+> O Presidente é chefe de Estado (representa o país) e chefe de governo (administra). Isso é presidencialismo.
+> Durante o mandato, ele não responde por ato estranho à função.
+> Crime comum: a Câmara autoriza por 2/3 e o STF julga. Crime de responsabilidade: quem julga é o Senado.
+? Quem julga o Presidente por crime de responsabilidade? | O Senado | O STF | A Câmara | O TSE | A Câmara autoriza, o Senado julga.
+? No Brasil, chefe de Estado e chefe de governo são: | a mesma pessoa | pessoas diferentes | o rei e o ministro | juízes | É o presidencialismo.
+? Quem julga o Presidente por crime comum? | O STF | O Senado | A Câmara | O STJ | Comum: STF. Responsabilidade: Senado.
+? Antes de qualquer julgamento do Presidente, quem precisa autorizar? | A Câmara, por dois terços | O Senado, por maioria simples | O STF | O Ministério Público | A Câmara abre a porta; depois vai ao STF ou ao Senado.
+? O vice assume de vez quando a Presidência fica vaga. Isso é: | sucessão | substituição | delegação | intervenção | Substituir é por um tempo; suceder é definitivo.
+@constitucional.7|Poder Legislativo
+> O Congresso tem duas casas: Câmara (representa o povo) e Senado (representa os estados).
+> CPI investiga fato certo, por prazo certo, com pedido de 1/3 dos membros.
+> CPI pode quebrar sigilo bancário, mas não pode grampear telefone nem mandar prender, salvo flagrante.
+? A CPI pode ordenar interceptação telefônica? | Não, só o juiz | Sim | Só no Senado | Só à noite | Grampo é reserva do juiz.
+? Os senadores representam: | os estados e o DF | o povo | os partidos | os municípios | 3 por estado. O povo é na Câmara.
+? Os deputados federais representam: | o povo | os estados | os municípios | o Presidente | Câmara é povo; Senado é estado.
+? A CPI pode quebrar sigilo bancário? | Sim, com decisão fundamentada | Não, só o juiz | Sim, sem explicar | Só com ordem do Presidente | Sigilo bancário a CPI alcança; grampo, não.
+? A CPI pode condenar alguém? | Não, ela só investiga | Sim, a multa | Sim, a prisão | Sim, se houver confissão | No fim, ela manda as conclusões ao Ministério Público.
+@constitucional.8|Poder Judiciário
+> É quem julga os conflitos.
+> Garantias do juiz: vitaliciedade, inamovibilidade e irredutibilidade de subsídio.
+> Servem para ele julgar sem medo de ser punido por decidir.
+? Vitaliciedade no 1º grau vem após: | 2 anos de exercício | 3 anos | 5 anos | a posse | Juiz: 2 anos. Servidor estável: 3.
+? Inamovibilidade quer dizer que o juiz: | não é transferido contra a vontade, salvo interesse público | não pode viajar | não pode ser promovido | não tira férias | Protege contra transferência como castigo.
+? Qual garantia impede baixar o salário do juiz? | Irredutibilidade de subsídio | Vitaliciedade | Inamovibilidade | Imunidade | O nome entrega: não se reduz.
+? Quem dá a última palavra sobre a Constituição? | O STF | O STJ | O CNJ | O Congresso | STF guarda a Constituição; STJ cuida da lei federal.
+? O CNJ serve para: | fiscalizar a administração e os deveres dos juízes | julgar crimes | criar leis | rever sentenças | Ele controla o Judiciário por dentro, mas não muda decisão judicial.
+@constitucional.9|Funções essenciais à Justiça
+> Ministério Público: acusa, defende a sociedade e fiscaliza a polícia por fora (controle externo).
+> Advocacia Pública: defende o governo. Defensoria: defende quem não pode pagar.
+> Eles não são do Judiciário.
+? Quem defende quem não pode pagar advogado? | Defensoria Pública | Ministério Público | AGU | Tribunal de Contas | Defensoria = defesa dos necessitados.
+? Quem faz o controle externo da polícia? | Ministério Público | Defensoria | OAB | Corregedoria | Externo = de fora. A corregedoria é interna.
+? A AGU defende: | a União | o preso pobre | o município | o sindicato | É o "advogado" do governo federal.
+@constitucional.10|Segurança pública e defesa do Estado
+> Art. 144: segurança pública é dever do Estado e responsabilidade de todos.
+> Polícia Civil: dirigida por delegado de carreira, investiga crimes, menos os militares e os da União. Fica subordinada ao governador.
+> Em crise grave existem o estado de defesa e, mais pesado, o estado de sítio.
+? Quem dirige a Polícia Civil? | Delegado de carreira | Oficial da PM | Promotor | Juiz | Art. 144, § 4º.
+? Crime militar é investigado pela Polícia Civil? | Não | Sim | Só no interior | Só com vítima civil | É a exceção da regra.
+? Qual medida é mais grave? | Estado de sítio | Estado de defesa | Intervenção de trânsito | Toque de recolher | O sítio precisa de autorização prévia do Congresso.
+? Polícia Civil se subordina a quem? | Ao governador | Ao Ministério Público | Ao juiz | Ao prefeito | O MP fiscaliza de fora; o chefe é o governador.
+? Quem faz o policiamento ostensivo, fardado, na rua? | Polícia Militar | Polícia Civil | Polícia Federal | Polícia Penal | A Militar previne na rua; a Civil investiga.
+@direitos_humanos.1|O que são direitos humanos
+> São os direitos que você tem só por ser gente. Ninguém dá e ninguém tira.
+> Características: universais (todos), indivisíveis (vêm juntos), irrenunciáveis (não se abre mão).
+> Dimensões: 1ª liberdade, 2ª igualdade, 3ª fraternidade.
+? Direito à saúde é de qual dimensão? | 2ª, igualdade | 1ª, liberdade | 3ª, fraternidade | nenhuma | O Estado precisa agir: direitos sociais.
+? Meio ambiente saudável é de qual dimensão? | 3ª, fraternidade | 1ª | 2ª | 5ª | É de todos ao mesmo tempo.
+? Um preso perde os direitos humanos? | Não | Sim | Só no hediondo | Só se confessar | Perde a liberdade, não a dignidade.
+@direitos_humanos.2|Sistemas e tratados
+> Global: ONU, com a Declaração de 1948 e os dois Pactos de 1966. Regional: OEA, com o Pacto de San José.
+> Na OEA, a Comissão recebe a denúncia. A Corte julga o país.
+> Tratado de direitos humanos aprovado em 2 turnos, nas 2 casas, por 3/5, vale como emenda. Os outros ficam acima das leis e abaixo da Constituição.
+? Uma pessoa pode mandar denúncia direto para a Corte Interamericana? | Não, vai para a Comissão | Sim | Só com advogado | Só por e-mail | Primeiro a Comissão. À Corte chegam a Comissão e os países.
+? Tratado aprovado por 3/5, em 2 turnos, nas 2 casas vale como: | emenda constitucional | lei comum | decreto | conselho | Art. 5º, § 3º.
+? O Pacto de San José vale no Brasil como norma: | supralegal | emenda | portaria | lei municipal | Acima das leis, abaixo da Constituição, segundo o STF.
+@direitos_humanos.3|Democracia e cidadania
+> Todo poder vem do povo, que age votando ou diretamente.
+> Plebiscito: pergunta ANTES da lei. Referendo: pergunta DEPOIS.
+> Iniciativa popular: o povo propõe uma lei com assinaturas.
+? O povo confirma uma lei que já foi feita. Isso é: | referendo | plebiscito | iniciativa popular | eleição | Referendo refere-se ao que já existe.
+? O povo decide antes de a lei existir. Isso é: | plebiscito | referendo | recurso | veto | Pré = plebiscito.
+? Cidadãos apresentam um projeto de lei. Isso é: | iniciativa popular | referendo | plebiscito | sufrágio | O povo começa a lei.
+? Para as pessoas entre 16 e 18 anos, o voto é: | facultativo | obrigatório | proibido | secreto só para elas | Obrigatório é dos 18 aos 70.
+? O cidadão quer anular um ato que lesa o patrimônio público. Ele usa: | ação popular | habeas corpus | habeas data | referendo | Ação popular é a arma do eleitor.
+@direitos_humanos.4|Grupos vulneráveis
+> Alguns grupos sofrem mais e por isso têm lei própria.
+> Criança: até 12 incompletos. Adolescente: 12 a 18. Idoso: 60 ou mais. Mulher: Lei Maria da Penha.
+> O STF decidiu que homofobia e transfobia são punidas pela Lei do Racismo.
+? Homotransfobia, para o STF, se enquadra na: | Lei do Racismo | Lei de Drogas | LGPD | Lei de Tortura | Até o Congresso fazer lei própria.
+? É idosa a pessoa com idade a partir de: | 60 anos | 55 | 65 | 70 | Estatuto da Pessoa Idosa.
+? Um idoso com mais de 80 anos, na fila com outros idosos, tem: | prioridade especial sobre os demais | a mesma prioridade | nenhuma prioridade | prioridade só no banco | Os maiores de 80 passam na frente dos outros idosos.
+? Para a lei brasileira, a deficiência surge: | do impedimento em contato com as barreiras do meio | só do laudo médico | da idade | da renda | A escada também é o problema, não só a pessoa.
+@direitos_humanos.5|Polícia e direitos humanos
+> Dignidade é o ponto de partida: ninguém pode ser tratado como coisa.
+> Uso da força segue legalidade, necessidade e proporcionalidade. Arma de fogo é o último recurso.
+> Tortura nunca. Quem podia evitar e não evitou também responde. Algema só com motivo, por escrito.
+? Suspeito desarmado foge a pé, sem ameaçar ninguém. Pode atirar? | Não | Sim | Só para cima | Só à noite | A Lei 13.060 proíbe.
+? O policial vê a tortura e finge que não viu. Ele: | responde por omissão | não responde | só leva elogio | responde só se filmar | Quem tinha o dever de evitar também é punido.
+? Usar algema em quem se entrega calmo é: | irregular, sem justificativa | obrigatório | opcional sem registro | crime militar | Súmula Vinculante 11.
+@direitos_humanos.6|Política Nacional de Direitos Humanos
+> O governo tem um plano para os direitos humanos: o PNDH-3, de 2009.
+> Ele se divide em 6 eixos orientadores, como segurança pública, educação e memória.
+> É um guia de políticas. Não cria crime nem pena.
+? O PNDH-3 é: | um programa que orienta políticas públicas | uma lei penal | um tribunal | um tratado | Foi aprovado por decreto.
+? Quantos eixos orientadores tem o PNDH-3? | 6 | 3 | 10 | 12 | Seis eixos.
+? O PNDH-3 foi aprovado por: | decreto | emenda constitucional | lei complementar | tratado | É um decreto de 2009, do Executivo.
+? O PNDH-3, sozinho, cria crime? | Não | Sim | Só contra servidor | Só em estado de sítio | Crime só nasce de lei. O programa é um guia.
+? O eixo que trata de segurança, acesso à justiça e combate à violência interessa mais a: | polícias | bancos | cartórios | escolas de música | É o eixo 4, o mais ligado ao seu cargo.
+@legislacao.1|Estatuto da Polícia Civil do Tocantins
+> A Lei 3.461/2019 é a regra da vida do policial civil daqui, do primeiro dia à aposentadoria.
+> O caminho: concurso, nomeação, posse, exercício, estágio probatório de 3 anos e estabilidade.
+> Errou feio? Há advertência, suspensão e demissão, sempre com processo e defesa.
+? O que vem primeiro? | Nomeação | Posse | Exercício | Estabilidade | Nomeia, toma posse, começa a trabalhar.
+? Entrar em exercício é: | começar a trabalhar de fato | assinar o termo de posse | passar na prova | ser promovido | Posse é assinar. Exercício é trabalhar.
+? O estágio probatório serve para: | avaliar se o servidor serve para o cargo | aprender informática | pagar multa | tirar férias | É o período de avaliação.
+@legislacao.2|Lei Orgânica Nacional das Polícias Civis
+> A Lei 14.735/2023 é a regra geral de todas as Polícias Civis. Cada estado completa com lei própria.
+> Ela diz que a Polícia Civil é permanente, essencial à Justiça e dirigida por delegado de carreira.
+> Os cargos ficaram: delegado, oficial investigador e perito oficial criminal, quando a perícia for da polícia.
+? O cargo que juntou agente e escrivão é: | oficial investigador | perito | delegado adjunto | guarda | É o cargo do seu concurso.
+? Quem nomeia o delegado-geral? | O governador | O presidente | O juiz | O prefeito | A Polícia Civil é subordinada ao governador.
+? A Polícia Civil é instituição: | permanente | temporária | federal | privada | Permanente e indispensável à segurança.
+@legislacao.3|Adaptação do Tocantins à lei nacional
+> A Lei estadual 4.653/2025 ajustou o Tocantins à lei nacional.
+> Agente e escrivão deixaram de existir como cargos separados e foram para o cargo de oficial investigador.
+> Também mudou a composição do Conselho Superior da Polícia Civil.
+? A Lei 4.653 é: | estadual, do Tocantins | federal | municipal | um decreto | É a versão local da adaptação.
+? Depois dela, escrivão na PC-TO é: | cargo extinto, aproveitado como oficial investigador | cargo com novas vagas | chefe do delegado | cargo federal | Tudo virou oficial investigador.
+@penal.1|Princípios do Direito Penal
+> Legalidade: não há crime sem lei anterior que o defina.
+> Só LEI cria crime. Medida provisória e decreto não podem.
+> Insignificância: dano tão pequeno que não vale usar o Direito Penal.
+? Medida provisória pode criar crime? | Não | Sim | Só urgente | Só por 60 dias | Crime só por lei em sentido estrito.
+? Ontem não era crime, hoje a lei diz que é. Quem fez ontem responde? | Não | Sim | Só paga multa | Só se confessar | A lei precisa ser anterior ao fato.
+? Furtar um pacote de bala, sem violência, pode ser perdoado pelo princípio da: | insignificância | legalidade | anterioridade | humanidade | A lesão é pequena demais para o Direito Penal.
+? O filho pode cumprir a pena do pai que morreu? | Não | Sim | Só a multa | Só se quiser | A pena não passa da pessoa do condenado.
+? Uma lei nova reduz a pena. Vale para quem já foi condenado? | Sim | Não | Só para réu solto | Só se o juiz quiser | Lei que melhora volta no tempo.
+@penal.2|O que é crime
+> Crime = fato típico (está na lei) + ilícito (sem desculpa legal) + culpável (dá para reprovar a pessoa).
+> Dolo é querer ou aceitar o resultado. Culpa é descuido.
+> Desculpas legais: legítima defesa, estado de necessidade, estrito cumprimento do dever e exercício de direito.
+? Matar para se defender de uma facada, sem exagero, é: | legítima defesa | crime doloso | culpa | contravenção | Exclui a ilicitude.
+? Dirigir correndo e atropelar sem querer é: | culpa | dolo direto | legítima defesa | caso de anistia | Foi descuido: imprudência.
+? Diferença: contravenção é: | uma infração penal mais leve | um crime hediondo | uma multa de trânsito | um crime militar | Pena de prisão simples ou multa.
+? Menor de 18 anos, para a lei penal, é: | inimputável | semi-imputável | reincidente | culpado | Responde pelo ECA, por ato infracional.
+@penal.3|Aplicação da lei penal
+> TEMPO do crime: a hora da ação. LUGAR: onde agiu ou onde deu o resultado. Macete LUTA: Lugar Ubiquidade, Tempo Atividade.
+> Lei nova melhor para o réu volta no tempo. Lei pior não volta.
+> Prazo penal conta o dia do começo. Lei temporária vale para o que aconteceu enquanto ela existia.
+? Atirou segunda, a vítima morreu sexta. O tempo do crime é: | segunda | sexta | o meio da semana | a data do júri | Vale o momento da ação.
+? Saiu uma lei com pena menor depois da condenação. Ela: | beneficia o condenado | não muda nada | só vale para novos | aumenta a pena | Lei benéfica sempre retroage.
+? O prazo penal conta o primeiro dia? | Sim | Não | Só útil | Só na capital | Penal inclui o começo. Processual exclui.
+? Crime dentro de navio de guerra brasileiro no exterior aplica lei: | brasileira | do outro país | nenhuma | da ONU | É extensão do território nacional.
+@penal.4|Crimes contra a pessoa
+> Protegem a vida, o corpo e a honra.
+> Honra: calúnia (acusar de crime, sabendo que é falso), difamação (fato que mancha a fama) e injúria (xingar).
+> Feminicídio: matar mulher por ser mulher. Desde 2024 é crime próprio, com 20 a 40 anos.
+? "Fulano roubou o banco", sabendo que é mentira. Isso é: | calúnia | difamação | injúria | denúncia | Calúnia = crime falso.
+? Chamar alguém de "burro" é: | injúria | calúnia | difamação | ameaça | Xingou, sem contar um fato.
+? Perder um braço por agressão é lesão: | gravíssima | leve | grave | culposa sempre | Perda ou inutilização de membro: gravíssima.
+@penal.5|Crimes contra o patrimônio
+> Furto: pega sem violência. Roubo: pega com violência ou ameaça.
+> Extorsão: ameaça para a VÍTIMA fazer algo, como dar a senha.
+> Estelionato: engana, e a própria vítima entrega.
+? Pegou o celular da mesa sem ninguém ver: | furto | roubo | extorsão | estelionato | Sem violência.
+? "Passa o celular ou morre": | roubo | furto | estelionato | dano | Grave ameaça para tomar.
+? "Me diga a senha do banco ou eu te bato": | extorsão | roubo | furto | estelionato | Precisou da colaboração da vítima.
+? Falso vendedor recebe o Pix e some: | estelionato | furto | roubo | extorsão | A vítima entregou porque foi enganada.
+@penal.6|Crimes contra a dignidade sexual
+> Estupro: obrigar com violência ou grave ameaça a qualquer ato sexual.
+> Estupro de vulnerável: com menor de 14 anos ou com quem não pode consentir. O "sim" não vale.
+> Importunação sexual: ato libidinoso contra alguém, sem violência e sem consentimento, como no ônibus.
+? A vítima tem 13 anos e "concordou". É crime? | Sim, estupro de vulnerável | Não | Só com queixa | Só se houver violência | Menor de 14 não consente.
+? Passar a mão em alguém no ônibus, sem violência: | importunação sexual | estupro de vulnerável | injúria | furto | Crime do art. 215-A.
+@penal.7|Crimes contra a administração pública
+> Peculato: o servidor se apropria ou desvia o que está com ele pelo cargo.
+> Concussão: EXIGE. Corrupção passiva: SOLICITA, recebe ou aceita promessa. Corrupção ativa: o particular OFERECE.
+> Prevaricação: deixa de agir por interesse ou sentimento pessoal.
+? "Me dê mil reais ou eu te prejudico", diz o fiscal: | concussão | corrupção passiva | corrupção ativa | peculato | Exigiu = concussão.
+? "Me arruma um café?", pede o policial para não multar: | corrupção passiva | concussão | corrupção ativa | prevaricação | Solicitou = corrupção passiva.
+? O motorista oferece dinheiro ao policial: | corrupção ativa | corrupção passiva | concussão | peculato | Quem oferece é o particular.
+? O servidor leva o notebook da repartição para casa e vende: | peculato | furto simples | estelionato | dano | Bem que ele tinha pelo cargo.
+@penal.8|Crimes hediondos
+> São os mais graves, listados na Lei 8.072. Fora da lista, não é hediondo.
+> Tortura, tráfico e terrorismo são equiparados: tratados do mesmo jeito.
+> Não cabem anistia, graça, indulto nem fiança.
+? Tráfico de drogas é: | equiparado a hediondo | contravenção | crime comum leve | hediondo por decreto | Os 3 T: tortura, tráfico e terrorismo.
+? O juiz pode chamar de hediondo um crime fora da lista? | Não | Sim | Só se for cruel | Só no júri | A lista da lei é fechada.
+? Homicídio simples, sem grupo de extermínio, é hediondo? | Não | Sim, sempre | Só à noite | Só com arma | O qualificado é hediondo; o simples, em regra, não.
+? Os três equiparados a hediondos são: | tráfico, tortura e terrorismo | roubo, furto e dano | racismo, golpe e tráfico | estupro, roubo e tortura | São os três T.
+? Crime hediondo admite fiança? | Não | Sim | Sim, em dobro | Só na delegacia | A Constituição proíbe a fiança.
+@penal.9|Lei do Racismo
+> A Lei 7.716 pune discriminar por raça, cor, etnia, religião ou procedência nacional.
+> Racismo é inafiançável e imprescritível: não tem fiança e não caduca.
+> Desde 2023, a injúria racial também é racismo.
+? A loja impede a entrada de alguém por ser negro: | crime de racismo | mera grosseria | contravenção | injúria simples | Está na Lei 7.716.
+? Injúria racial prescreve? | Não | Sim, em 3 anos | Em 1 ano | Em 8 anos | Foi equiparada ao racismo.
+? O xingamento racial contra uma pessoa específica hoje é: | injúria racial, equiparada a racismo | só mau comportamento | crime sem prisão | fato permitido | Desde 2023, a injúria racial está na Lei do Racismo.
+? Quem comete racismo pode pagar fiança e sair? | Não, é inafiançável | Sim | Sim, se for primário | Sim, na delegacia | A Constituição diz: inafiançável e imprescritível.
+? Imprescritível quer dizer que: | pode ser punido a qualquer tempo | não tem pena | só vale por 20 anos | não vai a juiz | O tempo não apaga o crime.
+@penal.10|Abuso de autoridade
+> É crime do agente público que abusa do poder. Lei 13.869/2019.
+> Precisa de intenção especial: prejudicar, se beneficiar, ou agir por capricho ou satisfação pessoal.
+> Divergir na interpretação da lei não é abuso.
+? O juiz interpretou a lei de um jeito e o tribunal de outro. É abuso? | Não | Sim | Só se repetir | Só se for novo | Divergência de interpretação não é crime.
+? Cumprir mandado em casa às 23h, em regra: | é abuso | é normal | é elogiável | só dá multa | Mandado entre 21h e 5h configura o crime.
+? Para ser abuso de autoridade, o agente precisa agir: | com a finalidade de prejudicar, beneficiar ou por capricho | sem querer | por descuido | com arma | Sem essa vontade especial, não há o crime.
+? Quem pode cometer abuso de autoridade? | Qualquer agente público | Só policial | Só juiz | Qualquer pessoa | Vale até para quem trabalha sem salário no serviço público.
+? Prender alguém claramente fora do que a lei permite, por vingança, é: | abuso de autoridade | dever do cargo | só falta leve | exercício regular | Houve a prisão ilegal e a vontade de prejudicar.
+@penal.11|Tortura
+> Causar sofrimento físico ou mental intenso para obter informação, por discriminação, ou como castigo.
+> Quem tinha o dever de evitar ou apurar e se omite também responde, com pena menor.
+> Condenação faz perder o cargo público.
+? Bater no preso para ele confessar: | tortura | lesão leve | exercício do dever | abuso sem pena | Sofrimento para obter confissão.
+? O policial condenado por tortura: | perde o cargo | é promovido | só paga multa | é transferido | É efeito automático da condenação.
+? Quem tinha o dever de impedir a tortura e nada fez: | também responde por crime | não responde | só leva advertência | vira testemunha | A lei pune a omissão, com pena menor.
+? Tortura exige que a vítima fique com marca no corpo? | Não, o sofrimento mental também conta | Sim | Sim, com fratura | Só se for preso | A lei fala em sofrimento físico ou mental.
+? Se quem tortura é agente público, a pena: | aumenta | diminui | some | fica igual | Quem devia proteger responde por mais.
+@penal.12|Estatuto da Criança e do Adolescente
+> Criança (até 12 incompletos) recebe medida de proteção. Adolescente (12 a 18) recebe medida socioeducativa.
+> Eles não cometem crime. Cometem ato infracional.
+> Internação dura no máximo 3 anos, com reavaliação a cada 6 meses, e a saída é obrigatória aos 21.
+? Uma criança de 10 anos furta. Ela recebe: | medida de proteção | internação | pena de prisão | multa | Medida socioeducativa é só para adolescente.
+? Tempo máximo de internação: | 3 anos | 5 anos | 1 ano | 8 anos | Você conhece isso do seu trabalho.
+? Internação provisória, antes da sentença, dura até: | 45 dias | 30 dias | 90 dias | 6 meses | Prazo improrrogável.
+? Para o ECA, criança é quem tem: | até 12 anos incompletos | até 14 anos | até 16 anos | até 18 anos | Dos 12 aos 18 é adolescente.
+? O adolescente que rouba comete: | ato infracional | crime | contravenção | nada | O nome muda porque ele não recebe pena, e sim medida.
+@penal.13|Organizações criminosas
+> É a associação de 4 ou mais pessoas, organizada, com divisão de tarefas.
+> Busca vantagem com crimes de pena máxima maior que 4 anos, ou de caráter transnacional.
+> Colaboração premiada: o réu ajuda e ganha benefício, mas só a palavra dele não condena ninguém.
+? Três pessoas podem formar organização criminosa? | Não, são 4 ou mais | Sim | Só com arma | Só se parentes | 4 para organização. 3 para associação criminosa do CP.
+? O juiz participa da negociação da delação? | Não, só homologa | Sim | Só no STF | Só com o réu preso | Ele confere depois se está regular.
+? A organização criminosa precisa buscar: | vantagem de qualquer natureza | só dinheiro | só poder político | nada | Pode ser dinheiro, poder ou outra vantagem.
+? O policial entra no grupo disfarçado, com ordem do juiz. Isso é: | infiltração de agentes | ação controlada | delação | flagrante forjado | Infiltração precisa sempre de autorização judicial.
+? A polícia espera o melhor momento para prender mais gente. Isso é: | ação controlada | prevaricação | infiltração | omissão de socorro | Atrasa a prisão de propósito, com o juiz avisado antes.
+@penal.14|Crimes de trânsito
+> Estão no Código de Trânsito, Lei 9.503.
+> Causou acidente e ficou para socorrer: não é preso em flagrante nem paga fiança.
+> Dirigir bêbado é crime. Homicídio culposo no trânsito tem pena própria.
+? Atropelou, parou e socorreu. Pode ser preso em flagrante? | Não | Sim | Só se for reincidente | Só à noite | A lei incentiva o socorro.
+? Dirigir com capacidade alterada por álcool é: | crime | só infração leve | permitido até a meia-noite | contravenção | Art. 306 do CTB.
+? Matar alguém no trânsito, sem querer, é: | homicídio culposo na direção | homicídio doloso | só multa | lesão corporal | Culposo: não quis, mas foi descuidado.
+? Fugir do local para não ser responsabilizado: | é crime | é permitido | é só infração leve | é direito do motorista | O código pune quem se afasta para escapar da responsabilidade.
+? Recusar o bafômetro impede provar a embriaguez? | Não, há vídeo, testemunha e exame clínico | Sim | Sim, sempre | Só de dia | A prova pode vir de outros meios.
+@penal.15|Lei Maria da Penha
+> Protege a MULHER na violência doméstica, familiar ou em relação íntima.
+> São 5 formas: física, psicológica, sexual, patrimonial e moral.
+> O juiz dá medida protetiva. Descumprir é crime. Onde não há comarca, delegado pode afastar o agressor; policial, se não houver delegado.
+? Quebrar o celular da esposa é violência: | patrimonial | nenhuma | sexual | política | Destruir bens dela conta.
+? O agressor chega perto mesmo com medida protetiva. Isso é: | crime | falta leve | permitido | só ilícito civil | Descumprir medida protetiva é crime próprio.
+? Xingar e humilhar a esposa, abalando a autoestima dela, é violência: | psicológica | patrimonial | sexual | nenhuma | Violência não é só física.
+? Depois de receber o caso, a polícia envia o pedido de proteção ao juiz em: | 48 horas | 30 dias | 10 dias | 24 meses | E o juiz tem outras 48 horas para decidir.
+? Cabe pagar só cesta básica como pena nesses casos? | Não, a lei proíbe | Sim | Sim, se for primário | Sim, com acordo | A lei proíbe cesta básica e multa isolada.
+@penal.16|Lei de Drogas
+> Art. 28: usuário. Não há prisão: advertência, serviços à comunidade ou curso.
+> Art. 33: tráfico. Pena de 5 a 15 anos.
+> Maconha para uso, até 40 g ou 6 plantas fêmeas: o STF disse que não é crime, mas segue ilícito.
+? O usuário do art. 28 pode ser preso? | Não | Sim, 5 anos | Só em regime aberto | Só com testemunha | A lei não prevê prisão.
+? Vender droga, mesmo pouca, é: | tráfico | uso | contravenção | infração de trânsito | O que conta é a destinação.
+? Prazo do inquérito com preso na Lei de Drogas: | 30 dias | 10 dias | 5 dias | 90 dias | 30 preso, 90 solto. Pode dobrar.
+? Portar droga para uso próprio leva a: | advertência, serviços ou curso educativo | prisão | multa milionária | nada, em nenhum caso | O usuário não vai preso.
+? Primário, de bons antecedentes e sem ligação com o crime organizado, no tráfico, pode ter: | redução da pena | perdão automático | pena em dobro | absolvição | É o tráfico privilegiado, e ele não é hediondo.
+@penal.17|Lei Henry Borel
+> Protege crianças e adolescentes da violência em casa, com medidas protetivas parecidas com as da Maria da Penha.
+> Todo mundo que souber tem o dever de comunicar.
+> Deixar de comunicar é crime.
+? A vizinha sabe das agressões à criança e se cala. Ela: | comete crime por omissão | não tem nada com isso | só leva bronca | é testemunha protegida | A lei pune quem não comunica.
+? Quem a Lei Henry Borel protege? | Criança e adolescente | Idoso | Só meninas | Qualquer adulto | Violência doméstica contra menores.
+? Matar menor de 14 anos passou a ser: | homicídio qualificado e hediondo | homicídio simples | crime sem prisão | contravenção | A Lei Henry Borel endureceu a pena.
+? Há risco à vida da criança e não há juiz na cidade. O delegado pode: | afastar o agressor de casa na hora | só esperar | soltar o agressor | mandar a criança para o abrigo sem avisar | É igual à Maria da Penha: age e comunica ao juiz em 24 horas.
+? O agressor descumpre a medida protetiva da criança. Isso é: | crime | só aviso | falta leve | permitido uma vez | Descumprir decisão judicial de proteção tem pena própria.
+@penal.18|Crimes ambientais
+> A Lei 9.605 pune quem agride fauna, flora e o ambiente.
+> A empresa também pode ser condenada criminalmente.
+> Punir a empresa não livra as pessoas que decidiram.
+? Uma empresa pode ser condenada por crime ambiental? | Sim | Não | Só pagar imposto | Só no civil | A Constituição e a lei permitem.
+? Condenou a empresa. O diretor responsável: | também pode responder | fica livre | vira testemunha | só perde o cargo | Uma responsabilidade não exclui a outra.
+? Para punir a empresa, é preciso processar também uma pessoa física? | Não | Sim, sempre | Só o dono | Só o contador | O STF dispensou essa exigência.
+? Maltratar cachorro ou gato tem pena: | maior que a dos outros animais | igual à dos outros | nenhuma | só de multa | Desde 2020: reclusão de 2 a 5 anos.
+? Pichar um muro sem autorização é: | crime ambiental | arte livre | só dívida | contravenção de trânsito | Grafite autorizado pelo dono não é crime.
+@penal.19|Estatuto do Desarmamento
+> Posse: arma em casa ou no trabalho. Porte: arma com você na rua.
+> Sem registro ou autorização, os dois são crimes. O porte é mais grave.
+> São crimes de perigo abstrato: não precisa haver tiro nem ameaça.
+? Arma irregular guardada no guarda-roupa de casa: | posse irregular | porte ilegal | legal | furto | Dentro de casa = posse.
+? Arma na cintura, na rua, sem autorização: | porte ilegal | posse irregular | legal | ameaça | Na rua = porte.
+? Ter a arma dentro de casa e andar com ela na rua são, na ordem: | posse e porte | porte e posse | posse e posse | porte e porte | Posse é guardar; porte é levar.
+? Atirar para o alto na rua é: | disparo de arma de fogo, crime | permitido em festa | só multa | posse irregular | A lei pune o disparo em lugar habitado ou em via pública.
+? Deixar a arma ao alcance de um menor de 18 anos é: | omissão de cautela | porte ilegal | tráfico de armas | fato permitido | O dono tinha que guardar direito.
+@penal.20|Estatuto da Juventude
+> A Lei 12.852 cuida dos direitos do jovem.
+> Jovem: de 15 a 29 anos.
+> Para quem tem 15 a 18 vale primeiro o ECA.
+? Jovem, pela lei, é quem tem: | 15 a 29 anos | 12 a 18 | 18 a 25 | 18 a 35 | Decore: 15 a 29.
+? Pessoa de 16 anos segue primeiro: | o ECA | a CLT | o Estatuto da Pessoa Idosa | o Código Civil | O Estatuto da Juventude só completa.
+? O Estatuto da Juventude cria pena de prisão? | Não, ele trata de direitos | Sim | Só para jovens | Só para maiores | É uma lei de políticas públicas.
+? Jovem de baixa renda, no ônibus interestadual, tem direito a: | 2 vagas grátis e 2 com meia, por veículo | todas as vagas grátis | nenhum benefício | só a volta grátis | São duas de graça e, se esgotarem, duas com 50%.
+? A meia-entrada do jovem de baixa renda vale para: | eventos culturais e esportivos | compra de roupa | multa | aluguel | O estudante também tem direito.
+@penal.21|Constituição e Direito Penal
+> A Constituição já manda tratar alguns crimes com mais rigor.
+> Imprescritíveis (não caducam): RAcismo e AÇÃO de grupos armados contra o Estado. Macete: RAÇÃO.
+> Inafiançáveis: esses dois e mais os 3 T e os hediondos.
+? Qual crime é imprescritível? | Racismo | Tráfico | Tortura | Roubo | Só racismo e ação de grupos armados.
+? Tortura é: | inafiançável, mas prescreve | imprescritível | afiançável | contravenção | Pela Constituição, 3 T não têm fiança, mas prescrevem.
+? A Constituição proíbe qual pena? | Trabalhos forçados | Multa | Perda de bens | Prestação de serviço | Também proíbe perpétua, cruel, banimento e morte, salvo guerra declarada.
+? Crime de grupo armado contra a ordem constitucional é: | inafiançável e imprescritível | só multa | prescreve em 5 anos | afiançável | Só ele e o racismo nunca prescrevem.
+? Menor de 18 anos é: | inimputável, segue lei especial | julgado como adulto | sempre livre | preso comum | A Constituição manda para o ECA.
+@processo_penal.1|Aplicação da lei processual
+> Lei processual nova vale na hora, para os atos que ainda vão acontecer.
+> Os atos já feitos continuam valendo.
+> Ela aceita interpretação extensiva e analogia.
+? Lei processual nova vale para processo em andamento? | Sim, daqui para a frente | Não | Só para o réu preso | Só se for melhor | "Tempus regit actum": cada ato segue a lei do seu dia.
+? O que foi feito pela lei antiga: | continua válido | é refeito | é anulado | vira prova ilícita | Não se perde.
+? A lei processual brasileira se aplica aos crimes julgados: | no Brasil | no exterior | só em Brasília | em qualquer país | É a territorialidade: processo daqui, regra daqui.
+? Na lei processual pode usar analogia? | Sim | Não | Só contra o réu | Só no júri | O CPP permite. No crime em si, contra o réu, é que não pode.
+@processo_penal.2|Inquérito policial
+> É a investigação da Polícia Civil, presidida pelo delegado, para descobrir quem fez e se o crime existiu.
+> É escrito, sigiloso, inquisitivo (sem contraditório pleno) e dispensável: o promotor pode acusar sem ele, se já tiver provas.
+> Prazo do CPP: 10 dias preso, 30 solto. Delegado não arquiva.
+? Quem preside o inquérito? | O delegado | O juiz | O promotor | O escrivão | Lei 12.830 e CPP.
+? O delegado pode arquivar o inquérito? | Não | Sim | Só com testemunha | Só se for furto | Art. 17 do CPP.
+? Prazo do inquérito com investigado preso, no CPP: | 10 dias | 30 dias | 5 dias | 60 dias | Preso tem pressa.
+? O promotor já tem provas suficientes. Precisa de inquérito? | Não | Sim | Só no hediondo | Só no interior | O inquérito é dispensável.
+@processo_penal.3|Provas
+> Prova serve para convencer o juiz. Ele decide livremente, mas explica o porquê.
+> Se o crime deixa vestígio, o exame de corpo de delito é obrigatório. A confissão não substitui.
+> Prova ilícita sai do processo, e a que veio dela também.
+? O crime deixou vestígio e o réu confessou. Precisa de exame? | Sim | Não | Só se negar depois | Só no júri | Art. 158 do CPP.
+? Confissão obtida com tortura: | não vale | vale | vale pela metade | vale se for verdade | É prova ilícita.
+? O silêncio do réu: | não pode prejudicar ele | é confissão | dá multa | aumenta a pena | É um direito constitucional.
+? Cadeia de custódia é: | o registro do caminho do vestígio, da cena ao descarte | a cela do preso | a fila de processos | a lista de policiais | Garante que ninguém mexeu na prova.
+@processo_penal.4|Prisões e liberdade provisória
+> Flagrante: na hora ou logo após. Qualquer um PODE prender, a polícia DEVE.
+> Temporária: ajuda a investigação, prazo curto, só no inquérito. Preventiva: protege a sociedade ou o processo, sem prazo fixo.
+> Preventiva precisa de pedido. O juiz não decreta sozinho.
+? Um cidadão vê um roubo e segura o ladrão. Ele pode? | Sim, é flagrante facultativo | Não | Só com mandado | Só se for policial | Qualquer do povo pode.
+? O juiz pode decretar preventiva sem ninguém pedir? | Não | Sim | Só no hediondo | Só de noite | Desde 2019 precisa de pedido.
+? Pego com o objeto do crime, logo depois: flagrante | presumido | preparado | esperado | impossível | Encontrado com as provas.
+? Em até quantas horas é a audiência de custódia? | 24 horas | 72 horas | 5 dias | 12 horas | Mesmo prazo da nota de culpa.
+@processo_penal.5|Medidas cautelares
+> Antes de prender, o juiz pensa em medida mais leve: tornozeleira, proibição de contato, recolhimento à noite.
+> Prisão preventiva é a última opção.
+> Descumpriu? O juiz pode trocar, somar ou prender.
+? Tornozeleira eletrônica é: | medida cautelar diversa da prisão | pena de morte civil | prisão temporária | fiança | Está no art. 319 do CPP.
+? A preventiva deve ser: | a última opção | a primeira | automática | só para rico | Só quando as outras não bastam.
+? Proibir o investigado de falar com a vítima é: | medida cautelar | pena | indulto | prisão | Protege o processo sem prender.
+? O investigado descumpre a cautelar. O juiz pode: | trocar, somar outra ou, em último caso, prender | condenar na hora | nada | multar o advogado | Primeiro ajusta; prisão é o último degrau.
+@processo_penal.6|Prisão temporária
+> Lei 7.960. Só durante a investigação e só para os crimes da lista.
+> Prazo: 5 dias + 5. Crime hediondo: 30 + 30.
+> O juiz decreta, a pedido do delegado ou do promotor. Nunca sozinho.
+? Prazo da temporária em crime comum da lista: | 5 dias, prorrogáveis por mais 5 | 10 dias | 30 dias | 24 horas | 5 + 5.
+? Em crime hediondo: | 30 dias + 30 | 5 + 5 | 60 + 60 | 15 dias | Lei 8.072.
+? A prisão temporária serve para: | ajudar a investigação | cumprir pena | punir o réu | garantir multa | Ela só cabe na fase de investigação.
+? O juiz pode decretar a temporária sozinho, sem pedido? | Não | Sim | Só à noite | Só em crime hediondo | Precisa do pedido do delegado ou do Ministério Público.
+? Acabou o prazo da temporária. O preso: | deve ser solto, salvo se houver outra ordem de prisão | espera nova audiência preso | vai para o presídio | paga fiança | Terminou o prazo, solta. Não precisa nem de alvará.
+@processo_penal.7|Juizado Especial Criminal
+> Cuida das infrações de menor potencial ofensivo: contravenções e crimes com pena máxima de até 2 anos.
+> Em vez de inquérito, TCO.
+> Transação penal: acordo antes do processo. Suspensão do processo: pena MÍNIMA de até 1 ano.
+? Crime com pena máxima de 2 anos vai para: | o Juizado Especial Criminal | o júri | o STF | a Justiça Militar | Até 2 anos = menor potencial.
+? A suspensão condicional do processo olha a pena: | mínima, de até 1 ano | máxima, de até 2 | média | já aplicada | Mínima 1 para suspender. Máxima 2 para o juizado.
+? Na transação penal, o autor do fato: | aceita uma medida sem ser condenado | confessa e é condenado | é absolvido | vai preso | Acordo antes do processo; não gera reincidência.
+? O documento simples que troca o inquérito no Juizado é: | o TCO | o mandado | a denúncia | o alvará | Termo circunstanciado de ocorrência.
+@processo_penal.8|Investigação criminal pelo delegado
+> A Lei 12.830 diz que o delegado conduz a investigação.
+> Só ele indicia, sempre explicando por quê.
+> Só perde o inquérito por decisão do superior, por escrito e com motivo.
+? O juiz pode mandar o delegado indiciar alguém? | Não | Sim | Só no júri | Só com o MP | Indiciamento é privativo do delegado.
+? O chefe pode tirar o inquérito do delegado sem explicar? | Não | Sim | Só na capital | Só nas férias | Precisa de despacho fundamentado.
+? Indiciar é ato de quem? | Do delegado | Do juiz | Do promotor | Do escrivão | É privativo do delegado, e precisa de fundamento.
+? O indiciamento é uma condenação? | Não | Sim | Só com confissão | Só no crime grave | Quer dizer apenas que a investigação aponta aquela pessoa.
+? O inquérito pode ser tirado de um delegado e passado a outro? | Sim, com despacho fundamentado do superior | Nunca | Sim, sem motivo | Só pelo prefeito | Precisa de interesse público ou falha no procedimento.
+@processo_penal.9|Constituição e processo penal
+> O preso tem direitos: saber quem o prendeu, ficar calado, avisar a família, ter advogado.
+> Ninguém é culpado antes da condenação final.
+> Quem tem identidade civil não faz identificação criminal, salvo exceções da lei.
+? A prisão deve ser comunicada: | ao juiz e à família | só ao delegado | à imprensa | ao prefeito | Imediatamente, art. 5º, LXII.
+? O preso mostrou identidade válida, sem rasura. Precisa tirar digitais? | Em regra, não | Sempre | Só se for homem | Só à noite | Só nas exceções da Lei 12.037.
+? O preso decide ficar calado. Isso pode prejudicá-lo? | Não | Sim, é confissão | Sim, aumenta a pena | Só no júri | Calar é direito, e não é prova de culpa.
+? Prisão ilegal deve ser: | relaxada pelo juiz | mantida | paga com fiança | ignorada | Relaxar é soltar porque a prisão nasceu errada.
+? Sem flagrante, para prender alguém é preciso: | ordem escrita do juiz | ordem do delegado | denúncia anônima | testemunha | Flagrante ou ordem judicial: são as duas portas.

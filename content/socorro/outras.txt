@@ -1,0 +1,727 @@
+@portugues.1|Interpretar texto
+> Primeiro separe: o que o texto DIZ e o que dá para CONCLUIR dele.
+> Compreender é achar o que está escrito. Inferir é concluir algo que o texto garante, mesmo sem escrever.
+> Se a alternativa usa "sempre", "nunca" ou "só" e o texto não usou, desconfie.
+? "Parou de chover." Dá para concluir que: | antes chovia | vai fazer sol | a rua alagou | é verão | Só para o que já acontecia.
+? "Ana voltou a estudar." Dá para concluir que: | ela já estudou antes | ela passou na prova | ela é jovem | ela gosta de ler | "Voltou" garante que houve uma vez anterior.
+? O texto diz "muitos jovens leem". Está errado afirmar: | todos os jovens leem | há jovens que leem | jovens leem | existe leitura entre jovens | "Muitos" não é "todos": isso é exagerar o texto.
+@portugues.2|Tipos e gêneros de texto
+> TIPO é o jeito de escrever: narrar, descrever, argumentar, explicar (expor) ou mandar fazer (injuntivo).
+> GÊNERO é o formato: notícia, receita, carta, e-mail, crônica.
+> Um gênero pode misturar vários tipos.
+? "Misture os ovos e leve ao forno." O tipo é: | injuntivo | narrativo | descritivo | argumentativo | Dá instrução: faça isso.
+? Notícia é: | gênero | tipo | figura de linguagem | classe de palavra | É um formato que circula na sociedade.
+? "O agente entrou, viu a porta aberta e chamou reforço." O tipo é: | narrativo | injuntivo | argumentativo | descritivo | Conta ações em sequência.
+@portugues.3|Ortografia
+> POR QUE separado: pergunta, ou "por qual motivo". PORQUE junto: resposta, "pois".
+> Com acento quando está no fim da frase: por quê. O PORQUÊ, com artigo, é "o motivo".
+> MAL é o contrário de BEM. MAU é o contrário de BOM.
+? "Ele faltou ___ estava doente." | porque | por que | porquê | por quê | Dá para trocar por "pois".
+? "Ele dormiu ___." | mal | mau | mais | má | O contrário seria "dormiu bem".
+? "Não sei o ___ da demora." | porquê | porque | por que | por quê | Tem artigo "o": é substantivo.
+? "___ você não veio?" | Por que | Porque | Porquê | Por quê | No começo da pergunta, separado e sem acento.
+? "Ele é um ___ aluno." (contrário de bom) | mau | mal | mais | mas | Mau é contrário de bom; mal, de bem.
+@portugues.4.1|Coesão: ligar as partes do texto
+> Pronomes evitam repetir: "Comprei um carro. ELE é novo." ELE retoma o carro.
+> Conectores mostram a relação: MAS (oposição), PORTANTO (conclusão), PORQUE (causa), EMBORA (concessão).
+> Na prova, pergunte sempre: essa palavra está no lugar de quê?
+? "Paulo viu Ana e a chamou." O "a" retoma: | Ana | Paulo | a rua | ninguém | Quem foi chamada? Ana.
+? "Estudou, mas não passou." O "mas" indica: | oposição | causa | conclusão | tempo | O resultado foi o contrário do esperado.
+? Qual conector pode trocar "portanto"? | logo | mas | embora | porque | Os dois indicam conclusão.
+@portugues.4.2|Tempos e modos verbais
+> Indicativo: certeza ("eu estudo"). Subjuntivo: dúvida ou hipótese ("se eu estudasse"). Imperativo: ordem ("estude").
+> Pretérito perfeito: acabou ("estudei"). Imperfeito: costume no passado ("estudava").
+> Mais-que-perfeito: o passado do passado ("estudara", ou "tinha estudado").
+? "Se eu ___ tempo, estudaria." | tivesse | tenho | tive | terei | Hipótese pede subjuntivo e combina com "estudaria".
+? "Quando cheguei, ele já saíra." "Saíra" quer dizer: | tinha saído | vai sair | estava saindo | sairia | É o passado antes de outro passado.
+? "Todo dia ele corria." O tempo indica: | costume no passado | ação única | futuro | ordem | Imperfeito é a rotina de antes.
+@portugues.5.1|Classes de palavras
+> Substantivo dá nome. Adjetivo dá qualidade. Verbo mostra ação ou estado.
+> Advérbio muda o verbo ("correu MUITO"). Preposição liga ("casa DE Ana").
+> A mesma palavra muda de classe conforme a frase.
+? Em "O policial agiu rapidamente", "rapidamente" é: | advérbio | adjetivo | substantivo | preposição | Diz COMO ele agiu.
+? Em "O jovem saiu", "jovem" é: | substantivo | adjetivo | advérbio | verbo | Tem artigo na frente e dá nome a alguém.
+@portugues.5.2|Coordenação
+> Na coordenação, cada oração se sustenta sozinha: "Cheguei e dormi."
+> Aditiva: E. Adversativa: MAS. Alternativa: OU. Conclusiva: LOGO. Explicativa: POIS, PORQUE.
+> Explicativa costuma vir depois de ordem ou suposição.
+? "Venha, que já é tarde." O "que" indica: | explicação | oposição | adição | escolha | Explica o motivo da ordem.
+? "Ou estuda, ou trabalha." É: | alternativa | aditiva | conclusiva | explicativa | Mostra uma escolha.
+@portugues.5.3|Subordinação
+> Na subordinação, uma oração depende da outra.
+> Substantiva: troque por ISSO. "Quero que venhas" = "Quero ISSO".
+> Adjetiva: fala de um nome ("o homem QUE chegou"). Adverbial: dá circunstância (tempo, causa, condição, concessão).
+? Em "É preciso que estudes", a oração "que estudes" vira: | isso (é sujeito) | quando | porque | cujo | "Isso é preciso": ela é o sujeito.
+? "Embora chovesse, saiu." "Embora" indica: | concessão | causa | condição | tempo | Havia um obstáculo, mas não impediu.
+? "Se chover, fico." "Se" indica: | condição | concessão | causa | comparação | Só acontece se.
+@portugues.5.4|Pontuação
+> Nunca separe com vírgula o sujeito do verbo nem o verbo do complemento.
+> Vírgula serve para: lista, explicação no meio da frase, chamado ("João, venha") e o que foi deslocado para o começo.
+> Uma explicação no meio leva DUAS vírgulas.
+? Qual está errada? | O delegado, chegou cedo. | João, venha cá. | Ontem, o delegado chegou. | Comprei pão, leite e café. | Separou o sujeito do verbo.
+? Em "Palmas, capital do Tocantins, é quente", as vírgulas marcam: | uma explicação (aposto) | uma ordem | uma pergunta | uma lista | O trecho explica o que é Palmas.
+@portugues.5.5|Concordância
+> O verbo combina com o sujeito: "Os alunos CHEGARAM."
+> HAVER com sentido de existir e FAZER indicando tempo ficam no singular: "Havia muitos", "Faz dois anos".
+> Com SE: "Vendem-se casas" (casas são vendidas). Já "Precisa-se de casas" fica no singular, por causa da preposição.
+? Qual está certa? | Havia muitas pessoas. | Haviam muitas pessoas. | Fazem dois anos. | Existia muitas pessoas. | Haver = existir fica no singular.
+? "___ -se apartamentos." | Alugam | Aluga | Alugou | Alugue | Apartamentos são alugados: plural.
+? "Precisa-se ___ vendedores." Por que o verbo fica no singular? | Porque há a preposição "de" | Porque é plural | Porque é ordem | Porque é passado | Com preposição, o sujeito é indeterminado.
+@portugues.5.6|Regência
+> Regência é a preposição que a palavra pede.
+> ASSISTIR (ver) pede A: "assisti AO jogo". OBEDECER pede A. GOSTAR pede DE.
+> Trocar o verbo pode trocar a preposição.
+? "Assisti ___ filme." | ao | o | do | no | Assistir, no sentido de ver, pede "a".
+? "Devemos obedecer ___ regras." | às | as | das | nas | Obedecer a + as = às.
+@portugues.5.7|Crase
+> Crase é a soma: A (preposição) + A (artigo) = À.
+> Teste: troque por uma palavra masculina. Virou AO? Tem crase. "Fui à escola" → "Fui ao colégio".
+> Não há crase antes de verbo nem de palavra masculina.
+? "Vou ___ praia." | à | a | há | as | Vou AO clube → vou À praia.
+? "Começou ___ chover." | a | à | há | às | Antes de verbo não há crase.
+? Crase é facultativa antes de: | pronome possessivo feminino, como "minha" | verbo | palavra masculina | hora exata | "Refiro-me a/à minha mãe": os dois valem.
+@portugues.5.8|Colocação dos pronomes
+> Próclise (antes): "Não ME viu". Ênclise (depois): "Viu-ME". Mesóclise (no meio): "Ver-ME-á".
+> Palavra que atrai (não, nunca, que, quem, já) puxa o pronome para antes.
+> Pela norma-padrão, não se começa frase com pronome átono.
+? Qual segue a norma-padrão? | Não me diga isso. | Me diga isso. | Não diga-me isso. | Nunca viu-me. | O "não" puxa o pronome para antes.
+? No começo da frase, o certo é: | Disseram-me a verdade. | Me disseram a verdade. | Te contaram. | Se fez justiça. | Não se inicia com pronome átono.
+@portugues.6.1|Significado das palavras
+> Sinônimo: parecido. Antônimo: contrário. O que manda é o contexto.
+> Parônimos se parecem, mas mudam o sentido: "eminente" (importante) e "iminente" (prestes a acontecer).
+> Substitua na frase e leia: se o sentido mudou, não serve.
+? "Perigo iminente" é perigo: | prestes a acontecer | importante | distante | falso | Iminente = está chegando.
+? "Ratificar" quer dizer: | confirmar | corrigir | cancelar | esconder | reTificar corrige. raTificar confirma.
+@portugues.6.2|Trocar palavras e trechos
+> Para trocar, precisa manter DUAS coisas: a gramática certa e o sentido.
+> A banca pergunta uma, a outra ou as duas. Leia bem o comando.
+> Conectores: mas = porém = contudo. Embora = ainda que. Porque = já que.
+? "Embora cansado, foi." Qual mantém o sentido? | Mesmo cansado, foi. | Por estar cansado, foi. | Se cansado, foi. | Quando cansado, foi. | Os dois são concessão.
+? "Porém" pode ser trocado por: | contudo | portanto | porque | conforme | Os dois são oposição.
+@portugues.6.3|Reescrever frases
+> Voz ativa: "O policial prendeu o ladrão." Passiva: "O ladrão foi preso pelo policial." Sentido igual.
+> Discurso direto: a fala como foi dita. Indireto: contada por outro, e o verbo volta no tempo.
+> Mudou a ordem? Confira pontuação e concordância.
+? "O juiz assinou a ordem" na passiva: | A ordem foi assinada pelo juiz. | A ordem assinou o juiz. | O juiz foi assinado. | Assinaram o juiz. | O objeto vira sujeito.
+? Ele disse: "Estou cansado." No indireto: | Ele disse que estava cansado. | Ele disse que está cansado ontem. | Ele disse: estava cansado. | Ele dirá que estive cansado. | O presente vira imperfeito.
+@portugues.7|Redação oficial
+> É como o governo escreve: claro, direto, formal, impessoal e na norma-padrão.
+> O Manual da Presidência unificou tudo no padrão ofício.
+> Fecho: "Respeitosamente" para autoridade superior. "Atenciosamente" para mesma hierarquia ou inferior.
+? Você escreve para um chefe acima de você. O fecho é: | Respeitosamente, | Atenciosamente, | Abraços, | Grato, | Superior = Respeitosamente.
+? Impessoalidade em documento oficial é: | tirar opinião e intimidade | usar gíria | elogiar o chefe | assinar sem nome | Quem fala é o órgão, não a pessoa.
+? "Vossa Excelência ___ convidado." O verbo fica na: | 3ª pessoa: foi | 2ª pessoa: fostes | 1ª pessoa: fui | 2ª pessoa: foste | Pronome de tratamento usa verbo na 3ª pessoa.
+@informatica.1.1|Windows: janelas e atalhos
+> Atalho é fazer com o teclado o que se faria com o mouse.
+> A tecla Windows abre muita coisa: Win+L bloqueia, Win+D mostra a área de trabalho, Win+E abre os arquivos.
+> Ctrl+Shift+Esc abre o Gerenciador de Tarefas. Alt+Tab troca de janela.
+? Você vai sair da mesa. Que atalho bloqueia o computador? | Win + L | Win + D | Win + E | Alt + Tab | L de Lock, trancar.
+? Um programa travou. Qual atalho abre direto o Gerenciador de Tarefas? | Ctrl + Shift + Esc | Win + L | Ctrl + C | Alt + F4 | Lá você encerra o programa.
+? Win + D serve para: | mostrar a área de trabalho | desligar | deletar | abrir documentos | D de Desktop.
+@informatica.1.2|Pastas e arquivos
+> Arrastar no MESMO disco move. Para OUTRO disco, copia.
+> Delete manda para a Lixeira. Shift+Delete apaga sem passar por ela.
+> Permissão "negar" ganha de "permitir".
+? Arrastou um arquivo do C: para o pen drive. O Windows: | copia | move | apaga | compacta | Disco diferente = copia.
+? Shift + Delete: | apaga sem passar pela Lixeira | manda para a Lixeira | copia | renomeia | Cuidado: não dá para restaurar pela Lixeira.
+@informatica.1.3|Configurações do Windows
+> Rede pública: o computador se esconde. Rede privada: aparece para os aparelhos de casa.
+> UAC é a janela que pede confirmação antes de mudar o sistema.
+> Win+P escolhe como usar a segunda tela.
+? No wi-fi do aeroporto, use o perfil: | público | privado | doméstico | qualquer um | Esconde seu computador dos outros.
+? Win + P serve para: | projetar em outra tela | imprimir | pausar | pesquisar | P de Projetar.
+@informatica.2.1|Word
+> Estilos (Título 1, Título 2) formatam e permitem criar o sumário automático.
+> Quebra de seção permite ter partes diferentes, como uma página deitada no meio.
+> Recuo é a distância do parágrafo até a margem.
+? Para gerar sumário automático, use nos títulos: | estilos | negrito | letra maior | cor | O Word lê os estilos para montar o sumário.
+? Só uma página deitada no meio do documento pede: | quebra de seção | quebra de linha | tabulação | negrito | Cada seção tem sua orientação.
+@informatica.2.2|Excel
+> Toda fórmula começa com =. A célula é o endereço: coluna + linha, como B2.
+> O $ trava. $B$2 não muda ao copiar. B2 muda.
+> SOMA soma, MÉDIA faz a média, SE decide, CONT.SE conta com condição e PROCV procura.
+? Você copia =A1 para a linha de baixo. Ela vira: | =A2 | =A1 | =B1 | =$A$1 | Sem $, a linha anda junto.
+? Você copia =$A$1 para qualquer lugar. Ela vira: | =$A$1 | =A2 | =B1 | erro | O $ travou coluna e linha.
+? Para contar quantos "Sim" há na coluna, use: | CONT.SE | SOMA | SE | PROCV | Conta SE a condição for verdadeira.
+? A1:A5 significa: | de A1 até A5 | só A1 e A5 | A1 dividido por A5 | A1 menos A5 | Dois-pontos = até. Ponto e vírgula = e.
+@informatica.2.3|PowerPoint
+> F5 começa do primeiro slide. Shift+F5 começa do slide atual.
+> Slide Mestre muda o visual de todos de uma vez.
+> O modo apresentador mostra as anotações só para você.
+? Começar a apresentação do início: | F5 | Shift + F5 | F2 | Ctrl + P | Shift+F5 começa do slide atual.
+? Colocar a logo em todos os slides de uma vez: | Slide Mestre | copiar um por um | animação | transição | O Mestre é o molde.
+@informatica.3.1|Internet, intranet e nuvem
+> Internet é pública. Intranet é a "internet" de dentro da empresa. Extranet abre uma parte para parceiros.
+> Nuvem é usar o computador dos outros: SaaS (programa pronto), PaaS (plataforma), IaaS (máquina).
+> Navegação anônima só não guarda no SEU aparelho. O provedor ainda vê.
+? Gmail é exemplo de: | SaaS | IaaS | PaaS | intranet | Software pronto para usar.
+? A aba anônima esconde sua navegação do provedor? | Não | Sim | Só à noite | Só no celular | Só não salva histórico no aparelho.
+? Intranet é: | rede privada com tecnologia da internet | outro nome da internet | um vírus | um navegador | Usa os mesmos protocolos, mas é restrita.
+@informatica.3.2|E-mail
+> Para: destinatário principal. Cc: cópia que todos veem. Cco: cópia escondida.
+> Responder vai só para quem mandou. Responder a todos vai para todo mundo, menos quem estava em Cco.
+> Encaminhar leva os anexos. Responder não leva.
+? Mandar para 50 pessoas sem uma ver a outra: | Cco | Cc | Para | Assunto | O segundo "o" é de oculta.
+? Os anexos vão junto quando você: | encaminha | responde | arquiva | marca como lido | Responder não reenvia o anexo.
+@informatica.3.3|Pesquisar na internet
+> Aspas procuram a frase exata: "polícia civil do tocantins".
+> O sinal de menos tira: jaguar -carro.
+> site: procura só dentro de um site. filetype: procura tipo de arquivo.
+? Para achar só PDFs: | filetype:pdf | -pdf | "pdf" | site:pdf | Filetype = tipo de arquivo.
+? site:to.gov.br edital busca: | "edital" só nesse site | sites parecidos | fora desse site | imagens | Limita ao endereço.
+@informatica.3.4|Segurança de acesso
+> O cadeado (HTTPS) quer dizer que o caminho está protegido. Não quer dizer que o site é honesto.
+> Firewall é o porteiro da rede: decide o que entra e o que sai.
+> Firewall não é antivírus.
+? Site com cadeado pode ser golpe? | Sim | Não | Só no celular | Só sem www | O golpista também consegue cadeado.
+? Quem filtra o tráfego da rede? | Firewall | Backup | Navegador | Planilha | É o porteiro.
+@informatica.3.5|Backup
+> Backup é cópia para recuperar depois. Sincronizar não é backup: apagou aqui, apaga lá.
+> Completo: tudo. Incremental: o que mudou desde o último backup. Diferencial: o que mudou desde o último COMPLETO.
+> Regra 3-2-1: 3 cópias, 2 mídias diferentes, 1 fora do local.
+? Copia só o que mudou desde o último backup de qualquer tipo: | incremental | diferencial | completo | espelho | É o menor e o mais rápido.
+? Na regra 3-2-1, o "1" é: | uma cópia fora do local | uma senha | um arquivo | um dia | Se pegar fogo, a cópia de fora salva.
+@informatica.4.1|Endereço IP e portas
+> IP é o endereço do aparelho na rede. IPv4 tem 4 números. IPv6 é maior e usa letras.
+> NAT: vários aparelhos saem com um só IP. CGNAT: a operadora faz isso com muitos clientes.
+> Por isso, para achar alguém, é preciso IP + data + hora + PORTA.
+? 192.168.0.10 é um endereço: | IPv4 | IPv6 | de e-mail | MAC | Quatro números separados por ponto.
+? Com CGNAT, só o IP basta para achar o usuário? | Não, falta a porta lógica | Sim | Só à noite | Só no wi-fi | O mesmo IP é de muita gente ao mesmo tempo.
+@informatica.4.2|Protocolos
+> Protocolo é a língua que os aparelhos combinam de usar.
+> DNS: transforma nome em IP. HTTP/HTTPS: páginas. SMTP: envia e-mail. IMAP: lê e-mail.
+> Macete: SMTP = "Sua Mensagem Tá Partindo".
+? Qual envia e-mail? | SMTP | IMAP | DNS | HTTP | Tá partindo: envio.
+? Qual transforma nome de site em IP? | DNS | SMTP | FTP | IMAP | É a agenda da internet.
+? HTTPS usa por padrão a porta: | 443 | 80 | 25 | 53 | HTTP é 80. HTTPS é 443.
+@informatica.4.3|VPN, proxy e Tor
+> VPN: túnel criptografado. O site vê o IP da VPN.
+> Proxy: um intermediário que pede por você.
+> Tor: passa por vários computadores para esconder a origem. Usar Tor não é crime.
+? Quem passa a conexão por várias camadas de voluntários? | Tor | Proxy | DNS | Firewall | Como cebola, em camadas.
+? O site acessado com VPN enxerga: | o IP da VPN | seu IP real | sua senha | seu endereço de casa | O túnel troca o seu endereço.
+@informatica.4.4|Registros de acesso
+> Registro de conexão: quando a pessoa entrou na internet (provedor de internet, guarda 1 ano).
+> Registro de acesso à aplicação: quando usou o app ou site (guarda 6 meses).
+> A hora costuma vir em UTC. Palmas é UTC−3.
+? O registro mostra 15:00 UTC. Em Palmas eram: | 12:00 | 18:00 | 15:00 | 09:00 | Tire 3 horas.
+? Prazo de guarda do registro de conexão: | 1 ano | 6 meses | 5 anos | 30 dias | Conexão 1 ano. Aplicação 6 meses.
+@informatica.4.5|Cabeçalho de e-mail
+> É a "ficha de viagem" do e-mail: mostra por quais servidores ele passou.
+> As linhas Received são lidas de baixo para cima: a de baixo é a mais antiga.
+> O campo From pode ser falsificado.
+? O remetente que aparece no e-mail pode ser falso? | Sim | Não | Só no Gmail | Só com anexo | From é fácil de forjar.
+? A origem mais antiga nas linhas Received está: | embaixo | em cima | no meio | no assunto | Cada servidor escreve em cima.
+@informatica.5.1|Princípios da segurança
+> Confidencialidade: só vê quem pode. Integridade: ninguém alterou. Disponibilidade: funciona quando precisa.
+> Autenticidade: é mesmo de quem diz ser.
+> Macete: CIDA.
+? O sistema caiu e ninguém acessa. Feriu a: | disponibilidade | integridade | confidencialidade | autenticidade | Não está disponível.
+? Alguém mudou um documento sem autorização. Feriu a: | integridade | disponibilidade | confidencialidade | velocidade | Deixou de estar íntegro.
+@informatica.5.2|Autenticação e assinatura digital
+> Fatores: algo que você SABE (senha), TEM (celular) e É (digital). Multifator mistura tipos diferentes.
+> Assinatura digital: o autor usa a chave PRIVADA dele. Os outros conferem com a PÚBLICA.
+> Ela garante autoria e integridade. Não esconde o conteúdo.
+? Senha + PIN é multifator? | Não, os dois são "algo que sabe" | Sim | Só no banco | Só com wi-fi | Precisa de tipos diferentes.
+? Para assinar, uso: | minha chave privada | a chave pública do outro | a senha do wi-fi | a chave privada do outro | Só eu tenho ela: prova que fui eu.
+@informatica.5.3|Criptografia e hash
+> Simétrica: uma chave só, fecha e abre. Assimétrica: duas, pública e privada.
+> Para mandar segredo: fecho com a chave PÚBLICA do outro. Só a privada dele abre.
+> Hash é a impressão digital do arquivo. Não tem volta.
+? Mesma chave para fechar e abrir: | simétrica | assimétrica | hash | backup | Uma chave só.
+? Para mandar mensagem secreta a Ana, uso: | a chave pública de Ana | a chave privada de Ana | a minha privada | o hash | Só a privada dela abre.
+? Mudou uma letra do arquivo. O hash: | muda todo | fica igual | some | muda uma letra | É por isso que ele prova integridade.
+@informatica.5.4|Vírus e outros malwares
+> Vírus precisa de arquivo e de você executar. Worm se espalha sozinho pela rede.
+> Trojan se finge de programa bom. Ransomware sequestra seus arquivos e pede resgate.
+> Spyware espiona. Keylogger grava o que você digita. Botnet é um exército de máquinas zumbis.
+? Pede dinheiro para devolver os arquivos: | ransomware | spyware | worm | keylogger | Ransom = resgate.
+? Se espalha sozinho pela rede: | worm | vírus | trojan | spyware | Não precisa de hospedeiro.
+? Grava as teclas digitadas: | keylogger | ransomware | worm | botnet | Key = tecla.
+@informatica.6.1|Engenharia social
+> É enganar a PESSOA, não a máquina.
+> Phishing: isca por e-mail. Smishing: por SMS. Vishing: por voz.
+> Spear phishing é a isca feita sob medida para uma vítima.
+? Golpe por mensagem SMS: | smishing | vishing | worm | pharming | SMS + phishing.
+? Ligação falsa do "gerente do banco": | vishing | smishing | trojan | backup | V de voz.
+@informatica.6.2|Golpes e clonagem
+> SIM swap: o golpista passa seu número para o chip dele e recebe seus códigos.
+> Falso parente: conta nova com a foto da pessoa, pedindo Pix.
+> Defesa: verificação em duas etapas, sem depender de SMS, e ligar para confirmar.
+? Seu celular perde o sinal do nada e as contas são invadidas. Parece: | SIM swap | ransomware | defeito da antena | phishing por voz | Seu número foi para outro chip.
+? "Mãe, troquei de número, me faz um Pix." O melhor é: | ligar para o número antigo e confirmar | fazer logo | mandar metade | pedir foto | Confirme por outro caminho.
+@informatica.6.3|Deepfake
+> Vídeo, foto ou voz falsos feitos por inteligência artificial.
+> Sinais: boca fora do som, piscar estranho, luz errada na borda do rosto.
+> Não achar sinal não prova que é verdadeiro.
+? Vídeo sem defeito visível é verdadeiro? | Não dá para garantir | Sim | Só se for longo | Só em HD | Precisa de perícia e de checar a origem.
+? Deepfake é: | conteúdo falso feito por IA | um antivírus | uma rede | um tipo de backup | Rosto ou voz sintéticos.
+@informatica.7.1|Evidência digital
+> É qualquer informação digital que ajuda a provar algo.
+> Ela é frágil: muda ou some fácil. Por isso, trabalha-se na cópia.
+> Metadado é o dado sobre o dado: quando, onde e com que aparelho.
+? A data em que a foto foi tirada é: | metadado | vírus | hash | senha | É informação sobre o arquivo.
+? O perito deve analisar: | a cópia | o original | o print | tanto faz | O original fica preservado.
+@informatica.7.2|Apreender aparelhos
+> Celular ligado: isolar da rede (modo avião ou saco especial) para ninguém apagar de longe.
+> Computador ligado: não desligue no impulso. A memória RAM some.
+> Desligado: não ligue.
+? Achou o celular do suspeito ligado. Primeiro: | isolar da rede | ligar para os contatos | apagar mensagens | formatar | Evita apagamento remoto.
+? Computador desligado na cena: | não ligar | ligar para olhar | trocar a senha | instalar programa | Ligar já altera os dados.
+@informatica.7.3|Hash e cadeia de custódia
+> Cadeia de custódia: o registro de quem pegou, guardou e mexeu no vestígio.
+> Hash igual antes e depois: o arquivo não mudou.
+> Começa no isolamento do local e vai até o descarte.
+? O hash da cópia é igual ao do original. Isso mostra: | que os dados são idênticos | quem é o autor | que não há vírus | que a cópia é menor | Mesma impressão digital.
+? A cadeia de custódia serve para: | garantir que a prova não foi mexida | prender o suspeito | acelerar o processo | apagar dados | É o histórico do vestígio.
+@informatica.8.1|IMEI, chip e antena
+> IMEI: identidade do APARELHO. SIM: identidade da LINHA. eSIM: chip digital.
+> ERB é a antena. Mostra a região, não o ponto exato.
+> Trocar o chip não muda o IMEI.
+? Trocou o chip. O que continua igual? | IMEI | número da linha | operadora | ICCID | O IMEI é do aparelho.
+? A ERB mostra: | a região aproximada | o endereço exato | a conversa | a senha | É a área da antena.
+? O IMEI identifica: | o aparelho | o chip | a pessoa | a operadora | IMEI é o chassi do celular.
+? O IMSI fica ligado a: | o chip da linha | o aparelho | a antena | a bateria | Trocou o chip, muda o IMSI.
+@informatica.8.2|Localização e mensagens
+> GPS é preciso. Wi-fi ajuda. Antena é aproximada.
+> Mensagem com criptografia de ponta a ponta: nem a empresa lê.
+> Mas a cópia de segurança na nuvem pode estar sem essa proteção.
+? Qual localiza com mais precisão, ao ar livre? | GPS | ERB | DDD | IP | Usa satélites.
+? Criptografia de ponta a ponta quer dizer que: | só quem conversa lê | a operadora lê | a polícia lê sempre | ninguém lê | Só as pontas têm a chave.
+? A polícia pede as mensagens à empresa, mas elas têm criptografia de ponta a ponta. A empresa entrega: | outros dados, não o conteúdo | todas as conversas | a senha do usuário | os áudios | Nem a empresa consegue ler o conteúdo.
+? Localização pela antena da operadora é: | aproximada | exata, com o número da casa | sempre falsa | igual ao GPS | A antena cobre uma área, não um ponto.
+@informatica.9.1|Investigar em fontes abertas
+> É usar o que está público: buscas, redes sociais, mapas, imagens.
+> Busca reversa: você entrega a foto e ele acha onde mais ela aparece.
+> Achou? Preserve: link, data, hora e hash. Print sozinho é fraco.
+? Quer saber se a foto do perfil é de outra pessoa. Use: | busca reversa de imagem | planilha | backup | firewall | Mostra onde a foto já apareceu.
+? Só o print da tela é a melhor prova? | Não, é frágil | Sim | Só colorido | Só impresso | Falta o link, a data e a forma de conferir.
+? OSINT quer dizer usar: | informação de fonte aberta | escuta telefônica | invasão de conta | informante pago | É o que qualquer pessoa pode achar, sem invadir nada.
+? O investigador entra em conta alheia com senha vazada. Isso é: | acesso ilegal, não é fonte aberta | OSINT | permitido se for rápido | busca reversa | Precisou de senha, deixou de ser aberto.
+@informatica.10.1|Dados estruturados
+> Estruturado: tem linha e coluna, como planilha.
+> Não estruturado: foto, vídeo, áudio, texto solto.
+> Semiestruturado fica no meio, como o XML.
+? Um áudio de WhatsApp é dado: | não estruturado | estruturado | semiestruturado | criptográfico | Não tem linha nem coluna.
+? Uma tabela de placas é dado: | estruturado | não estruturado | sonoro | volátil | Linhas e colunas.
+@informatica.10.2|Banco de dados e vínculos
+> Tabela tem linhas (registros) e colunas (campos).
+> Chave primária identifica cada linha sem repetir, como o CPF. Chave estrangeira aponta para outra tabela.
+> Análise de vínculos liga pessoas, telefones, contas e lugares.
+? O que não pode se repetir na tabela? | A chave primária | O nome | A cidade | A cor | Ela identifica um só registro.
+? Chave estrangeira serve para: | ligar uma tabela a outra | traduzir | criptografar | apagar | Aponta para a chave da outra.
+@informatica.10.3|IA generativa
+> Cria texto, imagem, voz. Funciona prevendo o que vem depois.
+> Alucinação: inventa com cara de verdade. Sempre confira.
+> Nunca coloque dado sigiloso de investigação em IA pública.
+? A IA citou uma lei que não existe. Isso é: | alucinação | vírus | phishing | backup | Inventou com confiança.
+? Pode colar o depoimento sigiloso numa IA pública para resumir? | Não | Sim | Só sem acento | Só de noite | Vaza informação protegida.
+@informatica.11.1|Blockchain e carteiras
+> Blockchain é um livro-caixa público, copiado em milhares de computadores. Não dá para apagar.
+> Chave pública gera o endereço, como a chave Pix. Chave privada é a senha: quem tem, manda.
+> As transações são visíveis. O dono não aparece com nome: é pseudônimo.
+? Quem controla as moedas da carteira? | Quem tem a chave privada | Quem tem o endereço | O banco | O provedor | Sem ela não se movimenta nada.
+? Bitcoin é totalmente anônimo? | Não, dá para rastrear | Sim | Só no Brasil | Só abaixo de mil reais | O caminho é público. A corretora identifica o dono.
+? Dá para apagar uma transação antiga da blockchain do Bitcoin? | Na prática, não | Sim, com a senha | Sim, pelo banco | Sim, pelo site | Cada bloco depende do anterior. Mexeu em um, estraga a corrente.
+? A chave pública serve para: | receber | gastar sem autorização | apagar | bloquear a rede | Pública é como o número da conta; privada é a senha.
+@informatica.12.1|Marco Civil da Internet
+> Lei 12.965: direitos e deveres na internet.
+> Guarda: conexão 1 ano, aplicação 6 meses. A polícia ou o MP podem pedir para guardar por mais tempo.
+> Para ENTREGAR registros e conteúdo, precisa de ordem do juiz. Dado cadastral, a autoridade competente pode requisitar.
+? O delegado pode pedir direto o conteúdo das mensagens? | Não, precisa de juiz | Sim | Só do Instagram | Só com BO | Conteúdo exige ordem judicial.
+? Registro de acesso a aplicação fica guardado por: | 6 meses | 1 ano | 2 anos | 30 dias | Aplicação 6 meses, conexão 1 ano.
+@informatica.12.2|Proteção de dados
+> A LGPD diz como usar dado pessoal: qualquer informação que identifica alguém.
+> Sensível: saúde, religião, raça, política, biometria, vida sexual.
+> Ela não se aplica a atividades só de segurança pública e investigação, mas os princípios valem.
+? Qual é dado sensível? | Religião | Nome | E-mail | CEP | Pode gerar discriminação.
+? A LGPD se aplica a investigação criminal? | Não diretamente | Sim, toda | Só com multa | Só em Palmas | O art. 4º deixou para lei própria.
+@informatica.12.3|Crimes informáticos
+> Art. 154-A do Código Penal: invadir dispositivo de outra pessoa.
+> Desde 2021 não precisa mais violar mecanismo de segurança.
+> Em regra, depende de representação da vítima.
+? Entrou no celular do colega, sem senha, para copiar fotos. É crime? | Sim | Não, estava sem senha | Só se publicar | Só se quebrar | A lei tirou a exigência de violar segurança.
+? Em regra, a ação penal depende: | de representação da vítima | de ninguém | do prefeito | de testemunha | Salvo quando atinge a administração pública.
+@informatica.12.4|Convenção de Budapeste
+> É o tratado contra o crime cibernético. No Brasil, Decreto 11.491/2023.
+> Os países se ajudam: guardam dados rápido e cooperam.
+> Conservar não é entregar. Primeiro congela, depois pede.
+? A conservação rápida de dados serve para: | não deixar apagar | publicar | vender | condenar na hora | Congela até sair a ordem de entrega.
+? A Convenção trata de: | crime cibernético e cooperação | clima | comércio | trânsito | É de 2001, na cidade de Budapeste.
+@matematica.1|Conjuntos numéricos
+> Inteiros: sem vírgula (−2, 0, 5). Racionais: viram fração (0,5 = 1/2). Irracionais: nunca viram (√2, π).
+> Dízima que repete é racional: 0,333… = 1/3.
+> Macete: um número repetindo vai sobre 9. 0,777… = 7/9.
+? 0,555… é igual a: | 5/9 | 5/10 | 1/5 | 55/10 | Um algarismo repetindo: sobre 9.
+? Qual é irracional? | √2 | 0,25 | 1/3 | √4 | √4 é 2. √2 nunca acaba nem repete.
+? Qual é número inteiro? | −3 | 1/2 | 0,7 | √2 | Inteiro não tem parte quebrada e pode ser negativo.
+? 0,25 em fração é: | 1/4 | 1/25 | 2/5 | 25/10 | 25 de 100 é um quarto.
+? Todo número natural também é: | inteiro | irracional | negativo | fração imprópria | Os naturais estão dentro dos inteiros.
+@matematica.2|Medidas
+> 1 m³ = 1.000 litros. 1 dm³ = 1 litro.
+> Hora não é decimal: 1,5 h = 1 h 30 min. Multiplique a parte depois da vírgula por 60.
+> Antes da conta, coloque tudo na mesma unidade.
+? 2 m³ são quantos litros? | 2.000 | 200 | 20 | 20.000 | 1 m³ = 1.000 litros.
+? 2,25 horas são: | 2 h 15 min | 2 h 25 min | 2 h 30 min | 2 h 40 min | 0,25 × 60 = 15.
+? 3,5 km são quantos metros? | 3.500 | 350 | 35 | 35.000 | Quilo quer dizer mil.
+? 90 minutos são: | 1 h 30 min | 1 h 90 min | 9 h | 1 h 9 min | 60 formam uma hora e sobram 30.
+? 1 m² são quantos cm²? | 10.000 | 100 | 1.000 | 10 | 100 × 100: a área usa as duas medidas.
+@matematica.3|Razão e proporção
+> Razão é uma divisão que compara: 3 homens para 2 mulheres = 3/2.
+> Some as partes: 3 + 2 = 5 partes no total.
+> Escala 1:100 quer dizer que 1 cm no papel são 100 cm de verdade.
+? Homens e mulheres estão na razão 3 para 2, e são 50 pessoas. Quantos homens? | 30 | 20 | 25 | 15 | 50 ÷ 5 = 10 por parte. 3 × 10.
+? Na escala 1:1.000, 5 cm são: | 50 m | 5 m | 500 m | 5 km | 5 × 1.000 = 5.000 cm = 50 m.
+@matematica.3.1|Divisão proporcional
+> Diretamente: quem tem mais recebe mais. Some as partes, divida o total e multiplique.
+> Inversamente: quem tem mais recebe MENOS. Inverta os números primeiro.
+> Confira: a soma tem que dar o total.
+? Divida 100 em partes diretas a 2 e 3: | 40 e 60 | 50 e 50 | 20 e 80 | 30 e 70 | 100 ÷ 5 = 20. 2 × 20 e 3 × 20.
+? Divida 60 em partes inversas a 1 e 2: | 40 e 20 | 20 e 40 | 30 e 30 | 50 e 10 | Inverso: 1 e 1/2, ou seja, 2 para 1.
+@matematica.3.2|Regra de três
+> Direta: um sobe, o outro sobe (mais pão, mais dinheiro). Multiplique cruzado.
+> Inversa: um sobe, o outro desce (mais gente, menos dias). Multiplique reto.
+> Pergunte sempre: se aumentar este, o outro aumenta?
+? 3 pães custam 6 reais. 5 pães custam: | 10 | 8 | 12 | 15 | Cada um custa 2.
+? 2 pessoas fazem em 6 dias. 4 pessoas fazem em: | 3 dias | 12 dias | 6 dias | 4 dias | Dobrou a gente, caiu pela metade.
+@matematica.3.3|Porcentagem
+> 10% é dividir por 10. 1% é dividir por 100. Monte o resto com isso.
+> Aumentar 20% é multiplicar por 1,20. Tirar 20% é por 0,80.
+> Aumentar 10% e depois tirar 10% NÃO volta ao começo: 1,1 × 0,9 = 0,99.
+? 20% de 150: | 30 | 15 | 20 | 45 | 10% é 15. Dobre.
+? Subiu 10% e depois mais 10%. No total: | 21% | 20% | 11% | 22% | 1,1 × 1,1 = 1,21.
+? Com 20% de desconto, custou 80. O preço era: | 100 | 96 | 90 | 104 | 80 ÷ 0,80 = 100.
+@matematica.4|Equações
+> Equação do 1º grau: deixe o x sozinho. O que soma passa subtraindo. O que multiplica passa dividindo.
+> 2º grau: use soma e produto ou Bhaskara.
+> Inequação: se dividir por número negativo, vire o sinal.
+? 2x + 4 = 10. x é: | 3 | 7 | 5 | 2 | 2x = 6, x = 3.
+? −2x > 6 dá: | x < −3 | x > −3 | x < 3 | x > 3 | Dividiu por negativo: vira o sinal.
+? Raízes de x² − 5x + 6 = 0: | 2 e 3 | 1 e 6 | −2 e −3 | 5 e 6 | Somam 5 e multiplicam 6.
+? 3x = 21. x é: | 7 | 18 | 24 | 63 | Divida os dois lados por 3.
+? x − 5 = 12. x é: | 17 | 7 | 60 | −17 | O 5 passa somando.
+@matematica.5|Sistemas
+> São duas perguntas com dois segredos (x e y).
+> Some ou subtraia as equações para sumir com um deles.
+> Carros e motos: cabeças dão o total, e rodas dão a segunda conta.
+? x + y = 10 e x − y = 4. x é: | 7 | 6 | 3 | 5 | Some tudo: 2x = 14.
+? 5 veículos, entre carros e motos, têm 16 rodas. Carros: | 3 | 2 | 4 | 1 | Se fossem 5 motos: 10 rodas. Faltam 6, 2 por carro.
+? x + y = 12 e x = 2y. y é: | 4 | 8 | 6 | 3 | Troque x por 2y: 3y = 12.
+? Dois lápis e uma caneta custam 7; um lápis e uma caneta, 5. O lápis custa: | 2 | 3 | 5 | 1 | Subtraia uma compra da outra: sobra um lápis.
+? Se x = 3 e x + y = 10, y é: | 7 | 13 | 30 | 3 | Troque o x pelo valor e resolva.
+@matematica.6|Funções
+> Função é uma máquina: entra x, sai f(x).
+> 1º grau: reta. f(x) = ax + b. O b é o valor fixo, e o a é quanto sobe por unidade.
+> 2º grau: parábola. O ponto mais alto ou mais baixo está em x = −b/2a.
+? Táxi: 5 reais fixos + 2 por km. 10 km custam: | 25 | 20 | 70 | 15 | 5 + 2 × 10.
+? Em f(x) = −x² + 6x, o máximo está em x = | 3 | 6 | −3 | 0 | −6 ÷ (2 × −1) = 3.
+? Se f(x) = 3x + 1, f(2) é: | 7 | 6 | 5 | 9 | Troque x por 2: 6 + 1.
+? A função f(x) = −2x + 8 é: | decrescente | crescente | constante | parábola | O número que multiplica x é negativo: ela desce.
+? O gráfico de uma função do 2º grau é: | uma parábola | uma reta | um círculo | um ponto | Tem x²? É parábola.
+@matematica.7|Contagem
+> Escolhas em sequência: multiplique. 3 camisas e 2 calças = 6 roupas.
+> A ordem importa (senha, fila)? Arranjo ou permutação. Não importa (comissão, grupo)? Combinação.
+> "Pelo menos um" = total − nenhum.
+? 4 camisas e 3 calças dão quantas roupas? | 12 | 7 | 24 | 9 | 4 × 3.
+? De 5 pessoas, quantas duplas? | 10 | 20 | 25 | 5 | 5 × 4 ÷ 2: a ordem não importa.
+? 3 pessoas em fila. De quantos jeitos? | 6 | 3 | 9 | 27 | 3 × 2 × 1.
+@matematica.8|Progressões
+> PA: soma sempre o mesmo (2, 5, 8). PG: multiplica sempre pelo mesmo (2, 6, 18).
+> Termo da PA: primeiro + (posição − 1) × razão.
+> Soma da PA: (primeiro + último) × quantidade ÷ 2.
+? PA 3, 7, 11… O 5º termo é: | 19 | 15 | 23 | 20 | 3 + 4 × 4.
+? Soma de 1 até 10: | 55 | 50 | 45 | 100 | (1 + 10) × 10 ÷ 2.
+? PG 2, 6, 18… O próximo é: | 54 | 24 | 36 | 30 | Multiplica por 3.
+@matematica.9|Estruturas lógicas
+> Proposição é frase que pode ser verdadeira ou falsa.
+> Pergunta, ordem, exclamação e "x + 2 = 5" não são proposições.
+> Em verdade e mentira, suponha que um diz a verdade e veja se dá contradição.
+? Qual é proposição? | Palmas é a capital do Tocantins. | Feche a porta! | Que horas são? | x + 1 = 3 | Dá para dizer se é V ou F.
+? "Estude agora!" é: | uma ordem, não é proposição | proposição verdadeira | proposição falsa | proposição composta | Ordem não é V nem F.
+? "Que horas são?" é proposição? | Não, é pergunta | Sim, verdadeira | Sim, falsa | Sim, composta | Pergunta não é verdadeira nem falsa.
+? "2 + 2 = 5" é proposição? | Sim, e é falsa | Não, porque está errada | Não, é número | Sim, e é verdadeira | Dá para julgar: é falsa. Então é proposição.
+? "x + 3 = 10" é: | sentença aberta, não é proposição | proposição verdadeira | proposição falsa | proposição composta | Sem saber o x, não dá para julgar.
+@matematica.10|Argumentos
+> Argumento válido: se as premissas são verdadeiras, a conclusão TEM que ser.
+> Se P então Q. Aconteceu P? Logo Q. Não aconteceu Q? Logo não P.
+> Aconteceu Q? Não dá para concluir nada.
+? Se chove, molha. Choveu. Logo: | molhou | não molhou | nada se conclui | fez sol | Aconteceu a primeira, vem a segunda.
+? Se chove, molha. Não molhou. Logo: | não choveu | choveu | nada se conclui | nevou | Negou a segunda, nega a primeira.
+? Se chove, molha. Molhou. Logo: | nada garante que choveu | choveu | não choveu | fez frio | Pode ter sido a mangueira.
+@matematica.11|Proposições e negação
+> E: só é V se as duas forem V. OU: só é F se as duas forem F.
+> SE… ENTÃO: só é F na Vera Fischer: V primeiro, F depois.
+> SE E SOMENTE SE: é V quando as duas são iguais.
+? "Se P então Q" só é falsa quando: | P é V e Q é F | P é F e Q é V | as duas são V | as duas são F | Vera Fischer é Falsa.
+? "P e Q" é verdadeira quando: | as duas são V | uma é V | as duas são F | nenhuma é V | O E exige tudo.
+? 3 proposições dão quantas linhas na tabela? | 8 | 6 | 9 | 3 | 2 elevado a 3.
+@matematica.11.3|Equivalências
+> Equivalente é dizer a mesma coisa de outro jeito.
+> SE P ENTÃO Q = SE não Q ENTÃO não P (volta negando).
+> SE P ENTÃO Q = não P OU Q (NEYMAR: NEga a primeira, Y vira OU, MAntém a segunda).
+? "Se estudo, passo" equivale a: | Se não passo, não estudei | Se não estudo, não passo | Se passo, estudei | Estudo e não passo | Volta negando as duas.
+? "Se estudo, passo" equivale também a: | Não estudo ou passo | Estudo ou passo | Não estudo e passo | Estudo e passo | Nega a primeira, OU, mantém a segunda.
+@matematica.11.4|Negação e De Morgan
+> Negar "P E Q": nega as duas e troca por OU. Negar "P OU Q": nega as duas e troca por E.
+> Negar "SE P ENTÃO Q": MAntém a primeira E NEga a segunda (MANÉ).
+> Nunca negue "se" com outro "se".
+? Negação de "é alto e forte": | não é alto ou não é forte | não é alto e não é forte | é baixo e fraco | é alto ou forte | Troca E por OU.
+? Negação de "se chove, fico": | Chove e não fico | Se não chove, não fico | Não chove e fico | Se chove, não fico | Mantém e nega.
+@matematica.11.5|Todo, algum e nenhum
+> Todo A é B: o círculo A está dentro do B. Algum: os círculos se cruzam. Nenhum: separados.
+> Todo A é B não quer dizer que todo B é A.
+> Desenhe. Se der para desenhar de outro jeito, a conclusão não é garantida.
+? Todo policial é servidor. Ana é servidora. Ana é policial? | Não dá para garantir | Sim | Não | Só se for concursada | Ela pode estar fora do círculo menor.
+? Todo A é B, e nenhum B é C. Então: | nenhum A é C | algum A é C | todo C é A | todo B é A | A está dentro de B, longe de C.
+@matematica.12|Negar "todo" e "algum"
+> Negação de TODO: algum não é. Basta um para derrubar.
+> Negação de ALGUM: nenhum.
+> Nunca negue "todo" com "nenhum".
+? Negação de "todo político é honesto": | algum político não é honesto | nenhum político é honesto | todo político é desonesto | algum político é honesto | Basta um que não seja.
+? Negação de "algum preso fugiu": | nenhum preso fugiu | todo preso fugiu | algum preso não fugiu | um preso voltou | Algum vira nenhum.
+? Negação de "nenhum aluno faltou": | algum aluno faltou | todos faltaram | nenhum aluno veio | algum aluno veio | Basta um faltar para derrubar o "nenhum".
+? Para mostrar que "todo cisne é branco" é falso, basta: | um cisne que não seja branco | todos serem pretos | não haver cisnes | metade ser preta | Um exemplo contrário derruba o "todo".
+? Negação de "todos chegaram cedo": | alguém não chegou cedo | ninguém chegou cedo | todos chegaram tarde | alguém chegou cedo | Cuidado: negar "todos" não dá "ninguém".
+@matematica.13|Probabilidade
+> O que eu quero ÷ tudo que pode acontecer.
+> E (os dois): multiplica. OU: soma e tira o repetido.
+> Pelo menos um = 1 − nenhum. Se não devolve, o total diminui.
+? Chance de sair 6 num dado: | 1/6 | 1/2 | 6/1 | 1/3 | 1 que eu quero em 6.
+? Duas caras em duas moedas: | 1/4 | 1/2 | 1/3 | 3/4 | 1/2 × 1/2.
+? Pelo menos uma cara em duas moedas: | 3/4 | 1/4 | 1/2 | 1 | 1 − 1/4.
+@matematica.14|Conjuntos
+> União = A + B − os que estão nos dois. Senão, você conta em dobro.
+> Desenhe os círculos e comece sempre pelo MEIO.
+> Não esqueça quem está fora de todos.
+? 20 falam inglês, 15 espanhol, 5 os dois. Quantos falam ao menos um? | 30 | 35 | 40 | 25 | 20 + 15 − 5.
+? Nesse grupo, quantos falam SÓ inglês? | 15 | 20 | 5 | 10 | 20 − 5.
+? A = {1, 2, 3} e B = {3, 4}. O que está nos dois? | {3} | {1, 2} | {1, 2, 3, 4} | {4} | Interseção é o que se repete.
+? Com os mesmos conjuntos, A menos B é: | {1, 2} | {3} | {4} | {1, 2, 3} | Tire de A o que também está em B.
+? São 50 pessoas; 30 falam ao menos um idioma. Quantas não falam nenhum? | 20 | 30 | 80 | 15 | Total menos quem fala algum.
+@matematica.15|Problemas aritméticos e matrizes
+> "Quando se encontram de novo?" = MMC. "Maior pedaço igual?" = MDC.
+> Determinante 2×2: multiplica a diagonal principal e tira a outra: ad − bc.
+> Determinante do produto = produto dos determinantes.
+? Um ônibus sai a cada 6 min, outro a cada 8. Saem juntos de novo em: | 24 min | 14 min | 48 min | 12 min | MMC de 6 e 8.
+? Determinante da matriz com linhas (2, 1) e (3, 4): | 5 | 11 | 8 | 10 | 2×4 − 1×3.
+? O maior pedaço igual para cortar cordas de 12 m e 18 m, sem sobra, tem: | 6 m | 3 m | 36 m | 2 m | Maior divisor comum: MDC.
+? A matriz com 2 linhas e 3 colunas tem quantos números? | 6 | 5 | 23 | 9 | Linhas vezes colunas.
+? "De novo juntos" pede qual conta? | MMC | MDC | porcentagem | média | Repetição no tempo é MMC; dividir em partes iguais é MDC.
+@estatistica.1|Média, mediana, moda e desvio
+> Média: soma tudo e divide. Mediana: o do meio, com a lista em ORDEM. Moda: o que mais aparece.
+> Desvio padrão mede o quanto os valores se espalham. Variância é o desvio ao quadrado.
+> Somou o mesmo valor em todos? A média sobe, o desvio fica igual.
+? Média de 2, 4 e 9: | 5 | 4 | 9 | 7 | 15 ÷ 3.
+? Mediana de 9, 2, 4: | 4 | 2 | 9 | 5 | Em ordem: 2, 4, 9.
+? Todos ganham 100 reais a mais. O desvio padrão: | não muda | sobe 100 | dobra | zera | O espalhamento continua igual.
+? Variância 9. O desvio padrão é: | 3 | 81 | 9 | 4,5 | Raiz de 9.
+@estatistica.2|Probabilidade
+> Vai de 0 (impossível) a 1 (certo). Tudo somado dá 1.
+> A chance de não acontecer é 1 − a chance de acontecer.
+> Valor esperado: cada valor vezes sua chance, e soma tudo.
+? Chance de chover é 0,3. De não chover: | 0,7 | 0,3 | 1,3 | 0,5 | 1 − 0,3.
+? Ganha 10 reais com chance 0,5, senão nada. O valor esperado é: | 5 | 10 | 0 | 0,5 | 10 × 0,5.
+@estatistica.2.2|Condicional e independência
+> Condicional: a chance de A SABENDO que B aconteceu. O total vira só o B.
+> Independentes: um não muda o outro. Multiplica.
+> Exclusivos: não acontecem juntos. Não é a mesma coisa que independentes.
+? De 10 presos, 4 fumam, e 1 dos fumantes é jovem. Sabendo que fuma, a chance de ser jovem é: | 1/4 | 1/10 | 4/10 | 1/2 | O total agora são os 4 fumantes.
+? A e B independentes, 0,5 e 0,4. Chance dos dois: | 0,2 | 0,9 | 0,1 | 0,5 | Multiplica.
+? Eventos exclusivos: a chance dos dois juntos é: | 0 | 1 | 0,5 | o produto | Não acontecem ao mesmo tempo.
+@estatistica.3.1|Tipos de amostragem
+> Simples: sorteio puro. Sistemática: de tantos em tantos (o 5º, o 15º, o 25º).
+> Estratificada: divide em grupos PARECIDOS por dentro e pega um pouco de cada.
+> Conglomerado: sorteia grupos inteiros, como quarteirões.
+? Sorteia 5 bairros e entrevista todos deles: | conglomerado | estratificada | sistemática | simples | Pegou grupos inteiros.
+? Divide por sexo e sorteia pessoas de cada um: | estratificada | conglomerado | sistemática | simples | Um pouco de cada estrato.
+? Entrevista de 10 em 10 pessoas da lista: | sistemática | estratificada | conglomerado | simples | Tem intervalo fixo.
+@estatistica.3.2|Tamanho da amostra
+> Amostra maior, erro menor. Mas cai devagar: pela raiz.
+> Para o erro cair pela METADE, a amostra tem que ser 4 vezes maior.
+> Sem saber a proporção, use 50%: é o pior caso.
+? Quero metade do erro. A amostra precisa ser: | 4 vezes maior | 2 vezes maior | metade | 8 vezes maior | O erro cai com a raiz quadrada.
+? Sem informação sobre a proporção, usa-se: | 0,5 | 0 | 1 | 0,1 | Dá a maior amostra, a mais segura.
+@contabilidade.1|O que é contabilidade
+> É a ciência que cuida do PATRIMÔNIO: tudo que a pessoa ou empresa tem e deve.
+> Objeto: o patrimônio. Finalidade: dar informação para decidir.
+> O dono é uma coisa, a empresa é outra. Não misture.
+? O objeto da contabilidade é: | o patrimônio | o lucro | o imposto | o dono | Ela estuda o patrimônio.
+? A finalidade é: | fornecer informação útil | pagar imposto | fiscalizar pessoas | vender mais | Serve para quem precisa decidir.
+@contabilidade.2|Patrimônio
+> ATIVO: o que tem e o que vai receber. PASSIVO: o que deve.
+> Patrimônio líquido = ativo − passivo. É a parte dos donos.
+> Se deve mais do que tem: passivo a descoberto.
+? Tem 100 e deve 60. O patrimônio líquido é: | 40 | 160 | 60 | −40 | 100 − 60.
+? Dívida com fornecedor é: | passivo | ativo | patrimônio líquido | receita | É obrigação.
+? Dinheiro no banco é: | ativo | passivo | despesa | patrimônio líquido | É um bem, um direito seu.
+@contabilidade.3|Atos e fatos
+> ATO não mexe no patrimônio agora: assinar contrato, admitir funcionário.
+> FATO mexe. Permutativo troca um por outro. Modificativo muda o patrimônio líquido. Misto faz os dois.
+> Aumentativo: ganhou. Diminutivo: perdeu.
+? Comprou carro à vista. Fato: | permutativo | modificativo | misto | não é fato | Trocou dinheiro por carro.
+? Pagou dívida com juros. Fato: | misto diminutivo | permutativo | ato | modificativo aumentativo | Baixou a dívida (troca) e teve despesa (juros).
+? Contratou um vendedor hoje. É: | ato administrativo | fato permutativo | fato misto | despesa já | Ainda não mudou o patrimônio.
+@contabilidade.4|Contas, débito e crédito
+> Débito e crédito NÃO são ruim e bom. São os dois lados do registro.
+> Ativo e despesa: aumentam no DÉBITO. Passivo, patrimônio líquido e receita: aumentam no CRÉDITO.
+> Saldo é a diferença entre os lados.
+? Entrou dinheiro no caixa. A conta Caixa é: | debitada | creditada | zerada | fechada | Ativo aumenta no débito.
+? A dívida com fornecedor aumentou. A conta é: | creditada | debitada | zerada | transferida | Passivo aumenta no crédito.
+@contabilidade.5|Plano de contas
+> É a lista organizada das contas que a empresa usa, com código e função.
+> Conta retificadora diminui outra: depreciação acumulada diminui o valor do bem.
+> Ela tem o saldo contrário ao do grupo onde está.
+? Depreciação acumulada fica no ativo com saldo: | credor | devedor | zero | misto | É retificadora: lado contrário.
+? Plano de contas é: | a relação organizada das contas | o balanço | o extrato do banco | uma nota fiscal | É o índice da contabilidade.
+? As contas do ativo ficam em ordem de: | liquidez | alfabeto | data | valor | Primeiro o que vira dinheiro mais rápido.
+? "Fornecedores a pagar" fica em qual grupo? | Passivo | Ativo | Receita | Patrimônio líquido | É dívida com terceiros.
+? "Clientes a receber" fica em qual grupo? | Ativo | Passivo | Despesa | Patrimônio líquido | É um direito: o dinheiro vai entrar.
+@contabilidade.6|Escrituração
+> Partidas dobradas: todo débito tem crédito de mesmo valor.
+> Livro Diário: por data, tudo. Livro Razão: por conta.
+> Competência: registra quando ACONTECE. Caixa: quando o dinheiro anda.
+? Vendeu em dezembro, recebe em janeiro. Pela competência, a receita é de: | dezembro | janeiro | fevereiro | os dois | Vale quando aconteceu.
+? O livro organizado por ordem de data é o: | Diário | Razão | Caixa | Balanço | Diário = dia a dia.
+? 1 débito e 1 crédito é a fórmula: | 1ª | 2ª | 3ª | 4ª | 1D/1C, 1D/vários C, vários D/1C, vários/vários.
+@contabilidade.7|Operações do dia a dia
+> Juros pagos: despesa. Juros recebidos: receita. Desconto obtido: receita.
+> Depreciação: divide o valor do bem (menos o residual) pelos anos de uso.
+> Dívida em dólar: dólar subiu, a dívida cresce, é despesa.
+? Máquina de 10.000, dura 10 anos, sem valor no final. Depreciação por ano: | 1.000 | 10.000 | 100 | 500 | 10.000 ÷ 10.
+? O dólar subiu e a empresa deve em dólar. Ela tem: | despesa de variação cambial | receita | lucro | nada | A dívida ficou maior.
+? Pagou adiantado e ganhou desconto. Isso é: | receita | despesa | passivo | capital | Deixou de gastar.
+@contabilidade.8|Balancete
+> É a lista de todas as contas com seus saldos.
+> Total devedor tem que ser igual ao total credor.
+> Se bater, não garante que está tudo certo: pode ter usado a conta errada.
+? O balancete fechou. Pode haver erro? | Sim | Não | Só no caixa | Só em dezembro | Conta trocada, com o valor certo, não aparece.
+? No balancete, devedores e credores devem ser: | iguais | diferentes | zero | negativos | Vem das partidas dobradas.
+? O balancete pega qual erro? | Débito diferente de crédito | Conta trocada por outra | Lançamento esquecido | Lançamento repetido por inteiro | Ele só confere se os dois lados batem.
+? Conta "Caixa" aparece no balancete com saldo: | devedor | credor | zero, sempre | negativo | Ativo é devedor.
+? "Capital social" aparece com saldo: | credor | devedor | zero, sempre | misto | Patrimônio líquido é credor.
+@contabilidade.9|Balanço patrimonial
+> É a FOTO do patrimônio numa data: ativo de um lado, passivo e patrimônio líquido do outro.
+> Circulante: até 12 meses. Não circulante: depois disso.
+> Não circulante do ativo: realizável a longo prazo, investimentos, imobilizado e intangível.
+? O balanço mostra: | a situação numa data | as vendas do ano | só o caixa | só as dívidas | É uma foto, não um filme.
+? Estoque fica no: | ativo circulante | passivo | imobilizado | intangível | Vai virar dinheiro logo.
+? Marca comprada fica no: | intangível | imobilizado | estoque | passivo | Não dá para tocar.
+@contabilidade.10|Demonstração do resultado
+> É o FILME do ano: receitas menos despesas.
+> Ordem: receita bruta − deduções = receita líquida − custo = lucro bruto − despesas = resultado.
+> Lucro bruto ainda não tirou as despesas.
+? Receita líquida 100, custo da mercadoria 60. Lucro bruto: | 40 | 160 | 60 | 100 | 100 − 60.
+? A DRE mostra: | se houve lucro ou prejuízo no período | a situação numa data | as dívidas | os sócios | É o filme.
+? Vendeu 100 e o cliente devolveu 10. A receita líquida, sem outros descontos, é: | 90 | 100 | 110 | 10 | Devolução é dedução da receita.
+? Lucro bruto 40, despesa com salários e aluguel 25. O resultado é: | 15 | 65 | 40 | 25 | Depois do lucro bruto, tire as despesas.
+@contabilidade.11|Normas de contabilidade
+> A informação boa tem duas qualidades FUNDAMENTAIS: relevância e representação fidedigna.
+> As de MELHORIA: comparabilidade, verificabilidade, tempestividade e compreensibilidade.
+> Fidedigna = completa, neutra e sem erro.
+? Qual é qualidade fundamental? | Relevância | Comparabilidade | Tempestividade | Compreensibilidade | As fundamentais são duas: relevância e representação fidedigna.
+? Comparabilidade é característica: | de melhoria | fundamental | proibida | de perícia | Melhora a informação que já é útil.
+? A outra qualidade fundamental, junto da relevância, é: | representação fidedigna | comparabilidade | tempestividade | verificabilidade | São só duas fundamentais. As outras são de melhoria.
+? Informação que chega atrasada perde qual qualidade? | Tempestividade | Relevância do cargo | Capital | Liquidez | Tempestiva é a que chega a tempo.
+@hist_geo_to.1|Como nasceu a ideia do Tocantins
+> No século XVIII, o ouro trouxe gente ao norte de Goiás. Surgiram arraiais como Natividade.
+> O norte ficava longe e esquecido pela capital de Goiás. Daí veio a vontade de separar.
+> Em 1821, Joaquim Teotônio Segurado liderou um governo separado no norte. Durou pouco.
+? O que trouxe os primeiros povoados ao norte goiano? | Ouro | Soja | Petróleo | Café | Arraiais do século XVIII.
+? Quem liderou o movimento de 1821? | Joaquim Teotônio Segurado | Siqueira Campos | JK | Tiradentes | Siqueira Campos é de 1988.
+? Por que o norte queria se separar? | Abandono pela capital de Goiás | Guerra com o Pará | Falta de rios | Excesso de escolas | Longe, sem investimento.
+@hist_geo_to.2|A criação do estado
+> O Tocantins foi criado pela Constituição de 5 de outubro de 1988, no art. 13 do ADCT.
+> Instalado em 1º de janeiro de 1989. Primeiro governador: Siqueira Campos.
+> Capital provisória: Miracema. Palmas virou capital em 1º de janeiro de 1990.
+? O Tocantins foi criado em: | 1988 | 1889 | 1960 | 1990 | Junto com a Constituição.
+? Primeira capital, provisória: | Miracema | Palmas | Araguaína | Gurupi | Depois foi para Palmas.
+? Primeiro governador: | Siqueira Campos | Teotônio Segurado | JK | Marcelo Miranda | Tomou posse em 1989.
+@hist_geo_to.3|Organização do estado
+> São 139 municípios. Capital: Palmas.
+> A Assembleia Legislativa tem 24 deputados estaduais.
+> No extremo norte fica o Bico do Papagaio, na divisa com Maranhão e Pará.
+? Quantos municípios tem o Tocantins? | 139 | 246 | 79 | 200 | Goiás é que tem 246.
+? O Bico do Papagaio fica no: | extremo norte | sul | leste | centro | Divisa com MA e PA.
+? O Tocantins fica em qual região do Brasil? | Norte | Centro-Oeste | Nordeste | Sudeste | Era parte de Goiás, mas ficou na região Norte.
+? O Tocantins foi separado de qual estado? | Goiás | Pará | Maranhão | Bahia | A Constituição de 1988 criou o estado a partir do norte goiano.
+@hist_geo_to.4|Patrimônio histórico e cultural
+> Natividade e Porto Nacional têm centros históricos protegidos pelo Iphan.
+> O capim dourado é a marca do Jalapão, e nasceu nas mãos da comunidade de Mumbuca.
+> A Praça dos Girassóis fica em Palmas.
+? O artesanato de capim dourado vem do: | Jalapão | Bico do Papagaio | Cantão | Araguaia | Comunidade de Mumbuca, em Mateiros.
+? Cidade colonial protegida pelo Iphan: | Natividade | Palmas | Gurupi | Paraíso | Nasceu do ouro.
+? A Romaria do Senhor do Bonfim, famosa no estado, acontece em: | Natividade | Gurupi | Araguaína | Paraíso | Natividade recebe a festa todo mês de agosto.
+? O capim dourado é colhido e vira: | artesanato, como bolsas e brincos | combustível | papel | ração | É a marca do artesanato do Jalapão.
+@hist_geo_to.5|Símbolos do Tocantins
+> Símbolos: bandeira, brasão e hino.
+> Bandeira: azul, branco e amarelo, com um sol no meio.
+> Hino: letra de Liberato Póvoa, música de Abiezer Alves da Rocha.
+? O que há no centro da bandeira? | Um sol | Uma estrela | Um rio | Um girassol | Sol amarelo na faixa branca.
+? Quem fez a letra do hino? | Liberato Póvoa | Abiezer Alves | Siqueira Campos | Segurado | Liberato = Letra.
+? As cores da bandeira do Tocantins são: | azul, branco e amarelo | verde, amarelo e azul | vermelho e branco | preto e amarelo | Azul das águas, branco da paz e amarelo do sol.
+? O sol da bandeira representa: | o futuro do novo estado | uma batalha | o ouro de Goiás | a seca | O sol nasce para todos: ideia de esperança.
+? Quem fez a música do hino? | Abiezer Alves da Rocha | Liberato Póvoa | Siqueira Campos | Theotônio Segurado | Letra de Liberato Póvoa, música de Abiezer.
+@hist_geo_to.6|Natureza do Tocantins
+> O Cerrado cobre a maior parte. No norte, há Amazônia.
+> Clima quente, com duas estações: chuva (outubro a abril) e seca (maio a setembro).
+> Rios principais: Tocantins e Araguaia. A Ilha do Bananal fica no Araguaia.
+? Qual vegetação predomina? | Cerrado | Caatinga | Mata Atlântica | Pampa | Cerca de 90% do estado.
+? A Ilha do Bananal fica em qual rio? | Araguaia | Tocantins | Amazonas | Sono | É a maior ilha fluvial do mundo.
+? Quando chove mais? | Outubro a abril | Maio a setembro | Junho e julho | O ano todo igual | O meio do ano é seco.
+@hist_geo_to.7|População
+> Cerca de 1,5 milhão de pessoas no Censo de 2022.
+> A maioria mora na cidade. Maiores: Palmas, Araguaína e Gurupi.
+> Muita gente veio de fora: Goiás, Maranhão, Piauí, Pará.
+? População do Tocantins em 2022, mais ou menos: | 1,5 milhão | 5 milhões | 500 mil | 10 milhões | É um estado pouco povoado.
+? Segunda maior cidade: | Araguaína | Gurupi | Porto Nacional | Miracema | Fica no norte e é forte na pecuária.
+? A cidade mais populosa é: | Palmas | Araguaína | Gurupi | Porto Nacional | Palmas é capital e também a maior.
+? A maior parte da população vive: | na cidade | no campo | em ilhas | em aldeias | O estado é urbano, mesmo com a economia ligada ao campo.
+? Quem mora ao longo da Ilha do Bananal, povo tradicional? | Karajá e Javaé | Guarani | Yanomami | Pataxó | São os povos do Araguaia.
+@hist_geo_to.8|Povos indígenas e quilombolas
+> Povos: Xerente, Krahô, Apinajé, Karajá, Javaé, Xambioá, entre outros.
+> Karajá, Javaé e Xambioá são o povo Iny, do rio Araguaia. Krahô fica no nordeste do estado. Xerente, perto de Tocantínia.
+> Quilombolas: descendentes de comunidades negras que resistiram à escravidão. Exemplo: Mumbuca.
+? Quem vive na Ilha do Bananal? | Karajá e Javaé | Xerente | Krahô | Apinajé | Povo Iny, do Araguaia.
+? Os Xerente vivem perto de: | Tocantínia | Araguaína | Gurupi | Arraias | Próximo ao rio Tocantins, no centro do estado.
+@hist_geo_to.9|Economia e estradas
+> A força é a agropecuária: soja, milho, arroz e gado.
+> A BR-153 (Belém-Brasília) corta o estado de sul a norte e fez cidades crescerem.
+> MATOPIBA: Maranhão, Tocantins, Piauí e Bahia, a nova fronteira agrícola.
+? Principal produto agrícola: | soja | café | cacau | uva | Lidera a produção e a exportação.
+? A BR-153 é conhecida como: | Belém-Brasília | Transamazônica | Rio-Santos | Dutra | Corta o estado de sul a norte.
+? O "TO" de MATOPIBA é: | Tocantins | Tomé-Açu | Toledo | Torres | MA, TO, PI, BA.
+@hist_geo_to.10|Energia
+> Quase toda a energia vem da água do rio Tocantins.
+> Usinas: Lajeado (Luís Eduardo Magalhães), Peixe Angical, São Salvador e Estreito.
+> O sol também cresce como fonte.
+? A usina perto de Palmas é: | Lajeado | Itaipu | Belo Monte | Tucuruí | O nome oficial é Luís Eduardo Magalhães.
+? A principal fonte de energia do estado é: | a água | o carvão | a nuclear | o petróleo | Hidrelétricas no rio Tocantins.
+? As grandes usinas do estado ficam em qual rio? | Tocantins | São Francisco | Amazonas | Paraná | Lajeado, Peixe Angical e Estreito estão nele.
+? A usina de Estreito fica na divisa com: | Maranhão | Bahia | Goiás | Mato Grosso | Fica no rio Tocantins, entre os dois estados.
+? Por que a energia solar cresce no estado? | Há muito sol o ano todo | Falta rio | É proibido usar água | O estado é frio | Sol forte e poucas nuvens na seca.
+@hist_geo_to.11|Questão ambiental
+> O Cerrado perde área para a soja e o gado.
+> Outro problema são as queimadas na seca.
+> O desafio é produzir sem acabar com a água e a vegetação.
+? O que mais pressiona o Cerrado no estado? | Expansão agropecuária | Pesca | Turismo | Neve | MATOPIBA é a frente de avanço.
+? As queimadas aumentam na época: | seca | de chuva | de cheia | de frio | De maio a setembro, com pico no fim da seca.
+? O bioma que cobre a maior parte do estado é: | Cerrado | Caatinga | Pampa | Mata Atlântica | O resto, no norte, é Amazônia.
+? A seca no Tocantins vai, mais ou menos, de: | maio a setembro | outubro a abril | janeiro a março | dezembro a fevereiro | De outubro a abril, chove.
+? Tirar a mata da beira do rio causa: | assoreamento | mais peixe | água mais limpa | menos calor | Sem mata, a terra escorre e entope o rio.
+@hist_geo_to.12|Unidades de conservação
+> Parque Estadual do Jalapão: leste, dunas e fervedouros. Parque Estadual do Cantão: oeste, área alagada.
+> Parque Nacional do Araguaia: norte da Ilha do Bananal, federal.
+> Parque é proteção integral: só visita, pesquisa e educação.
+? Os fervedouros ficam no: | Jalapão | Cantão | Araguaia | Lajeado | No leste do estado.
+? O Parque Nacional do Araguaia é: | federal | estadual | municipal | particular | Nacional = federal.
+? O Parque Estadual do Cantão fica perto de qual rio? | Araguaia | São Francisco | Paraná | Parnaíba | É no oeste, onde o Cerrado encontra a Amazônia.
+? Parque é unidade de: | proteção integral | uso sustentável | uso privado | produção agrícola | No parque pode visitar e pesquisar, não explorar.
+? Área de Proteção Ambiental (APA) permite: | gente morando e produzindo, com regras | nenhuma presença humana | só militares | desmatar à vontade | APA é uso sustentável: concilia.
+@hist_geo_to.13|Atualidades do Tocantins
+> A banca gosta de economia (soja, PIB), política (governo) e desenvolvimento.
+> O PIB cresce puxado pelo agro, mas serviços é o maior setor da soma.
+> Leia o texto da questão: muita coisa já está nele.
+? O que mais puxa o crescimento do estado? | Agropecuária | Indústria de carros | Pesca marítima | Petróleo | Soja e gado.
+? O setor que mais soma no PIB costuma ser: | serviços | mineração | indústria naval | pesca | Comércio e governo entram em serviços.
+? Qual grão domina a exportação do Tocantins? | Soja | Café | Trigo | Cacau | A soja puxa a balança comercial do estado.
+? O Tocantins faz parte da fronteira agrícola chamada: | Matopiba | Mercosul | Zona Franca | Recôncavo | São as iniciais de Maranhão, Tocantins, Piauí e Bahia.

@@ -12,6 +12,8 @@ import { ic } from './icones';
 import { rosca, legenda, colunas, linha, minilinha, COR, type Fatia, type DiaCol } from './graficos';
 import { nuvemLigada, ultimoBackupNuvem, ligarNuvem, desligarNuvem, salvarNaNuvem, restaurarDaNuvem, aparelhoVazio } from './nuvem';
 import { montarCeu } from './ceu';
+import { ligar, verbeteDe } from './glossario';
+import { pedirSocorro, ehDidatica } from './socorro';
 import { BARALHOS, paraHoje, responderCartao, resumo, jaViu, type Baralho, type Cartao } from './cartoes';
 
 const app = document.getElementById('app')!;
@@ -20,6 +22,9 @@ const NOME = 'Rafael';
 
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
 const par = (s: string) => esc(s).split(/\n{2,}/).map((p) => `<p>${p.replace(/\n/g, '<br>')}</p>`).join('');
+/** Mesmo que esc/par, com leis e siglas em azul (toque abre a explicação). */
+const lig = (s: string, m?: MateriaId) => ligar(esc(s), m);
+const parL = (s: string, m?: MateriaId) => ligar(par(s), m);
 function h<K extends keyof HTMLElementTagNameMap>(tag: K, cls = '', html = ''): HTMLElementTagNameMap[K] {
   const e = document.createElement(tag);
   if (cls) e.className = cls;
@@ -64,6 +69,7 @@ let emRonda = false;
 function tela(conteudo: HTMLElement, aba?: Aba) {
   document.querySelectorAll('.shbg').forEach((x) => x.remove());
   document.documentElement.classList.remove('com-ceu');
+  corDoTopo('#f5f5f7');
   app.innerHTML = '';
   app.append(conteudo);
   abaAtual = aba ?? 'sub';
@@ -103,6 +109,50 @@ function folha(html: string): { el: HTMLElement; fechar: () => void } {
   const fechar = () => { bg.classList.remove('on'); setTimeout(() => bg.remove(), 400); };
   bg.onclick = (e) => { if (e.target === bg || (e.target as HTMLElement).closest('[data-fechar]')) fechar(); };
   return { el: bg, fechar };
+}
+
+/** Cor da faixa do relógio nos ícones antigos (os novos já deixam o céu passar por baixo). */
+function corDoTopo(cor: string) {
+  document.querySelector('meta[name=theme-color]')?.setAttribute('content', cor);
+  document.documentElement.style.backgroundColor = cor;
+}
+
+/** Janelinha da lei ou sigla: nome técnico e depois a versão popular. */
+function abrirVerbete(chave: string, m?: MateriaId) {
+  const v = verbeteDe(chave, m);
+  if (!v) return;
+  folha(`<button class="fx" data-fechar aria-label="Fechar">${ic('x')}</button><div class="vb"><h3>${esc(v[0])}</h3>
+    <div class="k">Nome técnico</div><p>${esc(v[1])}</p>
+    <div class="mc"><p class="cap">Pense assim</p><p class="t">${esc(v[2])}</p></div></div>`).el.classList.add('meia');
+}
+document.addEventListener('click', (e) => {
+  const g = (e.target as HTMLElement).closest?.<HTMLElement>('.gl');
+  if (!g) return;
+  e.preventDefault(); e.stopPropagation();
+  abrirVerbete(g.dataset.gl!, g.dataset.m as MateriaId | undefined);
+}, true);
+
+/** Deslizar para a direita volta a página; deslizar a janelinha para baixo fecha. */
+function gestosGerais() {
+  let x0 = 0, y0 = 0, t0 = 0, alvo: HTMLElement | null = null;
+  document.addEventListener('touchstart', (e) => {
+    alvo = e.touches.length === 1 ? (e.target as HTMLElement) : null;
+    x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; t0 = Date.now();
+  }, { passive: true });
+  document.addEventListener('touchend', (e) => {
+    const a = alvo; alvo = null;
+    if (!a || Date.now() - t0 > 800) return;
+    const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+    const fundo = document.querySelector<HTMLElement>('.shbg.on:last-of-type');
+    if (fundo) {
+      const s = $(fundo, '.sheet2');
+      if (dy > 90 && dy > Math.abs(dx) * 1.5 && s.scrollTop <= 0) fundo.click();
+      return;
+    }
+    if (dx < 70 || dx < Math.abs(dy) * 1.8 || a.closest('.tr, input, textarea')) return;
+    if (document.querySelector('.q-tela') && x0 > 28) return; // na pergunta, só puxando da borda
+    app.querySelector<HTMLButtonElement>('.voltar')?.click();
+  }, { passive: true });
 }
 
 let toastT = 0;
@@ -270,6 +320,8 @@ async function telaInicio() {
     app.querySelector('.ceu')?.remove();
     app.prepend(ceu);
     document.documentElement.classList.add('com-ceu');
+    const topo = getComputedStyle(ceu).getPropertyValue('--topo').trim();
+    if (topo) { corDoTopo(topo); document.documentElement.style.setProperty('--faixa', topo); }
   });
   setTimeout(() => c.querySelectorAll('.mbarras b').forEach((b, i) => { if (i < feitas) setTimeout(() => b.classList.add('ok'), i * 140); }), 300);
 }
@@ -337,7 +389,7 @@ async function contarErros() {
 
 interface EstadoCard {
   item: ItemRonda; escolha: number | null; respondida: boolean; tentativaId?: number; marca: Marca;
-  ms: number; inicio: number; voltou: number; abriuTexto: boolean;
+  ms: number; inicio: number; voltou: number; abriuTexto: boolean; socorro?: boolean;
 }
 
 async function iniciarRonda(tipo: TipoRonda, so?: MateriaId) {
@@ -401,6 +453,7 @@ function rodarRonda(itens: ItemRonda[]) {
   const estados: EstadoCard[] = itens.map((item) => ({ item, escolha: null, respondida: false, marca: null, ms: 0, inicio: 0, voltou: 0, abriuTexto: false }));
   let idx = 0;
   let virado = false;
+  let girar = false; // anima só quando vira o cartão
   const t = h('div', 'q-tela');
   tela(t);
   emRonda = true;
@@ -420,26 +473,24 @@ function rodarRonda(itens: ItemRonda[]) {
     const reais = estados.filter((s) => s.item.tipo !== 'aquecimento');
     const numReal = estados.slice(0, idx + 1).filter((s) => s.item.tipo !== 'aquecimento').length;
     const ehAquec = e.item.tipo === 'aquecimento';
-    const tag = ehAquec ? 'aquecimento' : e.item.tipo === 'revisao' ? 'revisão' : e.item.tipo === 'erros' ? 'caderno de erros' : '';
+    const tag = e.item.rotulo ? e.item.rotulo : ehAquec ? 'aquecimento' : e.item.tipo === 'revisao' ? 'revisão' : e.item.tipo === 'erros' ? 'caderno de erros' : '';
 
     t.innerHTML = `
       <div class="q-topo"><button class="voltar press sair" aria-label="Sair da missão">${ic('x')}</button>
-        <div class="prog">${estados.map((s, j) => `<i class="${s.respondida ? (s.escolha === s.item.q.correta ? 'ok' : 'no') : j === idx ? 'on' : ''}"></i>`).join('')}</div>
+        <div class="prog">${estados.map((s, j) => `<i class="${s.socorro ? 'soc' : s.respondida ? (s.escolha === s.item.q.correta ? 'ok' : 'no') : j === idx ? 'on' : ''}"></i>`).join('')}</div>
         <span class="q-cont">${ehAquec ? 'aquec.' : `${numReal} de ${reais.length}`}</span></div>
-      <div class="flip"><div class="card3d ${virado ? 'turn' : ''}">
-        <div class="face frente selecionavel">
+      <div class="flip"><div class="face selecionavel ${girar ? 'gira' : ''} ${virado ? 'verso' : 'frente'}">${virado ? '' : `
           <div class="chips-q"><span class="chip" style="background:${mv.fundo};color:${mv.cor}">${ic(mv.icone)}${esc(MATERIA[q.materia].nome)}</span>${tag ? `<span class="chip cinza">${tag}</span>` : ''}</div>
           ${q.texto ? `<button class="ver-texto">${ic('file-text')}Ler o texto${q.texto.titulo ? ` · ${esc(q.texto.titulo)}` : ''}</button>` : ''}
-          <div class="qtext">${par(q.enunciado)}</div>
+          ${q.saiba ? `<div class="mc saiba"><p class="cap">Antes, saiba isto</p><p class="t">${lig(q.saiba, q.materia)}</p></div>` : ''}
+          <div class="qtext">${parL(q.enunciado, q.materia)}</div>
           <div class="alts">${q.alternativas.map((a, i) => {
             let cls = 'alt';
             if (e.respondida) cls += i === q.correta ? ' ok' : i === e.escolha ? ' no' : ' dim';
             else if (i === e.escolha) cls += ' sel';
-            return `<button class="${cls}" data-i="${i}"><b>${LETRAS[i]}</b><span>${esc(a)}</span></button>`;
+            return `<button class="${cls}" data-i="${i}"><b>${LETRAS[i]}</b><span>${e.respondida || a.length > 40 ? lig(a, q.materia) : esc(a)}</span></button>`;
           }).join('')}</div>
-          <div class="fonte">${esc(fonteTexto(q.fonte))}</div>
-        </div>
-        <div class="face verso selecionavel"></div>
+          <div class="fonte">${esc(fonteTexto(q.fonte))}</div>`}
       </div></div>
       <div class="rodape"></div>`;
     $(t, '.sair').onclick = () => {
@@ -454,18 +505,25 @@ function rodarRonda(itens: ItemRonda[]) {
       t.querySelectorAll('.alt').forEach((x) => x.classList.toggle('sel', x === b));
       $<HTMLButtonElement>(t, '.responder').disabled = false;
     }));
-    if (e.respondida) $(t, '.verso').append(montarVerso(e));
+    girar = false;
+    if (virado) $(t, '.verso').append(montarVerso(e));
 
     const rod = $(t, '.rodape');
     if (!e.respondida) {
       const b = h('button', 'bbtn press responder', 'Responder');
       b.disabled = e.escolha === null;
       b.onclick = responder;
+      if (!ehDidatica(q.id)) {
+        const s = h('button', 'socorro press', ic('alert-triangle'));
+        s.setAttribute('aria-label', 'Socorro: não sei nada deste assunto');
+        s.onclick = socorro;
+        rod.append(s);
+      }
       rod.append(b);
     } else {
       const ver = h('button', 'ghost press', virado ? 'Ver questão' : 'Ver o porquê');
       ver.style.cssText = 'flex:1;height:52px;border-radius:26px';
-      ver.onclick = () => { if (virado) e.voltou++; virado = !virado; render(); };
+      ver.onclick = () => { if (virado) e.voltou++; virado = !virado; girar = true; render(); };
       const prox = h('button', 'bbtn press', idx + 1 < estados.length ? 'Próxima' : 'Terminar');
       prox.style.flex = '1.3';
       prox.onclick = proximaQ;
@@ -482,8 +540,27 @@ function rodarRonda(itens: ItemRonda[]) {
     const acertou = e.escolha === e.item.q.correta;
     vibrar(acertou ? 15 : [20, 60, 20]);
     e.tentativaId = await registrarResposta({ q: e.item.q, escolha: e.escolha, ms: e.ms, marca: null, voltou: 0, abriuTexto: e.abriuTexto, tipo: e.item.tipo });
-    virado = true;
+    virado = true; girar = true;
     render();
+  };
+
+  const socorro = () => {
+    const e = estados[idx];
+    const f = folha(`<div class="soc-ic">${ic('alert-triangle')}</div><div class="vb" style="text-align:center"><h3>Não sabe nada disso?</h3>
+      <p>Vou te ensinar <b>${esc(e.item.q.topico)}</b> do zero, com perguntas fáceis misturadas nas próximas missões. Depois esta volta, e não conta como erro.</p></div>
+      <button class="bbtn press sim" style="margin-top:16px">Me ensina</button><button class="ghost press" style="margin-top:8px;background:#f2f2f7" data-fechar>Vou tentar</button>`);
+    $<HTMLButtonElement>(f.el, '.sim').onclick = async (ev) => {
+      (ev.currentTarget as HTMLButtonElement).disabled = true;
+      if (e.socorro || e.respondida) return;
+      pausar();
+      e.socorro = true;
+      const n = await pedirSocorro(e.item.q.id);
+      salvarNaNuvem(true);
+      f.fechar();
+      vibrar(10);
+      toast(`Anotado. ${plural(n, 'pergunta', 'perguntas')} para te ensinar.`);
+      proximaQ();
+    };
   };
 
   const proximaQ = async () => {
@@ -500,10 +577,10 @@ function rodarRonda(itens: ItemRonda[]) {
     const box = h('div');
     box.innerHTML = `
       <div class="res"><div class="okb ${acertou ? 'ok' : 'no'}">${ic(acertou ? 'check' : 'alert-triangle')}</div><div><b>${acertou ? 'Correta' : 'Não foi dessa vez'}</b><span>${acertou ? `Letra ${LETRAS[q.correta]}` : `Você marcou ${LETRAS[e.escolha!]} · a certa é ${LETRAS[q.correta]}`}</span></div></div>
-      <div class="sec primeira" style="margin-top:14px"><div class="k">Por quê</div><div class="v forte">${esc(q.logica.regra)}</div></div>
-      <div class="sec"><div class="k">Pense assim</div><div class="v">${esc(q.logica.raciocinio)}</div></div>
-      <div class="sec"><div class="k cuidado">Cuidado</div><div class="v">${esc(q.logica.pegadinha)}</div></div>
-      ${q.logica.maisDetalhes || q.logica.base ? `<details class="mais"><summary>Ver mais</summary>${q.logica.maisDetalhes ? par(q.logica.maisDetalhes) : ''}${q.logica.base ? `<p>Base: ${esc(q.logica.base)}</p>` : ''}</details>` : ''}
+      <div class="sec primeira" style="margin-top:14px"><div class="k">Por quê</div><div class="v forte">${lig(q.logica.regra, q.materia)}</div></div>
+      <div class="sec"><div class="k">Pense assim</div><div class="v">${parL(q.logica.raciocinio, q.materia)}</div></div>
+      ${q.logica.pegadinha ? `<div class="sec"><div class="k cuidado">Cuidado</div><div class="v">${lig(q.logica.pegadinha, q.materia)}</div></div>` : ''}
+      ${q.logica.maisDetalhes || q.logica.base ? `<details class="mais"><summary>Ver mais</summary>${q.logica.maisDetalhes ? parL(q.logica.maisDetalhes, q.materia) : ''}${q.logica.base ? `<p>Base: ${lig(q.logica.base, q.materia)}</p>` : ''}</details>` : ''}
       <button class="marca"><span>${acertou ? 'Foi chute' : 'Eu tinha certeza'}</span><span class="sw ${e.marca ? 'on' : ''}"></span></button>
       <div class="fonte">${esc(fonteTexto(q.fonte))} · ${esc(q.topico)}</div>`;
     const marcaVal: Marca = acertou ? 'chutei' : 'certeza';
@@ -525,9 +602,9 @@ function rodarRonda(itens: ItemRonda[]) {
       const dx = ev.changedTouches[0].clientX - x0, dy = ev.changedTouches[0].clientY - y0;
       if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.8) return;
       const e = estados[idx];
-      if (!e.respondida) return;
-      if (dx > 0 && virado) { e.voltou++; virado = false; render(); }
-      else if (dx < 0 && !virado) { virado = true; render(); }
+      if (!e.respondida || x0 <= 28) return;
+      if (dx > 0 && virado) { e.voltou++; virado = false; girar = true; render(); }
+      else if (dx < 0 && !virado) { virado = true; girar = true; render(); }
       else if (dx < 0 && virado) proximaQ();
     }, { passive: true });
   }
@@ -536,12 +613,12 @@ function rodarRonda(itens: ItemRonda[]) {
 }
 
 function abrirTexto(q: Questao) {
-  folha(`<div class="shh">${esc(q.texto?.titulo || 'Texto')}</div><div class="texto-corpo selecionavel">${par(q.texto?.texto || '')}</div>
+  folha(`<div class="shh">${esc(q.texto?.titulo || 'Texto')}</div><div class="texto-corpo selecionavel">${parL(q.texto?.texto || '', q.materia)}</div>
     <button class="ghost press" style="background:#f2f2f7" data-fechar>Fechar</button>`);
 }
 
 async function fimDeRonda(estados: EstadoCard[]) {
-  const reais = estados.filter((e) => e.item.tipo !== 'aquecimento');
+  const reais = estados.filter((e) => e.item.tipo !== 'aquecimento' && !e.socorro);
   const res: ResultadoRonda[] = reais.map((e) => ({ qid: e.item.q.id, acertou: e.escolha === e.item.q.correta, marca: e.marca, tipo: e.item.tipo }));
   const hj = await hoje();
   const frases = await frasesFimDeRonda(res, hj, await sequencia());
@@ -740,11 +817,11 @@ async function telaMateria(m: MateriaId) {
 
 function verErro(q: Questao) {
   folha(`<div class="shh">${esc(q.topico)}</div><div class="selecionavel" style="padding:0 6px">
-    <div class="qtext" style="margin-top:0">${par(q.enunciado)}</div>
-    <div class="alt ok" style="margin-top:12px"><b>${LETRAS[q.correta]}</b><span>${esc(q.alternativas[q.correta])}</span></div>
-    <div class="sec primeira" style="margin-top:14px"><div class="k">Por quê</div><div class="v forte">${esc(q.logica.regra)}</div></div>
-    <div class="sec"><div class="k">Pense assim</div><div class="v">${esc(q.logica.raciocinio)}</div></div>
-    <div class="sec"><div class="k cuidado">Cuidado</div><div class="v">${esc(q.logica.pegadinha)}</div></div></div>
+    <div class="qtext" style="margin-top:0">${parL(q.enunciado, q.materia)}</div>
+    <div class="alt ok" style="margin-top:12px"><b>${LETRAS[q.correta]}</b><span>${lig(q.alternativas[q.correta], q.materia)}</span></div>
+    <div class="sec primeira" style="margin-top:14px"><div class="k">Por quê</div><div class="v forte">${lig(q.logica.regra, q.materia)}</div></div>
+    <div class="sec"><div class="k">Pense assim</div><div class="v">${lig(q.logica.raciocinio, q.materia)}</div></div>
+    <div class="sec"><div class="k cuidado">Cuidado</div><div class="v">${lig(q.logica.pegadinha, q.materia)}</div></div></div>
     <button class="ghost press" style="margin-top:14px;background:#f2f2f7" data-fechar>Fechar</button>`);
 }
 
@@ -1029,7 +1106,7 @@ function opcaoFalada(fala: string, opcoes: string[]): number {
 }
 
 async function abrirBaralho(b: Baralho, todos = false) {
-  const fila: Cartao[] = todos ? b.cartoes.slice() : await paraHoje(b);
+  const fila: Cartao[] = todos ? b.cartoes.slice().sort(() => Math.random() - .5).slice(0, 10) : await paraHoje(b);
   let i = (await jaViu(b)) ? 0 : -1;
   let acertos = 0;
   let respondido = false;
@@ -1045,7 +1122,7 @@ async function abrirBaralho(b: Baralho, todos = false) {
     barra();
     respondido = false;
     if (i < 0) {
-      cq.innerHTML = `<div class="ckind">Antes de começar</div><div class="cprompt">${b.intro.titulo}</div><div class="mc" style="margin-top:18px"><p class="t" style="margin:0">${b.intro.texto}</p></div>
+      cq.innerHTML = `<div class="ckind">Antes de começar</div><div class="cprompt">${b.intro.titulo}</div><div class="mc" style="margin-top:18px"><p class="t" style="margin:0">${ligar(b.intro.texto)}</p></div>
         <div class="grp"><div class="gi"><span class="gic" style="background:#fff1e8;color:#FF5A1F">${ic('file-text')}</span><div class="gt"><b>Onde cai na prova</b><span>${esc(b.intro.ondeCai)}</span></div></div>
         <div class="gi"><span class="gic" style="background:#e3edff;color:#2563eb">${ic('cards')}</span><div class="gt"><b>${plural(fila.length, 'cartão', 'cartões')} hoje</b><span>uns 2 minutos</span></div></div></div>`;
       btns.innerHTML = '<button class="bbtn press">Começar</button>';
@@ -1070,7 +1147,7 @@ async function abrirBaralho(b: Baralho, todos = false) {
       return;
     }
     const c = fila[i];
-    cq.innerHTML = `<div class="ckind">${c.k}</div><div class="cprompt">${c.p}</div><div style="margin-top:18px">${c.o.map((o, k) => `<button class="copt" data-k="${k}"><b>${'ABCD'[k]}</b><span>${o}</span></button>`).join('')}</div><div class="memo"></div>`;
+    cq.innerHTML = `<div class="ckind">${c.k}</div><div class="cprompt">${c.p.length > 30 ? ligar(c.p) : c.p}</div><div style="margin-top:18px">${c.o.map((o, k) => `<button class="copt" data-k="${k}"><b>${'ABCD'[k]}</b><span>${o}</span></button>`).join('')}</div><div class="memo"></div>`;
     cq.scrollTop = 0;
     cq.querySelectorAll<HTMLButtonElement>('.copt').forEach((o) => (o.onclick = () => escolher(Number(o.dataset.k))));
     btns.innerHTML = SR ? `<button class="mic press">${ic('microphone')}Responder falando</button>` : '';
@@ -1101,7 +1178,8 @@ async function abrirBaralho(b: Baralho, todos = false) {
     if (certo) acertos++;
     vibrar(certo ? 12 : [20, 60, 20]);
     cq.querySelectorAll<HTMLElement>('.copt').forEach((o) => { const j = Number(o.dataset.k); o.classList.add(j === c.c ? 'ok' : j === k ? 'no' : 'dim'); });
-    $(cq, '.memo').innerHTML = `<div class="mc" style="margin-top:16px"><p class="cap">${certo ? 'Isso.' : 'Quase.'} Como lembrar</p><p class="t">${c.m}</p></div>`;
+    cq.querySelectorAll<HTMLElement>('.cprompt, .copt span').forEach((x) => (x.innerHTML = ligar(x.innerHTML.replace(/<span class="gl"[^>]*>([^<]*)<\/span>/g, '$1'))));
+    $(cq, '.memo').innerHTML = `<div class="mc" style="margin-top:16px"><p class="cap">${certo ? 'Isso.' : 'Quase.'} Como lembrar</p><p class="t">${ligar(c.m)}</p></div>`;
     setTimeout(() => cq.scrollTo({ top: 9999, behavior: 'smooth' }), 50);
     await responderCartao(b, c, certo);
     btns.innerHTML = '<button class="bbtn press">Continuar</button>';
@@ -1256,6 +1334,7 @@ async function iniciar() {
       if (abaAtual === 'inicio' && !emRonda) location.reload();
     });
   }
+  gestosGerais();
   await limparTesteSeVirou();
   // App aberto virando a meia-noite: apaga o teste e recomeça limpo.
   setInterval(async () => { if (!emRonda && await limparTesteSeVirou()) location.reload(); }, 60000);

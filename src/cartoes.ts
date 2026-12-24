@@ -1,6 +1,7 @@
 // Cartões de memorização (siglas e lei seca): escolher entre 4 opções, com "como lembrar" logo depois.
 // Repetição em caixas: acertou, a caixa sobe e o cartão volta mais tarde; errou, volta amanhã.
 import { kvGet, kvSet, diaLocal, somaDias } from './db';
+import { verbeteDe } from './glossario';
 
 export interface Cartao { id: string; k: string; p: string; o: string[]; c: number; m: string }
 export interface Baralho {
@@ -63,7 +64,41 @@ export const BARALHOS: Baralho[] = [
   },
 ];
 
-interface Estado { caixa: number; proxima: string }
+/** Cartões tirados do dicionário: 4 opções do mesmo grupo, para não ficar óbvio. */
+function doDicionario(prefixo: string, pergunta: string, grupos: string[][]): Cartao[] {
+  const curto = (t: string) => { const x = t.split(/[:.;]\s|\.$/)[0].split(', ').slice(0, 2).join(', '); return x.length > 78 ? x.slice(0, x.lastIndexOf(' ', 76)) + '…' : x; };
+  return grupos.flatMap((g) => g.map((k, i) => {
+    const v = verbeteDe(k)!;
+    const o = [1, 2, 3].map((d) => curto(verbeteDe(g[(i + d) % g.length])![1]));
+    const c = (i * 3 + k.length) % 4;
+    o.splice(c, 0, curto(v[1]));
+    return { id: prefixo + k.replace('#', ''), k: pergunta, p: v[0], o, c, m: v[2] };
+  }));
+}
+BARALHOS.find((b) => b.id === 'siglas')!.cartoes.push(...doDicionario('g-', 'O que significa?', [
+  ['IMEI', 'ERB', 'SIM', 'GPS', 'UTC'], ['DNS', 'SMTP', 'IMAP', 'HTTPS', 'FTP'], ['VPN', 'NAT', 'DMZ', 'MAC'],
+  ['AES', 'RSA', 'SHA-256', 'MFA'], ['EXIF', 'OSINT', 'LGPD', 'KYC'], ['STF', 'STJ', 'TCU', 'CNJ'],
+  ['MP', 'AGU', 'CPI', 'OAB'], ['HC', 'MS', 'MI', 'ADI'], ['ADCT', 'EC', 'LC', 'PAD'], ['CIDH', 'OEA', 'DUDH', 'IDC'],
+  ['DRE', 'CMV', 'ICMS', 'NBC'],
+]));
+BARALHOS.splice(1, 0, {
+  id: 'leis', nome: 'Que lei é essa?', legenda: 'O número e o assunto', icone: 'scale', cor: '#7c3aed', fundo: '#efe9ff',
+  intro: {
+    titulo: 'Por que decorar o número da lei?',
+    texto: 'A prova cita a lei pelo <b>número</b> e espera que você saiba do que ela trata. Quem reconhece o número já começa a questão na frente.',
+    ondeCai: 'Penal, Processo Penal, Administrativo e Legislação',
+  },
+  cartoes: doDicionario('', 'Do que trata?', [
+    ['#L14735', '#L3461', '#L4653', '#L8112'], ['#L11340', '#L14344', '#L8069', '#L10741', '#L12852'],
+    ['#L11343', '#L10826', '#L8072', '#L9455', '#L12850'], ['#L13869', '#L7716', '#L9605', '#L9503'],
+    ['#L7960', '#L9099', '#L12830', '#L12037', '#L9296'], ['#L8429', '#L9784', '#L14133', '#L4717'],
+    ['#L12965', '#L13709', '#L12737', '#D11491'], ['#L13060', '#L7210', '#L9474', '#L12847'],
+    ['#SV11', '#SV14', '#SV25', '#S473'],
+  ]),
+});
+
+const NOVOS_POR_DIA = 5; // por baralho
+interface Estado { caixa: number; proxima: string; desde?: string }
 type Estados = Record<string, Estado>;
 const INTERVALOS = [1, 3, 7, 14, 30];
 
@@ -73,7 +108,10 @@ const chave = (b: Baralho, c: Cartao) => `${b.id}:${c.id}`;
 export async function paraHoje(b: Baralho): Promise<Cartao[]> {
   const e = await estados();
   const hoje = diaLocal();
-  return b.cartoes.filter((c) => { const s = e[chave(b, c)]; return !s || s.proxima <= hoje; });
+  const voltam = b.cartoes.filter((c) => { const s = e[chave(b, c)]; return s && s.proxima <= hoje; });
+  const comecados = b.cartoes.filter((c) => e[chave(b, c)]?.desde === hoje).length;
+  const novos = b.cartoes.filter((c) => !e[chave(b, c)]).slice(0, Math.max(0, NOVOS_POR_DIA - comecados));
+  return [...voltam, ...novos];
 }
 
 export async function responderCartao(b: Baralho, c: Cartao, acertou: boolean): Promise<void> {
@@ -81,7 +119,7 @@ export async function responderCartao(b: Baralho, c: Cartao, acertou: boolean): 
   const k = chave(b, c);
   const antes = e[k]?.caixa ?? -1;
   const caixa = acertou ? Math.min(INTERVALOS.length - 1, antes + 1) : 0;
-  e[k] = { caixa, proxima: somaDias(diaLocal(), acertou ? INTERVALOS[caixa] : 1) };
+  e[k] = { caixa, proxima: somaDias(diaLocal(), acertou ? INTERVALOS[caixa] : 1), desde: e[k]?.desde ?? diaLocal() };
   await kvSet('cartoesEstado', e);
 }
 

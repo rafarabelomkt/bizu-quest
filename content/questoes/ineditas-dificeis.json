@@ -1,0 +1,1510 @@
+{
+ "arquivo": "ineditas-dificeis",
+ "descricao": "Inéditas difíceis, em caso concreto, no estilo da banca",
+ "questoes": [
+  {
+   "id": "dif-constitucional-01",
+   "materia": "constitucional",
+   "editalRef": "constitucional.3",
+   "topico": "Busca domiciliar no período noturno",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Policiais civis, com mandado de busca e apreensão, chegam à residência do investigado às 20h30. O morador não autoriza a entrada, e não há sinal de flagrante, desastre ou pedido de socorro. À luz da CF/1988, a equipe",
+   "alternativas": [
+    "pode ingressar, pois a ordem judicial afasta a inviolabilidade em qualquer horário.",
+    "deve aguardar o dia para cumprir a ordem, pois o mandado não supre a exigência de cumprimento diurno.",
+    "pode ingressar, desde que duas testemunhas acompanhem a diligência noturna.",
+    "deve obter autorização do delegado para converter a diligência em noturna.",
+    "pode ingressar, porque a recusa do morador caracteriza flagrante de desobediência."
+   ],
+   "correta": 1,
+   "logica": {
+    "regra": "Ordem judicial autoriza entrar em casa sem consentimento só DURANTE O DIA (CF, art. 5º, XI).",
+    "raciocinio": "São quatro chaves da porta: consentimento, flagrante, desastre ou socorro abrem a qualquer hora. O mandado é a única que só funciona de dia.",
+    "pegadinha": "A tentação é achar que o juiz pode tudo. O limite do dia está na própria Constituição, e nem o delegado nem testemunhas o afastam.",
+    "base": "CF/1988, art. 5º, XI."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-constitucional-02",
+   "materia": "constitucional",
+   "editalRef": "constitucional.3",
+   "topico": "Sigilos e CPI",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Uma CPI do Congresso Nacional, por decisão colegiada e fundamentada, determinou: (I) a quebra do sigilo bancário de um investigado; (II) a interceptação das conversas telefônicas dele; (III) a busca em sua residência. Conforme a jurisprudência do STF, é válida apenas a determinação",
+   "alternativas": [
+    "I e II.",
+    "I e III.",
+    "II e III.",
+    "I.",
+    "III."
+   ],
+   "correta": 3,
+   "logica": {
+    "regra": "CPI quebra sigilo bancário, fiscal e de dados telefônicos, mas não faz o que é reserva do juiz: interceptação, busca domiciliar e prisão (salvo flagrante).",
+    "raciocinio": "A CPI pode ver o REGISTRO (extrato, lista de ligações). Ouvir a conversa e entrar na casa só com juiz.",
+    "pegadinha": "Os poderes 'próprios das autoridades judiciais' do art. 58, § 3º, são de investigação e não alcançam as cláusulas de reserva de jurisdição.",
+    "base": "CF/1988, art. 5º, XI e XII, e art. 58, § 3º; STF, MS 23.452."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-constitucional-03",
+   "materia": "constitucional",
+   "editalRef": "constitucional.10",
+   "topico": "Segurança pública e subordinação",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Acerca da segurança pública na CF/1988, assinale a opção correta.",
+   "alternativas": [
+    "As polícias civis, dirigidas por delegados de carreira, subordinam-se ao governador e não apuram as infrações penais militares.",
+    "As polícias civis exercem com exclusividade a apuração de toda infração penal praticada no estado.",
+    "As polícias civis subordinam-se ao Ministério Público, que exerce sobre elas o controle externo.",
+    "As polícias civis têm autonomia funcional e financeira equivalente à do Ministério Público.",
+    "As polícias civis exercem, com exclusividade, as funções de polícia judiciária da União nos estados."
+   ],
+   "correta": 0,
+   "logica": {
+    "regra": "Polícia Civil: dirigida por delegado de carreira, subordinada ao governador, apura infrações penais, ressalvadas a competência da União e as militares.",
+    "raciocinio": "Controle externo não é chefia. O MP fiscaliza de fora; quem manda na estrutura é o governador.",
+    "pegadinha": "Confundir controle externo do MP com subordinação é o erro mais cobrado. E a polícia judiciária da União é exclusividade da Polícia Federal.",
+    "base": "CF/1988, art. 144, §§ 1º, IV, 4º e 6º; art. 129, VII."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-constitucional-04",
+   "materia": "constitucional",
+   "editalRef": "constitucional.2",
+   "topico": "Eficácia das normas constitucionais",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "A CF/1988 assegura o direito de greve aos servidores públicos 'nos termos e nos limites definidos em lei específica'. Pela classificação tradicional, essa norma e a consequência de não existir a lei são, respectivamente,",
+   "alternativas": [
+    "eficácia contida; exercício pleno do direito até vir a lei.",
+    "eficácia plena; exercício imediato e irrestrito.",
+    "eficácia limitada; cabimento de mandado de injunção.",
+    "eficácia limitada; inexistência de qualquer efeito jurídico.",
+    "eficácia contida; cabimento de habeas data."
+   ],
+   "correta": 2,
+   "logica": {
+    "regra": "O STF trata a greve do servidor como norma de eficácia limitada; a falta da lei se resolve por mandado de injunção.",
+    "raciocinio": "Se o direito fica 'esperando a lei', a norma é limitada. E o remédio para lei que falta é o mandado de injunção.",
+    "pegadinha": "Norma limitada não é norma sem efeito: ela já revoga o que for contrário e obriga o legislador.",
+    "base": "CF/1988, art. 37, VII, e art. 5º, LXXI; STF, MI 708."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-constitucional-05",
+   "materia": "constitucional",
+   "editalRef": "constitucional.4.1",
+   "topico": "Competência legislativa",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Um estado aprovou lei que cria novo tipo penal para pichação de delegacias e fixa pena de detenção. Não há lei complementar federal que delegue a matéria. Essa lei é",
+   "alternativas": [
+    "constitucional, pois segurança pública é competência concorrente.",
+    "constitucional, desde que a pena não supere a prevista no Código Penal.",
+    "inconstitucional, pois direito penal é competência exclusiva e indelegável da União.",
+    "constitucional, até que a União edite lei geral sobre o tema.",
+    "inconstitucional, pois legislar sobre direito penal é competência privativa da União."
+   ],
+   "correta": 4,
+   "logica": {
+    "regra": "Direito penal é competência PRIVATIVA da União (art. 22, I), delegável aos estados só por lei complementar e em questões específicas.",
+    "raciocinio": "Privativa pode ser emprestada por lei complementar. Exclusiva não se empresta. Aqui ninguém emprestou.",
+    "pegadinha": "Duas opções dizem 'inconstitucional'. O que derruba uma delas é a palavra 'indelegável': a do art. 22 pode ser delegada.",
+    "base": "CF/1988, art. 22, I e parágrafo único."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-constitucional-06",
+   "materia": "constitucional",
+   "editalRef": "constitucional.5.1",
+   "topico": "Acumulação de cargos",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Uma policial civil em atividade foi aprovada para cargo público de professora. Quanto à acumulação remunerada, é correto afirmar que ela depende de",
+   "alternativas": [
+    "autorização do delegado-geral, dispensada a compatibilidade de horários.",
+    "compatibilidade de horários e de o cargo policial ser considerado técnico ou científico.",
+    "compatibilidade de horários, sendo irrelevante a natureza do cargo policial.",
+    "renúncia ao subsídio de um dos cargos, vedada qualquer outra hipótese.",
+    "mudança de regime para celetista em um dos vínculos."
+   ],
+   "correta": 1,
+   "logica": {
+    "regra": "Pode acumular um cargo de professor com outro técnico ou científico, se os horários combinarem.",
+    "raciocinio": "São três portas: professor + professor, professor + técnico/científico, saúde + saúde. Fora delas, não entra. E o horário tem que caber.",
+    "pegadinha": "Só o horário não basta: a natureza do outro cargo também precisa se encaixar na exceção.",
+    "base": "CF/1988, art. 37, XVI, 'b'."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-administrativo-01",
+   "materia": "administrativo",
+   "editalRef": "administrativo.3",
+   "topico": "Anulação e revogação",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "A administração concedeu licença a um particular de boa-fé. Seis anos depois, percebeu que o ato era ilegal desde a origem. Conforme a Lei n.º 9.784/1999, a administração",
+   "alternativas": [
+    "pode anular o ato a qualquer tempo, pois ato ilegal não gera direitos.",
+    "deve revogar o ato, por conveniência e oportunidade.",
+    "pode anular o ato, desde que indenize o particular.",
+    "não pode mais anular o ato, em razão da decadência.",
+    "só pode anular o ato por meio de ação judicial."
+   ],
+   "correta": 3,
+   "logica": {
+    "regra": "O direito de anular ato favorável ao destinatário de boa-fé decai em 5 anos.",
+    "raciocinio": "Depois de cinco anos, a segurança de quem confiou no Estado pesa mais que o conserto do erro.",
+    "pegadinha": "A Súmula 473 permite anular, mas a Lei 9.784 colocou um prazo. Má-fé comprovada afasta essa proteção.",
+    "base": "Lei 9.784/1999, art. 54."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-administrativo-02",
+   "materia": "administrativo",
+   "editalRef": "administrativo.4.1",
+   "topico": "Atributos e poder de polícia",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "A vigilância sanitária, sem ordem judicial, interditou uma padaria com risco imediato à saúde e aplicou multa. O dono não pagou a multa. Acerca dos atos praticados, assinale a opção correta.",
+   "alternativas": [
+    "A interdição é autoexecutória, mas a cobrança forçada da multa exige a via judicial.",
+    "A interdição e a cobrança forçada da multa são autoexecutórias.",
+    "A interdição dependia de prévia autorização judicial, por restringir a propriedade.",
+    "A multa decorre do poder disciplinar, e a interdição, do poder hierárquico.",
+    "A cobrança forçada da multa é autoexecutória, mas a interdição exige a via judicial."
+   ],
+   "correta": 0,
+   "logica": {
+    "regra": "Nem todo ato de polícia é autoexecutório: a multa pode ser APLICADA sem juiz, mas a cobrança forçada vai à Justiça.",
+    "raciocinio": "O fiscal fecha a porta na hora, porque há risco. Já tirar dinheiro da conta de alguém precisa de execução fiscal.",
+    "pegadinha": "Aplicar a multa e executar a multa são coisas diferentes. A banca troca uma pela outra.",
+    "base": "Doutrina; CTN, art. 78."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-administrativo-03",
+   "materia": "administrativo",
+   "editalRef": "administrativo.6",
+   "topico": "Responsabilidade civil por omissão",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Um detento, sem histórico ou sinal de risco conhecido, morreu por mal súbito inevitável, apesar do atendimento imediato e correto. Conforme o STF, o Estado",
+   "alternativas": [
+    "responde sempre, pois adota-se a teoria do risco integral para presos.",
+    "responde apenas se provada a culpa pessoal do agente de plantão.",
+    "pode afastar a responsabilidade, se provar que não havia como evitar a morte.",
+    "não responde por morte de preso em nenhuma hipótese.",
+    "responde, mas a ação deve ser proposta contra o diretor do presídio."
+   ],
+   "correta": 2,
+   "logica": {
+    "regra": "A responsabilidade pela morte de preso é objetiva, mas exige descumprimento do dever de proteção: sem nexo, não há dever de indenizar.",
+    "raciocinio": "O Estado é guarda do preso. Se fez tudo certo e a morte viria do mesmo jeito, falta a ligação entre a falha e o dano.",
+    "pegadinha": "Objetiva não é o mesmo que integral. No risco administrativo, dá para romper o nexo causal.",
+    "base": "CF/1988, art. 37, § 6º; STF, Tema 592 (RE 841.526)."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-administrativo-04",
+   "materia": "administrativo",
+   "editalRef": "administrativo.9.4",
+   "topico": "Improbidade depois da reforma",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Um servidor, por negligência grave e sem intenção, deixou vencer um prazo e causou prejuízo ao erário. Considerando a Lei n.º 8.429/1992 com a redação atual, essa conduta",
+   "alternativas": [
+    "configura improbidade por prejuízo ao erário, que admite a culpa grave.",
+    "configura improbidade por violação a princípios, que dispensa o elemento subjetivo.",
+    "não configura improbidade nem gera qualquer outra responsabilização.",
+    "configura improbidade, com redução da sanção pela ausência de dolo.",
+    "não configura improbidade, mas pode gerar responsabilidade civil e disciplinar."
+   ],
+   "correta": 4,
+   "logica": {
+    "regra": "Desde a Lei 14.230/2021, só há improbidade com dolo, em todas as modalidades.",
+    "raciocinio": "Improbidade é desonestidade. Desleixo se resolve no processo disciplinar e na conta do prejuízo.",
+    "pegadinha": "A ausência de improbidade não deixa o servidor impune: as esferas civil e administrativa continuam.",
+    "base": "Lei 8.429/1992, art. 1º, §§ 1º e 2º, e art. 10."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-administrativo-05",
+   "materia": "administrativo",
+   "editalRef": "administrativo.8.2",
+   "topico": "Entidades da administração indireta",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Um estado quer criar uma autarquia e uma empresa pública. Quanto à criação dessas entidades, a CF/1988 exige",
+   "alternativas": [
+    "lei específica que crie as duas entidades, sem necessidade de registro.",
+    "lei específica que crie a autarquia e autorize a instituição da empresa pública.",
+    "decreto do governador para ambas, com posterior registro.",
+    "lei complementar que autorize a instituição de ambas.",
+    "lei que autorize a autarquia e crie diretamente a empresa pública."
+   ],
+   "correta": 1,
+   "logica": {
+    "regra": "A lei CRIA a autarquia; para empresa pública, sociedade de economia mista e fundação, a lei AUTORIZA a instituição.",
+    "raciocinio": "Autarquia nasce da lei, como um filho do Estado. A empresa precisa da permissão da lei e do registro, como qualquer empresa.",
+    "pegadinha": "A lei complementar aparece só para definir as áreas de atuação da fundação, não para criar as entidades.",
+    "base": "CF/1988, art. 37, XIX."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-administrativo-06",
+   "materia": "administrativo",
+   "editalRef": "administrativo.11",
+   "topico": "Contratação direta",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Um município pretende contratar, sem licitação, (I) um cantor consagrado pela crítica, por meio de seu empresário exclusivo, e (II) obra emergencial depois de uma enchente. Conforme a Lei n.º 14.133/2021, as hipóteses são, respectivamente, de",
+   "alternativas": [
+    "dispensa e inexigibilidade.",
+    "inexigibilidade e inexigibilidade.",
+    "dispensa e dispensa.",
+    "inexigibilidade e dispensa.",
+    "licitação dispensada e concurso."
+   ],
+   "correta": 3,
+   "logica": {
+    "regra": "Inexigível: competir é impossível. Dispensável: daria para competir, mas a lei permite não licitar.",
+    "raciocinio": "Aquele cantor só existe um. Já empreiteira há várias, mas a enchente não espera.",
+    "pegadinha": "A lista de dispensa é fechada; a de inexigibilidade é exemplificativa. O teste é: dava para ter concorrente?",
+    "base": "Lei 14.133/2021, art. 74, II, e art. 75, VIII."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-direitos-humanos-01",
+   "materia": "direitos_humanos",
+   "editalRef": "direitos_humanos.2.2",
+   "topico": "Hierarquia dos tratados",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "O Congresso aprovou três tratados: (I) de direitos humanos, em dois turnos, em cada Casa, por três quintos; (II) de direitos humanos, por maioria simples; (III) comercial, por maioria simples. Segundo a CF/1988 e o STF, eles têm, respectivamente, hierarquia",
+   "alternativas": [
+    "constitucional, supralegal e legal.",
+    "constitucional, constitucional e supralegal.",
+    "supralegal, supralegal e legal.",
+    "constitucional, legal e legal.",
+    "supralegal, legal e legal."
+   ],
+   "correta": 0,
+   "logica": {
+    "regra": "Tratado de DH com rito de emenda: constitucional. Tratado de DH comum: supralegal. Tratado comum: lei ordinária.",
+    "raciocinio": "Pense em três andares: em cima, a Constituição; no meio, os direitos humanos; embaixo, as leis e os tratados comuns.",
+    "pegadinha": "Tratar de direitos humanos não basta para virar emenda: precisa do rito do art. 5º, § 3º.",
+    "base": "CF/1988, art. 5º, § 3º; STF, RE 466.343."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-direitos-humanos-02",
+   "materia": "direitos_humanos",
+   "editalRef": "direitos_humanos.2.1",
+   "topico": "Acesso ao sistema interamericano",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Uma mãe, sem advogado, quer denunciar a morte do filho por agentes do Estado ao sistema interamericano. O processo interno está parado há doze anos sem justificativa. Nessa situação, ela",
+   "alternativas": [
+    "pode peticionar diretamente à Corte Interamericana, dada a gravidade do caso.",
+    "não pode peticionar, pois a denúncia cabe somente aos Estados-partes.",
+    "pode peticionar à Comissão Interamericana, pois a demora injustificada afasta o esgotamento dos recursos internos.",
+    "não pode peticionar enquanto não houver trânsito em julgado no Brasil.",
+    "pode peticionar à Comissão apenas se representada por advogado ou ONG."
+   ],
+   "correta": 2,
+   "logica": {
+    "regra": "Qualquer pessoa pode peticionar à Comissão; a demora injustificada dispensa o esgotamento dos recursos internos.",
+    "raciocinio": "A porta de entrada é a Comissão. Só ela e os Estados levam casos à Corte. E o país não pode se esconder atrás da própria lentidão.",
+    "pegadinha": "A gravidade não abre a porta da Corte para a vítima. O caminho é sempre a Comissão primeiro.",
+    "base": "Convenção Americana, arts. 44, 46 e 61."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-direitos-humanos-03",
+   "materia": "direitos_humanos",
+   "editalRef": "direitos_humanos.5.2",
+   "topico": "Uso da força em bloqueio",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Um motorista fura um bloqueio policial e foge. Não há disparos, atropelamento nem ameaça a ninguém. Conforme a Lei n.º 13.060/2014, atirar contra o veículo é",
+   "alternativas": [
+    "legítimo, pois a fuga de bloqueio presume a prática de crime grave.",
+    "legítimo, desde que o disparo seja dirigido aos pneus.",
+    "ilegítimo, pois a lei proíbe disparos contra veículos em qualquer hipótese.",
+    "legítimo, se precedido de sinal sonoro e ordem verbal.",
+    "ilegítimo, pois não há risco de morte ou lesão a agentes ou terceiros."
+   ],
+   "correta": 4,
+   "logica": {
+    "regra": "Não é legítimo atirar em veículo que desrespeita bloqueio, exceto se o ato representar risco de morte ou lesão a agentes ou terceiros.",
+    "raciocinio": "Furar o bloqueio é infração, não é sentença de morte. A arma só responde a perigo para alguém.",
+    "pegadinha": "A proibição tem exceção: por isso está errado dizer 'em qualquer hipótese'. E atirar no pneu também é atirar no veículo.",
+    "base": "Lei 13.060/2014, art. 2º, parágrafo único, II."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-direitos-humanos-04",
+   "materia": "direitos_humanos",
+   "editalRef": "direitos_humanos.5.3",
+   "topico": "Tortura por omissão",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Um chefe de plantão soube que subordinados torturavam um preso para obter confissão e, podendo impedir, nada fez. Conforme a Lei n.º 9.455/1997, ele",
+   "alternativas": [
+    "responde com a mesma pena dos executores, por ser garantidor.",
+    "responde por crime próprio de omissão, com pena de detenção menor que a dos executores.",
+    "não responde pela lei de tortura, apenas por prevaricação.",
+    "responde por tortura, com pena aumentada de um terço por ser chefe.",
+    "responde apenas administrativamente, por não ter praticado violência."
+   ],
+   "correta": 1,
+   "logica": {
+    "regra": "Quem tinha o dever de evitar ou apurar a tortura e se omite responde com detenção de 1 a 4 anos.",
+    "raciocinio": "A lei separou: quem tortura tem reclusão; quem devia impedir e cruzou os braços tem detenção.",
+    "pegadinha": "A regra geral do Código Penal levaria à mesma pena, mas a lei de tortura tem regra própria para a omissão.",
+    "base": "Lei 9.455/1997, art. 1º, § 2º."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-direitos-humanos-05",
+   "materia": "direitos_humanos",
+   "editalRef": "direitos_humanos.2.3",
+   "topico": "Deslocamento de competência",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Diante de um homicídio com grave violação de direitos humanos e inércia das autoridades estaduais, pretende-se levar o caso à Justiça Federal para assegurar obrigações de tratados internacionais. O pedido deve ser feito",
+   "alternativas": [
+    "pelo Procurador-Geral de Justiça ao STF.",
+    "pelo Ministro da Justiça ao STF.",
+    "pelo Procurador-Geral da República ao STF.",
+    "pelo Procurador-Geral da República ao STJ.",
+    "pela Comissão Interamericana ao STJ."
+   ],
+   "correta": 3,
+   "logica": {
+    "regra": "Incidente de deslocamento de competência: PGR pede, STJ decide, em qualquer fase do inquérito ou processo.",
+    "raciocinio": "É o caso que o estado não está dando conta. O chefe do MP da União pede ao STJ para trocar o time.",
+    "pegadinha": "A troca mais comum é STF no lugar do STJ. Guarde: deslocamento, STJ.",
+    "base": "CF/1988, art. 109, § 5º."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-penal-01",
+   "materia": "penal",
+   "editalRef": "penal.2",
+   "topico": "Erro na execução e legítima defesa",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Atacado a faca por Beto, Caio saca uma arma e atira para se defender, sem excesso. O tiro acerta Beto e, por erro de pontaria, também fere levemente Davi, que passava. Quanto a Davi, no âmbito penal, Caio",
+   "alternativas": [
+    "está amparado pela legítima defesa, considerando-se a pessoa visada.",
+    "responde por lesão corporal dolosa, pois Davi não o agredia.",
+    "responde por lesão corporal culposa, em razão da imperícia.",
+    "responde por tentativa de homicídio, em razão do dolo eventual presumido.",
+    "está amparado por estado de necessidade, que afasta também a indenização a Davi."
+   ],
+   "correta": 0,
+   "logica": {
+    "regra": "No erro na execução, considera-se a pessoa que se queria atingir: a legítima defesa contra o agressor alcança o resultado acidental.",
+    "raciocinio": "A lei penal olha para quem ele mirou. Mirou no agressor, com razão e sem exagero, então a justificativa vai junto.",
+    "pegadinha": "No campo civil a história muda: o terceiro inocente pode buscar indenização. A questão perguntou só o penal.",
+    "base": "CP, arts. 25 e 73."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-penal-02",
+   "materia": "penal",
+   "editalRef": "penal.5",
+   "topico": "Roubo, extorsão e furto",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Rui aponta uma arma para Lia e a obriga a digitar a senha no aplicativo e transferir R$ 2.000 para ele. Não há restrição prolongada da liberdade. A conduta configura",
+   "alternativas": [
+    "roubo, pois houve grave ameaça com arma de fogo.",
+    "estelionato, pois a transferência foi feita pela própria vítima.",
+    "extorsão, pois a vantagem dependeu de um comportamento da vítima.",
+    "furto qualificado por fraude eletrônica.",
+    "extorsão mediante sequestro, pela retenção momentânea."
+   ],
+   "correta": 2,
+   "logica": {
+    "regra": "Na extorsão, a colaboração da vítima é indispensável; no roubo, o agente consegue a coisa sem precisar dela.",
+    "raciocinio": "Celular na mão o ladrão arranca sozinho: roubo. A senha só a vítima sabe: extorsão.",
+    "pegadinha": "Arma e ameaça existem nos dois crimes. O que decide é: sem a vítima fazer algo, ele conseguiria?",
+    "base": "CP, arts. 157 e 158."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-penal-03",
+   "materia": "penal",
+   "editalRef": "penal.7",
+   "topico": "Peculato, furto e concussão",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Um agente de polícia usa o crachá para entrar, à noite, no depósito da delegacia, do qual não tem a guarda, e leva uma arma apreendida para vender. A conduta configura",
+   "alternativas": [
+    "peculato-apropriação, pois a arma estava sob a posse dele.",
+    "furto qualificado, pois ele não tinha a posse do bem.",
+    "concussão, pois ele usou a autoridade do cargo.",
+    "peculato culposo, pois houve falha na guarda do depósito.",
+    "peculato-furto, pois ele se valeu da facilidade que o cargo proporciona."
+   ],
+   "correta": 4,
+   "logica": {
+    "regra": "Peculato-furto: o servidor não tem a posse do bem, mas subtrai valendo-se da facilidade do cargo.",
+    "raciocinio": "O crachá abriu a porta. Se a facilidade veio do cargo, é peculato, mesmo sem ter a guarda.",
+    "pegadinha": "Não ter a posse não leva ao furto comum. O § 1º do art. 312 existe para esse caso.",
+    "base": "CP, art. 312, § 1º."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-penal-04",
+   "materia": "penal",
+   "editalRef": "penal.3.4",
+   "topico": "Tempo e lugar do crime",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Em março, Ivo atira em Ana, no Tocantins, próximo à divisa. Ela morre em abril, em um hospital do Pará. Em maio, entra em vigor lei que aumenta a pena do homicídio. Assinale a opção correta quanto ao tempo do crime e à lei aplicável.",
+   "alternativas": [
+    "O crime foi praticado em abril, e aplica-se a lei anterior, menos grave.",
+    "O crime foi praticado em março, e aplica-se a lei anterior, menos grave.",
+    "O crime foi praticado em março, e aplica-se a lei nova, vigente no julgamento.",
+    "O crime foi praticado em abril, e aplica-se a lei nova, por ser crime permanente.",
+    "O crime foi praticado em março e em abril, conforme a teoria da ubiquidade."
+   ],
+   "correta": 1,
+   "logica": {
+    "regra": "Tempo do crime é o da ação (teoria da atividade), e lei mais grave não retroage.",
+    "raciocinio": "O relógio do crime para no momento do tiro. A lei pior chegou depois e não alcança o passado.",
+    "pegadinha": "Ubiquidade é para o LUGAR. Para o TEMPO, vale a atividade: LUTA.",
+    "base": "CP, arts. 2º e 4º; CF/1988, art. 5º, XL."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-penal-05",
+   "materia": "penal",
+   "editalRef": "penal.19",
+   "topico": "Arma em casa e no caminho",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Com registro vencido de arma de uso permitido, João a mantém guardada em casa. Pedro, sem porte, leva no carro, na rua, arma de uso permitido registrada em seu nome. Conforme a jurisprudência do STJ,",
+   "alternativas": [
+    "as duas condutas são posse irregular de arma de fogo.",
+    "a conduta de João é posse irregular, e a de Pedro é atípica por haver registro.",
+    "as duas condutas são porte ilegal de arma de fogo.",
+    "a conduta de João é irregularidade administrativa, e a de Pedro é porte ilegal.",
+    "as duas condutas são meras irregularidades administrativas."
+   ],
+   "correta": 3,
+   "logica": {
+    "regra": "Para o STJ, manter em casa arma de uso permitido com registro vencido é infração administrativa; levar na rua sem porte é crime.",
+    "raciocinio": "Registro é o documento da arma. Porte é a licença para andar com ela. Um não substitui o outro.",
+    "pegadinha": "O registro em dia não autoriza circular com a arma: o carro não é extensão da casa.",
+    "base": "Lei 10.826/2003, arts. 12 e 14; STJ, APn 686."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-penal-06",
+   "materia": "penal",
+   "editalRef": "penal.15",
+   "topico": "Medida protetiva e autoridade policial",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Em município que não é sede de comarca, o delegado constata risco atual à integridade física de mulher vítima de violência doméstica. Quanto ao afastamento imediato do agressor do lar, o delegado",
+   "alternativas": [
+    "pode determiná-lo, comunicando ao juiz em até 24 horas.",
+    "não pode determiná-lo, por ser medida reservada ao juiz.",
+    "pode determiná-lo, sem necessidade de controle judicial posterior.",
+    "só pode determiná-lo se houver prisão em flagrante.",
+    "pode apenas representar ao Ministério Público pela medida."
+   ],
+   "correta": 0,
+   "logica": {
+    "regra": "Sem comarca no município, o delegado pode afastar o agressor; o juiz é comunicado em 24 horas e decide, em igual prazo, se mantém.",
+    "raciocinio": "O perigo não espera a viagem até o fórum. O delegado age, e o juiz confere depois.",
+    "pegadinha": "O STF validou essa regra. Se não houver delegado disponível no momento, até o policial pode determinar.",
+    "base": "Lei 11.340/2006, art. 12-C; STF, ADI 6.138."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-penal-07",
+   "materia": "penal",
+   "editalRef": "penal.13",
+   "topico": "Colaboração premiada",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Um réu, em colaboração premiada, afirma que Téo chefiava a organização criminosa. Não há nenhum outro elemento contra Téo. Conforme a Lei n.º 12.850/2013, com base apenas nessas declarações, o juiz",
+   "alternativas": [
+    "não pode condenar Téo, mas pode receber a denúncia.",
+    "não pode condenar Téo, mas pode decretar a prisão preventiva.",
+    "não pode condenar Téo, receber denúncia contra ele nem decretar medidas cautelares.",
+    "pode condenar Téo, se o acordo tiver sido homologado.",
+    "pode condenar Téo, se houver dois colaboradores no mesmo sentido."
+   ],
+   "correta": 2,
+   "logica": {
+    "regra": "Só com a palavra do colaborador não se condena, não se recebe denúncia e não se decreta cautelar real ou pessoal.",
+    "raciocinio": "O delator ganha benefício para falar. Por isso a palavra dele aponta o caminho, mas precisa de prova que confirme.",
+    "pegadinha": "Antes de 2019 a lei vedava só a condenação. O Pacote Anticrime estendeu para denúncia e cautelares.",
+    "base": "Lei 12.850/2013, art. 4º, § 16."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-processo-penal-01",
+   "materia": "processo_penal",
+   "editalRef": "processo_penal.2",
+   "topico": "Acesso do advogado ao inquérito",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "O advogado do investigado pede acesso ao inquérito. Há depoimentos já juntados e uma interceptação telefônica ainda em curso, não documentada nos autos. O delegado deve",
+   "alternativas": [
+    "negar o acesso a tudo, dada a natureza sigilosa do inquérito.",
+    "dar acesso a tudo, inclusive à interceptação em andamento.",
+    "dar acesso somente com autorização do Ministério Público.",
+    "dar acesso aos depoimentos apenas depois do indiciamento.",
+    "dar acesso aos depoimentos e pode resguardar a interceptação em andamento."
+   ],
+   "correta": 4,
+   "logica": {
+    "regra": "O defensor acessa o que já está documentado; diligência em andamento pode ficar reservada.",
+    "raciocinio": "O que já virou papel é do advogado também. O que ainda está acontecendo fica guardado, senão a investigação morre.",
+    "pegadinha": "Sigilo do inquérito não vale contra o defensor quanto ao já documentado.",
+    "base": "Súmula Vinculante 14; Lei 8.906/1994, art. 7º, XIV e § 11."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-processo-penal-02",
+   "materia": "processo_penal",
+   "editalRef": "processo_penal.4",
+   "topico": "Flagrante e conversão",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Preso em flagrante por roubo, Léo é levado à audiência de custódia. O Ministério Público pede liberdade com cautelares, e o delegado não representou. O juiz, de ofício, converte a prisão em preventiva. Conforme a jurisprudência do STJ e do STF, a decisão é",
+   "alternativas": [
+    "legal, pois a conversão do flagrante pode ser feita de ofício.",
+    "ilegal, pois a conversão exige requerimento ou representação.",
+    "legal, pois o roubo envolve violência ou grave ameaça.",
+    "ilegal, pois não cabe preventiva em crime de roubo.",
+    "legal, desde que a decisão seja fundamentada em até 24 horas."
+   ],
+   "correta": 1,
+   "logica": {
+    "regra": "Depois da Lei 13.964/2019, o juiz não decreta preventiva de ofício, nem ao converter o flagrante.",
+    "raciocinio": "Juiz não pede e decide ao mesmo tempo. Alguém precisa pedir: MP, delegado, querelante ou assistente.",
+    "pegadinha": "A fundamentação é necessária, mas não supre a falta do pedido.",
+    "base": "CPP, arts. 282, § 2º, 310 e 311."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-processo-penal-03",
+   "materia": "processo_penal",
+   "editalRef": "processo_penal.3",
+   "topico": "Prova ilícita por derivação",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Policiais acessaram, sem consentimento nem ordem judicial, as conversas de aplicativo no celular de um preso em flagrante e, por meio delas, encontraram o depósito de drogas. Não havia fonte independente nem descoberta inevitável. As drogas apreendidas são prova",
+   "alternativas": [
+    "admissível, pois a apreensão do celular foi lícita.",
+    "admissível, se o preso confirmar o endereço em juízo.",
+    "inadmissível, apenas se houver prejuízo comprovado à defesa.",
+    "inadmissível, por derivar de prova ilícita.",
+    "admissível, pois tráfico é crime permanente e dispensa mandado."
+   ],
+   "correta": 3,
+   "logica": {
+    "regra": "O acesso às conversas exige autorização judicial ou consentimento; o que nasce da prova ilícita também é ilícito.",
+    "raciocinio": "É a árvore envenenada: raiz ruim, fruto ruim. Só escapa com fonte independente ou se a descoberta fosse inevitável.",
+    "pegadinha": "Apreender o aparelho é lícito. Abrir as conversas é outro passo, e precisa de outra autorização.",
+    "base": "CF/1988, art. 5º, LVI; CPP, art. 157, §§ 1º e 2º."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-processo-penal-04",
+   "materia": "processo_penal",
+   "editalRef": "processo_penal.3",
+   "topico": "Exame de corpo de delito",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Em um furto com arrombamento, a perícia era possível, mas a polícia não a fez, e a porta foi consertada no dia seguinte. O réu confessou o rompimento. Quanto à qualificadora, a confissão",
+   "alternativas": [
+    "não supre a perícia, que era possível e não foi feita por falha estatal.",
+    "supre a perícia, por ser prova plena quando feita em juízo.",
+    "supre a perícia, desde que confirmada por uma testemunha.",
+    "torna a perícia dispensável, por economia processual.",
+    "não supre a perícia, mas a qualificadora se presume do prejuízo."
+   ],
+   "correta": 0,
+   "logica": {
+    "regra": "Se a infração deixa vestígios, o exame é indispensável, e a confissão não o substitui.",
+    "raciocinio": "O vestígio estava lá e o Estado não olhou. Não pode usar a palavra do réu para tapar o próprio buraco.",
+    "pegadinha": "Testemunha pode suprir quando os vestígios desapareceram, mas não quando a perícia era possível e não foi feita sem justificativa.",
+    "base": "CPP, arts. 158, 167 e 171."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-processo-penal-05",
+   "materia": "processo_penal",
+   "editalRef": "processo_penal.6",
+   "topico": "Prisão temporária",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "O juiz, sem pedido, decretou a prisão temporária de investigado por homicídio qualificado, pelo prazo de 30 dias, durante o inquérito. O vício dessa decisão está",
+   "alternativas": [
+    "no prazo, que seria de 5 dias.",
+    "no crime, que não admite prisão temporária.",
+    "na decretação de ofício.",
+    "na fase, pois a medida só cabe depois da denúncia.",
+    "no prazo, que seria de 10 dias por se tratar de réu preso."
+   ],
+   "correta": 2,
+   "logica": {
+    "regra": "Temporária depende de representação do delegado ou requerimento do MP; em crime hediondo, o prazo é de 30 dias, prorrogável.",
+    "raciocinio": "Confira peça por peça: crime está na lista, fase certa, prazo certo por ser hediondo. Sobra quem pediu: ninguém.",
+    "pegadinha": "O prazo de 5 dias é a regra geral. Homicídio qualificado é hediondo e tem prazo de 30.",
+    "base": "Lei 7.960/1989, art. 2º; Lei 8.072/1990, art. 2º, § 4º."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-processo-penal-06",
+   "materia": "processo_penal",
+   "editalRef": "processo_penal.7",
+   "topico": "Institutos da Lei 9.099",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Um crime comum tem pena de reclusão de 1 a 4 anos, sem violência doméstica. O acusado é primário e preenche os requisitos subjetivos. Quanto à Lei n.º 9.099/1995, é cabível",
+   "alternativas": [
+    "a transação penal, mas não a suspensão condicional do processo.",
+    "a transação penal e a suspensão condicional do processo.",
+    "a lavratura de TCO no lugar do inquérito, por ser menor potencial ofensivo.",
+    "nenhum instituto, pois a pena máxima supera 2 anos.",
+    "a suspensão condicional do processo, mas não a transação penal."
+   ],
+   "correta": 4,
+   "logica": {
+    "regra": "Transação olha a pena MÁXIMA (até 2 anos). Suspensão do processo olha a MÍNIMA (até 1 ano).",
+    "raciocinio": "Máximo 4: não é menor potencial, então não há transação nem TCO. Mínimo 1: cabe suspender o processo.",
+    "pegadinha": "Quem só olha a pena máxima descarta tudo. A suspensão vale também para crimes fora do juizado.",
+    "base": "Lei 9.099/1995, arts. 61, 76 e 89."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-legislacao-01",
+   "materia": "legislacao",
+   "editalRef": "legislacao.1",
+   "topico": "Penalidade e autoridade competente",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Um servidor da Polícia Civil do Tocantins deve ser punido com suspensão de 60 dias. Conforme a Lei estadual n.º 3.461/2019, a penalidade será aplicada pelo",
+   "alternativas": [
+    "corregedor-geral.",
+    "secretário da Segurança Pública.",
+    "governador do estado.",
+    "delegado-geral.",
+    "presidente da comissão do processo disciplinar."
+   ],
+   "correta": 1,
+   "logica": {
+    "regra": "Suspensão até 40 dias: corregedor-geral. De 41 a 90: secretário da Segurança Pública. Demissão: governador.",
+    "raciocinio": "Quanto mais pesada a punição, mais alto quem assina. 60 está na faixa do meio.",
+    "pegadinha": "O corregedor-geral atrai porque aplica suspensão, mas o limite dele é de 40 dias.",
+    "base": "Lei TO 3.461/2019, art. 113, I a III."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-legislacao-02",
+   "materia": "legislacao",
+   "editalRef": "legislacao.1",
+   "topico": "Suspensão convertida em multa",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Um policial civil do Tocantins, punido com 20 dias de suspensão, teve a pena convertida em multa por conveniência do serviço. Conforme a Lei estadual n.º 3.461/2019, ele",
+   "alternativas": [
+    "continuará trabalhando e pagará 50% do subsídio por dia de suspensão.",
+    "ficará afastado e pagará 25% do subsídio por dia de suspensão.",
+    "ficará afastado, sem subsídio, durante os 20 dias.",
+    "continuará trabalhando e pagará 25% do subsídio por dia de suspensão.",
+    "terá direito à conversão, independentemente da conveniência do serviço."
+   ],
+   "correta": 3,
+   "logica": {
+    "regra": "No Estatuto da PC-TO, a multa é de 25% do subsídio por dia, e o servidor permanece em serviço.",
+    "raciocinio": "O Estado precisa dele na delegacia. Então ele trabalha, e a punição sai do bolso.",
+    "pegadinha": "50% é a regra federal, da Lei 8.112. E a conversão é escolha da administração, não direito do servidor.",
+    "base": "Lei TO 3.461/2019, art. 107, §§ 1º e 3º."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-legislacao-03",
+   "materia": "legislacao",
+   "editalRef": "legislacao.1",
+   "topico": "Prescrição disciplinar",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Uma transgressão punível com suspensão, cometida por policial civil do Tocantins em janeiro de 2022, só chegou ao conhecimento da autoridade competente em março de 2024. Conforme a Lei estadual n.º 3.461/2019, sem causas de interrupção, a ação disciplinar prescreve em",
+   "alternativas": [
+    "março de 2026.",
+    "janeiro de 2024.",
+    "janeiro de 2027.",
+    "março de 2029.",
+    "setembro de 2024."
+   ],
+   "correta": 0,
+   "logica": {
+    "regra": "Suspensão prescreve em 2 anos, contados do dia em que a autoridade competente conheceu o fato.",
+    "raciocinio": "O relógio só liga quando quem pode punir fica sabendo. Março de 2024 mais 2 anos.",
+    "pegadinha": "Contar da data do fato daria janeiro de 2024. E 5 anos é para demissão; 180 dias, para advertência.",
+    "base": "Lei TO 3.461/2019, art. 118, II e § 1º."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-legislacao-04",
+   "materia": "legislacao",
+   "editalRef": "legislacao.2",
+   "topico": "Oficial investigador e autonomia",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Com base na Lei n.º 14.735/2023, assinale a opção correta acerca dos cargos das polícias civis.",
+   "alternativas": [
+    "O oficial investigador preside o inquérito nos crimes de menor potencial ofensivo.",
+    "O perito oficial criminal integra necessariamente o quadro da polícia civil em todos os estados.",
+    "O oficial investigador atua sob determinação ou coordenação do delegado, com atuação técnica e científica nos limites de suas atribuições.",
+    "O ingresso no cargo de oficial investigador exige bacharelado em direito.",
+    "O oficial investigador atua sob requisição do delegado, com autonomia funcional plena."
+   ],
+   "correta": 2,
+   "logica": {
+    "regra": "Oficial investigador: determinação ou coordenação do delegado. Perito: requisição do delegado, com autonomia técnica, científica e funcional.",
+    "raciocinio": "Palavras-chave: quem é coordenado, investiga; quem é requisitado, faz laudo.",
+    "pegadinha": "A banca troca o regime do perito com o do investigador. E o perito só entra no quadro se a perícia for ligada à polícia civil.",
+    "base": "Lei 14.735/2023, arts. 19, 20, 26 a 29."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-legislacao-05",
+   "materia": "legislacao",
+   "editalRef": "legislacao.3",
+   "topico": "Aproveitamento nos cargos novos",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Com a Lei estadual n.º 4.653/2025, um escrivão de polícia do Tocantins em atividade, na 1ª Classe,",
+   "alternativas": [
+    "foi aproveitado como oficial investigador, reiniciando na classe inicial.",
+    "permaneceu escrivão até a vacância do cargo.",
+    "foi posto em disponibilidade até concluir o curso de formação.",
+    "passou a integrar o apoio administrativo policial.",
+    "foi aproveitado como oficial investigador, mantida a classe e a referência."
+   ],
+   "correta": 4,
+   "logica": {
+    "regra": "Agentes e escrivães foram aproveitados como oficiais investigadores, com as mesmas classes e referências.",
+    "raciocinio": "Mudou o nome do cargo, não o lugar na fila.",
+    "pegadinha": "O curso de formação é exigido para exercer integralmente as novas atribuições, não para ser aproveitado.",
+    "base": "Lei TO 4.653/2025, art. 2º, § 1º, e art. 7º."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-informatica-01",
+   "materia": "informatica",
+   "editalRef": "informatica.4.1",
+   "topico": "Identificação atrás de CGNAT",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Uma operadora respondeu que o endereço IPv4 200.10.20.30, na data e hora informadas, era compartilhado por 300 clientes via CGNAT. Para individualizar o usuário, a requisição deveria conter também",
+   "alternativas": [
+    "o endereço MAC do roteador da vítima.",
+    "a porta lógica de origem da conexão.",
+    "o servidor DNS configurado no aparelho.",
+    "a porta de destino do serviço acessado.",
+    "o nome do domínio acessado."
+   ],
+   "correta": 1,
+   "logica": {
+    "regra": "No CGNAT, muitos clientes usam o mesmo IP ao mesmo tempo; o que separa um do outro é a porta de origem.",
+    "raciocinio": "O IP é o prédio, e a porta de origem é o apartamento.",
+    "pegadinha": "A porta de destino costuma ser igual para todos (443, por exemplo). Não separa ninguém.",
+    "base": "RFC 6888; Lei 12.965/2014, arts. 13 e 15."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-informatica-02",
+   "materia": "informatica",
+   "editalRef": "informatica.2.2",
+   "topico": "Referências mistas no Excel",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Na célula C2 de uma planilha do Excel há a fórmula =$A2*B$1. Essa célula foi copiada e colada em E5. A fórmula em E5 será",
+   "alternativas": [
+    "=$A2*B$1",
+    "=$C5*D$4",
+    "=$A5*B$1",
+    "=$A5*D$1",
+    "=C5*D$1"
+   ],
+   "correta": 3,
+   "logica": {
+    "regra": "O $ trava só o que vem logo depois dele: $A trava a coluna, $1 trava a linha.",
+    "raciocinio": "De C2 para E5 andou 2 colunas e 3 linhas. $A2: coluna presa, linha 2+3=5. B$1: coluna B+2=D, linha presa.",
+    "pegadinha": "Quem copia sem olhar o $ mantém o B. Só o que está travado fica parado."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-informatica-03",
+   "materia": "informatica",
+   "editalRef": "informatica.2.2",
+   "topico": "SE aninhado com E e OU",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "No Excel, A1 contém 7, B1 contém 4 e C1 contém o texto Sim. O resultado da fórmula =SE(E(A1>5;OU(B1>5;C1=\"Sim\"));SOMA(A1:B1);MÁXIMO(A1;10)) é",
+   "alternativas": [
+    "11",
+    "10",
+    "7",
+    "28",
+    "FALSO"
+   ],
+   "correta": 0,
+   "logica": {
+    "regra": "Resolva de dentro para fora: OU, depois E, depois SE.",
+    "raciocinio": "OU: B1>5 é falso, mas C1=\"Sim\" é verdadeiro, então verdadeiro. E: 7>5 e verdadeiro, dá verdadeiro. SE: soma 7+4 = 11.",
+    "pegadinha": "A ordem é que confunde. Se o teste fosse falso, o resultado seria o maior entre 7 e 10."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-informatica-04",
+   "materia": "informatica",
+   "editalRef": "informatica.5.3",
+   "topico": "Sigilo e autoria com chaves",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Ana quer enviar a Beto um arquivo que só ele consiga ler e que prove ter vindo dela. Com criptografia assimétrica, Ana deve usar, para o sigilo e para a assinatura, respectivamente,",
+   "alternativas": [
+    "a chave privada de Beto e a chave pública de Ana.",
+    "a chave pública de Ana e a chave privada de Beto.",
+    "a chave pública de Beto e a chave privada de Ana.",
+    "a chave privada de Ana e a chave pública de Beto.",
+    "a chave pública de Beto e a chave pública de Ana."
+   ],
+   "correta": 2,
+   "logica": {
+    "regra": "Sigilo: chave pública do DESTINATÁRIO. Assinatura: chave privada do REMETENTE.",
+    "raciocinio": "Para só Beto abrir, tranque com o cadeado dele. Para provar que foi você, use algo que só você tem.",
+    "pegadinha": "Ninguém deve ter a chave privada do outro. Toda opção em que Ana usa a privada de Beto cai fora."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-informatica-05",
+   "materia": "informatica",
+   "editalRef": "informatica.3.5",
+   "topico": "Restauração de backup",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Uma delegacia faz backup completo no domingo e incremental de segunda a sábado. O servidor falhou na quinta-feira de manhã, antes do backup do dia. Para restaurar tudo, serão necessários",
+   "alternativas": [
+    "o completo e apenas o incremental de quarta.",
+    "apenas o incremental de quarta.",
+    "o completo e os incrementais de segunda a sábado.",
+    "apenas o completo, que já contém os incrementais.",
+    "o completo e os incrementais de segunda, terça e quarta."
+   ],
+   "correta": 4,
+   "logica": {
+    "regra": "Incremental guarda só o que mudou desde o último backup: na volta, precisa do completo e de TODOS os incrementais em sequência.",
+    "raciocinio": "É como uma novela: cada incremental é um capítulo, e pulou um, perdeu parte da história.",
+    "pegadinha": "Completo mais o último é a regra do DIFERENCIAL, não do incremental."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-informatica-06",
+   "materia": "informatica",
+   "editalRef": "informatica.7.3",
+   "topico": "Hash divergente",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Na coleta, o perito calculou o hash SHA-256 da imagem forense de um pendrive. Meses depois, o hash da mesma imagem deu valor diferente. É correto concluir que",
+   "alternativas": [
+    "o conteúdo foi alterado de forma intencional por quem tinha a custódia.",
+    "o conteúdo da imagem foi alterado, ainda que não se saiba o quê nem por quem.",
+    "o algoritmo SHA-256 produz valores diferentes a cada cálculo.",
+    "a alteração foi mínima, pois grandes mudanças mantêm parte do valor.",
+    "o arquivo foi apenas renomeado, o que modifica o hash."
+   ],
+   "correta": 1,
+   "logica": {
+    "regra": "O mesmo conteúdo sempre gera o mesmo hash; valor diferente indica conteúdo diferente, mas não diz a causa.",
+    "raciocinio": "O hash é um alarme: avisa que mexeram, mas não mostra quem nem onde.",
+    "pegadinha": "Não dá para concluir intenção. Pode ter sido até falha do disco. Renomear o arquivo não muda o hash do conteúdo.",
+    "base": "CPP, arts. 158-A e 158-B."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-informatica-07",
+   "materia": "informatica",
+   "editalRef": "informatica.12.1",
+   "topico": "Marco Civil: quem pode pedir o quê",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Um delegado precisa, sem ordem judicial, de informações para uma investigação. Conforme o Marco Civil da Internet, ele pode",
+   "alternativas": [
+    "requisitar os registros de conexão, por não revelarem o conteúdo.",
+    "requisitar o conteúdo de mensagens privadas já armazenadas.",
+    "requisitar os registros de acesso a aplicações dos últimos 6 meses.",
+    "requisitar dados cadastrais e requerer a guarda cautelar de registros por prazo maior.",
+    "apenas aguardar, pois todo pedido ao provedor depende de ordem judicial."
+   ],
+   "correta": 3,
+   "logica": {
+    "regra": "Sem juiz: dados cadastrais (autoridade com competência legal) e pedido de guarda por mais tempo. Registros e conteúdo: só com ordem judicial.",
+    "raciocinio": "Pedir para GUARDAR não é pedir para ENTREGAR. Congelar o dado o delegado pode; abrir, só o juiz autoriza.",
+    "pegadinha": "Registro não é conteúdo, mas mesmo assim exige ordem judicial.",
+    "base": "Lei 12.965/2014, art. 10, §§ 1º a 3º, art. 13, § 2º, e art. 15, § 2º."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-informatica-08",
+   "materia": "informatica",
+   "editalRef": "informatica.10.2",
+   "topico": "Consulta em banco relacional",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "A tabela PESSOA tem a chave primária id_pessoa. A tabela TELEFONE tem as colunas id_telefone, numero e id_pessoa. Quanto à coluna id_pessoa em TELEFONE, é correto afirmar que ela é",
+   "alternativas": [
+    "chave estrangeira e pode se repetir, pois uma pessoa pode ter vários telefones.",
+    "chave primária e não pode se repetir.",
+    "chave estrangeira e não pode se repetir, para manter a integridade.",
+    "chave candidata, pois identifica cada telefone.",
+    "coluna redundante, que deveria ser eliminada."
+   ],
+   "correta": 0,
+   "logica": {
+    "regra": "A chave estrangeira aponta para a primária de outra tabela e pode repetir valores.",
+    "raciocinio": "Cada telefone diz de quem é. Se Ana tem três números, o código dela aparece três vezes.",
+    "pegadinha": "Quem não repete é a primária na tabela de origem. A estrangeira só precisa existir lá."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-matematica-01",
+   "materia": "matematica",
+   "editalRef": "matematica.11.3",
+   "topico": "Equivalência com três proposições",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "A proposição 'Se o mandado foi expedido e a equipe chegou, então a busca começou' é equivalente a",
+   "alternativas": [
+    "Se a busca não começou, então o mandado não foi expedido e a equipe não chegou.",
+    "Se o mandado não foi expedido ou a equipe não chegou, então a busca não começou.",
+    "Se a busca não começou, então o mandado não foi expedido ou a equipe não chegou.",
+    "Se a busca começou, então o mandado foi expedido e a equipe chegou.",
+    "O mandado foi expedido e a equipe chegou, ou a busca começou."
+   ],
+   "correta": 2,
+   "logica": {
+    "regra": "Contrapositiva: inverte e nega tudo. Ao negar o 'e', vira 'ou'.",
+    "raciocinio": "(P e Q) → R vira ¬R → (¬P ou ¬Q).",
+    "pegadinha": "A armadilha é manter o 'e' depois de negar. Negar 'e' sempre dá 'ou'."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-matematica-02",
+   "materia": "matematica",
+   "editalRef": "matematica.11.4",
+   "topico": "Negação de condicional com quantificador",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "A negação de 'Se todos os agentes compareceram, então algum suspeito foi preso' é",
+   "alternativas": [
+    "Algum agente não compareceu e nenhum suspeito foi preso.",
+    "Se todos os agentes compareceram, então nenhum suspeito foi preso.",
+    "Todos os agentes compareceram e algum suspeito não foi preso.",
+    "Se algum agente não compareceu, então nenhum suspeito foi preso.",
+    "Todos os agentes compareceram e nenhum suspeito foi preso."
+   ],
+   "correta": 4,
+   "logica": {
+    "regra": "Negar 'se P, então Q': mantém P e nega Q. Negar 'algum' dá 'nenhum'.",
+    "raciocinio": "Mantém a primeira inteira (todos compareceram) e nega a segunda (nenhum preso).",
+    "pegadinha": "'Algum não foi preso' não nega 'algum foi preso': os dois podem ser verdade juntos."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-matematica-03",
+   "materia": "matematica",
+   "editalRef": "matematica.13",
+   "topico": "Comissão com restrição",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "De 5 agentes e 4 peritos, será sorteada uma equipe de 3 pessoas. A probabilidade de a equipe ter pelo menos um perito é",
+   "alternativas": [
+    "5/42",
+    "37/42",
+    "2/3",
+    "5/9",
+    "19/21"
+   ],
+   "correta": 1,
+   "logica": {
+    "regra": "Pelo menos um = 1 − nenhum.",
+    "raciocinio": "Total: C(9,3) = 84. Só agentes: C(5,3) = 10. 1 − 10/84 = 74/84 = 37/42.",
+    "pegadinha": "5/42 é a chance de NENHUM perito. Quem para no meio do caminho marca ela."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-matematica-04",
+   "materia": "matematica",
+   "editalRef": "matematica.3.3",
+   "topico": "Aumento e desconto encadeados",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Um equipamento teve aumento de 25% e, depois, um desconto que o fez voltar ao preço original. O desconto foi de",
+   "alternativas": [
+    "25%",
+    "22,5%",
+    "15%",
+    "20%",
+    "30%"
+   ],
+   "correta": 3,
+   "logica": {
+    "regra": "Multiplique os fatores: 1,25 × f = 1, então f = 0,80.",
+    "raciocinio": "De 100 foi a 125. Para voltar a 100 tira 25 de 125, que é um quinto: 20%.",
+    "pegadinha": "O desconto é sobre um valor maior, por isso o percentual é menor que 25%."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-matematica-05",
+   "materia": "matematica",
+   "editalRef": "matematica.7",
+   "topico": "Senhas com condição",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Quantas senhas de 4 algarismos distintos podem ser formadas de modo que o primeiro algarismo não seja zero e o último seja ímpar?",
+   "alternativas": [
+    "2.240",
+    "2.520",
+    "2.500",
+    "4.536",
+    "5.040"
+   ],
+   "correta": 0,
+   "logica": {
+    "regra": "Comece pelas posições com restrição.",
+    "raciocinio": "Último: 5 ímpares. Primeiro: 8 (sem o zero e sem o já usado). Segundo: 8. Terceiro: 7. 5 × 8 × 8 × 7 = 2.240.",
+    "pegadinha": "Quem começa pelo primeiro se perde, porque ele pode ou não ter gasto um ímpar."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-matematica-06",
+   "materia": "matematica",
+   "editalRef": "matematica.9",
+   "topico": "Quem diz a verdade",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Três suspeitos, dos quais apenas um é culpado e apenas um diz a verdade, declaram: Ari: 'Fui eu.' Bia: 'Não fui eu.' Caio: 'Não foi o Ari.' O culpado e quem diz a verdade são, respectivamente,",
+   "alternativas": [
+    "Ari e Bia.",
+    "Ari e Ari.",
+    "Bia e Caio.",
+    "Caio e Bia.",
+    "Caio e Caio."
+   ],
+   "correta": 2,
+   "logica": {
+    "regra": "Teste cada culpado e conte quantas falas ficam verdadeiras. Precisa dar exatamente uma.",
+    "raciocinio": "Culpado Ari: Ari e Bia falam a verdade, são duas. Culpado Caio: Bia e Caio, duas. Culpada Bia: só Caio diz a verdade. Fecha.",
+    "pegadinha": "Escolher quem parece sincero não resolve. É preciso testar os três casos."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-estatistica-01",
+   "materia": "estatistica",
+   "editalRef": "estatistica.2.2",
+   "topico": "Teorema de Bayes em investigação",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Um sistema de reconhecimento acerta 90% dos procurados e aponta por engano 5% dos não procurados. Em um local, 2% das pessoas são procuradas. Se o sistema apontou alguém, a probabilidade aproximada de essa pessoa ser mesmo procurada é",
+   "alternativas": [
+    "90%",
+    "85%",
+    "50%",
+    "5%",
+    "27%"
+   ],
+   "correta": 4,
+   "logica": {
+    "regra": "Bayes: apontados certos ÷ todos os apontados.",
+    "raciocinio": "De 1.000 pessoas: 20 procuradas, 18 apontadas. 980 não procuradas, 49 apontadas por engano. 18 ÷ 67 ≈ 27%.",
+    "pegadinha": "Os 90% respondem outra pergunta: a chance de apontar SABENDO que é procurado. A questão inverteu."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-estatistica-02",
+   "materia": "estatistica",
+   "editalRef": "estatistica.1",
+   "topico": "Transformação de dados",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "As idades de um grupo têm média 30 e variância 16. Se cada idade x for transformada em y = 2x + 5, a média e o desvio padrão de y serão, respectivamente,",
+   "alternativas": [
+    "65 e 13.",
+    "65 e 8.",
+    "60 e 8.",
+    "65 e 32.",
+    "65 e 64."
+   ],
+   "correta": 1,
+   "logica": {
+    "regra": "Média acompanha tudo. Desvio só sente a multiplicação. Variância sente o quadrado dela.",
+    "raciocinio": "Média: 2×30+5 = 65. Desvio de x: raiz de 16 = 4. Dobrou: 8.",
+    "pegadinha": "64 é a VARIÂNCIA nova (4 × 16). A pergunta quis o desvio. E o +5 não mexe na dispersão."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-estatistica-03",
+   "materia": "estatistica",
+   "editalRef": "estatistica.3.2",
+   "topico": "Redução do erro amostral",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Uma pesquisa com 400 pessoas teve margem de erro de 5 pontos percentuais. Mantidas a confiança e a proporção estimada, para reduzir a margem a 2 pontos será preciso entrevistar",
+   "alternativas": [
+    "1.000 pessoas.",
+    "1.600 pessoas.",
+    "2.000 pessoas.",
+    "2.500 pessoas.",
+    "6.250 pessoas."
+   ],
+   "correta": 3,
+   "logica": {
+    "regra": "O erro cai com a raiz da amostra: a amostra cresce com o QUADRADO da redução.",
+    "raciocinio": "5 ÷ 2 = 2,5 vezes menos erro. 2,5² = 6,25. 400 × 6,25 = 2.500.",
+    "pegadinha": "1.000 é multiplicar só por 2,5 e esquecer o quadrado."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-contabilidade-01",
+   "materia": "contabilidade",
+   "editalRef": "contabilidade.7",
+   "topico": "Efeito de operações no patrimônio",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Uma empresa vendeu por R$ 10.000, à vista, mercadorias que custaram R$ 6.000, sem tributos. Quanto aos efeitos dessa operação, o ativo e o patrimônio líquido, respectivamente,",
+   "alternativas": [
+    "aumentaram R$ 4.000 e R$ 4.000.",
+    "aumentaram R$ 10.000 e R$ 4.000.",
+    "aumentaram R$ 10.000 e R$ 10.000.",
+    "aumentaram R$ 4.000 e R$ 10.000.",
+    "não se alteraram e aumentaram R$ 4.000."
+   ],
+   "correta": 0,
+   "logica": {
+    "regra": "Na venda há dois registros: entra o dinheiro e sai o estoque.",
+    "raciocinio": "Entrou 10.000 no caixa e saíram 6.000 do estoque: ativo +4.000. O lucro de 4.000 vai para o patrimônio líquido.",
+    "pegadinha": "Esquecer a baixa do estoque leva a marcar 10.000 no ativo."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-contabilidade-02",
+   "materia": "contabilidade",
+   "editalRef": "contabilidade.10",
+   "topico": "Resultado passo a passo",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Dados de uma empresa: receita bruta 200.000; devoluções 10.000; tributos sobre vendas 30.000; CMV 90.000; despesas operacionais 40.000. O lucro bruto é de",
+   "alternativas": [
+    "R$ 30.000.",
+    "R$ 110.000.",
+    "R$ 70.000.",
+    "R$ 160.000.",
+    "R$ 100.000."
+   ],
+   "correta": 2,
+   "logica": {
+    "regra": "Receita bruta − deduções = receita líquida. Receita líquida − custo = lucro bruto.",
+    "raciocinio": "200 − 10 − 30 = 160. 160 − 90 = 70.",
+    "pegadinha": "30.000 já descontou as despesas operacionais: é o resultado operacional, não o lucro bruto.",
+    "base": "Lei 6.404/1976, art. 187."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-contabilidade-03",
+   "materia": "contabilidade",
+   "editalRef": "contabilidade.6",
+   "topico": "Competência e pagamento antecipado",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Em 1º de outubro, uma empresa pagou R$ 12.000 por um seguro de 12 meses, com vigência imediata. No balanço de 31 de dezembro, pelo regime de competência, a despesa do ano e o saldo a apropriar no ativo são, respectivamente,",
+   "alternativas": [
+    "R$ 12.000 e zero.",
+    "R$ 9.000 e R$ 3.000.",
+    "zero e R$ 12.000.",
+    "R$ 4.000 e R$ 8.000.",
+    "R$ 3.000 e R$ 9.000."
+   ],
+   "correta": 4,
+   "logica": {
+    "regra": "Competência: a despesa aparece conforme o tempo passa, não quando se paga.",
+    "raciocinio": "1.000 por mês. Outubro, novembro e dezembro: 3.000 já usados. Sobram 9 meses: 9.000 no ativo.",
+    "pegadinha": "12.000 de despesa seria o regime de caixa."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-portugues-01",
+   "materia": "portugues",
+   "editalRef": "portugues.5.5",
+   "topico": "Concordância com haver, fazer e se",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Assinale a opção que atende à norma-padrão quanto à concordância.",
+   "alternativas": [
+    "Devem haver indícios de que se cometeu outros crimes.",
+    "Deve haver indícios de que se cometeram outros crimes.",
+    "Deve haver indícios de que se cometeu outros crimes.",
+    "Fazem três meses que não se registra ocorrências ali.",
+    "Haviam indícios de que se cometeram outros crimes."
+   ],
+   "correta": 1,
+   "logica": {
+    "regra": "'Haver' no sentido de existir é impessoal e passa isso ao auxiliar. Com 'se' apassivador, o verbo concorda com o sujeito.",
+    "raciocinio": "'Deve haver' fica no singular. 'Outros crimes foram cometidos', então 'cometeram-se'.",
+    "pegadinha": "A segunda parte derruba quem só conferiu o 'haver': 'outros crimes' é sujeito, pede plural."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-portugues-02",
+   "materia": "portugues",
+   "editalRef": "portugues.5.7",
+   "topico": "Crase em contexto",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Assinale a opção em que o emprego do sinal de crase está correto.",
+   "alternativas": [
+    "A equipe dirigiu-se à uma delegacia próxima e aguardou.",
+    "O delegado referiu-se à fatos ocorridos no mês passado.",
+    "O investigado começou à falar depois das 14 horas.",
+    "A equipe dirigiu-se à delegacia e ficou à disposição da vítima.",
+    "A testemunha ficou cara à cara com o acusado."
+   ],
+   "correta": 3,
+   "logica": {
+    "regra": "Crase é preposição 'a' + artigo 'a'. Sem artigo feminino, não há crase.",
+    "raciocinio": "Troque: dirigiu-se AO posto, ao dispor DE. Já 'uma', masculino, verbo e palavra repetida não aceitam o artigo.",
+    "pegadinha": "'À uma' só leva crase quando indica a hora. Com artigo indefinido, não."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-portugues-03",
+   "materia": "portugues",
+   "editalRef": "portugues.4.1",
+   "topico": "Sentido de conector",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "No período 'Conquanto a perícia fosse inconclusiva, o delegado indiciou o suspeito', a substituição que preserva o sentido e a correção gramatical é",
+   "alternativas": [
+    "Ainda que a perícia fosse inconclusiva",
+    "Uma vez que a perícia era inconclusiva",
+    "Contanto que a perícia fosse inconclusiva",
+    "Porquanto a perícia fosse inconclusiva",
+    "À medida que a perícia era inconclusiva"
+   ],
+   "correta": 0,
+   "logica": {
+    "regra": "'Conquanto' é concessivo, igual a 'embora' e 'ainda que'.",
+    "raciocinio": "Havia um obstáculo (perícia fraca), mas ele não impediu o indiciamento: concessão.",
+    "pegadinha": "'Porquanto' parece irmão de 'conquanto', mas indica causa. 'Contanto que' é condição."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-portugues-04",
+   "materia": "portugues",
+   "editalRef": "portugues.5.4",
+   "topico": "Vírgula e sentido",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Compare: (I) 'Os agentes, que participaram da operação, foram elogiados.' (II) 'Os agentes que participaram da operação foram elogiados.' É correto afirmar que",
+   "alternativas": [
+    "em I só parte dos agentes foi elogiada; em II, todos.",
+    "I e II têm o mesmo sentido, pois as vírgulas são facultativas.",
+    "em I todos os agentes de que se fala participaram e foram elogiados; em II, só os que participaram.",
+    "I está incorreta, pois separa o sujeito do verbo por vírgula.",
+    "em II falta vírgula depois de 'operação', o que a torna incorreta."
+   ],
+   "correta": 2,
+   "logica": {
+    "regra": "Oração adjetiva com vírgulas explica (todos). Sem vírgulas, restringe (só alguns).",
+    "raciocinio": "A vírgula é um comentário: 'aliás, todos participaram'. Sem ela, é um filtro.",
+    "pegadinha": "O par de vírgulas isola a oração, não separa sujeito e verbo. Por isso I está correta."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-hist-geo-to-01",
+   "materia": "hist_geo_to",
+   "editalRef": "hist_geo_to.2",
+   "topico": "Criação e instalação do estado",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Acerca da criação do estado do Tocantins, assinale a opção correta.",
+   "alternativas": [
+    "Foi criado por lei complementar de 1989, com capital provisória em Porto Nacional.",
+    "Foi criado pelo ADCT da CF/1988, já com Palmas como capital provisória.",
+    "Foi criado por plebiscito em 1988, com instalação imediata em Araguaína.",
+    "Foi criado pelo ADCT da CF/1988, com instalação em 1990, na inauguração de Palmas.",
+    "Foi criado pelo ADCT da CF/1988, com instalação em 1º de janeiro de 1989 e capital provisória em Miracema."
+   ],
+   "correta": 4,
+   "logica": {
+    "regra": "Criado em 5/10/1988 (ADCT, art. 13), instalado em 1º/1/1989, com capital provisória em Miracema.",
+    "raciocinio": "Três datas: 1988 no papel, 1989 funcionando em Miracema, 1990 em Palmas.",
+    "pegadinha": "Palmas foi construída depois; nunca foi a capital provisória.",
+    "base": "ADCT, art. 13; Decreto 97.215/1988."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dif-hist-geo-to-02",
+   "materia": "hist_geo_to",
+   "editalRef": "hist_geo_to.6",
+   "topico": "Rios, ilha e unidades de conservação",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Assinale a opção que associa corretamente o elemento natural à sua localização no Tocantins.",
+   "alternativas": [
+    "Jalapão: extremo norte, na região do Bico do Papagaio.",
+    "Ilha do Bananal: rio Araguaia, no oeste do estado.",
+    "Parque Estadual do Cantão: leste, na divisa com a Bahia.",
+    "Ilha do Bananal: rio Tocantins, próximo a Palmas.",
+    "Bico do Papagaio: sudeste, na divisa com Goiás."
+   ],
+   "correta": 1,
+   "logica": {
+    "regra": "Araguaia e Bananal ficam no oeste; Jalapão, no leste; Bico do Papagaio, no extremo norte.",
+    "raciocinio": "Desenhe o mapa: esquerda, Araguaia; direita, Jalapão; ponta de cima, Bico.",
+    "pegadinha": "Cantão também fica no oeste, junto ao Araguaia. Quem lembra só do Jalapão empurra os parques para o leste."
+   },
+   "dificuldade": 3
+  }
+ ]
+}

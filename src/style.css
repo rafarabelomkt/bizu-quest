@@ -30,6 +30,10 @@ p, h1, h2, h3 { margin: 0; }
 .st span { color: var(--txt3); }
 .nota-peq { font-size: 12px; color: var(--txt3); margin-top: 4px; }
 .voltar { width: 38px; height: 38px; border-radius: 50%; background: #fff; display: grid; place-items: center; font-size: 19px; }
+/* A setinha acompanha a rolagem */
+.pg > .voltar { position: sticky; top: calc(var(--seg-top) + 10px); z-index: 26; box-shadow: 0 2px 10px rgba(0, 0, 0, .08); }
+/* Faixa do relógio: cor do céu, sumindo para baixo, em todas as telas (o relógio do iPhone fica branco) */
+body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: calc(var(--seg-top) * 1.3); background: linear-gradient(180deg, var(--faixa, #3a7ccd) 62%, transparent); z-index: 60; pointer-events: none; }
 
 /* Topo do Início */
 .topo { display: flex; align-items: center; gap: 10px; position: relative; }
@@ -142,12 +146,28 @@ p, h1, h2, h3 { margin: 0; }
 .prog i.ok { background: var(--certo); }
 .prog i.no { background: var(--ambar); }
 .q-cont { font-size: 14px; font-weight: 600; color: var(--txt3); }
-.flip { position: relative; flex: 1; margin-top: 16px; perspective: 1400px; }
-.card3d { position: absolute; inset: 0 0 calc(var(--seg-bot) + 96px); transform-style: preserve-3d; transition: transform .8s cubic-bezier(.3, 1.1, .4, 1); }
-.card3d.turn { transform: rotateY(180deg); }
-.face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; background: #fff; border-radius: 30px; padding: 20px; overflow: auto; scrollbar-width: none; }
+.flip { flex: 1; min-height: 0; margin: 16px 0 calc(var(--seg-bot) + 88px); display: flex; flex-direction: column; }
+.face { flex: 0 1 auto; min-height: 0; background: #fff; border-radius: 30px; padding: 20px; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; touch-action: pan-y; scrollbar-width: none; }
 .face::-webkit-scrollbar { display: none; }
-.face.verso { transform: rotateY(180deg); }
+.face.gira { animation: vira .45s cubic-bezier(.2, .8, .2, 1); }
+@keyframes vira { from { opacity: 0; transform: perspective(1400px) rotateY(70deg); } }
+.saiba { margin-top: 14px; padding: 14px 16px; border-radius: 18px; }
+.saiba p.t { font-size: 15px; margin-top: 3px; }
+.prog i.soc { background: #ffcfb8; }
+.socorro { flex: none; width: 52px; height: 52px; border-radius: 50%; background: #fff; color: #ff8a00; display: grid; place-items: center; font-size: 25px; box-shadow: 0 2px 10px rgba(0, 0, 0, .07); }
+.soc-ic { width: 60px; height: 60px; border-radius: 50%; background: #fff1e0; color: #ff8a00; font-size: 31px; display: grid; place-items: center; margin: 10px auto 12px; }
+
+/* Leis e siglas com explicação */
+.gl { color: #0066cc; text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; cursor: pointer; }
+.meia .sheet2 { min-height: 46vh; }
+.vb { padding: 4px 8px 6px; }
+.vb h3 { font-size: 24px; font-weight: 700; letter-spacing: -.03em; line-height: 1.15; padding-right: 40px; }
+.vb[style] h3 { padding: 0; }
+.vb .k { font-size: 12px; font-weight: 600; color: var(--txt3); margin-top: 16px; }
+.vb p { font-size: 15.5px; line-height: 1.45; margin-top: 4px; }
+.vb .mc { margin-top: 18px; }
+.vb .mc .t { font-size: 17px; }
+.fx { position: absolute; top: 14px; right: 14px; width: 34px; height: 34px; border-radius: 50%; background: #f2f2f7; color: var(--txt2); display: grid; place-items: center; font-size: 17px; }
 .chips-q { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; padding: 6px 11px; border-radius: 14px; }
 .chip.cinza { background: #f2f2f7; color: var(--txt2); }
@@ -277,15 +297,21 @@ textarea.caixa { width: 100%; border: 0; border-radius: 16px; background: #fff; 
 /* ───── Céu do dia (Início): inspirado no app Tempo ───── */
 #app { position: relative; }
 #app > .pg { position: relative; z-index: 1; }
-.ceu { position: absolute; left: 0; right: 0; top: 0; height: 470px; overflow: hidden; z-index: 0; pointer-events: none; animation: ceuEntra .9s ease both; -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent); mask-image: linear-gradient(180deg, #000 55%, transparent); }
+.ceu { position: absolute; left: 0; right: 0; top: 0; height: calc(470px + var(--seg-top)); overflow: hidden; z-index: 0; pointer-events: none; animation: ceuEntra .9s ease both; -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent); mask-image: linear-gradient(180deg, #000 55%, transparent); }
 @keyframes ceuEntra { from { opacity: 0; } }
 .ceu > * { position: absolute; }
 .ceu .tinta, .ceu .veu { inset: 0; }
+.ceu[data-fase=amanhecer] { --topo: #5b82c4; }
 .ceu[data-fase=amanhecer] .tinta { background: linear-gradient(180deg, #5b82c4 0%, #8fadde 50%, #c9d3e6 82%, #e6d6cf 100%); }
+.ceu[data-fase=manha] { --topo: #3b7dcf; }
 .ceu[data-fase=manha] .tinta { background: linear-gradient(180deg, #3b7dcf 0%, #67a0de 52%, #a6c9ec 100%); }
+.ceu[data-fase=dia] { --topo: #3a7ccd; }
 .ceu[data-fase=dia] .tinta { background: linear-gradient(180deg, #3a7ccd 0%, #69a2e0 52%, #a7cbee 100%); }
+.ceu[data-fase=tarde] { --topo: #4278c6; }
 .ceu[data-fase=tarde] .tinta { background: linear-gradient(180deg, #4278c6 0%, #78a1d9 55%, #b9cbe4 86%, #d6d3d6 100%); }
+.ceu[data-fase=por] { --topo: #3b4479; }
 .ceu[data-fase=por] .tinta { background: linear-gradient(180deg, #3b4479 0%, #66689f 42%, #a88ea8 74%, #d3b1a6 100%); }
+.ceu[data-fase=noite] { --topo: #19203b; }
 .ceu[data-fase=noite] .tinta { background: linear-gradient(180deg, #19203b 0%, #252d4d 50%, #363d5d 100%); }
 
 /* Tempo: um véu cinza por cima da cor da hora */
@@ -297,6 +323,12 @@ textarea.caixa { width: 100%; border: 0; border-radius: 16px; background: #fff; 
 .ceu[data-tempo=tempestade] .veu { opacity: .6; background: linear-gradient(180deg, #333b49, #4f5867); }
 .ceu[data-fase=noite][data-tempo] .veu { background: #141a30; }
 .ceu[data-fase=noite][data-tempo=limpo] .veu { opacity: 0; }
+
+/* Cor do alto do céu já com o véu do tempo, para a faixa do relógio */
+.ceu[data-tempo=nublado]:not([data-fase=noite]) { --topo: #4d7bb8; }
+.ceu[data-tempo=neblina]:not([data-fase=noite]) { --topo: #5f87b8; }
+.ceu[data-tempo=chuva]:not([data-fase=noite]) { --topo: #436a9a; }
+.ceu[data-tempo=tempestade]:not([data-fase=noite]) { --topo: #365880; }
 
 /* Luz do sol entrando pela borda: brilho + raios girando devagar (o sol não aparece) */
 .ceu .luz { width: 0; height: 0; }

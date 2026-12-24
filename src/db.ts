@@ -18,7 +18,7 @@ export interface Tentativa {
   voltou: number;        // quantas vezes voltou para reler a pergunta depois de responder
   abriuTexto: boolean;
   dificuldade: number;
-  tipo: 'nova' | 'revisao' | 'aquecimento' | 'erros';
+  tipo: 'nova' | 'revisao' | 'aquecimento' | 'erros' | 'socorro' | 'volta';
 }
 export interface CartaoFsrs { qid: string; card: Card; ultimaMarca: Marca; ultimoAcerto: boolean }
 export interface Conta { id?: number; at: number; dia: string; tipo: string; acertou: boolean; ms: number }
