@@ -1,0 +1,206 @@
+{
+ "arquivo": "ineditas-diarias",
+ "descricao": "Inéditas criadas dia a dia, em caso concreto, para reforço",
+ "questoes": [
+  {
+   "id": "dia-20261224-01",
+   "materia": "informatica",
+   "editalRef": "informatica.4.4",
+   "topico": "Do IP ao assinante",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Uma rede social informou à polícia, por ordem judicial, que um perfil falso foi usado em 3/11/2026, às 21h14, a partir de determinado endereço IP. Falta descobrir qual assinante usava esse IP naquele instante. À luz do Marco Civil da Internet, o próximo passo é buscar o registro de",
+   "alternativas": [
+    "acesso a aplicações, mantido pela operadora de internet que atribuiu o IP.",
+    "conexão, mantido pela rede social em que o perfil falso foi usado.",
+    "acesso a aplicações, mantido pela rede social em que o perfil foi criado.",
+    "conexão, mantido pela operadora de internet que atribuiu o IP.",
+    "conteúdo das mensagens, mantido pela operadora de internet do suspeito."
+   ],
+   "correta": 3,
+   "logica": {
+    "regra": "O app sabe qual IP o usou e quando. Quem sabe a qual cliente o IP foi entregue é a operadora, pelo registro de conexão.",
+    "raciocinio": "Pense em duas portarias. A da loja (rede social) anotou o IP e a hora. A do condomínio (operadora) anotou quem estava com aquele IP. A loja já respondeu; falta o condomínio.",
+    "pegadinha": "O registro de acesso a aplicações é o que a rede social já entregou. A operadora nem pode guardar esse registro.",
+    "base": "Lei 12.965/2014, art. 5º, VI e VIII; arts. 13 a 15."
+   },
+   "dificuldade": 2
+  },
+  {
+   "id": "dia-20261224-02",
+   "materia": "informatica",
+   "editalRef": "informatica.4.4",
+   "topico": "O que a operadora não pode guardar",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Um investigado acessa a internet por uma operadora que fornece apenas a conexão. A equipe quer pedir a ela a lista de sites e aplicativos que ele usou nos últimos três meses. Conforme o Marco Civil da Internet, a operadora",
+   "alternativas": [
+    "deve guardar essa lista por seis meses, prazo dos registros de aplicações.",
+    "não pode guardar essa lista, pois a lei veda isso a quem provê a conexão.",
+    "deve guardar essa lista por um ano, prazo previsto para os registros de conexão.",
+    "não pode guardar essa lista por mais de sessenta dias sem ordem judicial.",
+    "deve guardar essa lista se houver previsão expressa no contrato do assinante."
+   ],
+   "correta": 1,
+   "logica": {
+    "regra": "Quem fornece a conexão é proibido de guardar registros de acesso a aplicações, seja o serviço pago ou gratuito.",
+    "raciocinio": "A operadora anota quando você entrou na internet, quando saiu e com qual IP. Por onde você andou lá dentro, ela não pode anotar.",
+    "pegadinha": "Os seis meses existem, mas valem para o provedor de aplicações (a rede social, a loja virtual), e cada um guarda só os acessos ao próprio serviço.",
+    "base": "Lei 12.965/2014, arts. 13, 14 e 15."
+   },
+   "dificuldade": 2
+  },
+  {
+   "id": "dia-20261224-03",
+   "materia": "matematica",
+   "editalRef": "matematica.5",
+   "topico": "Sistema linear (acertos e erros)",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Em um treinamento de tiro, cada acerto vale 5 pontos e cada erro desconta 2 pontos. Um policial fez 20 disparos e terminou com 65 pontos. O número de erros desse policial foi",
+   "alternativas": [
+    "5",
+    "7",
+    "10",
+    "13",
+    "15"
+   ],
+   "correta": 0,
+   "logica": {
+    "regra": "Suponha que tudo foi acerto e veja quanto falta. Cada erro derruba o ganho de 5 e ainda tira 2: diferença de 7 pontos.",
+    "raciocinio": "Com 20 acertos seriam 100 pontos. Ele fez 65, então perdeu 35. Cada erro custa 7 pontos: 35 ÷ 7 = 5 erros.",
+    "pegadinha": "15 é o número de acertos. A pergunta é sobre os erros: volte ao enunciado antes de marcar.",
+    "maisDetalhes": "Pelo sistema: a + e = 20 e 5a − 2e = 65. Troque a por 20 − e: 100 − 5e − 2e = 65, então 7e = 35 e e = 5. Confira: 15 × 5 = 75 pontos ganhos, menos 5 × 2 = 10 pontos perdidos, dá 65."
+   },
+   "dificuldade": 2
+  },
+  {
+   "id": "dia-20261224-04",
+   "materia": "matematica",
+   "editalRef": "matematica.5",
+   "topico": "Sistema linear (diferença pedida)",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Em um depósito há 40 caixas de munição: as pequenas têm 12 cartuchos cada, e as grandes, 20 cartuchos cada. Ao todo são 560 cartuchos. O número de caixas pequenas supera o de caixas grandes em",
+   "alternativas": [
+    "10",
+    "15",
+    "20",
+    "25",
+    "30"
+   ],
+   "correta": 2,
+   "logica": {
+    "regra": "Ache as duas quantidades e só então faça a conta pedida, que aqui é a diferença entre elas.",
+    "raciocinio": "Se todas fossem pequenas: 40 × 12 = 480 cartuchos. Faltam 80. Cada caixa grande traz 8 a mais: 80 ÷ 8 = 10 grandes. Restam 30 pequenas. Diferença: 30 − 10 = 20.",
+    "pegadinha": "10 e 30 são as quantidades de cada tipo. Eles aparecem no caminho, mas a pergunta é quanto uma supera a outra.",
+    "maisDetalhes": "Pelo sistema: p + g = 40 e 12p + 20g = 560. Multiplique a primeira por 12: 12p + 12g = 480. Subtraia: 8g = 80, g = 10 e p = 30. Confira: 30 × 12 + 10 × 20 = 360 + 200 = 560."
+   },
+   "dificuldade": 2
+  },
+  {
+   "id": "dia-20261224-05",
+   "materia": "processo_penal",
+   "editalRef": "processo_penal.2",
+   "topico": "Arquivamento por atipicidade",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Um inquérito foi arquivado por decisão judicial que reconheceu a atipicidade do fato, ou seja, que a conduta não era crime. Um ano depois, surge uma nova testemunha do mesmo fato. Conforme a jurisprudência do STF, a investigação",
+   "alternativas": [
+    "pode ser retomada, pois a notícia de novas provas sempre permite o desarquivamento.",
+    "pode ser retomada, desde que o delegado revogue o arquivamento anterior.",
+    "pode ser retomada, se a vítima pedir a revisão no prazo de trinta dias.",
+    "não pode ser retomada, pois todo arquivamento de inquérito impede novas pesquisas.",
+    "não pode ser retomada, pois a decisão por atipicidade faz coisa julgada material."
+   ],
+   "correta": 4,
+   "logica": {
+    "regra": "Arquivou por falta de provas: prova nova reabre. Arquivou porque o fato não é crime: em regra, não reabre.",
+    "raciocinio": "Falta de provas é porta encostada: chegou prova nova, abre. Atipicidade é porta trancada: já se decidiu que aquilo não é crime, e outra testemunha não muda isso.",
+    "pegadinha": "Novas provas reabrem o caso arquivado por falta de base para a denúncia (CPP, art. 18). Não é uma regra para todo arquivamento.",
+    "base": "CPP, art. 18; STF, Súmula 524 e jurisprudência sobre arquivamento por atipicidade."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dia-20261224-06",
+   "materia": "constitucional",
+   "editalRef": "constitucional.10",
+   "topico": "Atribuição da polícia civil em caso concreto",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "No mesmo dia, em uma cidade do Tocantins, ocorrem dois fatos: um soldado da PM, em serviço, comete crime militar dentro do quartel, e um civil furta uma loja particular vizinha. De acordo com o art. 144 da CF/1988, cabe à polícia civil apurar",
+   "alternativas": [
+    "apenas o furto na loja, pois os crimes militares ficam fora de sua atribuição.",
+    "os dois fatos, pois ambos ocorreram no território do mesmo estado da Federação.",
+    "apenas o fato do quartel, pois furto em loja cabe à polícia ostensiva.",
+    "os dois fatos, desde que o comandante do batalhão autorize a investigação.",
+    "nenhum dos fatos, pois a apuração depende de ordem prévia do Ministério Público."
+   ],
+   "correta": 0,
+   "logica": {
+    "regra": "A polícia civil apura infrações penais, exceto as militares, e respeita a competência da União.",
+    "raciocinio": "Faça duas perguntas: é crime militar? É da competência da União? Se as duas respostas forem não, é da polícia civil. O furto na loja passa; o crime do quartel para na primeira.",
+    "pegadinha": "O lugar do fato não basta. O crime ocorreu no estado, mas a exceção dos crimes militares está escrita no próprio § 4º.",
+    "base": "CF/1988, art. 144, §§ 4º e 5º."
+   },
+   "dificuldade": 2
+  },
+  {
+   "id": "dia-20261224-07",
+   "materia": "contabilidade",
+   "editalRef": "contabilidade.9",
+   "topico": "Subgrupos do ativo não circulante",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Uma empresa de vigilância possui: (I) direito de uso de um software utilizado em suas operações; (II) participação permanente no capital de outra sociedade; (III) veículos próprios usados nas rondas. No ativo não circulante, segundo a Lei n.º 6.404/1976, os itens I, II e III são classificados, respectivamente, em",
+   "alternativas": [
+    "imobilizado, investimentos e intangível.",
+    "intangível, imobilizado e investimentos.",
+    "investimentos, intangível e imobilizado.",
+    "intangível, investimentos e imobilizado.",
+    "intangível, realizável a longo prazo e imobilizado."
+   ],
+   "correta": 3,
+   "logica": {
+    "regra": "Bem que se toca e se usa na atividade: imobilizado. Sem corpo, mas usado na atividade: intangível. Participação permanente em outra empresa: investimentos.",
+    "raciocinio": "Pergunte: dá para tocar? O veículo dá, então é imobilizado. O software não dá, então é intangível. Já a fatia de outra empresa não serve às rondas: é investimento.",
+    "pegadinha": "Realizável a longo prazo é direito a receber depois do exercício seguinte. Participação permanente não está ali para ser recebida, e sim mantida.",
+    "base": "Lei 6.404/1976, art. 178, § 1º, II, e art. 179, II, III, IV e VI."
+   },
+   "dificuldade": 2
+  },
+  {
+   "id": "dia-20261224-08",
+   "materia": "estatistica",
+   "editalRef": "estatistica.1",
+   "topico": "Desvio padrão amostral",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "De todas as ocorrências atendidas em um mês, foi sorteada uma amostra de cinco, com os seguintes tempos de resposta, em minutos: 5, 10, 11, 11 e 13. O desvio padrão amostral desses tempos, em minutos, é igual a",
+   "alternativas": [
+    "2",
+    "3",
+    "7,2",
+    "9",
+    "36"
+   ],
+   "correta": 1,
+   "logica": {
+    "regra": "Amostra: some os quadrados dos desvios e divida por n − 1. Isso é a variância. A raiz dela é o desvio padrão.",
+    "raciocinio": "Média: 50 ÷ 5 = 10. Desvios: −5, 0, 1, 1, 3. Quadrados: 25 + 0 + 1 + 1 + 9 = 36. Variância: 36 ÷ 4 = 9. Desvio padrão: √9 = 3.",
+    "pegadinha": "9 é a variância: faltou tirar a raiz. E 7,2 vem de dividir por 5, o que só vale quando os dados são a população inteira.",
+    "maisDetalhes": "Ordem que evita erro: 1) média; 2) desvios (a soma deles tem que dar zero: −5 + 0 + 1 + 1 + 3 = 0); 3) quadrados; 4) divide por n − 1 se for amostra, ou por n se for população; 5) raiz, só se pedirem o desvio padrão."
+   },
+   "dificuldade": 2
+  }
+ ]
+}
