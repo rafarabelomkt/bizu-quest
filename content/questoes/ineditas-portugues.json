@@ -68,11 +68,11 @@
       "textoId": "T1",
       "enunciado": "No primeiro parágrafo do texto 1, o pronome “Isso”, em “Isso não significa, contudo, que o equipamento resolva por si só problemas antigos”, retoma",
       "alternativas": [
-        "a resistência dos policiais ao uso do equipamento.",
+        "a resistência dos policiais ao uso do equipamento, apontada pelos primeiros levantamentos sobre o tema.",
         "os resultados favoráveis apontados pelos primeiros levantamentos: menos queixas e mais proteção aos agentes.",
         "o uniforme dos policiais.",
         "os problemas antigos da segurança pública.",
-        "a adoção das câmeras corporais em todos os estados brasileiros."
+        "a adoção das câmeras corporais em todos os estados brasileiros, medida que reduziu as queixas contra os agentes."
       ],
       "correta": 1,
       "logica": {
@@ -169,9 +169,9 @@
       "enunciado": "Infere-se do texto 2 que",
       "alternativas": [
         "crimes cometidos com violência ou grave ameaça não são adequados ao registro pela delegacia virtual, por exigirem resposta imediata.",
-        "as delegacias virtuais foram criadas durante a pandemia, para substituir o atendimento presencial.",
+        "as delegacias virtuais foram criadas durante a pandemia, para substituir o atendimento presencial, considerado mais caro e menos eficiente pelas polícias.",
         "informações falsas prestadas on-line não geram responsabilização, pela ausência de contato pessoal.",
-        "as estatísticas geradas pelos registros têm pouca influência na distribuição de recursos policiais.",
+        "as estatísticas geradas pelos registros têm pouca influência na distribuição de recursos policiais, definida por outros critérios da administração.",
         "a ampliação do acesso ao registro justifica que as ocorrências sejam comunicadas sem precisão."
       ],
       "correta": 0,
@@ -344,8 +344,8 @@
       "enunciado": "No terceiro parágrafo do texto 3, o emprego do ponto e vírgula no período iniciado por “Famílias podem combinar palavras-código” justifica-se por",
       "alternativas": [
         "separar orações coordenadas que compõem uma enumeração de ações, cada uma com estrutura interna extensa.",
-        "isolar orações subordinadas adverbiais deslocadas.",
-        "indicar a omissão de um verbo já mencionado.",
+        "isolar orações subordinadas adverbiais deslocadas, que indicam as condições em que as ações devem ocorrer.",
+        "indicar a omissão de um verbo já mencionado, evitando a repetição do termo nas orações que se seguem.",
         "introduzir uma citação de autoridade.",
         "ser obrigatório antes da conjunção “e” em qualquer enumeração."
       ],
@@ -393,8 +393,8 @@
       "textoId": "T3",
       "enunciado": "Acerca do emprego do sinal indicativo de crase em “atribuir o problema apenas à desatenção das vítimas” (texto 3), assinale a opção correta.",
       "alternativas": [
-        "É facultativo, pois antecede substantivo abstrato.",
-        "Seria mantido caso “desatenção” fosse substituída por “descuido”.",
+        "É facultativo, pois antecede substantivo abstrato empregado em sentido genérico, caso em que o uso do artigo definido depende da escolha do autor.",
+        "Seria mantido caso “desatenção” fosse substituída por “descuido”, pois a crase decorre apenas da regência do verbo “atribuir”, e não do gênero do substantivo.",
         "É obrigatório, pois o verbo “atribuir” exige complemento introduzido pela preposição “a”, e o substantivo feminino “desatenção” está determinado por artigo.",
         "Decorre da presença de uma locução adverbial feminina.",
         "Indica apenas a presença do artigo definido, sem preposição."
@@ -493,9 +493,9 @@
       "textoId": "T4",
       "enunciado": "No trecho “Um poste apagado, um terreno abandonado ou uma rixa entre vizinhos deixam de ser vistos como detalhes” (texto 4), a forma “vistos” está no masculino plural porque",
       "alternativas": [
-        "concorda apenas com “vizinhos”, termo masculino plural.",
+        "concorda apenas com “vizinhos”, termo masculino plural que encerra a enumeração do sujeito.",
         "concorda com núcleos de gêneros diferentes, caso em que prevalece o masculino plural.",
-        "concorda com “detalhes”, que vem logo depois.",
+        "concorda com “detalhes”, que vem logo depois e funciona como predicativo do sujeito.",
         "concorda com “rixa”, núcleo mais próximo.",
         "o particípio é invariável na voz passiva."
       ],
@@ -593,9 +593,9 @@
       "textoId": "T5",
       "enunciado": "No texto 5, a expressão “Essa riqueza”, que inicia o segundo parágrafo, retoma",
       "alternativas": [
-        "o valor de mercado dos celulares apreendidos.",
+        "o valor de mercado dos celulares apreendidos, muito procurados por quem compra aparelhos sem nota fiscal.",
         "a grande quantidade de informações que um aparelho celular pode reunir sobre a rotina de seu usuário.",
-        "os numerosos depoimentos colhidos durante uma investigação.",
+        "os numerosos depoimentos colhidos durante uma investigação, muitas vezes contraditórios em relação aos dados do aparelho.",
         "a fragilidade do dado digital.",
         "os crimes de fraude, tráfico de drogas e contra a vida."
       ],
@@ -844,10 +844,10 @@
       "enunciado": "No quarto parágrafo do texto 7, a forma verbal “dedicara”, em “a mesma seriedade que dedicara às ocorrências anteriores”, indica ação",
       "alternativas": [
         "anterior a outra ação também passada, podendo ser substituída por “tinha dedicado”.",
-        "hipotética, equivalente a “dedicaria”.",
+        "hipotética, dependente de uma condição não realizada, equivalente a “dedicaria”.",
         "habitual no presente, equivalente a “dedica”.",
         "desejada, equivalente a “dedicasse”.",
-        "posterior ao ato de anotar os detalhes."
+        "posterior ao ato de anotar os detalhes, podendo ser substituída por “dedicou”."
       ],
       "correta": 0,
       "logica": {
@@ -918,8 +918,8 @@
       "textoId": "T7",
       "enunciado": "No último período do texto 7, o pronome “isso”, em “talvez justiça também fosse isso”,",
       "alternativas": [
-        "retoma a informação de que a cidade ainda dormia.",
-        "retoma o protocolo entregue à senhora.",
+        "retoma a informação de que a cidade ainda dormia quando a senhora chegou.",
+        "retoma o protocolo entregue à senhora no fim do atendimento.",
         "retoma a solidão do escrivão.",
         "retoma o sumiço do galo.",
         "antecipa o segmento “levar a sério o que, para o outro, é sério”."

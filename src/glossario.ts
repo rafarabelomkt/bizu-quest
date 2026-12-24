@@ -86,6 +86,7 @@ const LEIS: Record<string, Verbete> = {
   EC19: ['Emenda Constitucional 19/1998', 'Reforma Administrativa: incluiu o princípio da eficiência e mudou regras dos servidores.', 'Colocou o "E" de eficiência no LIMPE.'],
   EC28: ['Emenda Constitucional 28/2000', 'Unificou o prazo prescricional trabalhista de trabalhadores urbanos e rurais.', 'Cidade ou roça, o prazo ficou igual: 2 anos para entrar na Justiça, cobrando os últimos 5.'],
   EC45: ['Emenda Constitucional 45/2004', 'Reforma do Judiciário: criou o CNJ e a súmula vinculante e deu força de emenda aos tratados de direitos humanos aprovados por rito especial.', 'Tratado de direitos humanos aprovado em 2 turnos, nas 2 casas, por 3/5, vale como emenda.'],
+  EC138: ['Emenda Constitucional 138/2025', 'Alterou o art. 37, XVI, b, da Constituição: permite acumular um cargo de professor com outro de qualquer natureza, havendo compatibilidade de horários.', 'Quem é professor pode ter outro cargo público de qualquer tipo, se os horários combinarem.'],
   EC72: ['Emenda Constitucional 72/2013', 'Ampliou os direitos dos trabalhadores domésticos.', 'É a "PEC das Domésticas".'],
   EC141: ['Emenda Constitucional 141/2026', 'Renumerou o antigo parágrafo único do art. 7º da Constituição para § 1º.', 'Mudou o endereço da regra dos domésticos, não o conteúdo.'],
   EC142: ['Emenda Constitucional 142/2026', 'Alterou o art. 144: revogou a polícia ferroviária federal, criou as polícias municipais e incluiu o sistema socioeducativo.', 'Mexeu na lista da segurança pública. A regra da Polícia Civil (§ 4º) continua a mesma.'],
@@ -316,12 +317,15 @@ const PC_POL: Verbete = ['PC', 'Polícia Civil: polícia judiciária dos estados
 const PC_COMP: Verbete = ['PC', 'Computador pessoal.', 'É o computador comum.'];
 const SIM_CHIP: Verbete = ['SIM', 'Cartão que identifica a linha do cliente na operadora. O eSIM é a versão digital.', 'É o chip do celular.'];
 
+const IDH_CORTE: Verbete = ['IDH', 'Interamericana de Direitos Humanos. A Comissão IDH recebe e investiga a denúncia; a Corte IDH julga o Estado.', 'A Comissão é a porta de entrada. A Corte é quem dá a sentença contra o país.'];
+
 export function verbeteDe(chave: string, m?: MateriaId): Verbete | undefined {
   if (chave.startsWith('#')) return LEIS[chave.slice(1)];
   const info = m === 'informatica' || !m;
   if (chave === 'IP') return info ? IP_REDE : m === 'penal' || m === 'processo_penal' || m === 'legislacao' ? IP_INQ : IP_REDE;
   if (chave === 'PC' && m !== 'contabilidade') return info ? PC_COMP : PC_POL;
   if (chave === 'MS' && m === 'informatica') return undefined; // MS Word, MS Excel
+  if (chave === 'IDH' && m === 'direitos_humanos') return IDH_CORTE;
   if (chave === 'SIM') return info ? SIM_CHIP : undefined;
   return (m && POR_MATERIA[m]?.[chave]) || SIGLAS[chave];
 }

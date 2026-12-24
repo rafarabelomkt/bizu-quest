@@ -22,7 +22,8 @@ export async function frasesFimDeRonda(res: ResultadoRonda[], h: Hoje, seq: numb
     out.push('Você achou uma ideia errada que estava escondida. Melhor descobrir hoje do que no dia da prova.');
 
   if (acertos === res.length && res.length >= 5) out.push(`${acertos} de ${acertos}. O app vai subir o nível com você.`);
-  else if (acertos === 0) out.push('Missão dura. Essas 5 voltam no momento certo, e da próxima vez você já conhece o caminho.');
+  else if (!res.length) out.push('Você pediu para aprender do zero. As próximas missões já trazem o começo.');
+  else if (acertos === 0) out.push('Missão dura. Elas voltam no momento certo, e da próxima vez você já conhece o caminho.');
 
   if (h.restante === 0 && h.feitas > 0) out.push('Meta de hoje batida. O que vier agora é lucro.');
   else if (h.restante > 0) {

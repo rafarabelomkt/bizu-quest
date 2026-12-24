@@ -133,11 +133,11 @@
       },
       "enunciado": "Acerca de atalhos de teclado no Windows 11, assinale a opção correta.",
       "alternativas": [
-        "Alt + F4 minimiza a janela ativa para a barra de tarefas.",
+        "Alt + F4 minimiza a janela ativa para a barra de tarefas, sem encerrar o programa nem perder o trabalho em andamento.",
         "Win + E abre o aplicativo Configurações.",
-        "Win + R bloqueia a sessão do usuário.",
+        "Win + R bloqueia a sessão do usuário, que só volta a ser usada com a digitação da senha ou do PIN.",
         "Win + seta para cima minimiza a janela ativa.",
-        "Win + Tab abre a Visão de Tarefas, na qual se podem ver as janelas abertas e criar áreas de trabalho virtuais."
+        "Win + Tab abre a Visão de Tarefas, que mostra as janelas abertas e as áreas de trabalho virtuais."
       ],
       "correta": 4,
       "logica": {
@@ -206,8 +206,8 @@
       },
       "enunciado": "Acerca da compactação de arquivos no Windows 10 e 11, assinale a opção correta.",
       "alternativas": [
-        "O Windows só consegue abrir arquivos .zip se houver um programa de terceiros instalado.",
-        "Compactar um arquivo sempre reduz seu tamanho pela metade, qualquer que seja o tipo.",
+        "O Windows só consegue abrir arquivos .zip se houver um programa de terceiros instalado no computador, como WinRAR ou 7-Zip, pois esse formato não é reconhecido pelo sistema operacional.",
+        "Compactar um arquivo sempre reduz seu tamanho pela metade, qualquer que seja o tipo de conteúdo, inclusive fotos JPEG e vídeos MP4, porque o algoritmo elimina os dados repetidos.",
         "Ao criar uma pasta compactada, o Windows apaga automaticamente os arquivos originais.",
         "O Windows cria pastas compactadas .zip sem programa adicional, mas arquivos que já são comprimidos, como fotos JPEG e vídeos MP4, costumam diminuir pouco.",
         "Toda pasta .zip criada pelo Windows é protegida automaticamente por senha."
@@ -231,8 +231,8 @@
       },
       "enunciado": "Em uma pasta NTFS de um servidor, o grupo Investigadores tem a permissão Modificar como Permitir, e o grupo Estagiarios tem a permissão Gravar marcada como Negar, ambas atribuídas diretamente na pasta. João pertence aos dois grupos. Nessa situação, João",
       "alternativas": [
-        "terá Modificar, porque prevalece sempre a permissão mais ampla.",
-        "não terá nenhum acesso à pasta, nem para leitura.",
+        "terá Modificar por completo, porque, quando há conflito entre grupos, prevalece sempre a permissão mais ampla.",
+        "não terá nenhum acesso à pasta, nem para leitura, porque uma negação em qualquer grupo bloqueia todas as permissões.",
         "terá a permissão do grupo ao qual foi adicionado primeiro.",
         "terá Controle Total, pois a soma de dois grupos amplia os direitos.",
         "poderá abrir e ler os arquivos, mas não poderá gravar neles, porque a negação explícita prevalece sobre a permissão."
@@ -305,8 +305,8 @@
       "enunciado": "Um servidor trabalha das 8h às 18h e não quer que o Windows 11 reinicie sozinho para concluir atualizações nesse período. Em Windows Update, ele deve configurar",
       "alternativas": [
         "o Horário ativo, informando o período em que costuma usar o computador.",
-        "a Desfragmentação de unidades.",
-        "o Modo de economia de energia da bateria.",
+        "a Desfragmentação de unidades, agendando a otimização para depois das 18h.",
+        "o Modo de economia de energia da bateria, informando o horário de trabalho.",
         "a Limpeza de disco.",
         "o Histórico de arquivos."
       ],
@@ -500,9 +500,9 @@
       },
       "enunciado": "Um escrivão terminou um ofício no Word do Microsoft 365 e precisa gerar uma versão em PDF para anexar a um sistema. Uma forma correta de fazer isso, no próprio Word, é",
       "alternativas": [
-        "Inserir > Objeto > PDF.",
+        "Inserir > Objeto > Criar Documento PDF/XPS.",
         "Arquivo > Exportar > Criar Documento PDF/XPS.",
-        "Revisão > Comparar > PDF.",
+        "Revisão > Comparar > Exportar como Adobe PDF.",
         "Layout > Quebras > PDF.",
         "Exibir > Modo de Leitura."
       ],
@@ -813,10 +813,10 @@
       },
       "enunciado": "Um escrivão quer registrar, em uma célula do Excel, a data de recebimento de um ofício, de modo que ela NÃO mude nos dias seguintes. Acerca disso, assinale a opção correta.",
       "alternativas": [
-        "Digitar =HOJE() é o adequado, pois a função grava a data do dia em que foi digitada e não muda mais.",
+        "Digitar =HOJE() é o adequado, pois a função grava a data do dia em que foi digitada e não muda mais, ao contrário de Ctrl + ;, que é recalculada sempre que a planilha é aberta.",
         "Ctrl + ; insere a data atual como valor fixo, enquanto =HOJE() é recalculada e mostrará a data do dia em que a planilha for aberta ou recalculada.",
         "Ctrl + ; e =HOJE() têm exatamente o mesmo efeito.",
-        "A função =AGORA() grava a data de forma permanente, ao contrário de =HOJE().",
+        "A função =AGORA() grava a data de forma permanente, ao contrário de =HOJE(), que muda todo dia; por isso, é a mais indicada para registrar o recebimento.",
         "O Excel não aceita datas digitadas, apenas datas geradas por funções."
       ],
       "correta": 1,
@@ -837,9 +837,9 @@
       },
       "enunciado": "Acerca de deslocamento e seleção no Excel para Windows, assinale a opção correta.",
       "alternativas": [
-        "Ctrl + Espaço seleciona a linha inteira da célula ativa.",
+        "Ctrl + Espaço seleciona a linha inteira da célula ativa, e Shift + Espaço seleciona a coluna inteira dessa mesma célula.",
         "Shift + Espaço seleciona a coluna inteira da célula ativa.",
-        "Ctrl + Home leva à última célula preenchida da planilha.",
+        "Ctrl + Home leva à última célula preenchida da planilha, e Ctrl + End leva à primeira célula, A1.",
         "Em uma coluna com dados contínuos, Ctrl + seta para baixo leva à última célula preenchida desse bloco.",
         "Ctrl + Page Down volta para a planilha anterior."
       ],
@@ -861,9 +861,9 @@
       },
       "enunciado": "Em uma lista de ocorrências no Excel, um analista aplicou o Filtro (AutoFiltro) na coluna Cidade, mostrando apenas Gurupi. Sobre as linhas das demais cidades, é correto afirmar que elas",
       "alternativas": [
-        "foram excluídas definitivamente da planilha.",
+        "foram excluídas definitivamente da planilha, mas podem ser recuperadas com Ctrl + Z antes de salvar.",
         "ficaram ocultas, sem ser apagadas, e voltam a aparecer quando o filtro é limpo.",
-        "foram movidas para uma nova planilha.",
+        "foram movidas para uma nova planilha, criada pelo filtro na mesma pasta de trabalho.",
         "foram classificadas para o final da lista.",
         "foram convertidas em comentários."
       ],
@@ -935,9 +935,9 @@
       "enunciado": "Todo mês, uma delegacia recebe um arquivo CSV de um sistema e precisa remover as mesmas colunas e corrigir os mesmos formatos antes de analisar os dados no Excel. A forma mais eficiente de automatizar isso é",
       "alternativas": [
         "usar Dados > Obter Dados (Power Query), que registra as etapas de transformação e permite reaplicá-las com o comando Atualizar.",
-        "usar Validação de Dados, que importa e limpa arquivos CSV.",
+        "usar Validação de Dados, que importa arquivos CSV, remove as colunas desnecessárias e corrige os formatos a cada abertura.",
         "copiar e colar manualmente, pois o Excel não importa arquivos CSV.",
-        "criar uma Formatação Condicional que apaga colunas desnecessárias.",
+        "criar uma Formatação Condicional que apaga colunas desnecessárias e corrige os formatos sempre que o arquivo é aberto.",
         "usar o Power Query, que altera e sobrescreve o arquivo CSV original a cada atualização."
       ],
       "correta": 0,
@@ -1031,9 +1031,9 @@
       "enunciado": "Um servidor precisa trocar o logotipo e a fonte dos títulos em todos os 40 slides de uma apresentação, de uma só vez. No PowerPoint, o recurso mais adequado é",
       "alternativas": [
         "o Slide Mestre, em Exibir > Slide Mestre.",
-        "a Classificação de Slides.",
+        "a Classificação de Slides, em Exibir > Classificação.",
         "as Transições.",
-        "o Modo de Exibição de Leitura.",
+        "o Modo de Exibição de Leitura, em Exibir > Leitura.",
         "as Anotações."
       ],
       "correta": 0,
@@ -1054,10 +1054,10 @@
       },
       "enunciado": "Um analista colou em um slide do PowerPoint um gráfico criado no Excel e quer entender as opções de integração. Assinale a opção correta.",
       "alternativas": [
-        "Um gráfico incorporado se atualiza sozinho sempre que a planilha original é alterada.",
-        "Um objeto vinculado continua mostrando os dados atualizados mesmo que a planilha de origem seja apagada.",
+        "Um gráfico incorporado se atualiza sozinho sempre que a planilha original é alterada, ao passo que o gráfico vinculado guarda uma cópia própria dos dados.",
+        "Um objeto vinculado continua mostrando os dados atualizados mesmo que a planilha de origem seja apagada, pois os dados ficam guardados no próprio slide.",
         "Colado como imagem, o gráfico pode ter seus dados editados no Excel pelo slide.",
-        "Se colado com vínculo, alterações na planilha de origem podem ser refletidas no slide; se incorporado, o slide guarda uma cópia própria dos dados, independente do arquivo original.",
+        "Se colado com vínculo, mudanças na planilha de origem podem ir para o slide; se incorporado, o slide guarda uma cópia própria dos dados.",
         "O PowerPoint não permite inserir conteúdo vindo do Excel ou do Word."
       ],
       "correta": 3,
@@ -1079,10 +1079,10 @@
       },
       "enunciado": "Acerca de intranet, assinale a opção correta.",
       "alternativas": [
-        "A intranet é uma rede privada de uma organização que utiliza as mesmas tecnologias da Internet, como TCP/IP, HTTP e navegadores, com acesso restrito.",
+        "A intranet é uma rede privada que usa as mesmas tecnologias da Internet, como TCP/IP, HTTP e navegadores, com acesso restrito.",
         "A intranet é sinônimo de deep web.",
-        "A intranet não pode ser acessada por navegadores, apenas por programas próprios.",
-        "A intranet é uma rede pública, aberta a qualquer usuário da Internet.",
+        "A intranet não pode ser acessada por navegadores, apenas por programas próprios instalados em cada computador, já que não utiliza o protocolo HTTP.",
+        "A intranet é uma rede pública, aberta a qualquer usuário da Internet, que utiliza as mesmas tecnologias, como TCP/IP, HTTP e navegadores.",
         "A intranet dispensa o protocolo TCP/IP."
       ],
       "correta": 0,
@@ -1127,10 +1127,10 @@
       },
       "enunciado": "Acerca da navegação privada (anônima ou InPrivate) em navegadores como Chrome e Edge, assinale a opção correta.",
       "alternativas": [
-        "Ela oculta a navegação do provedor de Internet e da rede da empresa.",
+        "Ela oculta a navegação do provedor de Internet e da rede da empresa, pois o tráfego passa por um túnel criptografado criado pelo próprio navegador.",
         "Ela impede que os sites saibam o endereço IP do usuário.",
-        "Ao fechar as janelas privadas, o navegador descarta histórico, cookies e dados de formulários daquela sessão, mas a atividade ainda pode ser vista por sites, empregador e provedor.",
-        "Ela apaga também os arquivos baixados durante a sessão.",
+        "Ao fechar as janelas, o navegador descarta histórico e cookies da sessão, mas a atividade ainda pode ser vista por sites, empregador e provedor.",
+        "Ela apaga também os arquivos baixados e os favoritos salvos durante a sessão, assim que a última janela privada é fechada pelo usuário.",
         "Ela funciona como antivírus, bloqueando qualquer site malicioso."
       ],
       "correta": 2,
@@ -1152,10 +1152,10 @@
       "enunciado": "Acerca de deep web e dark web, assinale a opção correta.",
       "alternativas": [
         "Deep web e dark web são sinônimos e designam apenas conteúdos ilegais.",
-        "Internet banking e webmail fazem parte da dark web.",
+        "Internet banking e webmail fazem parte da dark web, porque exigem usuário e senha e não aparecem nos resultados dos buscadores comuns, como o Google.",
         "A dark web é a parte da Internet indexada pelo Google, acessível por qualquer navegador comum.",
-        "O acesso à deep web exige sempre o navegador Tor.",
-        "A deep web reúne conteúdos não indexados pelos buscadores comuns, como caixas de e-mail e áreas restritas de sistemas; a dark web é uma pequena parte dela, que exige software específico, como o Tor, para ser acessada."
+        "O acesso à deep web exige sempre o navegador Tor, ao passo que a dark web pode ser acessada por navegadores comuns, desde que se conheça o endereço.",
+        "A deep web reúne conteúdos não indexados por buscadores, como caixas de e-mail; a dark web é uma pequena parte dela, que exige software específico, como o Tor."
       ],
       "correta": 4,
       "logica": {
@@ -1176,10 +1176,10 @@
       "enunciado": "Ana enviou um e-mail colocando Bruno no campo Para, Carla no campo Cc e Davi no campo Cco. Em seguida, Carla usou a opção Responder a Todos. Nessa situação,",
       "alternativas": [
         "Bruno e Carla sabem que Davi recebeu a mensagem.",
-        "Davi recebe a resposta de Carla, pois estava entre os destinatários originais.",
+        "Davi recebe a resposta de Carla, pois estava entre os destinatários originais, e a resposta mostra a Bruno e a Carla que ele também recebeu a mensagem.",
         "Davi vê que Bruno e Carla receberam a mensagem, mas Bruno e Carla não veem Davi; a resposta de Carla vai para Ana e Bruno, e não para Davi.",
         "Carla não pode usar Responder a Todos, porque havia um destinatário em Cco.",
-        "Davi não vê os demais destinatários, pois quem está em Cco recebe uma mensagem sem cabeçalho."
+        "Davi não vê os demais destinatários, pois quem está em Cco recebe uma mensagem sem cabeçalho, e a resposta de Carla vai apenas para Ana, pois o campo Cco bloqueia as demais respostas."
       ],
       "correta": 2,
       "logica": {
@@ -1200,9 +1200,9 @@
       },
       "enunciado": "Um servidor recebeu um e-mail com um arquivo anexado e precisa repassar a mensagem, COM o anexo, para um colega que não estava entre os destinatários. A opção mais adequada é",
       "alternativas": [
-        "Responder, que reenvia o anexo ao remetente.",
+        "Responder, que reenvia a mensagem e o anexo ao remetente e aos novos destinatários.",
         "Encaminhar, que inclui a mensagem original e seus anexos para novos destinatários.",
-        "Responder a Todos, que inclui o colega automaticamente.",
+        "Responder a Todos, que inclui o colega automaticamente e mantém o anexo original.",
         "Marcar como não lida.",
         "Mover para a Caixa de Saída."
       ],
@@ -1248,8 +1248,8 @@
       },
       "enunciado": "Ao acessar um site que exibe o endereço iniciado por https:// e o ícone de cadeado no navegador, o usuário pode concluir corretamente que",
       "alternativas": [
-        "o site é legítimo e não pode ser falso (phishing).",
-        "a senha digitada nunca poderá ser descoberta, ainda que o site seja falso.",
+        "o site é legítimo e não pode ser falso (phishing), pois o certificado só é emitido depois de verificada a idoneidade da empresa responsável.",
+        "a senha digitada nunca poderá ser descoberta, ainda que o site seja falso, porque a criptografia impede que o dono do site leia os dados.",
         "o computador do usuário está livre de vírus.",
         "o site não armazena nenhum dado pessoal.",
         "a comunicação entre o navegador e o servidor está criptografada, o que não garante, por si só, que o site seja confiável."
@@ -1274,9 +1274,9 @@
       "alternativas": [
         "apenas o backup incremental de quinta-feira.",
         "apenas o backup completo de domingo.",
-        "o backup completo de domingo e somente o incremental de quinta-feira.",
+        "o backup completo de domingo e somente o incremental de quinta-feira, que contém os anteriores.",
         "o backup completo de domingo e todos os incrementais, de segunda a quinta-feira, na ordem.",
-        "apenas os incrementais de segunda a quinta-feira, sem o completo."
+        "apenas os incrementais de segunda a quinta-feira, na ordem, sem o backup completo de domingo."
       ],
       "correta": 3,
       "logica": {
@@ -1299,8 +1299,8 @@
       "alternativas": [
         "3 senhas diferentes, 2 antivírus e 1 firewall.",
         "3 cópias dos dados, em 2 tipos de mídia diferentes, com 1 cópia fora do local (por exemplo, na nuvem ou em outro prédio).",
-        "3 backups por dia, 2 por semana e 1 por mês.",
-        "3 discos no mesmo computador, 2 pendrives e 1 impressora.",
+        "3 backups por dia, em 2 horários diferentes, com 1 cópia por mês guardada no próprio servidor em que ficam os dados originais.",
+        "3 cópias dos dados, em 2 pastas diferentes do mesmo computador, com 1 cópia protegida por senha conhecida só pelo responsável.",
         "3 usuários com acesso, 2 administradores e 1 auditor."
       ],
       "correta": 1,
@@ -1322,9 +1322,9 @@
       "enunciado": "Um servidor mantém a pasta Documentos sincronizada com um serviço de armazenamento em nuvem, como o OneDrive. Sobre essa situação, assinale a opção correta.",
       "alternativas": [
         "A sincronização impede qualquer perda de dados, mesmo que o arquivo seja excluído ou criptografado por ransomware.",
-        "Arquivos sincronizados nunca ocupam espaço na nuvem.",
+        "Arquivos sincronizados nunca ocupam espaço na nuvem, pois são gravados apenas nos dispositivos do usuário; por isso, a exclusão em um deles não afeta os demais.",
         "O serviço de nuvem dispensa senha e autenticação.",
-        "Arquivos mantidos somente on-line podem ser abertos sem conexão com a Internet.",
+        "Arquivos mantidos somente on-line podem ser abertos sem conexão com a Internet, desde que o usuário já tenha feito login no serviço ao menos uma vez naquele computador.",
         "A sincronização replica as alterações e exclusões feitas em um dispositivo para os demais, por isso, sozinha, não substitui um backup com versões guardadas."
       ],
       "correta": 4,

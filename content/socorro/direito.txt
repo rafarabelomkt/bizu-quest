@@ -152,7 +152,7 @@
 @constitucional.5|Servidores na Constituição
 > Concurso vale até 2 anos e pode ser prorrogado 1 vez, por igual período.
 > Estabilidade vem com 3 anos de exercício e avaliação aprovada.
-> Regra: não acumular cargos. Exceções: 2 de professor; 1 de professor e 1 técnico ou científico; 2 da saúde.
+> Regra: não acumular cargos. Exceções: 2 de professor; 1 de professor e 1 de qualquer natureza (mudou em 2025); 2 da saúde.
 ? Quanto tempo de exercício para a estabilidade? | 3 anos | 2 anos | 5 anos | 6 meses | Art. 41: três anos, mais avaliação.
 ? Pode acumular dois cargos de professor? | Sim, se os horários combinarem | Não | Só no mesmo colégio | Só sem salário | É uma das exceções.
 ? Validade do concurso: | até 2 anos, prorrogável uma vez | 5 anos | 1 ano sem prorrogação | sem prazo | Pode ser 2 + 2.

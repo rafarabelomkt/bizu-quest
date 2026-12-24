@@ -13,10 +13,10 @@
       "enunciado": "De acordo com o art. 1º da Constituição Federal de 1988, NÃO constitui fundamento da República Federativa do Brasil",
       "alternativas": [
         "a erradicação da pobreza e da marginalização.",
-        "a cidadania.",
+        "a cidadania, exercida pelo voto direto e secreto.",
         "a dignidade da pessoa humana.",
         "o pluralismo político.",
-        "a soberania."
+        "a soberania, exercida nos termos da Constituição."
       ],
       "correta": 0,
       "logica": {
@@ -63,11 +63,11 @@
       },
       "enunciado": "Acerca das espécies de poder constituinte, assinale a opção correta.",
       "alternativas": [
-        "O poder constituinte decorrente é exercido pelo Congresso Nacional quando aprova emendas à Constituição Federal.",
-        "O poder constituinte derivado decorrente é o poder conferido aos estados-membros de elaborarem as próprias constituições, observados os princípios da Constituição Federal.",
+        "O poder constituinte decorrente é exercido pelo Congresso Nacional quando aprova emendas à Constituição Federal, em dois turnos de votação em cada uma das Casas.",
+        "O poder constituinte derivado decorrente é o que os estados têm para elaborar as próprias constituições, observada a Constituição Federal.",
         "O poder constituinte originário é limitado pelas cláusulas pétreas da Constituição anterior.",
         "O poder constituinte derivado reformador é ilimitado e incondicionado, pois pode alterar qualquer norma constitucional.",
-        "O poder constituinte decorrente é aquele que cria um novo Estado e uma nova ordem jurídica."
+        "O poder constituinte decorrente é aquele que cria um novo Estado e uma nova ordem jurídica, rompendo por completo com a ordem anterior."
       ],
       "correta": 1,
       "logica": {
@@ -192,11 +192,11 @@
       },
       "enunciado": "Segundo a CF/1988, constituem crimes inafiançáveis e imprescritíveis",
       "alternativas": [
-        "a tortura e o terrorismo.",
+        "a tortura, o terrorismo e o tráfico ilícito de entorpecentes, por serem crimes equiparados aos hediondos.",
         "o racismo e a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado democrático.",
         "o tráfico ilícito de entorpecentes e os crimes hediondos.",
         "o racismo e a tortura.",
-        "o terrorismo e a ação de grupos armados contra o Estado democrático."
+        "o terrorismo e a ação de grupos armados contra o Estado democrático de direito, praticada por civis ou militares."
       ],
       "correta": 1,
       "logica": {
@@ -271,8 +271,8 @@
       "alternativas": [
         "ação popular, ficando isento de custas judiciais e do ônus da sucumbência, salvo comprovada má-fé.",
         "habeas data, desde que haja recusa administrativa prévia.",
-        "mandado de injunção, isento de custas em qualquer hipótese.",
-        "ação civil pública, da qual o cidadão é legitimado exclusivo.",
+        "mandado de injunção, isento de custas em qualquer hipótese, em razão da falta de norma que proteja o patrimônio municipal.",
+        "ação civil pública, da qual o cidadão é legitimado exclusivo quando houver dano ao erário municipal.",
         "mandado de segurança coletivo, em nome próprio."
       ],
       "correta": 0,
@@ -321,9 +321,9 @@
       "alternativas": [
         "precisa de autorização prévia da autoridade competente.",
         "precisa apenas de prévio aviso à autoridade competente, desde que não frustre outra reunião anteriormente convocada para o mesmo local.",
-        "precisa de autorização judicial, se a reunião envolver mais de cem pessoas.",
+        "precisa de autorização judicial, se a reunião envolver mais de cem pessoas, a fim de garantir a segurança dos participantes e o trânsito no local.",
         "não precisa de aviso nem autorização, em nenhuma hipótese.",
-        "precisa de autorização da polícia militar, que pode negá-la por conveniência."
+        "precisa de autorização da polícia militar, que pode negá-la por conveniência, ainda que não exista outra reunião marcada para o mesmo local."
       ],
       "correta": 1,
       "logica": {
@@ -345,8 +345,8 @@
       "enunciado": "Quanto à interceptação de comunicações telefônicas, a CF/1988 admite sua quebra",
       "alternativas": [
         "por requisição do Ministério Público, dispensada ordem judicial em caso de urgência.",
-        "por determinação do delegado de polícia, em investigação de crime hediondo.",
-        "por ordem judicial, para instruir qualquer processo, inclusive civil.",
+        "por determinação do delegado de polícia, em investigação de crime hediondo, desde que comunique a medida ao juiz competente no prazo de vinte e quatro horas.",
+        "por ordem judicial, para instruir qualquer processo, inclusive de natureza civil ou administrativa, conforme a necessidade da prova.",
         "por decisão de comissão parlamentar de inquérito, por maioria de seus membros.",
         "por ordem judicial, nas hipóteses e na forma que a lei estabelecer, para fins de investigação criminal ou instrução processual penal."
       ],
@@ -370,10 +370,10 @@
       },
       "enunciado": "A respeito da organização político-administrativa do Estado brasileiro, assinale a opção correta.",
       "alternativas": [
-        "Os territórios federais são entes federativos dotados de autonomia política.",
+        "Os territórios federais são entes federativos dotados de autonomia política, à semelhança dos estados, com governador e assembleia legislativa eleitos pela população local.",
         "Os municípios não possuem autonomia, sendo subordinados aos estados.",
         "Os territórios federais integram a União, e sua criação, transformação em estado ou reintegração ao estado de origem serão reguladas em lei complementar.",
-        "O Distrito Federal pode ser dividido em municípios, mediante lei distrital.",
+        "O Distrito Federal pode ser dividido em municípios, mediante lei distrital aprovada por dois terços dos deputados, ouvida a população das regiões administrativas interessadas.",
         "Um estado pode separar-se da Federação, desde que aprovado em plebiscito pela população interessada."
       ],
       "correta": 2,
@@ -406,7 +406,7 @@
         "regra": "Direito penal e processual penal: competência privativa da União para legislar (art. 22, I).",
         "raciocinio": "Imagine se a mesma conduta fosse crime em Palmas e permitida em Goiânia: insegurança total. Crime e pena precisam ser iguais em todo o país, por isso só o Congresso Nacional legisla sobre isso.",
         "pegadinha": "Direito penitenciário é concorrente (art. 24, I); direito penal é privativo da União. A semelhança dos nomes é a armadilha clássica.",
-        "maisDetalhes": "Competência privativa pode ser delegada: lei complementar da União pode autorizar os estados a legislar sobre questões específicas das matérias do art. 22 (parágrafo único). Mnemônico do art. 22, I: CAPACETE PM (Civil, Agrário, Penal, Aeronáutico, Comercial, Eleitoral, Trabalho, Espacial, Processual, Marítimo).",
+        "maisDetalhes": "Competência privativa pode ser delegada: lei complementar da União pode autorizar os estados a legislar sobre questões específicas das matérias do art. 22 (parágrafo único). Mnemônico do art. 22, I: CAPACETE-PM (Civil, Agrário, Penal, Aeronáutico, Comercial, Eleitoral, Trabalho, Espacial, Processual, Marítimo).",
         "base": "CF/1988, art. 22, I e parágrafo único; art. 24, I."
       },
       "dificuldade": 1
@@ -446,9 +446,9 @@
       },
       "enunciado": "Sobre a estabilidade do servidor público prevista no art. 41 da CF/1988, assinale a opção correta.",
       "alternativas": [
-        "É adquirida após dois anos de efetivo exercício em cargo de provimento efetivo.",
+        "É adquirida após dois anos de efetivo exercício em cargo de provimento efetivo, independentemente de avaliação de desempenho, desde que o servidor tenha sido nomeado por concurso público.",
         "O servidor estável pode perder o cargo mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa.",
-        "O servidor estável só perde o cargo por sentença judicial transitada em julgado.",
+        "O servidor estável só perde o cargo por sentença judicial transitada em julgado, vedada a perda por processo administrativo, ainda que assegurada a ampla defesa.",
         "Alcança também os ocupantes de cargo em comissão após três anos.",
         "Dispensa a avaliação especial de desempenho por comissão."
       ],
@@ -480,10 +480,10 @@
       ],
       "correta": 4,
       "logica": {
-        "regra": "Regra: não pode acumular. Exceções, sempre com compatibilidade de horários: 2 de professor; 1 professor + 1 técnico/científico; 2 de saúde com profissão regulamentada.",
+        "regra": "Regra: não pode acumular. Exceções, com horários compatíveis: 2 de professor; 1 de professor + 1 de qualquer natureza (EC 138/2025); 2 de saúde com profissão regulamentada.",
         "raciocinio": "A proibição existe para o servidor se dedicar ao cargo e não “colecionar” salários. As exceções atendem áreas carentes (ensino e saúde), onde dividir o tempo é viável e útil à sociedade.",
-        "pegadinha": "Dois cargos técnicos não podem: o técnico/científico só se combina com um de professor. E sem compatibilidade de horários nenhuma acumulação é válida.",
-        "base": "CF/1988, art. 37, XVI, a, b e c."
+        "pegadinha": "Dois cargos técnicos não podem: um dos dois precisa ser de professor. E sem compatibilidade de horários nenhuma acumulação é válida.",
+        "base": "CF/1988, art. 37, XVI, a, b (redação da EC 138/2025) e c."
       },
       "dificuldade": 2
     },
@@ -498,9 +498,9 @@
       "enunciado": "Descobre-se que o Presidente da República, antes de assumir o mandato, praticou crime comum sem relação com as funções presidenciais. Segundo a CF/1988, durante o mandato, o Presidente",
       "alternativas": [
         "será julgado pelo Senado Federal.",
-        "pode ser preso preventivamente por ordem do STF.",
+        "pode ser preso preventivamente por ordem do STF, desde que haja prévia autorização da Câmara dos Deputados.",
         "não pode ser responsabilizado por esse ato, pois é estranho ao exercício de suas funções.",
-        "será processado pela justiça comum de primeiro grau.",
+        "será processado pela justiça comum de primeiro grau, pois o foro especial só alcança atos do mandato.",
         "perde automaticamente o mandato."
       ],
       "correta": 2,
@@ -573,11 +573,11 @@
       },
       "enunciado": "É função institucional do Ministério Público, segundo a CF/1988,",
       "alternativas": [
-        "presidir o inquérito policial.",
+        "presidir o inquérito policial nos crimes de ação penal pública incondicionada.",
         "exercer o controle externo da atividade policial, na forma da lei complementar.",
         "prestar orientação jurídica e defesa dos necessitados.",
         "exercer a representação judicial dos estados.",
-        "julgar as infrações penais de menor potencial ofensivo."
+        "julgar as infrações penais de menor potencial ofensivo, nos juizados especiais criminais."
       ],
       "correta": 1,
       "logica": {
@@ -650,10 +650,10 @@
       },
       "enunciado": "Segundo o art. 144, § 4º, da CF/1988, às polícias civis",
       "alternativas": [
-        "dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.",
+        "dirigidas por delegados de carreira, incumbem as funções de polícia judiciária e a apuração de infrações penais, exceto as militares, ressalvada a competência da União.",
         "incumbem o policiamento ostensivo e a preservação da ordem pública.",
-        "incumbe a apuração de todas as infrações penais, inclusive as militares.",
-        "subordinadas ao Ministério Público, incumbe a investigação criminal.",
+        "dirigidas por delegados de carreira, incumbe a apuração de todas as infrações penais, inclusive as militares, quando praticadas no território do respectivo estado.",
+        "subordinadas ao Ministério Público, que exerce o controle externo da atividade policial, incumbe a investigação criminal, ressalvada a competência da União.",
         "dirigidas por oficiais de carreira, incumbe a execução de atividades de defesa civil."
       ],
       "correta": 0,
@@ -676,8 +676,8 @@
       },
       "enunciado": "Acerca do estado de defesa e do estado de sítio, assinale a opção correta.",
       "alternativas": [
-        "Ambos dependem de autorização prévia do Congresso Nacional.",
-        "O estado de defesa pode durar até 90 dias, prorrogáveis indefinidamente.",
+        "Tanto o estado de defesa quanto o estado de sítio dependem de autorização do Congresso Nacional, que deve ser concedida antes da edição do respectivo decreto.",
+        "O estado de defesa pode durar até 90 dias, prorrogáveis indefinidamente, desde que cada prorrogação seja comunicada ao Congresso Nacional em até vinte e quatro horas.",
         "O estado de defesa é decretado pelo Presidente do Senado Federal.",
         "O estado de sítio depende de autorização prévia do Congresso Nacional, ao passo que o decreto do estado de defesa é submetido ao Congresso depois de editado.",
         "Durante o estado de sítio, é permitida a aprovação de emendas constitucionais por maioria simples."
@@ -880,11 +880,11 @@
       },
       "enunciado": "Por meio do poder regulamentar, o chefe do Poder Executivo pode",
       "alternativas": [
-        "criar obrigações para os particulares não previstas em lei.",
+        "criar obrigações para os particulares não previstas em lei, desde que o faça por decreto motivado e publicado.",
         "criar tributos por decreto em casos de urgência.",
         "expedir decretos e regulamentos para a fiel execução das leis, sem inovar no ordenamento.",
         "extinguir cargos públicos ocupados por decreto.",
-        "revogar leis que considere inconvenientes."
+        "revogar, por decreto, leis que considere inconvenientes ou contrárias ao interesse público."
       ],
       "correta": 2,
       "logica": {
@@ -1005,8 +1005,8 @@
       },
       "enunciado": "Uma viatura da polícia civil, em serviço, colidiu com o carro de um particular, causando-lhe prejuízo. Segundo o art. 37, § 6º, da CF/1988 e a jurisprudência do STF, assinale a opção correta.",
       "alternativas": [
-        "O particular deve provar a culpa do policial para ser indenizado.",
-        "O particular deve ajuizar a ação diretamente contra o policial que dirigia a viatura.",
+        "Para ser indenizado, o particular deve provar o dano, o nexo causal e a culpa do policial, pois a responsabilidade do Estado por atos de seus agentes é subjetiva.",
+        "O particular deve ajuizar a ação diretamente contra o policial que dirigia a viatura, assegurado a este o direito de cobrar do Estado o valor da indenização que vier a pagar.",
         "O Estado responde objetivamente, bastando ao particular provar o dano e o nexo causal, assegurado o direito de regresso contra o policial em caso de dolo ou culpa.",
         "O Estado só responde se o policial for condenado criminalmente.",
         "O Estado nunca responde por danos causados em serviço policial, por se tratar de atividade de risco."
@@ -1032,10 +1032,10 @@
       "enunciado": "Um preso foi morto por outro detento dentro de uma cadeia pública. Conforme a tese fixada pelo STF (Tema 592), o Estado",
       "alternativas": [
         "é responsável pela morte, por inobservância do dever específico de proteção previsto no art. 5º, XLIX, da CF.",
-        "responde apenas se for provada a culpa do diretor do estabelecimento.",
+        "responde apenas se for provada a culpa do diretor do estabelecimento, por se tratar de omissão na vigilância dos presos sob sua custódia.",
         "não responde, pois o dano foi causado por terceiro.",
         "responde somente se o preso já estivesse condenado definitivamente.",
-        "responde apenas subsidiariamente, após a família acionar o autor do homicídio."
+        "responde apenas subsidiariamente, após a família acionar o autor do homicídio e demonstrar que ele não possui bens."
       ],
       "correta": 0,
       "logica": {
@@ -1056,8 +1056,8 @@
       },
       "enunciado": "Segundo a Lei 8.987/1995, a interrupção do fornecimento de energia elétrica ao usuário inadimplente, após prévio aviso,",
       "alternativas": [
-        "é sempre proibida, por violar o princípio da continuidade.",
-        "só é admitida se o débito superar um ano de atraso.",
+        "é sempre proibida, por violar o princípio da continuidade, aplicável a todo serviço público essencial.",
+        "só é admitida se o débito superar um ano de atraso, ainda que o usuário tenha sido avisado.",
         "depende de autorização judicial prévia.",
         "não caracteriza descontinuidade do serviço, considerado o interesse da coletividade.",
         "pode ocorrer sem aviso, a qualquer dia da semana."
@@ -1106,8 +1106,8 @@
       },
       "enunciado": "Conforme o art. 37, XIX, da CF/1988, assinale a opção correta.",
       "alternativas": [
-        "A autarquia tem sua criação apenas autorizada por lei, dependendo do registro de seus atos constitutivos.",
-        "A empresa pública é criada diretamente por lei, sem necessidade de registro.",
+        "A autarquia tem sua criação apenas autorizada por lei, dependendo do registro de seus atos constitutivos no cartório competente, tal como ocorre com a sociedade de economia mista.",
+        "A empresa pública é criada diretamente por lei, sem necessidade de registro na junta comercial, ao passo que a autarquia só adquire personalidade com o registro de seus atos.",
         "Fundações públicas dispensam qualquer lei para sua instituição.",
         "Sociedades de economia mista podem ser criadas por decreto do chefe do Executivo.",
         "A autarquia é criada por lei específica, ao passo que a instituição de empresa pública e de sociedade de economia mista é autorizada por lei específica."
@@ -1207,9 +1207,9 @@
       },
       "enunciado": "Um servidor, por descuido, sem intenção de causar prejuízo, deixou de conferir uma nota fiscal, o que gerou dano ao erário. À luz da Lei 8.429/1992, com a redação dada pela Lei 14.230/2021, essa conduta",
       "alternativas": [
-        "configura improbidade culposa por lesão ao erário.",
+        "configura improbidade culposa por lesão ao erário, com sanções reduzidas em razão da falta de intenção do agente.",
         "não configura ato de improbidade administrativa, que exige dolo, sem prejuízo de outras responsabilizações.",
-        "configura improbidade por violação a princípios, que dispensa dolo.",
+        "configura improbidade por violação a princípios, que dispensa dolo e se consuma com a simples inobservância do dever de cuidado.",
         "configura improbidade, pois basta a voluntariedade do agente.",
         "configura improbidade, desde que a culpa seja grave."
       ],
@@ -1233,9 +1233,9 @@
       "enunciado": "Segundo a Lei 8.429/1992, com a redação da Lei 14.230/2021, para o ato de improbidade que atenta contra os princípios da administração pública (art. 11), a lei prevê",
       "alternativas": [
         "suspensão dos direitos políticos por até 14 anos.",
-        "perda da função pública e suspensão dos direitos políticos por até 12 anos.",
+        "perda da função pública e suspensão dos direitos políticos por até 12 anos, além do pagamento de multa civil correspondente ao valor do acréscimo patrimonial obtido pelo agente.",
         "apenas ressarcimento integral do dano, vedada a multa.",
-        "suspensão dos direitos políticos de 3 a 5 anos e perda da função pública.",
+        "suspensão dos direitos políticos de 3 a 5 anos e perda da função pública, além de proibição de contratar com o poder público por prazo não superior a 14 anos.",
         "pagamento de multa civil de até 24 vezes o valor da remuneração do agente e proibição de contratar com o poder público por prazo não superior a 4 anos."
       ],
       "correta": 4,
@@ -1257,10 +1257,10 @@
       },
       "enunciado": "Conforme as teses fixadas pelo STF no Tema 1.199, a respeito da aplicação da Lei 14.230/2021, assinale a opção correta.",
       "alternativas": [
-        "A revogação da modalidade culposa alcança inclusive as condenações já transitadas em julgado.",
+        "A revogação da modalidade culposa alcança inclusive as condenações já transitadas em julgado, por ser norma mais benéfica ao réu, cabendo ação rescisória a qualquer tempo.",
         "O novo regime prescricional (prazo de 8 anos e prescrição intercorrente) retroage para alcançar fatos anteriores à lei.",
-        "A nova lei aplica-se aos atos culposos praticados na vigência do texto anterior, porém sem condenação transitada em julgado, devendo o juiz analisar eventual dolo do agente.",
-        "A culpa grave continua suficiente para configurar o ato de improbidade que causa lesão ao erário.",
+        "A nova lei alcança atos culposos anteriores ainda sem condenação transitada em julgado, devendo o juiz analisar eventual dolo do agente.",
+        "A culpa grave continua suficiente para configurar o ato de improbidade que causa lesão ao erário, desde que o prejuízo seja comprovado por perícia contábil.",
         "A Lei 14.230/2021 não se aplica a nenhum processo em curso quando de sua publicação."
       ],
       "correta": 2,
@@ -1308,8 +1308,8 @@
       },
       "enunciado": "Um servidor de boa-fé recebe há seis anos uma gratificação concedida por ato administrativo com vício de legalidade. Segundo a Lei 9.784/1999, a administração",
       "alternativas": [
-        "pode anular o ato a qualquer tempo, pois atos ilegais não geram direitos.",
-        "pode anular o ato, desde que no prazo de dez anos.",
+        "pode anular o ato a qualquer tempo, pois atos ilegais não geram direitos adquiridos, ainda que o beneficiário tenha agido de boa-fé e recebido os valores durante vários anos seguidos.",
+        "pode anular o ato, desde que o faça no prazo de dez anos, contado da data em que o servidor recebeu o primeiro pagamento indevido.",
         "pode revogar o ato, com efeitos retroativos.",
         "não pode mais anular o ato, pois decaiu o direito de anular atos que geram efeitos favoráveis após cinco anos, salvo comprovada má-fé.",
         "só pode anular o ato por decisão judicial."
@@ -1411,10 +1411,10 @@
       "enunciado": "Um agente de polícia civil, servidor efetivo, foi eleito vereador, havendo compatibilidade de horários. Segundo o art. 38 da CF/1988, ele",
       "alternativas": [
         "perceberá as vantagens de seu cargo, sem prejuízo da remuneração do cargo eletivo.",
-        "deverá afastar-se do cargo, sem direito a remuneração.",
+        "deverá afastar-se do cargo, sem direito a remuneração, até o término do mandato para o qual foi eleito.",
         "deverá optar obrigatoriamente por uma das remunerações.",
         "perderá o cargo efetivo ao tomar posse.",
-        "deverá afastar-se do cargo, como ocorre com os deputados."
+        "deverá afastar-se do cargo, como ocorre com os deputados, facultada a opção pela remuneração do cargo efetivo."
       ],
       "correta": 0,
       "logica": {
@@ -1511,10 +1511,10 @@
       "enunciado": "Sobre a Declaração Universal dos Direitos Humanos (DUDH), assinale a opção correta.",
       "alternativas": [
         "Foi aprovada pelo Conselho de Segurança da ONU, em 1945.",
-        "É um tratado internacional ratificado pelo Brasil com status de emenda constitucional.",
+        "É um tratado internacional ratificado pelo Brasil com status de emenda constitucional, por ter sido aprovada em dois turnos no Congresso Nacional.",
         "Foi adotada pela Assembleia Geral da ONU em 1948, sob a forma de resolução, após os horrores da Segunda Guerra Mundial.",
         "Criou a Corte Interamericana de Direitos Humanos.",
-        "Restringe-se aos direitos civis e políticos, sem mencionar direitos sociais."
+        "Restringe-se aos direitos civis e políticos, sem mencionar direitos sociais, que só foram reconhecidos em pactos posteriores da ONU."
       ],
       "correta": 2,
       "logica": {
@@ -1536,8 +1536,8 @@
       "enunciado": "No sistema global (ONU) de proteção, a chamada Carta Internacional dos Direitos Humanos (International Bill of Rights) é formada por",
       "alternativas": [
         "Declaração Universal dos Direitos Humanos, Pacto Internacional sobre Direitos Civis e Políticos e Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais.",
-        "Carta da ONU, Convenção Americana e Estatuto de Roma.",
-        "Convenção contra a Tortura, Convenção sobre os Direitos da Criança e Declaração de Viena.",
+        "Carta das Nações Unidas, Convenção Americana sobre Direitos Humanos, Estatuto de Roma do Tribunal Penal Internacional e Declaração Universal dos Direitos Humanos.",
+        "Convenção contra a Tortura, Convenção sobre os Direitos da Criança, Declaração e Programa de Ação de Viena e Declaração Universal dos Direitos Humanos.",
         "Pacto de San José da Costa Rica e Protocolo de San Salvador.",
         "Magna Carta, Declaração de Direitos da Virgínia e Declaração dos Direitos do Homem e do Cidadão."
       ],
@@ -1560,8 +1560,8 @@
       },
       "enunciado": "Vítima de grave violação de direitos humanos no Brasil, sem resposta efetiva das instituições internas, deseja acionar o sistema interamericano. Segundo a Convenção Americana de Direitos Humanos, ela deve",
       "alternativas": [
-        "apresentar o caso diretamente à Corte Interamericana de Direitos Humanos.",
-        "ajuizar ação no Tribunal Penal Internacional contra o Estado brasileiro.",
+        "apresentar o caso diretamente à Corte Interamericana de Direitos Humanos, observados os requisitos, como o esgotamento dos recursos internos e o prazo de seis meses.",
+        "ajuizar ação no Tribunal Penal Internacional contra o Estado brasileiro, demonstrada a falta de vontade das autoridades nacionais de investigar o caso.",
         "recorrer ao Conselho de Segurança da ONU.",
         "apresentar petição à Comissão Interamericana de Direitos Humanos, observados os requisitos, como o esgotamento dos recursos internos, ressalvadas as exceções.",
         "aguardar que o próprio Brasil denuncie o caso à Corte."
@@ -1586,9 +1586,9 @@
       },
       "enunciado": "O caso Maria da Penha Maia Fernandes, que impulsionou a edição da Lei 11.340/2006, foi apreciado no sistema interamericano pela",
       "alternativas": [
-        "Corte Interamericana de Direitos Humanos, que condenou o Brasil em sentença de 2001.",
+        "Corte Interamericana de Direitos Humanos, que condenou o Brasil em sentença de 2001, por violação do direito à vida e à integridade pessoal da vítima.",
         "Comissão Interamericana de Direitos Humanos, que responsabilizou o Brasil por negligência e omissão diante da violência doméstica.",
-        "Corte Internacional de Justiça, em Haia.",
+        "Corte Internacional de Justiça, em Haia, que condenou o Brasil a editar lei específica de proteção à mulher no prazo de dois anos.",
         "Assembleia Geral da ONU.",
         "Comissão de Direitos Humanos da Câmara dos Deputados, apenas."
       ],
@@ -1611,8 +1611,8 @@
       },
       "enunciado": "Segundo a CF/1988 e a jurisprudência do STF, um tratado internacional de direitos humanos ratificado pelo Brasil, mas NÃO aprovado pelo rito do art. 5º, § 3º, da CF, possui status",
       "alternativas": [
-        "de emenda constitucional.",
-        "de lei ordinária.",
+        "de emenda constitucional, por tratar de direitos humanos.",
+        "de lei ordinária, como os demais tratados internacionais.",
         "supraconstitucional.",
         "de lei complementar.",
         "supralegal: abaixo da Constituição e acima das leis."
@@ -1737,8 +1737,8 @@
       },
       "enunciado": "Um estrangeiro ingressou irregularmente no Brasil, fugindo de perseguição política em seu país, e pediu refúgio a uma autoridade migratória. Segundo a Lei 9.474/1997,",
       "alternativas": [
-        "o ingresso irregular impede o pedido de refúgio.",
-        "ele deve ser imediatamente deportado para seu país de origem.",
+        "o ingresso irregular impede o pedido de refúgio, cabendo ao estrangeiro regularizar antes a sua situação migratória perante a Polícia Federal.",
+        "ele deve ser imediatamente deportado para seu país de origem, onde poderá pedir o refúgio por meio da representação diplomática brasileira, na forma da lei.",
         "a condição de refugiado só é reconhecida em caso de guerra declarada.",
         "o pedido só pode ser feito na embaixada brasileira do país de origem.",
         "o ingresso irregular não impede a solicitação de refúgio, e ele não pode ser deportado para território onde sua vida ou liberdade esteja ameaçada."
@@ -1837,9 +1837,9 @@
       },
       "enunciado": "Um motorista desrespeita bloqueio policial em via pública e foge, sem representar risco imediato de morte ou lesão aos policiais ou a terceiros. Segundo a Lei 13.060/2014, o uso de arma de fogo contra o veículo",
       "alternativas": [
-        "é legítimo, pois a fuga caracteriza crime.",
+        "é legítimo, pois a fuga caracteriza crime em flagrante, o que autoriza o emprego da força.",
         "não é legítimo, salvo se o ato representar risco de morte ou lesão aos agentes ou a terceiros.",
-        "é legítimo, desde que se mire nos pneus.",
+        "é legítimo, desde que se mire nos pneus e de que não haja pedestres na linha de tiro dos agentes.",
         "é legítimo após um disparo de advertência.",
         "depende de autorização do superior hierárquico."
       ],
@@ -1941,8 +1941,8 @@
       },
       "enunciado": "Segundo a Lei de Execução Penal (Lei 7.210/1984) e a CF/1988, ao condenado e ao preso",
       "alternativas": [
-        "suspendem-se automaticamente todos os direitos civis.",
-        "não se assegura entrevista reservada com advogado, por razões de segurança.",
+        "suspendem-se automaticamente todos os direitos civis e políticos, preservado apenas o direito à alimentação e à assistência médica.",
+        "não se assegura entrevista reservada com advogado, por razões de segurança, salvo se houver autorização do juiz da execução penal para cada atendimento.",
         "não se garante proteção contra sensacionalismo, pois a prisão é ato público.",
         "são assegurados todos os direitos não atingidos pela sentença ou pela lei, incluindo o respeito à integridade física e moral.",
         "não se assegura visita de familiares, que é mera concessão do diretor."
@@ -1966,9 +1966,9 @@
       },
       "enunciado": "Segundo a Súmula Vinculante 11 do STF, o uso de algemas é lícito",
       "alternativas": [
-        "em toda e qualquer prisão, como medida padrão de segurança.",
+        "em toda e qualquer prisão, como medida padrão de segurança dos agentes e do próprio preso, dispensada a justificativa da medida pela autoridade responsável.",
         "em casos de resistência e de fundado receio de fuga ou de perigo à integridade física própria ou alheia, justificada a excepcionalidade por escrito.",
-        "apenas por determinação judicial.",
+        "apenas por determinação judicial, que deve constar expressamente do mandado de prisão, justificado por escrito o perigo que o preso oferece aos agentes.",
         "somente para presos condenados definitivamente.",
         "apenas para crimes hediondos."
       ],

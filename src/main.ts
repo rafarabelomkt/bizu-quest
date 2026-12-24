@@ -65,6 +65,8 @@ const semanaAlvo = () => { const d = diaLocal(); return diaParaData(d).getDay() 
 type Aba = 'inicio' | 'evo' | 'tar' | 'tutor';
 let abaAtual: Aba | 'sub' = 'inicio';
 let emRonda = false;
+let ultimaAba: Aba = 'inicio';
+const voltarAba = () => { ir(ultimaAba); };
 
 function tela(conteudo: HTMLElement, aba?: Aba) {
   document.querySelectorAll('.shbg').forEach((x) => x.remove());
@@ -73,6 +75,7 @@ function tela(conteudo: HTMLElement, aba?: Aba) {
   app.innerHTML = '';
   app.append(conteudo);
   abaAtual = aba ?? 'sub';
+  if (aba) ultimaAba = aba;
   if (aba) app.append(h('div', 'fade'), dock(aba));
   window.scrollTo(0, 0);
 }
@@ -85,13 +88,16 @@ function dock(aba: Aba): HTMLElement {
   const ind = $(d, '.ind');
   const pos = () => { const on = $(d, '.aba.on'); ind.style.width = on.offsetWidth + 'px'; ind.style.transform = `translateX(${on.offsetLeft - 6}px)`; };
   requestAnimationFrame(pos);
+  let alvo: Aba = aba, troca = 0; // toques rápidos: vale o último
   d.querySelectorAll<HTMLButtonElement>('.aba').forEach((b) => (b.onclick = () => {
-    if (b.dataset.aba === aba) return;
+    if (b.dataset.aba === alvo) return;
+    alvo = b.dataset.aba as Aba;
     d.querySelectorAll('.aba').forEach((x) => x.classList.toggle('on', x === b));
     pos(); vibrar(5);
-    setTimeout(() => ir(b.dataset.aba as Aba), 260);
+    clearTimeout(troca);
+    if (alvo !== aba) troca = window.setTimeout(() => ir(alvo), 260);
   }));
-  $(d, '.play').onclick = () => iniciarRonda('normal');
+  $(d, '.play').onclick = () => { clearTimeout(troca); iniciarRonda('normal'); };
   return d;
 }
 
@@ -107,7 +113,8 @@ function folha(html: string): { el: HTMLElement; fechar: () => void } {
   document.body.append(bg);
   requestAnimationFrame(() => requestAnimationFrame(() => bg.classList.add('on')));
   const fechar = () => { bg.classList.remove('on'); setTimeout(() => bg.remove(), 400); };
-  bg.onclick = (e) => { if (e.target === bg || (e.target as HTMLElement).closest('[data-fechar]')) fechar(); };
+  const nasceu = performance.now(); // toque duplo não pode fechar a janela que acabou de abrir
+  bg.onclick = (e) => { if (performance.now() - nasceu < 400) return; if (e.target === bg || (e.target as HTMLElement).closest('[data-fechar]')) fechar(); };
   return { el: bg, fechar };
 }
 
@@ -134,10 +141,11 @@ document.addEventListener('click', (e) => {
 
 /** Deslizar para a direita volta a página; deslizar a janelinha para baixo fecha. */
 function gestosGerais() {
-  let x0 = 0, y0 = 0, t0 = 0, alvo: HTMLElement | null = null;
+  let x0 = 0, y0 = 0, t0 = 0, topo0 = 0, alvo: HTMLElement | null = null;
   document.addEventListener('touchstart', (e) => {
     alvo = e.touches.length === 1 ? (e.target as HTMLElement) : null;
     x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; t0 = Date.now();
+    topo0 = document.querySelector<HTMLElement>('.shbg.on:last-of-type .sheet2')?.scrollTop ?? 0;
   }, { passive: true });
   document.addEventListener('touchend', (e) => {
     const a = alvo; alvo = null;
@@ -146,7 +154,7 @@ function gestosGerais() {
     const fundo = document.querySelector<HTMLElement>('.shbg.on:last-of-type');
     if (fundo) {
       const s = $(fundo, '.sheet2');
-      if (dy > 90 && dy > Math.abs(dx) * 1.5 && s.scrollTop <= 0) fundo.click();
+      if (dy > 90 && dy > Math.abs(dx) * 1.5 && topo0 <= 0 && s.scrollTop <= 0) fundo.click();
       return;
     }
     if (dx < 70 || dx < Math.abs(dy) * 1.8 || a.closest('.tr, input, textarea')) return;
@@ -217,6 +225,7 @@ function abertura() {
 // ───────────────────────── Início ─────────────────────────
 
 let proxima: ItemRonda[] | null = null;
+let proximaDia = '';
 
 /** Dia marcado como plantão na semana: vira dia leve (10 questões) sozinho, uma vez. */
 async function aplicarSemana() {
@@ -241,12 +250,13 @@ async function telaInicio() {
   const feitas = Math.min(total, Math.floor(hj.feitas / 5));
   const mostrarContador = await kvGet('mostrarContador', true);
   const faltam = diasAte(DATA_PROVA);
+  const passou = diaLocal() > DATA_PROVA, ehHoje = diaLocal() === DATA_PROVA;
 
   c.innerHTML = `
     <div class="topo"><img src="icons/icon-192.png" alt=""><span class="nome">Bizu Quest</span><div class="esp"></div>
-      ${mostrarContador ? `<button class="dias-btn">${plural(faltam, 'dia', 'dias')} para a prova${ic('chevron-down')}</button>` : ''}
+      ${mostrarContador ? `<button class="dias-btn">${passou ? 'A prova passou' : ehHoje ? 'Hoje é a prova' : `${plural(faltam, 'dia', 'dias')} para a prova`}${ic('chevron-down')}</button>` : ''}
       <div class="prova-box"><div class="pbh">Sua prova</div>
-        <div class="pr">${ic('calendar')}<div><b>Domingo, 25 de abril de 2027</b><span>faltam ${plural(faltam, 'dia', 'dias')}</span></div></div>
+        <div class="pr">${ic('calendar')}<div><b>Domingo, 25 de abril de 2027</b><span>${passou ? 'já passou' : ehHoje ? 'é hoje' : `${faltam === 1 ? 'falta' : 'faltam'} ${plural(faltam, 'dia', 'dias')}`}</span></div></div>
         <div class="pr">${ic('map-pin')}<div><b>Palmas, Tocantins</b><span>o local exato sai no edital de convocação</span></div></div>
         <div class="pr">${ic('clock')}<div><b>Pela manhã, 4h30 de prova</b><span>o horário exato sai no edital de convocação</span></div></div>
         <div class="pr">${ic('file-text')}<div><b>Cebraspe · 80 questões</b><span>Oficial Investigador · PC-TO</span></div></div></div>
@@ -268,7 +278,7 @@ async function telaInicio() {
   if (QUESTOES.length === 0) c.append(h('div', 'mc', '<p class="cap">Banco vazio</p><p class="t">As questões estão sendo preparadas. Assim que chegarem, aparecem aqui.</p>'));
 
   // Missão: o app decide o que fazer agora.
-  proxima = QUESTOES.length ? await montarRonda('normal') : [];
+  if (!proxima?.length || proximaDia !== diaLocal()) { proxima = QUESTOES.length ? await montarRonda('normal') : []; proximaDia = diaLocal(); }
   const missao = h('div', 'mc2');
   const nomes = [...new Set(proxima.map((i) => MV[i.q.materia].curto))];
   const revs = proxima.filter((i) => i.tipo === 'revisao').length;
@@ -327,6 +337,8 @@ async function telaInicio() {
 }
 
 function subtitulo(hj: Hoje, feitas: number, total: number, plantao: boolean): string {
+  if (hj.dia === DATA_PROVA) return 'Hoje é dia de prova. Documento, caneta preta e calma.';
+  if (hj.dia > DATA_PROVA) return 'A prova passou. Estude só se quiser.';
   if (hj.modo === 'folga') return 'Hoje é folga. A sequência continua.';
   if (hj.jogouPraFrente) return 'O resto ficou para amanhã. Sequência mantida.';
   if (hj.restante === 0 && hj.feitas > 0) return 'Dia feito. O que vier agora é lucro.';
@@ -395,16 +407,16 @@ interface EstadoCard {
 async function iniciarRonda(tipo: TipoRonda, so?: MateriaId) {
   let itens = tipo === 'normal' && !so && proxima?.length ? proxima : await montarRonda(tipo, 5, so);
   proxima = null;
-  if (!itens.length) { toast(tipo === 'erros' ? 'Nenhum erro pendente. Bom sinal.' : 'Sem questões disponíveis agora.'); return; }
+  if (!itens.length) { toast(tipo === 'erros' ? 'Nenhum erro pendente. Bom sinal.' : so ? 'Você zerou essa matéria por enquanto. Ela volta em alguns dias.' : 'Sem questões disponíveis agora.'); return; }
   const n = await kvGet<number>('rondas', 0);
   await kvSet('rondas', n + 1);
   const pularAquec = tipo === 'erros' || !!so || (await kvGet('semAquecimento', false));
-  if (pularAquec) return rodarRonda(itens);
-  if (n % 2 === 0) return aquecimentoContas(() => rodarRonda(itens));
+  if (pularAquec) return rodarRonda(itens, tipo, so);
+  if (n % 2 === 0) return aquecimentoContas(() => rodarRonda(itens, tipo, so));
   const q = await questaoAquecimento(new Set(itens.map((i) => i.q.id)));
-  if (!q) return aquecimentoContas(() => rodarRonda(itens));
+  if (!q) return aquecimentoContas(() => rodarRonda(itens, tipo, so));
   itens = [{ q, tipo: 'aquecimento' }, ...itens];
-  return rodarRonda(itens);
+  return rodarRonda(itens, tipo, so);
 }
 
 function aquecimentoContas(depois: () => void) {
@@ -431,11 +443,12 @@ function aquecimentoContas(depois: () => void) {
     $(t, '.sair').onclick = () => { emRonda = false; telaInicio(); };
     $(t, '.pular').onclick = depois;
     setTimeout(() => inp.focus(), 50);
-    let conferido = false;
+    let conferido = false, conferidoEm = 0;
     const conferir = async () => {
+      if (conferido && performance.now() - conferidoEm < 400) return;
       if (conferido) { i++; if (i < contas.length) mostrar(); else depois(); return; }
       if (inp.value.trim() === '') return;
-      conferido = true;
+      conferido = true; conferidoEm = performance.now();
       const certo = Number(inp.value.replace(',', '.')) === c.resposta;
       await db.contas.add({ at: Date.now(), dia: diaLocal(), tipo: c.tipo, acertou: certo, ms: performance.now() - t0 });
       vibrar(certo ? 10 : 30);
@@ -449,11 +462,13 @@ function aquecimentoContas(depois: () => void) {
   mostrar();
 }
 
-function rodarRonda(itens: ItemRonda[]) {
-  const estados: EstadoCard[] = itens.map((item) => ({ item, escolha: null, respondida: false, marca: null, ms: 0, inicio: 0, voltou: 0, abriuTexto: false }));
+function rodarRonda(itens: ItemRonda[], tipo: TipoRonda, so?: MateriaId) {
+  const novoEstado = (item: ItemRonda): EstadoCard => ({ item, escolha: null, respondida: false, marca: null, ms: 0, inicio: 0, voltou: 0, abriuTexto: false });
+  const estados = itens.map(novoEstado);
   let idx = 0;
   let virado = false;
   let girar = false; // anima só quando vira o cartão
+  let trocouEm = 0; // toque duplo: o segundo toque não pode cair no botão que acabou de nascer
   const t = h('div', 'q-tela');
   tela(t);
   emRonda = true;
@@ -470,8 +485,8 @@ function rodarRonda(itens: ItemRonda[]) {
     const q = e.item.q;
     const mv = MV[q.materia];
     if (!e.respondida && !e.inicio) e.inicio = performance.now();
-    const reais = estados.filter((s) => s.item.tipo !== 'aquecimento');
-    const numReal = estados.slice(0, idx + 1).filter((s) => s.item.tipo !== 'aquecimento').length;
+    const reais = estados.filter((s) => s.item.tipo !== 'aquecimento' && !s.socorro);
+    const numReal = estados.slice(0, idx + 1).filter((s) => s.item.tipo !== 'aquecimento' && !s.socorro).length;
     const ehAquec = e.item.tipo === 'aquecimento';
     const tag = e.item.rotulo ? e.item.rotulo : ehAquec ? 'aquecimento' : e.item.tipo === 'revisao' ? 'revisão' : e.item.tipo === 'erros' ? 'caderno de erros' : '';
 
@@ -541,6 +556,7 @@ function rodarRonda(itens: ItemRonda[]) {
     vibrar(acertou ? 15 : [20, 60, 20]);
     e.tentativaId = await registrarResposta({ q: e.item.q, escolha: e.escolha, ms: e.ms, marca: null, voltou: 0, abriuTexto: e.abriuTexto, tipo: e.item.tipo });
     virado = true; girar = true;
+    trocouEm = performance.now();
     render();
   };
 
@@ -555,6 +571,10 @@ function rodarRonda(itens: ItemRonda[]) {
       pausar();
       e.socorro = true;
       const n = await pedirSocorro(e.item.q.id);
+      if (e.item.tipo !== 'aquecimento') { // entra outra no lugar, para a missão continuar com 5
+        const outra = (await montarRonda(tipo, estados.length + 5, so)).find((i) => i.tipo !== 'socorro' && !estados.some((s) => s.item.q.id === i.q.id));
+        if (outra) estados.push(novoEstado(outra));
+      }
       salvarNaNuvem(true);
       f.fechar();
       vibrar(10);
@@ -564,11 +584,13 @@ function rodarRonda(itens: ItemRonda[]) {
   };
 
   const proximaQ = async () => {
+    if (performance.now() - trocouEm < 400) return;
+    trocouEm = performance.now();
     const e = estados[idx];
-    if (e.tentativaId && e.voltou) await db.tentativas.update(e.tentativaId, { voltou: e.voltou });
+    if (e.tentativaId && e.voltou) db.tentativas.update(e.tentativaId, { voltou: e.voltou });
     if (idx + 1 < estados.length) { idx++; virado = false; render(); return; }
     document.removeEventListener('visibilitychange', onVis);
-    await fimDeRonda(estados);
+    await fimDeRonda(estados, so);
   };
 
   function montarVerso(e: EstadoCard): HTMLElement {
@@ -584,6 +606,8 @@ function rodarRonda(itens: ItemRonda[]) {
       <button class="marca"><span>${acertou ? 'Foi chute' : 'Eu tinha certeza'}</span><span class="sw ${e.marca ? 'on' : ''}"></span></button>
       <div class="fonte">${esc(fonteTexto(q.fonte))} · ${esc(q.topico)}</div>`;
     const marcaVal: Marca = acertou ? 'chutei' : 'certeza';
+    const mais = box.querySelector<HTMLDetailsElement>('.mais'); // ao abrir, traz o texto para a tela
+    mais?.addEventListener('toggle', () => { if (mais.open) mais.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
     $(box, '.marca').onclick = async () => {
       e.marca = e.marca ? null : marcaVal;
       $(box, '.sw').classList.toggle('on', !!e.marca);
@@ -617,7 +641,7 @@ function abrirTexto(q: Questao) {
     <button class="ghost press" style="background:#f2f2f7" data-fechar>Fechar</button>`);
 }
 
-async function fimDeRonda(estados: EstadoCard[]) {
+async function fimDeRonda(estados: EstadoCard[], so?: MateriaId) {
   const reais = estados.filter((e) => e.item.tipo !== 'aquecimento' && !e.socorro);
   const res: ResultadoRonda[] = reais.map((e) => ({ qid: e.item.q.id, acertou: e.escolha === e.item.q.correta, marca: e.marca, tipo: e.item.tipo }));
   const hj = await hoje();
@@ -634,7 +658,7 @@ async function fimDeRonda(estados: EstadoCard[]) {
     <p class="sub" style="margin-top:30px">${feitas >= total ? 'Dia feito. O que vier agora é lucro.' : `${feitas} de ${plural(total, 'missão feita', 'missões feitas')} hoje.${total - feitas === 1 ? ' Mais uma e o dia está feito.' : ''}`}</p>
     <div class="mbarras">${Array.from({ length: total }, () => '<i><b></b></i>').join('')}</div>
     <div class="rodape col"><button class="bbtn press mais">Próxima missão</button><button class="agora-nao">Agora não</button></div>`;
-  $(c, '.mais').onclick = () => iniciarRonda('normal');
+  $(c, '.mais').onclick = () => iniciarRonda('normal', so);
   $(c, '.agora-nao').onclick = () => telaInicio();
   tela(c);
   setTimeout(() => c.querySelectorAll('.mbarras b').forEach((b, i) => { if (i < feitas) setTimeout(() => b.classList.add('ok'), i * 140); }), 500);
@@ -898,11 +922,30 @@ async function telaTarefas() {
 
 const dataCurta = (d: string) => `${SEM[diaParaData(d).getDay()].toLowerCase()}, ${Number(d.slice(8, 10))} de ${MES[Number(d.slice(5, 7)) - 1]}`;
 
+/** "terça e sexta plantão, sábado evento à noite" → marca cada coisa só nos dias citados junto dela. */
+function diasDoTexto(texto: string, dias: string[]): Record<string, string[]> {
+  const nomes = ['domingo', 'segunda', 'terca', 'quarta', 'quinta', 'sexta', 'sabado'];
+  const txt = texto.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const partes = [...txt.matchAll(/(domingo|segunda|terca|quarta|quinta|sexta|sabado)|(pos[- ]plantao|plantao de ontem)|(plantao)|(entregas?)|(eventos?)|(folga|livre)|([.;\n])/g)]
+    .map((x) => (x[1] ? nomes.indexOf(x[1]) : x[2] ? 'Pós-plantão' : x[3] ? 'Plantão' : x[4] ? 'Entregas' : x[5] ? 'Evento' : x[6] ? 'Livre' : '|'));
+  const out: Record<string, string[]> = {};
+  const marca = (ds: number[], o: string) => { for (const d of dias) if (ds.includes(diaParaData(d).getDay())) (out[d] ??= []).push(o); };
+  // Quem vem primeiro na frase manda: "terça plantão" (dia antes) ou "plantão terça e sexta" (dia depois).
+  let ds: number[] = [], op = '', diaAntes: boolean | null = null, fechou = false;
+  for (const p of [...partes, '|' as const]) {
+    if (p === '|') { ds = []; op = ''; diaAntes = null; fechou = false; continue; }
+    if (diaAntes === null) diaAntes = typeof p === 'number';
+    if (typeof p === 'number') { if (diaAntes) { if (fechou) ds = []; fechou = false; ds.push(p); } else marca([p], op); }
+    else if (diaAntes) { marca(ds, p); fechou = true; } else op = p;
+  }
+  return out;
+}
+
 async function telaSemana() {
   const seg = semanaAlvo();
   const plano = (await kvGet<SemanaPlano | null>('semana:' + seg, null)) || { dias: {}, texto: '' };
   const c = h('div', 'pg');
-  c.append(voltar(telaTarefas));
+  c.append(voltar(voltarAba));
   const dias = Array.from({ length: 7 }, (_, i) => somaDias(seg, i));
   const corpo = h('div');
   corpo.innerHTML = `<h2 class="lt" style="margin-top:16px">Sua semana.</h2>
@@ -912,25 +955,28 @@ async function telaSemana() {
     <p class="sub">Toque no microfone do teclado e fale. Ex.: "terça e sexta plantão, sábado evento à noite".</p>
     <textarea class="caixa" rows="4" placeholder="Fale ou escreva aqui">${esc(plano.texto)}</textarea>`;
   c.append(corpo);
-  corpo.querySelectorAll<HTMLButtonElement>('.chips button').forEach((b) => (b.onclick = () => { b.classList.toggle('on'); vibrar(5); }));
+  let mudou = false;
+  corpo.querySelectorAll<HTMLButtonElement>('.chips button').forEach((b) => (b.onclick = () => { b.classList.toggle('on'); mudou = true; vibrar(5); }));
+  $(corpo, 'textarea').oninput = () => { mudou = true; };
   const rod = h('div', 'rodape', '<button class="bbtn press">Salvar semana</button>');
-  $(rod, 'button').onclick = async () => {
+  const guardar = async () => {
     const novo: SemanaPlano = { dias: {}, texto: $<HTMLTextAreaElement>(corpo, 'textarea').value.trim() };
     corpo.querySelectorAll<HTMLElement>('[data-d]').forEach((r) => {
       const on = [...r.querySelectorAll('.chips button.on')].map((x) => x.textContent!);
       if (on.length) novo.dias[r.dataset.d!] = on;
     });
-    // Texto falado: reconhece "plantão" junto do nome do dia na mesma frase.
-    const txt = novo.texto.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-    const nomes = ['domingo', 'segunda', 'terca', 'quarta', 'quinta', 'sexta', 'sabado'];
-    for (const frase of txt.split(/[.;\n]/)) {
-      if (!/plantao(?!\s*de\s*ontem)/.test(frase)) continue;
-      for (const d of dias) if (frase.includes(nomes[diaParaData(d).getDay()])) novo.dias[d] = [...new Set([...(novo.dias[d] || []), 'Plantão'])];
+    if (novo.texto !== plano.texto) { // só relê o texto quando ele muda, para não remarcar o que você desmarcou
+      for (const [d, ops] of Object.entries(diasDoTexto(novo.texto, dias))) novo.dias[d] = [...new Set([...(novo.dias[d] || []), ...ops])];
     }
+    plano.texto = novo.texto;
     await kvSet('semana:' + seg, novo);
+  };
+  $(c, '.voltar').onclick = async () => { if (mudou) { await guardar(); toast('Semana salva.'); } voltarAba(); };
+  $(rod, 'button').onclick = async () => {
+    await guardar();
     vibrar(10);
     toast('Pronto. Semana salva.');
-    setTimeout(telaTarefas, 700);
+    setTimeout(voltarAba, 700);
   };
   c.append(rod);
   tela(c);
@@ -940,7 +986,7 @@ async function telaSimulado() {
   const sim = await kvGet<{ data: string; hora: string } | null>('simulado', null);
   const sugestao = (() => { let d = somaDias(diaLocal(), 7); while (diaParaData(d).getDay() !== 6) d = somaDias(d, 1); return d; })();
   const c = h('div', 'pg');
-  c.append(voltar(telaTarefas));
+  c.append(voltar(voltarAba));
   const corpo = h('div');
   corpo.innerHTML = `<h2 class="lt" style="margin-top:16px">Simulado.</h2>
     <p class="sub">80 questões, 4h30, no peso da prova. Escolha um dia de folga, de manhã.</p>
@@ -958,9 +1004,10 @@ async function telaSimulado() {
   $(rod, 'button').onclick = async () => {
     const s = ler();
     if (!s.data) return toast('Escolha o dia.');
+    if (s.data < diaLocal()) return toast('Esse dia já passou. Escolha outro.');
     await kvSet('simulado', s);
     toast(`Simulado marcado: ${dataCurta(s.data)}, ${s.hora}.`);
-    setTimeout(telaTarefas, 900);
+    setTimeout(voltarAba, 900);
   };
   c.append(rod);
   tela(c);
@@ -1004,14 +1051,14 @@ async function telaRedacao() {
   const enviadas = (await db.redacoes.orderBy('id').reverse().toArray()).slice(0, 10);
   const sugestao = (() => { let d = diaLocal(); while (diaParaData(d).getDay() !== 0) d = somaDias(d, 1); return d; })();
   const c = h('div', 'pg');
-  c.append(voltar(telaTarefas));
+  c.append(voltar(voltarAba));
   const corpo = h('div');
   corpo.innerHTML = `<h2 class="lt" style="margin-top:16px">Redação.</h2>
     <p class="sub">15 linhas, 20 pontos. Uma por semana até a prova.</p>
     <div class="mc"><p class="cap">Tema desta semana</p><h3>${esc(tema)}</h3></div>
     <div class="grp"><label class="gi"><div class="gt"><b>Dia para escrever</b></div><input type="date" class="inp data" value="${red && red >= diaLocal() ? red : sugestao}" min="${diaLocal()}"></label></div>
     <div style="display:flex;gap:10px;margin-top:14px"><button class="ghost press foto">${ic('camera')}Enviar foto</button><button class="ghost press digitar">${ic('keyboard')}Digitar texto</button></div>
-    ${enviadas.length ? `<h3 class="st">Suas redações.</h3><div class="grp">${enviadas.map((r) => `<div class="gi"><span class="gic" style="background:#ffe4ec;color:#e11d48">${ic(r.foto ? 'photo' : 'file-text')}</span><div class="gt"><b>${dataCurta(r.dia)}</b><span>${r.nota != null ? `${r.nota} de 20` : 'guardada · a correção pela IA vem na próxima etapa'}</span></div></div>`).join('')}</div>` : ''}`;
+    ${enviadas.length ? `<h3 class="st">Suas redações.</h3><div class="grp">${enviadas.map((r, i) => `<button class="gi press ver-red" data-i="${i}"><span class="gic" style="background:#ffe4ec;color:#e11d48">${ic(r.foto ? 'photo' : 'file-text')}</span><div class="gt"><b>${dataCurta(r.dia)}</b><span>${r.nota != null ? `${r.nota} de 20` : 'guardada · a correção pela IA vem na próxima etapa'}</span></div>${ic('chevron-right', 'ch')}</button>`).join('')}</div>` : ''}`;
   c.append(corpo);
   const salvar = async (dados: { foto?: string; texto?: string }) => {
     await db.redacoes.add({ at: Date.now(), dia: diaLocal(), tema, ...dados });
@@ -1033,19 +1080,28 @@ async function telaRedacao() {
       try { await salvar({ foto: await comprimir(arq) }); } catch (e) { toast((e as Error).message); }
     }));
   };
-  $(corpo, '.digitar').onclick = () => {
+  corpo.querySelectorAll<HTMLElement>('.ver-red').forEach((b) => (b.onclick = () => {
+    const r = enviadas[Number(b.dataset.i)];
+    folha(`<div class="shh">Redação de ${dataCurta(r.dia)}</div><p class="nota-peq" style="text-align:center">Tema: ${esc(r.tema)}</p>
+      ${r.foto ? `<img src="${esc(r.foto)}" alt="Sua redação" style="width:100%;border-radius:14px">` : `<div class="texto-corpo selecionavel" style="white-space:pre-wrap">${esc(r.texto || '')}</div>`}
+      <button class="ghost press" style="margin-top:12px;background:#f2f2f7" data-fechar>Fechar</button>`);
+  }));
+  $(corpo, '.digitar').onclick = async () => {
+    const rascunho = await kvGet('rascunhoRedacao', '');
     const f = folha(`<div class="shh">Digite ou dite sua redação</div><p class="nota-peq" style="text-align:center">Tema: ${esc(tema)}</p>
-      <textarea class="caixa" rows="12" style="background:#f5f5f7" placeholder="Comece aqui"></textarea>
+      <textarea class="caixa" rows="12" style="background:#f5f5f7" placeholder="Comece aqui">${esc(rascunho)}</textarea>
       <button class="bbtn press" style="margin-top:12px">Guardar</button><button class="ghost press" style="margin-top:8px;background:#f2f2f7" data-fechar>Cancelar</button>`);
-    $(f.el, '.bbtn').onclick = async () => { const tx = $<HTMLTextAreaElement>(f.el, 'textarea').value.trim(); if (!tx) return; f.fechar(); await salvar({ texto: tx }); };
+    $<HTMLTextAreaElement>(f.el, 'textarea').oninput = (ev) => { kvSet('rascunhoRedacao', (ev.target as HTMLTextAreaElement).value); };
+    $(f.el, '.bbtn').onclick = async () => { const tx = $<HTMLTextAreaElement>(f.el, 'textarea').value.trim(); if (!tx) return toast('Escreva alguma coisa antes de guardar.'); f.fechar(); await salvar({ texto: tx }); await kvSet('rascunhoRedacao', ''); };
   };
   const rod = h('div', 'rodape', '<button class="bbtn press">Marcar redação</button>');
   $(rod, 'button').onclick = async () => {
     const d = $<HTMLInputElement>(corpo, '.data').value;
     if (!d) return toast('Escolha o dia.');
+    if (d < diaLocal()) return toast('Esse dia já passou. Escolha outro.');
     await kvSet('redacaoDia', d);
     toast(`Redação marcada: ${dataCurta(d)}.`);
-    setTimeout(telaTarefas, 900);
+    setTimeout(voltarAba, 900);
   };
   c.append(rod);
   tela(c);
@@ -1055,7 +1111,7 @@ async function telaErros() {
   const cartoes = (await db.cartoes.toArray()).filter((x) => !x.ultimoAcerto && QUESTAO.has(x.qid));
   cartoes.sort((a, b) => (b.ultimaMarca === 'certeza' ? 1 : 0) - (a.ultimaMarca === 'certeza' ? 1 : 0));
   const c = h('div', 'pg');
-  c.append(voltar(telaTarefas));
+  c.append(voltar(voltarAba));
   const corpo = h('div', '', `<h2 class="lt" style="margin-top:16px">Caderno de erros.</h2><p class="sub">Questões que você errou da última vez. As marcadas "Eu tinha certeza" vêm primeiro: são as mais importantes.</p>`);
   if (!cartoes.length) corpo.append(h('div', 'mc', '<p class="cap">Nada pendente</p><p class="t">Quando errar uma questão, ela aparece aqui com o porquê.</p>'));
   for (const m of MATERIAS) {
@@ -1113,7 +1169,7 @@ async function abrirBaralho(b: Baralho, todos = false) {
   const t = h('div', 'cards-tela');
   t.innerHTML = `<div style="display:flex;align-items:center;gap:12px"><span class="vt"></span><div style="flex:1"><b style="font-size:17px;letter-spacing:-.01em">${esc(b.nome)}</b><div class="prog" style="margin-top:6px"></div></div></div>
     <div class="cq"></div><div class="cq-btns"></div>`;
-  $(t, '.vt').replaceWith(voltar(telaTarefas));
+  $(t, '.vt').replaceWith(voltar(voltarAba));
   const cq = $(t, '.cq'), btns = $(t, '.cq-btns');
   const barra = () => ($(t, '.prog').innerHTML = fila.map((_, k) => `<i class="${i >= 0 && k < i ? 'on' : ''}" style="height:4px"></i>`).join(''));
   tela(t);
@@ -1133,7 +1189,7 @@ async function abrirBaralho(b: Baralho, todos = false) {
       cq.innerHTML = `<div class="mc2" style="text-align:center"><h3>Em dia.</h3><p class="s2">Nenhum cartão deste baralho para hoje. Eles voltam na hora de quase esquecer.</p></div>`;
       btns.innerHTML = '<button class="bbtn press">Treinar mesmo assim</button><button class="agora-nao">Voltar</button>';
       $(btns, '.bbtn').onclick = () => abrirBaralho(b, true);
-      $(btns, '.agora-nao').onclick = telaTarefas;
+      $(btns, '.agora-nao').onclick = voltarAba;
       return;
     }
     if (i >= fila.length) {
@@ -1143,7 +1199,7 @@ async function abrirBaralho(b: Baralho, todos = false) {
         <h3 class="st" style="font-size:19px">Este baralho.</h3><div class="grp" style="padding:16px"><div style="display:flex;height:8px;border-radius:4px;overflow:hidden;gap:2px">${r.firmes ? `<i style="flex:${r.firmes};background:#34c759"></i>` : ''}${r.aprendendo ? `<i style="flex:${r.aprendendo};background:#FF8A50"></i>` : ''}${r.novos ? `<i style="flex:${r.novos};background:#e5e5ea"></i>` : ''}</div>
         <div style="display:flex;justify-content:space-between;font-size:13px;color:#6e6e73;margin-top:8px"><span>Firmes ${r.firmes}</span><span>Aprendendo ${r.aprendendo}</span><span>Novos ${r.novos}</span></div><p class="nota-peq" style="margin-top:8px">Firme = acertou várias vezes, em dias diferentes.</p></div>`;
       btns.innerHTML = '<button class="bbtn press">Concluir</button>';
-      $(btns, 'button').onclick = telaTarefas;
+      $(btns, 'button').onclick = voltarAba;
       return;
     }
     const c = fila[i];
@@ -1203,7 +1259,7 @@ function telaTutor() {
       <button class="gi press cards"><span class="gic" style="background:#dcf6ee;color:#0d9488">${ic('cards')}</span><div class="gt"><b>Cartões</b><span>siglas e lei seca com "como lembrar"</span></div>${ic('chevron-right', 'ch')}</button>
     </div>`;
   $(c, '.erros').onclick = telaErros;
-  $(c, '.cards').onclick = telaTarefas;
+  $(c, '.cards').onclick = async () => { await telaTarefas(); [...app.querySelectorAll('h3.st')].find((x) => x.textContent!.startsWith('Cartões'))?.scrollIntoView({ block: 'start' }); };
   tela(c, 'tutor');
 }
 
@@ -1214,7 +1270,7 @@ async function telaAjustes() {
   const semAq = await kvGet('semAquecimento', false);
   const ultimoBackup = await kvGet<string | null>('ultimoBackup', null);
   const c = h('div', 'pg');
-  c.append(voltar(telaTarefas));
+  c.append(voltar(voltarAba));
   const corpo = h('div');
   corpo.innerHTML = `<h2 class="lt" style="margin-top:16px">Ajustes.</h2>
     <div class="grp" style="margin-top:24px">
@@ -1237,7 +1293,7 @@ async function telaAjustes() {
   corpo.querySelector<HTMLElement>('.n-agora')?.addEventListener('click', async () => { toast('Salvando…'); await salvarNaNuvem(true); toast(ultimoBackupNuvem() ? 'Salvo na nuvem.' : 'Sem internet agora. Tento de novo depois.'); telaAjustes(); });
   corpo.querySelector<HTMLElement>('.n-rest')?.addEventListener('click', async () => {
     if (!confirm('Trazer o backup da nuvem? Os dados deste aparelho serão substituídos pelos da nuvem.')) return;
-    try { await restaurarDaNuvem(); toast('Progresso restaurado.'); telaInicio(); } catch (e) { toast((e as Error).message); }
+    try { await restaurarDaNuvem(); proxima = null; toast('Progresso restaurado.'); telaInicio(); } catch (e) { toast((e as Error).message); }
   });
   corpo.querySelector<HTMLElement>('.n-desl')?.addEventListener('click', () => {
     if (!confirm('Desligar o backup automático neste aparelho? O que já está na nuvem continua lá.')) return;
@@ -1265,7 +1321,7 @@ async function telaAjustes() {
     const f = (e.target as HTMLInputElement).files?.[0];
     if (!f) return;
     if (!confirm('Restaurar este backup? Os dados atuais deste aparelho serão substituídos.')) return;
-    try { await importar(await f.text()); toast('Backup restaurado.'); telaInicio(); } catch (err) { toast(String((err as Error).message)); }
+    try { await importar(await f.text()); proxima = null; toast('Backup restaurado.'); telaInicio(); } catch (err) { toast(String((err as Error).message)); }
   };
   tela(c);
 }

@@ -61,7 +61,7 @@ export async function hoje(): Promise<Hoje> {
   await virarDia();
   const dia = diaLocal();
   const r = await diaDe(dia);
-  const acumulado = r.modo === 'normal' && !r.jogouPraFrente ? await kvGet<number>('acumulado', 0) : 0;
+  const acumulado = r.modo === 'normal' && !r.jogouPraFrente && dia < RETA_FINAL ? await kvGet<number>('acumulado', 0) : 0;
   const alvo = r.jogouPraFrente ? r.feitas : r.meta + acumulado;
   return {
     dia, meta: r.meta, feitas: r.feitas, acumulado, alvo, restante: Math.max(0, alvo - r.feitas),
@@ -156,15 +156,14 @@ const NIVEL_MIN = 1.5;
  * Sobe devagar quando acerta e desce mais quando erra.
  * Equilíbrio: 0,05 × acertos = 0,2 × erros  →  ~80% de acerto. Nunca desce de 1,5: quem ensina do zero é o socorro.
  */
-async function ajustarNivel(m: MateriaId, acertou: boolean, marca: Marca, rapido: boolean) {
+async function ajustarNivel(m: MateriaId, acertou: boolean, marca: Marca, rapido: boolean, antes?: Marca) {
   const n = await niveis();
-  let v = Math.max(NIVEL_MIN, n[m] ?? nivelPadrao);
-  if (acertou && marca !== 'chutei') v += rapido ? 0.07 : 0.04;
-  else if (acertou) v -= 0.05;
-  else v -= 0.2;
-  n[m] = Math.max(NIVEL_MIN, Math.min(3, v));
+  const v = Math.max(NIVEL_MIN, n[m] ?? nivelPadrao);
+  // Ao marcar depois, desfaz o passo dado antes e aplica o novo (chute não sobe o nível).
+  n[m] = Math.max(NIVEL_MIN, Math.min(3, v + passoNivel(acertou, marca, rapido) - (antes === undefined ? 0 : passoNivel(acertou, antes, rapido))));
   await kvSet('niveis', n);
 }
+const passoNivel = (acertou: boolean, marca: Marca, rapido: boolean) => (!acertou ? -0.2 : marca === 'chutei' ? -0.05 : rapido ? 0.07 : 0.04);
 
 // ───────────────────────── Registro de resposta ─────────────────────────
 
@@ -195,6 +194,8 @@ export async function marcarDepois(tentativaId: number, marca: Marca): Promise<v
   if (!t) return;
   await db.tentativas.update(tentativaId, { marca });
   await atualizarCartao(t.qid, t.acertou, marca, t.ms, true);
+  const q = QUESTAO.get(t.qid);
+  if (q && !ehDidatica(t.qid)) await ajustarNivel(q.materia, t.acertou, marca, t.ms < tempoEsperado(q) * 0.6, t.marca);
 }
 
 function tempoEsperado(q: Questao): number {
@@ -249,6 +250,8 @@ async function pesos(): Promise<Record<MateriaId, number>> {
     const fraqueza = Math.max(0.7, Math.min(1.5, 1 + (0.8 - acc)));
     out[m.id] = (m.naProva / 80) * fraqueza;
   }
+  const soma = Object.values(out).reduce((a, b) => a + b, 0); // somando 1, a divisão segue o peso da prova
+  for (const m of MATERIAS) out[m.id] /= soma;
   return out;
 }
 
@@ -320,7 +323,7 @@ export async function montarRonda(tipo: TipoRonda, n = 5, so?: MateriaId): Promi
 
   // 3) Nada vencido e nada novo? Revisão antecipada do que está mais perto de ser esquecido.
   if (escolhidas.length < n) {
-    const extra = cartoes.filter((c) => !usadas.has(c.qid) && !travadas.has(c.qid) && QUESTAO.has(c.qid))
+    const extra = cartoes.filter((c) => !usadas.has(c.qid) && !travadas.has(c.qid) && QUESTAO.has(c.qid) && (!so || descansou(c)))
       .map((c) => ({ c, r: scheduler.get_retrievability(c.card, agora, false) as number }))
       .sort((a, b) => a.r - b.r);
     for (const { c } of extra.slice(0, n - escolhidas.length)) escolhidas.push({ q: QUESTAO.get(c.qid)!, tipo: 'revisao' });

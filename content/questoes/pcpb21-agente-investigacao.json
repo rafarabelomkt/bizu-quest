@@ -218,9 +218,9 @@
       ],
       "correta": 4,
       "logica": {
-        "regra": "No MRPR (3ª ed.), aviso, memorando e ofício seguem um só padrão: o padrão ofício.",
+        "regra": "Tudo segue o padrão ofício. Na 3ª edição do Manual, memorando e aviso deixaram de existir como documentos separados: o nome é ofício para todos.",
         "raciocinio": "I: o Manual unificou a diagramação. II: texto que não só encaminha documentos tem introdução, desenvolvimento e conclusão. III: \"Atenciosamente\" vale para mesma hierarquia ou inferior; \"Respeitosamente\" para superior.",
-        "pegadinha": "Quem estudou a edição antiga do Manual pode achar que memorando tem formato próprio. Desde 2018 não tem: tudo é padrão ofício.",
+        "pegadinha": "O item I usa nomes da edição antiga (memorando e aviso), e a banca aceitou como certo. Se a sua prova disser que memorando e aviso ainda são documentos diferentes do ofício, está errado.",
         "base": "Manual de Redação da Presidência da República, 3ª ed. (2018): padrão ofício, partes do documento e fechos."
       },
       "dificuldade": 2
@@ -1160,7 +1160,7 @@
       "editalRef": "penal.8",
       "topico": "Rol dos crimes hediondos",
       "fonte": {
-        "tipo": "oficial",
+        "tipo": "adaptada",
         "banca": "Cebraspe",
         "orgao": "PC-PB",
         "ano": 2022,
@@ -1174,14 +1174,15 @@
         "Embora o ordenamento jurídico brasileiro tenha adotado o sistema legal de definição dos crimes hediondos, a Lei n.º 13.964/2019 inseriu na legislação pátria a chamada cláusula salvatória, em atenção à crítica doutrinária à redação original da Lei n.º 8.072/1990.",
         "Os crimes hediondos têm como elemento comum o emprego de violência ou grave ameaça à pessoa, o qual não está previsto, contudo, para os crimes equiparados aos hediondos.",
         "Consideram-se hediondos os crimes de genocídio, associação para o genocídio e incitação ao genocídio.",
-        "Os crimes tipificados no Código Penal Militar com equivalente na legislação penal comum (crimes militares impróprios) estão incluídos no rol de crimes hediondos."
+        "A posse e o porte ilegal de arma de fogo de uso permitido estão incluídos no rol de crimes hediondos."
       ],
       "correta": 3,
       "logica": {
         "regra": "São hediondos os crimes de genocídio dos arts. 1º, 2º e 3º da Lei 2.889/1956: genocídio, associação e incitação.",
         "raciocinio": "O Brasil usa o sistema legal: é hediondo o que a lei lista. O parágrafo único do art. 1º da Lei 8.072 inclui expressamente os arts. 1º (genocídio), 2º (associação) e 3º (incitação) da Lei 2.889.",
-        "pegadinha": "A letra B inventa uma \"cláusula salvatória\" que a Lei 13.964/2019 não criou. A A erra: o mandado do art. 5º, XLIII, depende de lei, por isso é de eficácia limitada.",
-        "base": "Lei 8.072/1990, art. 1º, parágrafo único, I; Lei 2.889/1956, arts. 1º a 3º; CF/88, art. 5º, XLIII."
+        "pegadinha": "A letra B inventa uma \"cláusula salvatória\" que a Lei 13.964/2019 não criou. A E troca a arma: hediondo é o de uso PROIBIDO, não o de uso permitido.",
+        "base": "Lei 8.072/1990, art. 1º, parágrafo único, I; Lei 2.889/1956, arts. 1º a 3º; CF/88, art. 5º, XLIII.",
+        "maisDetalhes": "Letra E trocada pelo app: a original falava dos crimes militares equivalentes, que eram o erro em 2022. Desde a Lei 14.688/2023, os crimes do Código Penal Militar idênticos aos do rol também são hediondos."
       },
       "dificuldade": 3
     },

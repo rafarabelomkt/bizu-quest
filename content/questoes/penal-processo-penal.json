@@ -38,10 +38,10 @@
       },
       "enunciado": "Segundo a jurisprudência consolidada do STF, a aplicação do princípio da insignificância, que afasta a tipicidade material da conduta, exige a presença simultânea de",
       "alternativas": [
-        "primariedade, bons antecedentes, bem de valor inferior a um salário mínimo e reparação do dano.",
+        "primariedade, bons antecedentes, bem de valor inferior a um salário mínimo, confissão espontânea e reparação integral do dano à vítima antes do recebimento da denúncia.",
         "valor ínfimo do bem, arrependimento do agente e perdão da vítima.",
         "mínima ofensividade da conduta, nenhuma periculosidade social da ação, reduzidíssimo grau de reprovabilidade do comportamento e inexpressividade da lesão jurídica provocada.",
-        "crime sem violência ou grave ameaça, pena máxima não superior a dois anos e réu primário.",
+        "crime sem violência ou grave ameaça, pena máxima não superior a dois anos, réu primário, inexpressividade da lesão provocada e perdão expresso da vítima.",
         "ausência de prejuízo à vítima, confissão espontânea e devolução do bem antes da denúncia."
       ],
       "correta": 2,
@@ -66,9 +66,9 @@
       "alternativas": [
         "na gravidade intrínseca do fato, avaliada pelo juiz no caso concreto.",
         "no elemento subjetivo: crimes são dolosos, e contravenções, culposas.",
-        "na espécie de ação penal: crimes são de ação pública, e contravenções, de ação privada.",
+        "na espécie de ação penal: os crimes são de ação penal pública, e as contravenções, de ação penal privada da vítima.",
         "na espécie de pena cominada: reclusão ou detenção para os crimes; prisão simples e/ou multa para as contravenções.",
-        "na pena máxima: até dois anos é contravenção; acima disso, crime."
+        "na pena máxima cominada: até dois anos de privação de liberdade, é contravenção; acima desse limite, é crime."
       ],
       "correta": 3,
       "logica": {
@@ -115,8 +115,8 @@
       },
       "enunciado": "Pedro cumpre pena por condenação transitada em julgado quando entra em vigor lei que deixa de considerar crime o fato por ele praticado. Nesse caso,",
       "alternativas": [
-        "nada se altera, pois a coisa julgada impede a aplicação da lei nova.",
-        "cessam a execução e todos os efeitos da condenação, inclusive o dever de indenizar a vítima.",
+        "nada se altera, pois a coisa julgada impede a aplicação da lei nova a quem já foi condenado, que só poderá obter graça ou indulto.",
+        "cessam a execução e todos os efeitos da condenação, inclusive o dever de indenizar a vítima, por se tratar de abolitio criminis, que extingue por completo o fato.",
         "cessam a execução e os efeitos penais da sentença condenatória, mas permanecem os efeitos civis, como a obrigação de reparar o dano.",
         "a lei nova só se aplica se previr expressamente sua retroatividade.",
         "Pedro deverá ajuizar revisão criminal, única via para afastar a condenação."
@@ -167,10 +167,10 @@
       },
       "enunciado": "Lucas, dez dias antes de completar 18 anos, esfaqueou a vítima, que morreu no hospital vinte dias depois, quando Lucas já era maior de idade. Considerando o tempo do crime, Lucas",
       "alternativas": [
-        "responderá segundo o Código Penal, pois o crime se consumou quando ele já tinha 18 anos.",
+        "responderá segundo o Código Penal, pois o crime se consumou quando ele já tinha 18 anos: considera-se praticado o crime no momento do resultado.",
         "responderá segundo o Código Penal, porque se adota a teoria da ubiquidade para o tempo do crime.",
         "terá a lei aplicável escolhida pelo juiz, conforme a solução mais favorável.",
-        "responderá segundo o ECA, porque se adota a teoria do resultado para o tempo do crime.",
+        "responderá segundo o ECA, porque se adota a teoria do resultado para o tempo do crime, que se produziu depois da maioridade, no hospital.",
         "responderá segundo o ECA, porque o Código Penal adota a teoria da atividade: considera-se praticado o crime no momento da ação."
       ],
       "correta": 4,
@@ -192,9 +192,9 @@
       },
       "enunciado": "Um agente postou, no Paraguai, uma encomenda com explosivo endereçada a uma pessoa residente em Palmas–TO, onde o artefato explodiu e matou o destinatário. Quanto ao lugar do crime, é correto afirmar que",
       "alternativas": [
-        "o crime considera-se praticado apenas no Paraguai, onde ocorreu a ação.",
+        "o crime considera-se praticado apenas no Paraguai, pois o Código Penal adota, quanto ao lugar, a teoria da atividade, valendo somente o lugar da ação.",
         "o crime considera-se praticado também no Brasil, pois o Código Penal adota a teoria da ubiquidade, valendo tanto o lugar da ação quanto o do resultado.",
-        "o crime considera-se praticado apenas no Brasil, pois o Código Penal adota a teoria do resultado.",
+        "o crime considera-se praticado apenas no Brasil, pois o Código Penal adota a teoria do resultado, sendo irrelevante, para esse fim, o lugar em que a encomenda foi postada.",
         "a lei brasileira só se aplica se o agente for brasileiro.",
         "a lei brasileira só se aplica se o agente ingressar no território nacional."
       ],
@@ -219,9 +219,9 @@
       "enunciado": "Durante estado de calamidade pública, foi editada lei temporária que tipificou certa conduta, com vigência até o fim da calamidade. Ana praticou a conduta durante a vigência da lei, mas só foi julgada após o término do período. Nessa situação, Ana",
       "alternativas": [
         "não poderá ser punida, pois a autorrevogação da lei equivale a abolitio criminis.",
-        "não poderá ser punida, porque a lei penal mais benéfica — a ausência de crime — retroage.",
+        "não poderá ser punida, porque a lei penal mais benéfica — a ausência de crime — retroage em favor do réu, mesmo quando se trata de lei temporária ou excepcional.",
         "poderá ser punida, porque a lei temporária aplica-se ao fato praticado durante sua vigência, mesmo após decorrido o período de sua duração.",
-        "só poderá ser punida se já houvesse sentença condenatória antes do fim da calamidade.",
+        "só poderá ser punida se já houvesse sentença condenatória transitada em julgado antes do fim da calamidade que justificou a lei.",
         "só poderá ser punida se nova lei prorrogar expressamente a vigência da lei temporária."
       ],
       "correta": 2,
@@ -322,9 +322,9 @@
       },
       "enunciado": "Após a Lei nº 14.994/2024 (pacote antifeminicídio), a conduta de matar mulher por razões da condição do sexo feminino",
       "alternativas": [
-        "continua sendo qualificadora do homicídio, com pena de reclusão de 12 a 30 anos.",
+        "continua sendo qualificadora do homicídio, prevista no art. 121 do Código Penal, com pena de reclusão de 12 a 30 anos, e é considerada crime hediondo.",
         "passou a constituir crime autônomo, com pena de reclusão de 12 a 30 anos, não mais considerado hediondo.",
-        "passou a ser qualificadora do homicídio com pena de reclusão de 20 a 40 anos.",
+        "passou a ser qualificadora do homicídio, prevista no art. 121 do Código Penal, com pena de reclusão de 20 a 40 anos, e deixou de ser crime hediondo.",
         "passou a constituir crime autônomo, previsto no art. 121-A do Código Penal, com pena de reclusão de 20 a 40 anos, e é considerado crime hediondo.",
         "passou a ser punida apenas na forma da Lei Maria da Penha, que prevê pena própria."
       ],
@@ -351,8 +351,8 @@
         "o fato é atípico, pois não houve intenção de matar.",
         "o juiz poderá deixar de aplicar a pena, se as consequências da infração atingiram o próprio agente de forma tão grave que a sanção se torne desnecessária.",
         "o pai responderá por homicídio doloso, na modalidade de dolo eventual.",
-        "a pena será obrigatoriamente reduzida de um terço, por se tratar de homicídio culposo.",
-        "o perdão judicial só é possível se houver pedido expresso dos demais familiares da vítima."
+        "a pena será obrigatoriamente reduzida de um terço, por se tratar de homicídio culposo praticado contra descendente, vedada, porém, a sua não aplicação.",
+        "o perdão judicial só é possível se houver pedido expresso dos demais familiares da vítima e se o pai comprovar que não tinha antecedentes nem registro de infrações com arma de fogo."
       ],
       "correta": 1,
       "logica": {
@@ -400,10 +400,10 @@
       },
       "enunciado": "Sem que ninguém percebesse, Caio pegou uma bicicleta alheia que estava encostada em um muro. Ao sair, foi surpreendido pelo dono e o empurrou violentamente ao chão para fugir com o bem, o que conseguiu. Caio praticou",
       "alternativas": [
-        "furto simples, em concurso com lesão corporal.",
+        "furto simples, em concurso com lesão corporal, pois a violência ocorreu apenas depois de já consumada a subtração.",
         "furto qualificado pelo emprego de violência.",
         "extorsão, pois constrangeu a vítima mediante violência.",
-        "roubo próprio, pois a violência foi o meio de subtrair o bem.",
+        "roubo próprio, pois a violência, ainda que posterior, foi o meio empregado para subtrair o bem do seu proprietário.",
         "roubo impróprio, pois empregou violência logo depois da subtração para assegurar a impunidade e a detenção da coisa."
       ],
       "correta": 4,
@@ -426,8 +426,8 @@
       },
       "enunciado": "Sob ameaça de morte, a vítima foi obrigada pelo agente a fazer, pelo próprio celular, uma transferência via Pix para a conta dele. O banco bloqueou o valor antes que o agente pudesse sacá-lo. O agente cometeu",
       "alternativas": [
-        "roubo consumado, pois houve grave ameaça.",
-        "extorsão tentada, pois não chegou a obter a vantagem econômica.",
+        "roubo consumado, pois houve grave ameaça e o agente chegou a ter a posse do valor, ainda que por pouco tempo, na conta de destino.",
+        "extorsão tentada, pois o crime só se consuma com a obtenção da vantagem econômica, impedida, no caso, pelo bloqueio feito pelo banco.",
         "estelionato, pois houve transferência bancária induzida.",
         "extorsão consumada, pois a colaboração da vítima era indispensável e o crime se consuma independentemente da obtenção da vantagem.",
         "constrangimento ilegal, pois não houve prejuízo patrimonial efetivo."
@@ -452,9 +452,9 @@
       },
       "enunciado": "Um golpista enviou mensagem por aplicativo, fingindo ser filho da vítima com número novo, e pediu dinheiro emprestado. Enganada, a vítima transferiu o valor à conta indicada. Essa conduta configura",
       "alternativas": [
-        "furto mediante fraude, pois houve uso de meio eletrônico.",
+        "furto mediante fraude eletrônica, punido com reclusão de 4 a 8 anos, e multa, pois o dinheiro saiu da conta da vítima por meio de aplicativo.",
         "extorsão, pois a vítima foi levada a entregar o dinheiro.",
-        "estelionato na forma simples, com pena de reclusão de 1 a 5 anos.",
+        "estelionato na forma simples, punido com reclusão de 1 a 5 anos, e multa, pois a própria vítima fez a transferência, sem invasão da sua conta.",
         "falsa identidade, pois o agente atribuiu a si identidade alheia.",
         "estelionato com fraude eletrônica, punido com reclusão de 4 a 8 anos, e multa, por usar informações obtidas com a vítima induzida a erro por mensagem."
       ],
@@ -478,11 +478,11 @@
       },
       "enunciado": "Marcos, de 30 anos, subtraiu, sem violência ou grave ameaça, dinheiro guardado pelo pai, de 70 anos, com quem morava. Nessa situação, Marcos",
       "alternativas": [
-        "é isento de pena, pois o crime foi praticado contra ascendente.",
+        "é isento de pena, pois o crime foi praticado contra ascendente com quem morava, sem violência ou grave ameaça.",
         "responde pelo furto, pois a imunidade entre parentes não se aplica quando a vítima tem 60 anos ou mais.",
         "responde pelo furto apenas se o pai oferecer representação.",
         "é isento de pena, pois não houve violência nem grave ameaça.",
-        "poderá receber perdão judicial, por se tratar de crime em família."
+        "poderá receber perdão judicial, por se tratar de crime em família, desde que devolva o dinheiro ao pai."
       ],
       "correta": 1,
       "logica": {
@@ -504,11 +504,11 @@
       },
       "enunciado": "Um homem de 20 anos manteve conjunção carnal com a namorada de 13 anos, com o consentimento dela, que já tivera relações sexuais anteriores. A conduta dele configura",
       "alternativas": [
-        "fato atípico, em razão do consentimento válido da vítima.",
+        "fato atípico, em razão do consentimento válido da vítima e do relacionamento amoroso existente entre os dois.",
         "estupro simples, pois houve conjunção carnal.",
         "estupro de vulnerável, sendo irrelevantes o consentimento da vítima e sua experiência sexual anterior.",
         "corrupção de menores, apenas.",
-        "importunação sexual, pois não houve violência ou grave ameaça."
+        "importunação sexual, pois não houve violência ou grave ameaça, e a vítima já tinha experiência sexual anterior."
       ],
       "correta": 2,
       "logica": {
@@ -634,8 +634,8 @@
       "alternativas": [
         "São afiançáveis, mas a fiança deve ser fixada no valor máximo legal.",
         "São insuscetíveis de anistia, graça, indulto e fiança, o que não impede a concessão de liberdade provisória sem fiança.",
-        "São imprescritíveis e insuscetíveis de liberdade provisória.",
-        "Neles a pena deve ser cumprida em regime integralmente fechado.",
+        "São imprescritíveis e insuscetíveis de anistia, graça, indulto e liberdade provisória, qualquer que seja a pena aplicada.",
+        "Neles a pena deve ser cumprida em regime integralmente fechado, vedada a progressão, ainda que o réu seja primário.",
         "A prisão temporária nesses crimes é de 5 dias, prorrogável por igual período."
       ],
       "correta": 1,
@@ -684,8 +684,8 @@
       },
       "enunciado": "Um agente público, de boa-fé, adotou interpretação de lei divergente da majoritária ao realizar uma diligência, prejudicando o investigado. Segundo a Lei nº 13.869/2019, essa conduta",
       "alternativas": [
-        "configura abuso de autoridade na modalidade culposa.",
-        "configura abuso de autoridade, que dispensa qualquer finalidade específica.",
+        "configura abuso de autoridade na modalidade culposa, pois o agente deixou de observar o entendimento majoritário dos tribunais superiores.",
+        "configura abuso de autoridade, que dispensa qualquer finalidade específica e se consuma com o simples prejuízo causado ao investigado.",
         "configura abuso de autoridade, de ação penal privada.",
         "configura abuso de autoridade apenas se o investigado sofrer dano material.",
         "não configura abuso de autoridade, pois a divergência na interpretação de lei não caracteriza o crime, que exige finalidade específica."
@@ -711,10 +711,10 @@
       "enunciado": "O chefe de uma delegacia soube que, na carceragem, policiais torturavam um preso para obter sua confissão e, embora tivesse o dever de evitar e apurar a conduta, nada fez. Segundo a Lei nº 9.455/1997, ele",
       "alternativas": [
         "responde por tortura, com pena de detenção de 1 a 4 anos, por ter se omitido quando tinha o dever de evitar ou apurar a conduta.",
-        "responde com a mesma pena dos torturadores, reclusão de 2 a 8 anos.",
+        "responde por tortura, com a mesma pena dos torturadores, reclusão de 2 a 8 anos, por ter se omitido quando tinha o dever de agir.",
         "responde apenas por prevaricação.",
         "não comete crime, pois não praticou nenhum ato de violência.",
-        "responde apenas administrativamente."
+        "responde apenas administrativamente, por infração disciplinar, pois a lei de tortura pune somente quem causa diretamente o sofrimento."
       ],
       "correta": 0,
       "logica": {
@@ -762,10 +762,10 @@
       },
       "enunciado": "A respeito da medida socioeducativa de internação, prevista no ECA, assinale a opção correta.",
       "alternativas": [
-        "A medida tem prazo determinado na sentença, reavaliado a cada ano.",
+        "A medida tem prazo determinado na sentença, deve ser reavaliada no máximo a cada ano, não pode exceder três anos, e a liberação é compulsória aos 18 anos.",
         "A medida não comporta prazo determinado, deve ser reavaliada no máximo a cada seis meses, não pode exceder três anos, e a liberação é compulsória aos 21 anos.",
         "O período máximo de internação é de cinco anos, com liberação compulsória aos 18 anos.",
-        "A medida pode ser aplicada a qualquer ato infracional, a critério do juiz.",
+        "A medida pode ser aplicada a qualquer ato infracional, a critério do juiz, inclusive aos praticados sem violência ou grave ameaça, desde que o adolescente não estude nem trabalhe.",
         "A desinternação pode ser determinada pela direção da entidade, independentemente de autorização judicial."
       ],
       "correta": 1,
@@ -789,8 +789,8 @@
       "enunciado": "Três pessoas se associaram de forma estável e estruturada, com divisão de tarefas, para praticar estelionatos reiteradamente. Diante dessa situação, é correto afirmar que a associação",
       "alternativas": [
         "pode configurar associação criminosa, prevista no Código Penal, mas não organização criminosa, que exige quatro ou mais pessoas.",
-        "configura organização criminosa, porque o estelionato tem pena máxima superior a quatro anos.",
-        "configura organização criminosa, pois tem estrutura ordenada e divisão de tarefas.",
+        "configura organização criminosa, porque o estelionato tem pena máxima superior a quatro anos, ainda que o grupo tenha apenas três integrantes, desde que haja estabilidade.",
+        "configura organização criminosa, pois tem estrutura ordenada e divisão de tarefas, sendo irrelevante o número de integrantes, conforme a lei de regência.",
         "não configura crime algum, pois a mera associação é ato preparatório.",
         "configura organização criminosa somente se tiver caráter transnacional."
       ],
@@ -840,10 +840,10 @@
       },
       "enunciado": "Em município que não é sede de comarca, verificou-se risco atual à integridade física de mulher em situação de violência doméstica. Havia delegado de polícia disponível no momento da denúncia. Conforme a Lei Maria da Penha,",
       "alternativas": [
-        "somente o juiz pode afastar o agressor do lar, devendo a vítima procurar a comarca vizinha.",
-        "o delegado pode afastar imediatamente o agressor do lar, comunicando o juiz em até 24 horas, que decidirá em igual prazo sobre a manutenção ou revogação da medida.",
+        "somente o juiz pode afastar o agressor do lar, devendo a vítima procurar a comarca vizinha ou aguardar a remessa do pedido, que deve ser feita pela polícia em 48 horas.",
+        "o delegado pode afastar imediatamente o agressor do lar, comunicando o juiz em até 24 horas, que decidirá em igual prazo sobre a manutenção da medida.",
         "o policial que atender a ocorrência deve afastar o agressor, mesmo havendo delegado disponível.",
-        "o delegado pode afastar o agressor, comunicando o MP em até 48 horas.",
+        "o delegado pode afastar imediatamente o agressor do lar, comunicando o Ministério Público em até 48 horas, sem necessidade de decisão judicial posterior.",
         "o delegado pode afastar o agressor e conceder liberdade provisória ao preso em qualquer caso."
       ],
       "correta": 1,
@@ -892,11 +892,11 @@
       },
       "enunciado": "Segundo a tese fixada pelo STF no Tema 506 da repercussão geral, a pessoa flagrada portando 20 g de maconha para consumo pessoal",
       "alternativas": [
-        "comete o crime do art. 28 da Lei de Drogas e pode ser condenada à prestação de serviços à comunidade.",
+        "comete o crime do art. 28 da Lei de Drogas e pode ser condenada à prestação de serviços à comunidade, vedada apenas a imposição de pena privativa de liberdade.",
         "deve ser presa em flagrante e encaminhada à audiência de custódia.",
         "comete tráfico privilegiado, com pena reduzida.",
-        "não comete infração penal; a conduta é ilícito extrapenal, com apreensão da droga e aplicação de advertência e medida educativa, presumindo-se usuário quem porta até 40 g ou seis plantas-fêmeas.",
-        "não comete ilícito algum, devendo a droga ser devolvida, pois há presunção absoluta de uso pessoal até 40 g."
+        "não comete infração penal; a conduta é ilícito extrapenal, com apreensão da droga, advertência e medida educativa, presumindo-se usuário quem porta até 40 g.",
+        "não comete ilícito algum, devendo a droga ser devolvida, pois há presunção absoluta de uso pessoal até 40 g, a qual impede qualquer abordagem ou providência da autoridade policial."
       ],
       "correta": 3,
       "logica": {
@@ -996,10 +996,10 @@
       },
       "enunciado": "Segundo o Estatuto da Juventude (Lei nº 12.852/2013),",
       "alternativas": [
-        "são consideradas jovens as pessoas entre 18 e 29 anos de idade.",
+        "são jovens as pessoas entre 18 e 29 anos; aos adolescentes entre 12 e 18 anos aplica-se somente o ECA, ainda que não haja conflito entre as normas.",
         "são consideradas jovens as pessoas entre 15 e 24 anos de idade.",
-        "aos adolescentes entre 15 e 18 anos aplica-se exclusivamente o ECA, nunca o Estatuto da Juventude.",
-        "são consideradas jovens as pessoas entre 15 e 29 anos; aos adolescentes entre 15 e 18 anos aplica-se o ECA e, excepcionalmente, o Estatuto da Juventude, quando não conflitar com as normas de proteção integral.",
+        "são jovens as pessoas entre 15 e 29 anos; aos adolescentes entre 15 e 18 anos, porém, aplica-se exclusivamente o ECA, nunca o Estatuto da Juventude.",
+        "são jovens as pessoas entre 15 e 29 anos; aos adolescentes entre 15 e 18 anos aplica-se o ECA e, excepcionalmente, o Estatuto da Juventude.",
         "o Estatuto da Juventude prevalece sobre o ECA em caso de conflito, por ser lei posterior."
       ],
       "correta": 3,
@@ -1022,11 +1022,11 @@
       },
       "enunciado": "Segundo a Constituição Federal, constituem crimes inafiançáveis e imprescritíveis",
       "alternativas": [
-        "a tortura e o tráfico ilícito de entorpecentes.",
+        "a prática da tortura, o tráfico ilícito de entorpecentes e drogas afins, o terrorismo e os definidos em lei como hediondos.",
         "o terrorismo e os crimes hediondos.",
         "a prática do racismo e a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático.",
         "o racismo e a tortura.",
-        "os crimes hediondos e a ação de grupos armados."
+        "os crimes hediondos e a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático."
       ],
       "correta": 2,
       "logica": {
@@ -1074,10 +1074,10 @@
       },
       "enunciado": "Um embaixador estrangeiro, acreditado no Brasil, praticou crime em território nacional. Considerando a aplicação da lei processual penal no espaço e em relação às pessoas, ele",
       "alternativas": [
-        "será processado normalmente pela justiça brasileira, pois o CPP adota a territorialidade absoluta.",
+        "será processado normalmente pela justiça brasileira, pois o CPP adota a territorialidade absoluta, sem ressalva quanto a tratados ou convenções internacionais.",
         "será processado originariamente pelo STF.",
-        "não se submete à jurisdição penal brasileira, por gozar de imunidade diplomática, ressalva que o próprio CPP admite ao resguardar tratados, convenções e regras de direito internacional.",
-        "poderá ser preso em flagrante e processado no Brasil se o crime for hediondo.",
+        "não se submete à jurisdição penal brasileira, por gozar de imunidade diplomática, já que o próprio CPP ressalva os tratados e as convenções.",
+        "poderá ser preso em flagrante e processado no Brasil se o crime for hediondo, pois a imunidade diplomática não alcança os crimes de maior gravidade.",
         "será processado no Brasil se o Estado de origem não o punir em até seis meses."
       ],
       "correta": 2,
@@ -1128,8 +1128,8 @@
       "alternativas": [
         "10 dias, contados a partir do dia em que se executar a prisão.",
         "15 dias, prorrogáveis por mais 15.",
-        "30 dias, prorrogáveis por mais 30.",
-        "30 dias, podendo ser duplicado pelo juiz.",
+        "30 dias, prorrogáveis por mais 30, contados a partir da prisão.",
+        "30 dias, podendo ser duplicado pelo juiz, a pedido do delegado.",
         "90 dias, contados da instauração."
       ],
       "correta": 0,
@@ -1153,10 +1153,10 @@
       "enunciado": "Considerando o art. 28 do CPP, com redação da Lei nº 13.964/2019, na interpretação conferida pelo STF no julgamento das ADIs 6298, 6299, 6300 e 6305, o arquivamento do inquérito policial",
       "alternativas": [
         "pode ser determinado pela autoridade policial quando o fato for atípico.",
-        "é decidido pelo juiz de ofício, independentemente de manifestação do MP.",
-        "é manifestado pelo MP, que submete sua manifestação ao juiz e comunica a vítima, o investigado e a autoridade policial; o juiz, verificando patente ilegalidade ou teratologia, pode submeter a matéria à revisão da instância ministerial.",
+        "é decidido pelo juiz de ofício, independentemente de manifestação do MP, que será apenas comunicado da decisão, assim como a vítima e o investigado.",
+        "é manifestado pelo MP, que submete a manifestação ao juiz e comunica a vítima, o investigado e a autoridade policial, podendo haver revisão ministerial.",
         "dispensa qualquer comunicação à vítima.",
-        "impede definitivamente a reabertura das investigações, mesmo diante de novas provas."
+        "impede definitivamente a reabertura das investigações, mesmo diante de novas provas, salvo se a vítima, comunicada da decisão, requerer a revisão em até trinta dias."
       ],
       "correta": 2,
       "logica": {
@@ -1178,11 +1178,11 @@
       },
       "enunciado": "Um inquérito policial foi arquivado por falta de base para a denúncia. Meses depois, a polícia tomou conhecimento de novas provas sobre o fato. Nessa situação,",
       "alternativas": [
-        "nada pode ser feito, pois o arquivamento faz coisa julgada material.",
+        "nada pode ser feito, pois o arquivamento por falta de base para a denúncia faz coisa julgada material e impede nova investigação.",
         "a autoridade policial poderá proceder a novas pesquisas, e a ação penal poderá ser iniciada com base nas novas provas.",
         "a reabertura depende de autorização do tribunal de justiça.",
         "só a vítima pode pedir a reabertura, mediante queixa-crime.",
-        "a reabertura só é possível dentro de seis meses do arquivamento."
+        "a reabertura só é possível dentro de seis meses do arquivamento, prazo após o qual se extingue a punibilidade do investigado."
       ],
       "correta": 1,
       "logica": {
@@ -1255,11 +1255,11 @@
       },
       "enunciado": "Em relação ao valor probatório dos elementos colhidos no inquérito policial, o CPP estabelece que o juiz",
       "alternativas": [
-        "pode condenar com base exclusivamente nos depoimentos colhidos no inquérito, se forem coerentes.",
+        "pode condenar com base exclusivamente nos depoimentos colhidos no inquérito, se forem coerentes entre si e se o réu tiver confessado o crime perante o delegado.",
         "não pode considerar nenhum elemento do inquérito na sentença.",
-        "deve dar aos elementos do inquérito o mesmo valor das provas produzidas em juízo.",
+        "deve dar aos elementos do inquérito o mesmo valor das provas produzidas em juízo, ressalvadas apenas as provas cautelares, não repetíveis e antecipadas.",
         "só pode usar o inquérito para absolver.",
-        "não pode fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas."
+        "não pode fundamentar a decisão exclusivamente nos elementos da investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas."
       ],
       "correta": 4,
       "logica": {
@@ -1281,10 +1281,10 @@
       },
       "enunciado": "Em crime que deixou vestígios, o réu confessou a autoria e a materialidade. Segundo o CPP,",
       "alternativas": [
-        "a confissão dispensa o exame de corpo de delito.",
+        "a confissão dispensa o exame de corpo de delito, desde que tenha sido feita em juízo, na presença de defensor, e seja coerente com a versão da vítima.",
         "o exame de corpo de delito é indispensável, não podendo supri-lo a confissão; desaparecidos os vestígios, a prova testemunhal poderá suprir-lhe a falta.",
         "o exame é facultativo, a critério da autoridade policial.",
-        "desaparecidos os vestígios, o réu deve ser absolvido, ainda que haja testemunhas.",
+        "desaparecidos os vestígios, o réu deve ser absolvido, ainda que haja testemunhas que presenciaram o fato, pois a prova pericial é a única admitida nesse tipo de crime.",
         "o exame só é obrigatório nos crimes contra a vida."
       ],
       "correta": 1,
@@ -1307,10 +1307,10 @@
       },
       "enunciado": "Segundo o CPP, o exame de corpo de delito e as outras perícias serão realizados por",
       "alternativas": [
-        "dois peritos oficiais, obrigatoriamente.",
-        "perito oficial portador de diploma de curso superior; na falta de perito oficial, por duas pessoas idôneas, portadoras de diploma de curso superior, preferencialmente na área específica.",
+        "dois peritos oficiais com diploma de curso superior; na falta deles, por duas pessoas idôneas nomeadas pelo delegado, dispensado o diploma na área.",
+        "perito oficial com diploma de curso superior; na falta dele, por duas pessoas idôneas com diploma de curso superior, preferencialmente na área específica.",
         "qualquer pessoa idônea nomeada pelo delegado, dispensado diploma.",
-        "um perito oficial ou, na sua falta, uma pessoa idônea com diploma de nível médio.",
+        "perito oficial com diploma de curso superior; na falta dele, por uma pessoa idônea com diploma de nível médio, preferencialmente na área específica.",
         "médico legista, exclusivamente."
       ],
       "correta": 1,
@@ -1334,10 +1334,10 @@
       "enunciado": "Ao chegar a local de crime já isolado, um investigador recolheu um estojo de munição antes da liberação pelo perito responsável, alegando querer preservá-lo da chuva. De acordo com as regras da cadeia de custódia no CPP, a conduta",
       "alternativas": [
         "é lícita, pois qualquer agente público pode coletar vestígios.",
-        "é lícita, desde que o investigador registre a coleta em seu relatório.",
-        "é obrigatória, pois a coleta deve ser feita pelo primeiro policial que chegar ao local.",
+        "é lícita, desde que o investigador registre a coleta em seu relatório, com data, hora e o motivo que o levou a remover o vestígio.",
+        "é obrigatória, pois a coleta deve ser feita pelo primeiro policial que chegar ao local, a quem cabe evitar o perecimento da prova.",
         "é proibida apenas se o vestígio for material biológico.",
-        "é proibida, sendo vedada a entrada em locais isolados e a remoção de vestígios antes da liberação pelo perito, sob pena de configurar fraude processual."
+        "é proibida, pois a remoção de vestígios de local isolado antes da liberação pelo perito pode configurar fraude processual."
       ],
       "correta": 4,
       "logica": {
@@ -1360,10 +1360,10 @@
       "enunciado": "Entre as etapas do rastreamento de vestígios previstas no CPP, a fixação corresponde à",
       "alternativas": [
         "ato de distinguir um elemento como de potencial interesse para a produção da prova pericial.",
-        "ato de evitar que se altere o estado das coisas, isolando e preservando o ambiente.",
+        "ato de evitar que se altere o estado das coisas, isolando e preservando o ambiente e os vestígios relacionados ao local de crime até a chegada do perito.",
         "ato de recolher o vestígio que será submetido à análise pericial.",
-        "descrição detalhada do vestígio conforme se encontra no local de crime ou no corpo de delito, e sua posição, podendo ser ilustrada por fotografias, filmagens ou croqui.",
-        "embalagem individualizada de cada vestígio, de acordo com suas características."
+        "descrição detalhada do vestígio conforme se encontra no local, e de sua posição, podendo ser ilustrada por fotografias, filmagens ou croqui.",
+        "embalagem individualizada de cada vestígio, de acordo com suas características físicas, químicas e biológicas, com anotação da data e do nome de quem a fez."
       ],
       "correta": 3,
       "logica": {
@@ -1411,11 +1411,11 @@
       },
       "enunciado": "A mãe do acusado foi arrolada como testemunha. Conforme o CPP, ela",
       "alternativas": [
-        "pode recusar-se a depor, salvo quando não for possível, por outro modo, obter ou integrar a prova do fato; se depuser, não prestará compromisso.",
-        "é obrigada a depor e presta compromisso de dizer a verdade.",
+        "pode recusar-se a depor, salvo quando não for possível obter a prova do fato por outro modo; se depuser, não prestará compromisso.",
+        "é obrigada a depor e presta compromisso de dizer a verdade, sob pena de responder por falso testemunho, como qualquer testemunha.",
         "está proibida de depor, em razão do parentesco.",
         "só pode depor se o acusado autorizar.",
-        "pode recusar-se a depor em qualquer hipótese, sem exceção."
+        "pode recusar-se a depor em qualquer hipótese, ainda que não exista outro meio de provar o fato; se depuser, prestará compromisso."
       ],
       "correta": 0,
       "logica": {
@@ -1437,11 +1437,11 @@
       },
       "enunciado": "Em delegacia, a vítima de um roubo reconheceu o suspeito apenas por uma fotografia enviada por aplicativo de mensagem, sem prévia descrição e sem que lhe fossem apresentadas outras pessoas semelhantes. Segundo o CPP e a jurisprudência atual do STJ e do STF, esse reconhecimento",
       "alternativas": [
-        "é válido, pois as formalidades do art. 226 são meras recomendações.",
+        "é válido, pois as formalidades do art. 226 são meras recomendações, cuja falta não impede que o ato fundamente, isoladamente, a condenação.",
         "é válido, desde que confirmado depois em juízo pela mesma vítima.",
-        "é inválido, pois o reconhecimento fotográfico é proibido em qualquer hipótese.",
+        "é inválido, pois o reconhecimento fotográfico é proibido em qualquer hipótese, ainda que observadas todas as formalidades previstas no art. 226 do CPP.",
         "é válido apenas se o suspeito tiver antecedentes criminais.",
-        "não observa o procedimento do art. 226, que é de cumprimento obrigatório; por isso, é inválido e não pode, isoladamente, fundamentar a condenação, ainda que confirmado em juízo."
+        "é inválido, pois o procedimento do art. 226 é obrigatório, e não pode, isoladamente, fundamentar a condenação, ainda que confirmado em juízo."
       ],
       "correta": 4,
       "logica": {
@@ -1489,9 +1489,9 @@
       },
       "enunciado": "Segundo o CPP, a busca pessoal independe de mandado",
       "alternativas": [
-        "em qualquer situação, a critério do policial, bastando atitude suspeita ou nervosismo do abordado.",
-        "somente quando autorizada verbalmente pelo delegado.",
-        "no caso de prisão, quando houver fundada suspeita de que a pessoa esteja na posse de arma proibida ou de objetos ou papéis que constituam corpo de delito, ou quando a medida for determinada no curso de busca domiciliar.",
+        "em qualquer situação, a critério do policial, bastando atitude suspeita ou nervosismo do abordado ou o fato de ele estar em local conhecido pela prática de crimes.",
+        "somente quando autorizada verbalmente pelo delegado, no caso de prisão, ou por escrito, quando houver fundada suspeita de posse de arma.",
+        "no caso de prisão, quando houver fundada suspeita de posse de arma proibida ou de corpo de delito, ou no curso de busca domiciliar.",
         "apenas em mulheres, desde que realizada por policial feminina.",
         "apenas durante o dia."
       ],
@@ -1541,11 +1541,11 @@
       },
       "enunciado": "Uma vítima de extorsão mediante sequestro está há cinco dias em cativeiro quando a polícia localiza o local. Quanto à prisão dos sequestradores que vigiam a vítima, é correto afirmar que",
       "alternativas": [
-        "não há flagrante, pois o crime começou há mais de 24 horas.",
+        "não há flagrante, pois o crime se consumou com a captura da vítima, há mais de 24 horas, prazo máximo do flagrante.",
         "a prisão depende de mandado judicial, pois o prazo do flagrante já passou.",
         "há flagrante, pois nas infrações permanentes entende-se o agente em flagrante enquanto não cessar a permanência.",
         "só cabe prisão temporária.",
-        "há flagrante presumido, pois a vítima estava com os objetos do crime."
+        "há flagrante presumido, pois a vítima estava com os objetos do crime e em poder dos autores, logo depois da consumação da infração."
       ],
       "correta": 2,
       "logica": {
@@ -1567,11 +1567,11 @@
       },
       "enunciado": "Recebido o auto de prisão em flagrante, o juiz deverá promover audiência de custódia em até 24 horas após a prisão e, fundamentadamente,",
       "alternativas": [
-        "manter a prisão em flagrante até a sentença.",
+        "relaxar a prisão ilegal ou manter a prisão em flagrante até a sentença, se presentes os requisitos legais, vedada a concessão de fiança.",
         "decretar a prisão temporária, em qualquer caso.",
         "devolver os autos à autoridade policial para que ela decida sobre a liberdade do preso.",
-        "converter a prisão em preventiva de ofício, mesmo sem requerimento.",
-        "relaxar a prisão ilegal; ou converter a prisão em flagrante em preventiva, quando presentes os requisitos do art. 312 e inadequadas ou insuficientes as cautelares diversas; ou conceder liberdade provisória, com ou sem fiança."
+        "converter a prisão em preventiva de ofício, mesmo sem requerimento do Ministério Público, quando a gravidade do crime assim o recomendar.",
+        "relaxar a prisão ilegal, convertê-la em preventiva, se presentes os requisitos legais, ou conceder liberdade provisória, com ou sem fiança."
       ],
       "correta": 4,
       "logica": {
@@ -1593,11 +1593,11 @@
       },
       "enunciado": "Após as alterações da Lei nº 13.964/2019 (Pacote Anticrime), a prisão preventiva",
       "alternativas": [
-        "pode ser decretada de ofício pelo juiz durante a ação penal.",
+        "pode ser decretada de ofício pelo juiz durante a ação penal, exigindo-se requerimento do MP ou representação do delegado somente na fase de investigação.",
         "pode ser decretada de ofício pelo juiz apenas durante o inquérito.",
         "só pode ser decretada na fase de investigação.",
-        "pode ser decretada pelo juiz em qualquer fase da investigação ou do processo, mediante requerimento do MP, do querelante ou do assistente, ou por representação da autoridade policial, vedada a decretação de ofício.",
-        "pode ser decretada diretamente pelo delegado em casos de urgência."
+        "pode ser decretada na investigação ou no processo, a requerimento do MP, do querelante ou do assistente ou por representação do delegado, vedada a decretação de ofício.",
+        "pode ser decretada diretamente pelo delegado em casos de urgência, na investigação, devendo o juiz ser comunicado em 24 horas para confirmar ou revogar a medida."
       ],
       "correta": 3,
       "logica": {
@@ -1722,11 +1722,11 @@
       },
       "enunciado": "Acerca da relação entre a prisão preventiva e as medidas cautelares diversas da prisão, assinale a opção correta.",
       "alternativas": [
-        "A preventiva pode ser decretada com base apenas na gravidade abstrata do crime.",
-        "A preventiva somente será determinada quando não for cabível a sua substituição por outra medida cautelar, o que deve ser justificado de forma fundamentada e individualizada.",
+        "A preventiva pode ser decretada com base apenas na gravidade abstrata do crime, dispensada a indicação de fatos novos ou contemporâneos que justifiquem a medida.",
+        "A preventiva só será determinada quando não for cabível a sua substituição por outra medida cautelar, o que deve ser justificado de forma individualizada.",
         "As cautelares diversas só podem ser aplicadas após a denúncia.",
         "A necessidade da preventiva deve ser revista a cada 180 dias.",
-        "O descumprimento de cautelar diversa nunca autoriza a preventiva."
+        "O descumprimento de cautelar diversa nunca autoriza a preventiva, pois ela só pode ser decretada quando nenhuma outra medida tiver sido aplicada ao investigado."
       ],
       "correta": 1,
       "logica": {
@@ -1747,10 +1747,10 @@
       },
       "enunciado": "A respeito dos prazos da prisão temporária, assinale a opção correta.",
       "alternativas": [
-        "Nos crimes comuns, o prazo é de 10 dias, prorrogável por igual período.",
-        "Nos crimes hediondos, o prazo é de 5 dias, prorrogável por mais 5.",
+        "Nos crimes comuns do rol legal, o prazo é de 10 dias, prorrogável uma vez por igual período; nos hediondos e equiparados, é de 30 dias, vedada a prorrogação.",
+        "Nos crimes hediondos e equiparados, o prazo é de 5 dias, prorrogável uma vez por igual período; nos comuns do rol legal, a prisão temporária não admite prorrogação.",
         "Decorrido o prazo, o preso só pode ser solto após alvará expedido pelo juiz.",
-        "Nos crimes comuns do rol legal, o prazo é de 5 dias, prorrogável uma vez por igual período em caso de extrema e comprovada necessidade; nos hediondos e equiparados, 30 dias, prorrogáveis por igual período; o dia do cumprimento do mandado conta no prazo.",
+        "Nos crimes comuns do rol legal, o prazo é de 5 dias, prorrogável uma vez por igual período; nos hediondos e equiparados, é de 30 dias, prorrogável por igual período.",
         "O dia do cumprimento do mandado não é computado no prazo da prisão."
       ],
       "correta": 3,
@@ -1773,9 +1773,9 @@
       },
       "enunciado": "Acerca da prisão temporária (Lei nº 7.960/1989), assinale a opção correta.",
       "alternativas": [
-        "É cabível somente na fase de investigação, decretada pelo juiz mediante representação da autoridade policial ou requerimento do MP, em decisão fundamentada proferida em até 24 horas.",
-        "Cabe para qualquer crime doloso, desde que o investigado não tenha residência fixa.",
-        "Pode ser decretada de ofício pelo juiz, durante o inquérito ou a ação penal.",
+        "É cabível somente na investigação, decretada pelo juiz mediante representação do delegado ou requerimento do MP, em decisão fundamentada.",
+        "Cabe para qualquer crime doloso, desde que o investigado não tenha residência fixa nem forneça elementos para esclarecer a sua identidade.",
+        "Pode ser decretada de ofício pelo juiz, durante o inquérito ou a ação penal, mediante decisão fundamentada proferida em até 24 horas.",
         "Pode ser decretada pelo delegado de polícia, com comunicação imediata ao juiz.",
         "Pode ser decretada durante a ação penal, para garantir a ordem pública."
       ],
@@ -1801,8 +1801,8 @@
       "alternativas": [
         "as contravenções penais e os crimes a que a lei comine pena máxima não superior a 2 anos, cumulada ou não com multa.",
         "apenas as contravenções penais.",
-        "os crimes com pena mínima não superior a 1 ano.",
-        "os crimes com pena máxima não superior a 4 anos.",
+        "as contravenções penais e os crimes a que a lei comine pena mínima não superior a 1 ano, cumulada ou não com multa.",
+        "as contravenções penais e os crimes a que a lei comine pena máxima não superior a 4 anos, excluída a multa.",
         "os crimes culposos, independentemente da pena."
       ],
       "correta": 0,
@@ -1825,8 +1825,8 @@
       },
       "enunciado": "Acerca da transação penal prevista na Lei nº 9.099/1995, assinale a opção correta.",
       "alternativas": [
-        "A sanção aplicada gera reincidência e consta da certidão de antecedentes criminais.",
-        "Implica a aplicação imediata de pena privativa de liberdade em regime aberto.",
+        "A sanção aplicada gera reincidência e consta da certidão de antecedentes criminais, impedindo nova transação penal pelo prazo de 5 anos.",
+        "Implica a aplicação imediata de pena privativa de liberdade em regime aberto, sendo registrada apenas para impedir o mesmo benefício no prazo de 5 anos.",
         "Pode ser proposta a quem já foi condenado definitivamente à pena privativa de liberdade por crime.",
         "Consiste na suspensão do processo por 2 a 4 anos.",
         "A sanção aplicada não importa reincidência, sendo registrada apenas para impedir novamente o mesmo benefício no prazo de 5 anos."
@@ -1851,11 +1851,11 @@
       },
       "enunciado": "A suspensão condicional do processo, prevista no art. 89 da Lei nº 9.099/1995,",
       "alternativas": [
-        "aplica-se apenas às infrações de menor potencial ofensivo.",
-        "cabe nos crimes com pena mínima cominada igual ou inferior a 1 ano, desde que o acusado não esteja sendo processado nem tenha sido condenado por outro crime; expirado o prazo sem revogação, extingue-se a punibilidade.",
+        "aplica-se apenas às infrações de menor potencial ofensivo, assim entendidas aquelas com pena máxima não superior a 2 anos, ainda que o acusado seja reincidente.",
+        "cabe nos crimes com pena mínima igual ou inferior a 1 ano, se o acusado não estiver sendo processado nem tiver sido condenado por outro crime.",
         "suspende o processo por 1 a 2 anos.",
         "é proposta pela autoridade policial no termo circunstanciado.",
-        "aplica-se aos crimes praticados com violência doméstica e familiar contra a mulher."
+        "aplica-se aos crimes praticados com violência doméstica e familiar contra a mulher, desde que o agressor aceite participar de programa de reeducação."
       ],
       "correta": 1,
       "logica": {
@@ -1877,9 +1877,9 @@
       },
       "enunciado": "De acordo com a Lei nº 12.830/2013, o indiciamento",
       "alternativas": [
-        "é ato privativo do delegado de polícia e dar-se-á por ato fundamentado, mediante análise técnico-jurídica do fato, que deverá indicar a autoria, a materialidade e suas circunstâncias.",
-        "pode ser determinado pelo juiz, quando entender presentes indícios de autoria.",
-        "pode ser requisitado pelo MP, ficando o delegado obrigado a cumpri-lo.",
+        "é ato privativo do delegado de polícia, por ato fundamentado, mediante análise técnico-jurídica do fato, com indicação da autoria e da materialidade.",
+        "pode ser determinado pelo juiz, em decisão fundamentada, quando ele entender presentes indícios suficientes de autoria e prova da materialidade.",
+        "pode ser requisitado pelo MP, ficando o delegado obrigado a cumpri-lo e a indicar no relatório a autoria e a materialidade do fato apurado.",
         "dispensa fundamentação, por se tratar de ato discricionário.",
         "é ato privativo do MP, praticado no oferecimento da denúncia."
       ],

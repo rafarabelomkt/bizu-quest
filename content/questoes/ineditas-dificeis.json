@@ -10,7 +10,7 @@
    "fonte": {
     "tipo": "inedita"
    },
-   "enunciado": "Policiais civis, com mandado de busca e apreensão, chegam à residência do investigado às 20h30. O morador não autoriza a entrada, e não há sinal de flagrante, desastre ou pedido de socorro. À luz da CF/1988, a equipe",
+   "enunciado": "Policiais civis, com mandado de busca e apreensão, chegam à residência do investigado às 23h. O morador não autoriza a entrada, e não há sinal de flagrante, desastre ou pedido de socorro. À luz da CF/1988, a equipe",
    "alternativas": [
     "pode ingressar, pois a ordem judicial afasta a inviolabilidade em qualquer horário.",
     "deve aguardar o dia para cumprir a ordem, pois o mandado não supre a exigência de cumprimento diurno.",
@@ -135,7 +135,7 @@
    "fonte": {
     "tipo": "inedita"
    },
-   "enunciado": "Uma policial civil em atividade foi aprovada para cargo público de professora. Quanto à acumulação remunerada, é correto afirmar que ela depende de",
+   "enunciado": "Uma policial civil em atividade foi aprovada para cargo público de professora. Considerando a redação atual da CF/1988 quanto à acumulação remunerada, é correto afirmar que ela depende de",
    "alternativas": [
     "autorização do delegado-geral, dispensada a compatibilidade de horários.",
     "compatibilidade de horários e de o cargo policial ser considerado técnico ou científico.",
@@ -143,12 +143,12 @@
     "renúncia ao subsídio de um dos cargos, vedada qualquer outra hipótese.",
     "mudança de regime para celetista em um dos vínculos."
    ],
-   "correta": 1,
+   "correta": 2,
    "logica": {
-    "regra": "Pode acumular um cargo de professor com outro técnico ou científico, se os horários combinarem.",
-    "raciocinio": "São três portas: professor + professor, professor + técnico/científico, saúde + saúde. Fora delas, não entra. E o horário tem que caber.",
-    "pegadinha": "Só o horário não basta: a natureza do outro cargo também precisa se encaixar na exceção.",
-    "base": "CF/1988, art. 37, XVI, 'b'."
+    "regra": "Desde a EC 138/2025, um cargo de professor pode ser acumulado com outro de QUALQUER natureza, havendo compatibilidade de horários.",
+    "raciocinio": "Antes, o outro cargo precisava ser técnico ou científico, e isso gerava briga sobre o cargo policial. A emenda acabou com a discussão: basta o horário caber.",
+    "pegadinha": "Material antigo ainda traz “técnico ou científico”. Essa exigência caiu em dezembro de 2025. A compatibilidade de horários continua.",
+    "base": "CF/1988, art. 37, XVI, 'b', com a redação da EC 138/2025."
    },
    "dificuldade": 3
   },
@@ -337,11 +337,11 @@
    },
    "enunciado": "Uma mãe, sem advogado, quer denunciar a morte do filho por agentes do Estado ao sistema interamericano. O processo interno está parado há doze anos sem justificativa. Nessa situação, ela",
    "alternativas": [
-    "pode peticionar diretamente à Corte Interamericana, dada a gravidade do caso.",
+    "pode peticionar diretamente à Corte Interamericana, dada a gravidade do caso e a demora injustificada do processo interno.",
     "não pode peticionar, pois a denúncia cabe somente aos Estados-partes.",
     "pode peticionar à Comissão Interamericana, pois a demora injustificada afasta o esgotamento dos recursos internos.",
     "não pode peticionar enquanto não houver trânsito em julgado no Brasil.",
-    "pode peticionar à Comissão apenas se representada por advogado ou ONG."
+    "pode peticionar à Comissão apenas se representada por advogado ou ONG de direitos humanos reconhecida no país."
    ],
    "correta": 2,
    "logica": {
@@ -838,10 +838,10 @@
    "enunciado": "Com base na Lei n.º 14.735/2023, assinale a opção correta acerca dos cargos das polícias civis.",
    "alternativas": [
     "O oficial investigador preside o inquérito nos crimes de menor potencial ofensivo.",
-    "O perito oficial criminal integra necessariamente o quadro da polícia civil em todos os estados.",
+    "O perito oficial criminal integra necessariamente o quadro da polícia civil em todos os estados, sob coordenação do delegado e com autonomia técnica, científica e funcional.",
     "O oficial investigador atua sob determinação ou coordenação do delegado, com atuação técnica e científica nos limites de suas atribuições.",
     "O ingresso no cargo de oficial investigador exige bacharelado em direito.",
-    "O oficial investigador atua sob requisição do delegado, com autonomia funcional plena."
+    "O oficial investigador atua sob requisição do delegado, com autonomia técnica, científica e funcional, tal como o perito oficial criminal."
    ],
    "correta": 2,
    "logica": {
@@ -1443,11 +1443,11 @@
    },
    "enunciado": "Compare: (I) 'Os agentes, que participaram da operação, foram elogiados.' (II) 'Os agentes que participaram da operação foram elogiados.' É correto afirmar que",
    "alternativas": [
-    "em I só parte dos agentes foi elogiada; em II, todos.",
+    "em I só parte dos agentes de que se fala participou e foi elogiada; em II, todos participaram.",
     "I e II têm o mesmo sentido, pois as vírgulas são facultativas.",
     "em I todos os agentes de que se fala participaram e foram elogiados; em II, só os que participaram.",
     "I está incorreta, pois separa o sujeito do verbo por vírgula.",
-    "em II falta vírgula depois de 'operação', o que a torna incorreta."
+    "em II falta vírgula depois de 'operação', para separar a oração adjetiva do verbo da principal."
    ],
    "correta": 2,
    "logica": {

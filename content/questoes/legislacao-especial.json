@@ -38,7 +38,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Direção das polícias civis",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Nos termos da Lei n.º 14.735/2023, as polícias civis são dirigidas por",
       "alternativas": [
         "delegado de polícia de qualquer classe, ativo ou aposentado, nomeado pelo governador.",
@@ -61,7 +63,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Natureza das polícias civis",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "De acordo com o art. 1º da Lei n.º 14.735/2023, as polícias civis são instituições",
       "alternativas": [
         "permanentes, com funções exclusivas e típicas de Estado, essenciais à justiça criminal e imprescindíveis à segurança pública e à garantia dos direitos fundamentais no âmbito da investigação criminal.",
@@ -84,7 +88,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Lei orgânica estadual e competência",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Considerando o que dispõe a Lei n.º 14.735/2023 acerca da lei orgânica da polícia civil de cada Estado, assinale a opção correta.",
       "alternativas": [
         "A iniciativa da lei orgânica estadual da polícia civil cabe ao Delegado-Geral de Polícia Civil.",
@@ -107,7 +113,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Princípios institucionais básicos",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Entre os princípios institucionais básicos a serem observados pela polícia civil, expressamente previstos no art. 4º da Lei n.º 14.735/2023, inclui-se o(a)",
       "alternativas": [
         "busca da verdade formal.",
@@ -130,11 +138,13 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Distribuição do efetivo policial",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Segundo as diretrizes da Lei n.º 14.735/2023, o planejamento e a distribuição do efetivo policial devem ser feitos",
       "alternativas": [
-        "por decreto do governador, proporcionalmente ao número de eleitores da circunscrição.",
-        "por ato do Delegado-Geral, proporcionalmente apenas aos índices de criminalidade da circunscrição.",
+        "por decreto do governador, proporcionalmente ao número de eleitores, à extensão territorial e à arrecadação de tributos dos municípios da circunscrição.",
+        "por ato do Delegado-Geral, ouvido o Conselho Superior de Polícia Civil, proporcionalmente apenas aos índices de criminalidade da circunscrição.",
         "por resolução do Conselho Nacional da Polícia Civil, de modo uniforme em todo o território nacional.",
         "por portaria do secretário de segurança pública, conforme a disponibilidade orçamentária.",
         "por resolução do Conselho Superior de Polícia Civil, proporcionalmente ao número de habitantes, à extensão territorial e aos índices de criminalidade da circunscrição."
@@ -153,7 +163,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Capacitação profissional continuada",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Conforme as diretrizes previstas na Lei n.º 14.735/2023, a capacitação profissional dos policiais civis deve ser continuada, integrada e isonômica, com os custos sob a responsabilidade",
       "alternativas": [
         "do órgão policial.",
@@ -176,7 +188,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Competência da polícia civil",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "De acordo com a Lei n.º 14.735/2023, compete à polícia civil executar privativamente as funções de polícia judiciária civil e de apuração de infrações penais,",
       "alternativas": [
         "sem qualquer ressalva, materializadas exclusivamente em inquérito policial.",
@@ -199,12 +213,14 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Custódia de presos em delegacias",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Acerca da custódia de presos em unidades da polícia civil, a Lei n.º 14.735/2023 estabelece que",
       "alternativas": [
-        "é permitida a custódia de preso adulto por até 24 horas, vedada apenas a de adolescente infrator.",
-        "é vedada, sem exceção, a custódia de preso e de adolescente infrator em dependências das polícias civis.",
-        "é vedada a custódia de preso e de adolescente infrator, ainda que em caráter provisório, em dependências de prédios e unidades das polícias civis, salvo interesse fundamentado na investigação policial.",
+        "é permitida a custódia de preso adulto por até 24 horas, vedada apenas a de adolescente infrator, que deve ser apresentado de imediato ao Ministério Público.",
+        "é vedada, sem exceção, a custódia de preso e de adolescente infrator, ainda que provisória, em unidades das polícias civis, mesmo no interesse da investigação.",
+        "é vedada a custódia de preso e de adolescente infrator, ainda que provisória, em unidades das polícias civis, salvo interesse fundamentado na investigação.",
         "é permitida a custódia de preso provisório, desde que haja autorização judicial prévia.",
         "a custódia de preso nas unidades policiais é a regra, cabendo ao sistema prisional apenas os presos definitivos."
       ],
@@ -222,7 +238,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Delegado-Geral e planejamento estratégico",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Nos termos da Lei n.º 14.735/2023, o Delegado-Geral de Polícia Civil deve apresentar planejamento estratégico de gestão, com metas de produtividade e de redução de índices de criminalidade, entre outros conteúdos, até",
       "alternativas": [
         "15 dias após sua nomeação.",
@@ -245,7 +263,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Corregedoria e recurso contra demissão",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Conforme a Lei n.º 14.735/2023, nos processos disciplinares em que for aplicada a penalidade de demissão, é garantido o duplo grau de revisão do julgamento, mediante recurso",
       "alternativas": [
         "ao Conselho Superior de Polícia Civil e, em última instância, ao Chefe do Poder Executivo.",
@@ -269,11 +289,13 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Unidades especializadas com efetivo exclusivo",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "De acordo com a Lei n.º 14.735/2023, deve ser composto exclusivamente de policiais civis o efetivo das unidades especializadas em",
       "alternativas": [
-        "combate à corrupção e ao crime organizado.",
-        "crimes cibernéticos e crimes ambientais.",
+        "combate à corrupção, ao crime organizado e à lavagem de dinheiro praticada por agentes públicos.",
+        "crimes cibernéticos, crimes ambientais e interceptação de comunicação telefônica e telemática.",
         "violência doméstica e familiar e crimes contra vulneráveis.",
         "proteção animal e crimes contra a vida.",
         "combate à lavagem de dinheiro e interceptação de comunicação telefônica, de informática e telemática."
@@ -292,13 +314,15 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Cargos do quadro policial",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Segundo a Lei n.º 14.735/2023, o quadro de servidores da polícia civil, cujas atribuições são de nível superior, é integrado pelos cargos de",
       "alternativas": [
-        "delegado de polícia, agente de polícia e escrivão de polícia.",
+        "delegado de polícia, agente de polícia, escrivão de polícia e perito oficial criminal, este se a perícia oficial estiver integrada à polícia civil.",
         "delegado de polícia, oficial investigador de polícia e agente de necrotomia.",
-        "delegado de polícia, oficial investigador de polícia e perito oficial criminal, este se o órgão central de perícia oficial de natureza criminal estiver integrado na estrutura da polícia civil.",
-        "delegado de polícia, oficial investigador de polícia e perito oficial criminal, este em qualquer hipótese.",
+        "delegado de polícia, oficial investigador de polícia e perito oficial criminal, este se a perícia oficial estiver integrada à estrutura da polícia civil.",
+        "delegado de polícia, oficial investigador de polícia e perito oficial criminal, este ainda que a perícia oficial não esteja integrada à polícia civil.",
         "delegado de polícia e oficial investigador de polícia, apenas."
       ],
       "correta": 2,
@@ -315,12 +339,14 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Requisito do oficial investigador",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Para o ingresso no cargo de oficial investigador de polícia, a Lei n.º 14.735/2023 exige diploma de",
       "alternativas": [
-        "bacharelado em Direito, reconhecido pelo Ministério da Educação.",
+        "bacharelado em Direito, reconhecido pelo Ministério da Educação, e três anos de atividade jurídica ou policial.",
         "ensino médio completo, acrescido de Carteira Nacional de Habilitação.",
-        "ensino superior em área relacionada à segurança pública ou ao direito.",
+        "ensino superior em área relacionada à segurança pública ou ao direito, reconhecido pelo Ministério da Educação.",
         "ensino superior completo, em nível de graduação, em qualquer área, reconhecido pelo Ministério da Educação.",
         "ensino superior completo e três anos de atividade jurídica ou policial."
       ],
@@ -338,7 +364,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Ajuda de custo no curso de formação",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Nos termos da Lei n.º 14.735/2023, durante o curso de formação profissional, de caráter eliminatório, pode ser concedida ajuda de custo",
       "alternativas": [
         "não superior a 50% do valor da remuneração da classe inicial do respectivo cargo.",
@@ -361,7 +389,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Atribuições do oficial investigador",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "De acordo com a Lei n.º 14.735/2023, o oficial investigador de polícia exerce atribuições apuratórias, cartorárias, procedimentais, de obtenção de dados, de operações de inteligência e de execução de ações investigativas,",
       "alternativas": [
         "sob determinação ou coordenação do delegado de polícia, assegurada atuação técnica e científica nos limites de suas atribuições.",
@@ -384,13 +414,15 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Delegado, oficial investigador e perito",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Com relação às atribuições dos cargos da polícia civil previstas na Lei n.º 14.735/2023, assinale a opção correta.",
       "alternativas": [
-        "O laudo investigativo produzido pelo oficial investigador de polícia deve ser encaminhado diretamente ao Ministério Público.",
-        "O perito oficial criminal exerce suas atribuições sob coordenação do oficial investigador de polícia.",
+        "O laudo investigativo produzido pelo oficial investigador de polícia deve ser encaminhado diretamente ao Ministério Público, sem passar pelo delegado.",
+        "O perito oficial criminal exerce suas atribuições sob coordenação do oficial investigador de polícia, sem autonomia técnica ou científica própria.",
         "A presidência do inquérito policial pode ser delegada ao oficial investigador de polícia mais antigo da unidade.",
-        "O perito oficial criminal exerce atribuições de perícia oficial de natureza criminal sob requisição do delegado de polícia, assegurada a ele autonomia técnica, científica e funcional.",
+        "O perito oficial criminal atua sob requisição do delegado de polícia, assegurada a ele autonomia técnica, científica e funcional.",
         "Somente o delegado de polícia deve atuar com imparcialidade, objetividade, técnica e cientificidade."
       ],
       "correta": 3,
@@ -407,12 +439,14 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Direitos e garantias do policial civil",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Entre os direitos e garantias assegurados aos policiais civis em atividade pela Lei n.º 14.735/2023, está o(a)",
       "alternativas": [
-        "documento de identidade funcional com validade restrita ao território do respectivo Estado.",
+        "documento de identidade funcional com validade restrita ao território do respectivo Estado, exigida autorização do Delegado-Geral para uso em outras unidades da Federação durante operações.",
         "pronta comunicação de sua prisão ao Delegado-Geral de Polícia Civil.",
-        "porte de arma de fogo válido apenas na circunscrição de sua lotação.",
+        "porte de arma de fogo válido apenas na circunscrição de sua lotação, admitido o porte em outra localidade apenas durante missão autorizada.",
         "precedência em audiências judiciais quando comparecer como testemunha em qualquer processo.",
         "recolhimento em unidade prisional da própria instituição, para cumprimento de prisão provisória ou de sentença penal condenatória transitada em julgado."
       ],
@@ -430,7 +464,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Proteção à policial gestante e mãe",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "A Lei n.º 14.735/2023 assegura à policial civil a garantia de retorno e de permanência na mesma lotação, após o retorno da licença-maternidade, durante",
       "alternativas": [
         "3 meses.",
@@ -453,7 +489,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Pensão por morte em razão da função",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Segundo a Lei n.º 14.735/2023, na forma da lei do respectivo ente federativo, em caso de morte de policial civil decorrente de agressão, de contaminação por moléstia grave, de doença ocupacional ou em razão da função policial, os dependentes farão jus a pensão",
       "alternativas": [
         "equivalente à remuneração do cargo ocupado pelo servidor à época do falecimento, temporária para todos os dependentes.",
@@ -476,7 +514,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Sigilo das técnicas de investigação",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "A Lei n.º 14.735/2023 veda a divulgação, a qualquer tempo e fora da esfera policial, de técnicas de investigação utilizadas pelas polícias civis. Essa vedação",
       "alternativas": [
         "aplica-se inclusive aos cursos de formação ministrados exclusivamente aos profissionais das instituições previstas no art. 144 da Constituição Federal.",
@@ -499,7 +539,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.2",
       "topico": "Dia nacional da polícia civil",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "A Lei n.º 14.735/2023 estabelece como dia nacional da polícia civil a data de",
       "alternativas": [
         "5 de abril.",
@@ -522,7 +564,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.1",
       "topico": "Hierarquia na Polícia Civil do TO",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "De acordo com o Estatuto dos Servidores da Polícia Civil do Estado do Tocantins (Lei n.º 3.461/2019), acerca da hierarquia, é correto afirmar que",
       "alternativas": [
         "a hierarquia do cargo prevalece sobre a hierarquia da função.",
@@ -545,7 +589,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.1",
       "topico": "Desempate na escolha de vaga",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Conforme a Lei n.º 3.461/2019, a escolha da vaga pelo candidato aprovado obedece ao critério de classificação, em ordem rigorosa, com desempate sucessivo",
       "alternativas": [
         "pela maior idade, pelo tempo de serviço público e pelo tempo de serviço público no Estado do Tocantins.",
@@ -568,7 +614,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.1",
       "topico": "Prazos de posse e exercício",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Segundo a Lei n.º 3.461/2019, a posse ocorre no prazo de ____, contado da publicação do ato de nomeação, prorrogável por igual período a critério da Administração Pública; e o prazo para o início do exercício é de até ____, contado da data da posse. Assinale a opção que preenche correta e respectivamente as lacunas.",
       "alternativas": [
         "15 dias; 30 dias",
@@ -591,12 +639,14 @@
       "materia": "legislacao",
       "editalRef": "legislacao.1",
       "topico": "Estágio probatório no Estatuto",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "No que se refere ao estágio probatório disciplinado na Lei n.º 3.461/2019, assinale a opção correta.",
       "alternativas": [
         "O estágio probatório tem duração de 2 anos de efetivo exercício no cargo.",
-        "É considerado aprovado o servidor que obtiver, no resultado final, média igual ou superior a 50% dos pontos possíveis.",
-        "As férias suspendem a contagem do prazo do estágio probatório.",
+        "É considerado aprovado o servidor que obtiver, no resultado final, média igual ou superior a 50% dos pontos possíveis, desde que não tenha sofrido penalidade disciplinar durante o período de avaliação.",
+        "As férias suspendem a contagem do prazo do estágio probatório, que volta a correr quando o servidor retorna ao exercício das atribuições do cargo, sem prejuízo da média já obtida nas avaliações.",
         "É reprovado o servidor que, independentemente de ter alcançado a média necessária para sua aprovação, contar, no período do estágio, com mais de 45 faltas intercaladas e não justificadas.",
         "O servidor reprovado no estágio probatório, ainda que estável em cargo anterior, é exonerado, sem possibilidade de recondução."
       ],
@@ -614,7 +664,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.1",
       "topico": "Provimento e vacância",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Nos termos da Lei n.º 3.461/2019, constitui, simultaneamente, forma de provimento e causa de vacância do cargo",
       "alternativas": [
         "a readaptação.",
@@ -637,13 +689,15 @@
       "materia": "legislacao",
       "editalRef": "legislacao.1",
       "topico": "Licença por doença na família",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Pela Lei n.º 3.461/2019, a licença por motivo de doença em pessoa da família é concedida",
       "alternativas": [
-        "sempre com subsídio integral, por prazo indeterminado.",
+        "com subsídio integral por prazo indeterminado, enquanto durar a doença do familiar, desde que a necessidade seja comprovada por junta médica oficial a cada seis meses.",
         "com subsídio integral por até 6 meses e sem subsídio a partir daí.",
         "com subsídio integral por até três meses; com dois terços do subsídio quando exceder a três e não ultrapassar doze meses; e com metade do subsídio quando exceder a doze meses.",
-        "com metade do subsídio por até três meses e sem subsídio quando exceder esse prazo.",
+        "com metade do subsídio por até três meses; com um terço do subsídio quando exceder a três e não ultrapassar doze meses; e sem subsídio quando exceder esse prazo.",
         "com dois terços do subsídio desde o primeiro dia, por até doze meses."
       ],
       "correta": 2,
@@ -660,7 +714,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.1",
       "topico": "Concessões: ausências sem prejuízo",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Segundo a Lei n.º 3.461/2019, sem qualquer prejuízo, à exceção do disposto em lei, o servidor pode ausentar-se do serviço",
       "alternativas": [
         "por dois dias, para doação de sangue.",
@@ -683,13 +739,15 @@
       "materia": "legislacao",
       "editalRef": "legislacao.1",
       "topico": "Direito de petição",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Acerca do direito de petição previsto na Lei n.º 3.461/2019, assinale a opção correta.",
       "alternativas": [
         "O requerimento deve ser despachado em 10 dias e decidido em 60 dias.",
-        "O direito de requerer prescreve em 5 anos quanto aos atos de demissão, de cassação de aposentadoria ou disponibilidade ou que afetem interesse patrimonial e créditos resultantes da relação de trabalho, e em 120 dias nos demais casos.",
-        "O direito de requerer prescreve em 2 anos, em qualquer hipótese.",
-        "Os prazos estabelecidos no capítulo do direito de petição são prorrogáveis a critério da autoridade competente.",
+        "O direito de requerer prescreve em 5 anos quanto à demissão, à cassação de aposentadoria e aos créditos da relação de trabalho, e em 120 dias nos demais casos.",
+        "O direito de requerer prescreve em 2 anos quanto à demissão, à cassação de aposentadoria e aos créditos da relação de trabalho, e em 60 dias nos demais casos.",
+        "Os prazos estabelecidos no capítulo do direito de petição são prorrogáveis a critério da autoridade competente, quando o servidor demonstrar que não pôde cumpri-los por motivo de força maior.",
         "O requerimento deve ser dirigido diretamente ao Chefe do Poder Executivo, qualquer que seja a matéria."
       ],
       "correta": 1,
@@ -706,7 +764,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.1",
       "topico": "Abandono de cargo e inassiduidade",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Conforme a Lei n.º 3.461/2019, configuram, respectivamente, abandono de cargo e inassiduidade habitual, ambos puníveis com demissão,",
       "alternativas": [
         "a ausência injustificada superior a 15 dias consecutivos; e a falta injustificada por 30 dias, intercaladamente, no período de 12 meses.",
@@ -729,13 +789,15 @@
       "materia": "legislacao",
       "editalRef": "legislacao.1",
       "topico": "Condutas punidas com demissão",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "De acordo com a Lei n.º 3.461/2019, entre as condutas a seguir, a que é punida com demissão é",
       "alternativas": [
-        "ceder o cartão de identidade funcional a terceiros, quando o fato não tipificar infração mais grave.",
+        "ceder o cartão de identidade funcional a terceiros, quando o fato não tipificar infração mais grave, cabendo a perda do cargo ainda que o fato não tenha causado prejuízo ao serviço.",
         "frequentar, salvo em razão de serviço, lugares incompatíveis com o decoro da função de policial.",
         "prestar serviços de segurança privada ou de investigação particular, valendo-se ou não da condição de policial, mediante qualquer forma de retribuição.",
-        "dar-se ao uso, em serviço, de bebidas alcoólicas ou de substâncias de efeitos análogos.",
+        "dar-se ao uso, em serviço, de bebidas alcoólicas ou de substâncias de efeitos análogos, ainda que o fato não prejudique o desempenho das funções do servidor.",
         "praticar usura em qualquer de suas formas."
       ],
       "correta": 2,
@@ -752,13 +814,15 @@
       "materia": "legislacao",
       "editalRef": "legislacao.1",
       "topico": "Suspensão e conversão em multa",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Nos termos da Lei n.º 3.461/2019, a penalidade de suspensão",
       "alternativas": [
         "não pode exceder 90 dias e, havendo conveniência para o serviço, pode ser convertida em multa, na base de 25% por dia de subsídio, ficando o servidor obrigado a permanecer em serviço.",
-        "não pode exceder 60 dias e pode ser convertida em multa, na base de 50% por dia de subsídio, ficando o servidor dispensado do serviço.",
+        "não pode exceder 60 dias e pode ser convertida em multa, na base de 50% por dia de subsídio, ficando o servidor dispensado do serviço durante o período da penalidade aplicada.",
         "não pode exceder 120 dias e não admite conversão em multa.",
-        "não pode exceder 90 dias e pode ser convertida em multa, na base de 50% por dia de subsídio, a requerimento do servidor.",
+        "não pode exceder 90 dias e pode ser convertida em multa, na base de 50% por dia de subsídio, a requerimento do servidor, que terá direito à conversão sempre que a pedir, ficando dispensado do serviço.",
         "não pode exceder 30 dias, sendo aplicada apenas em caso de reincidência em faltas punidas com advertência."
       ],
       "correta": 0,
@@ -775,12 +839,14 @@
       "materia": "legislacao",
       "editalRef": "legislacao.1",
       "topico": "Contumácia e demissão",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Segundo a Lei n.º 3.461/2019, a pena de demissão também é aplicada nos casos de contumácia na prática de transgressões disciplinares puníveis com suspensão, entendendo-se por contumácia a prática, no período de",
       "alternativas": [
         "2 anos consecutivos, de 2 ou mais transgressões disciplinares, ainda que não punidas.",
-        "3 anos consecutivos, de 3 ou mais transgressões disciplinares efetivamente punidas.",
-        "5 anos consecutivos, de 3 ou mais transgressões disciplinares, ainda que não punidas.",
+        "3 anos consecutivos, contado da data da primeira transgressão, de 3 ou mais transgressões disciplinares pelas quais o servidor tenha sido efetivamente punido.",
+        "5 anos consecutivos, contado da data da última transgressão, de 3 ou mais transgressões disciplinares, ainda que o servidor não tenha sido punido por elas.",
         "10 anos, de 5 ou mais transgressões disciplinares efetivamente punidas.",
         "5 anos consecutivos, contado da data da primeira transgressão, de 4 ou mais transgressões disciplinares pelas quais o servidor tenha sido efetivamente punido."
       ],
@@ -798,14 +864,16 @@
       "materia": "legislacao",
       "editalRef": "legislacao.1",
       "topico": "Cancelamento do registro de penalidades",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Acerca do cancelamento do registro das penalidades disciplinares na Lei n.º 3.461/2019, assinale a opção correta.",
       "alternativas": [
-        "Os registros de advertência e de suspensão são cancelados de ofício após 2 e 4 anos de efetivo exercício, respectivamente.",
-        "Os registros de advertência e de suspensão são cancelados após 3 e 5 anos de efetivo exercício, respectivamente, se não houver nova infração no período, mediante requerimento escrito do servidor, sem efeitos retroativos.",
+        "Os registros de advertência e de suspensão são cancelados de ofício após 2 e 4 anos de efetivo exercício, respectivamente, ainda que haja nova infração no período.",
+        "Os registros de advertência e de suspensão são cancelados após 3 e 5 anos de efetivo exercício, se não houver nova infração, a requerimento escrito do servidor.",
         "O cancelamento da penalidade produz efeitos retroativos à data de sua aplicação.",
         "O cancelamento independe de requerimento e alcança também a pena de demissão.",
-        "Os registros de advertência e de suspensão são cancelados após 5 e 3 anos de efetivo exercício, respectivamente."
+        "Os registros de advertência e de suspensão são cancelados após 5 e 3 anos de efetivo exercício, se não houver nova infração, a requerimento escrito do servidor."
       ],
       "correta": 1,
       "logica": {
@@ -821,7 +889,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.1",
       "topico": "Competência para aplicar penalidades",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "De acordo com a Lei n.º 3.461/2019, é competente para aplicar a pena de suspensão de 50 dias a servidor da Polícia Civil o(a)",
       "alternativas": [
         "Corregedor-Geral de Polícia.",
@@ -844,10 +914,12 @@
       "materia": "legislacao",
       "editalRef": "legislacao.1",
       "topico": "Prescrição da ação disciplinar",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Nos termos da Lei n.º 3.461/2019, a ação disciplinar prescreve em",
       "alternativas": [
-        "5 anos, quanto às infrações puníveis com demissão; 2 anos, quanto à suspensão; e 180 dias, quanto à advertência, começando o prazo a correr da data em que o fato se tornou conhecido pela autoridade competente para instaurar o procedimento disciplinar.",
+        "5 anos, quanto às infrações puníveis com demissão; 2 anos, quanto à suspensão; e 180 dias, quanto à advertência, contados de quando a autoridade competente soube do fato.",
         "5 anos, quanto às infrações puníveis com demissão; 3 anos, quanto à suspensão; e 1 ano, quanto à advertência, começando o prazo a correr da data do fato.",
         "2 anos, quanto às infrações puníveis com demissão; 1 ano, quanto à suspensão; e 180 dias, quanto à advertência.",
         "5 anos, quanto às infrações puníveis com demissão; 2 anos, quanto à suspensão; e 180 dias, quanto à advertência, começando o prazo a correr da data do fato.",
@@ -867,7 +939,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.1",
       "topico": "Afastamento preventivo no PAD",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Durante o procedimento administrativo disciplinar, o Corregedor-Geral de Polícia pode, por despacho fundamentado, determinar o afastamento preventivo do servidor, nos termos da Lei n.º 3.461/2019,",
       "alternativas": [
         "com perda do subsídio, por até 90 dias, improrrogáveis.",
@@ -890,13 +964,15 @@
       "materia": "legislacao",
       "editalRef": "legislacao.1",
       "topico": "Recursos no procedimento disciplinar",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Acerca dos recursos no procedimento disciplinar regulado pela Lei n.º 3.461/2019, assinale a opção correta.",
       "alternativas": [
         "O pedido de reconsideração pode ser dirigido mais de uma vez à mesma autoridade, desde que haja fato novo.",
-        "O pedido de reconsideração suspende o prazo para interposição do recurso ordinário.",
+        "O pedido de reconsideração, que deve ser apresentado em 15 dias, suspende o prazo para interposição do recurso ordinário, que volta a correr após a decisão.",
         "O prazo para interposição do recurso ordinário é de 30 dias, devendo o recurso ser decidido em 60 dias.",
-        "Da revisão do procedimento pode resultar agravamento da sanção, se surgirem novas provas contra o servidor.",
+        "Da revisão do procedimento pode resultar agravamento da sanção, se surgirem novas provas contra o servidor que não tenham sido examinadas na decisão que aplicou a penalidade.",
         "O prazo para interposição do recurso ordinário é de 15 dias, a contar da publicação ou da ciência da decisão recorrida, e o recurso deve ser decidido em 30 dias."
       ],
       "correta": 4,
@@ -913,7 +989,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.1",
       "topico": "Prerrogativas do policial civil (TO)",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Constitui prerrogativa do policial civil expressamente prevista no Estatuto dos Servidores da Polícia Civil do Estado do Tocantins (Lei n.º 3.461/2019)",
       "alternativas": [
         "ingressar em qualquer domicílio, a qualquer hora, independentemente de autorização judicial, em razão do serviço.",
@@ -936,7 +1014,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.1",
       "topico": "Dia do policial civil no TO",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Segundo a Lei n.º 3.461/2019, o dia dedicado ao policial civil no Estado do Tocantins é",
       "alternativas": [
         "5 de abril.",
@@ -959,7 +1039,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.3",
       "topico": "Cargos da PC-TO após 2025",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Após as alterações promovidas pela Lei estadual n.º 4.653/2025 no art. 2º da Lei n.º 3.461/2019, NÃO figura entre os cargos de provimento efetivo da Polícia Civil do Estado do Tocantins o de",
       "alternativas": [
         "oficial investigador de polícia.",
@@ -982,7 +1064,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.3",
       "topico": "Aproveitamento de agentes e escrivães",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "De acordo com a Lei estadual n.º 4.653/2025, os atuais ocupantes dos cargos extintos de agente de polícia e de escrivão de polícia",
       "alternativas": [
         "serão aproveitados no cargo de oficial investigador de polícia, reiniciando na classe inicial da carreira.",
@@ -1005,13 +1089,15 @@
       "materia": "legislacao",
       "editalRef": "legislacao.3",
       "topico": "Aposentados dos cargos extintos",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Em relação aos policiais civis aposentados e aos pensionistas vinculados aos cargos extintos de agente de polícia e de escrivão de polícia, a Lei estadual n.º 4.653/2025 estabelece que",
       "alternativas": [
-        "perderão a paridade, passando a ter os benefícios reajustados pelos índices do Regime Geral de Previdência Social.",
-        "manterão a nomenclatura dos cargos extintos, sem paridade com o novo cargo.",
+        "perderão a paridade, passando a ter os benefícios reajustados pelos índices do Regime Geral de Previdência Social, sem alteração da nomenclatura dos cargos em que se aposentaram.",
+        "manterão a nomenclatura dos cargos extintos e terão preservados os direitos previdenciários, sem paridade, porém, com o cargo de oficial investigador de polícia.",
         "terão preservados apenas os direitos dos que se aposentaram após a publicação da lei.",
-        "terão preservados os seus direitos previdenciários, assegurada a paridade com o cargo de oficial investigador de polícia, e os aposentados terão a nomenclatura de seus cargos renomeada para oficial investigador de polícia.",
+        "terão preservados os direitos previdenciários, com paridade com o cargo de oficial investigador de polícia, que passará a ser a nomenclatura dos cargos dos aposentados.",
         "passarão a integrar quadro especial vinculado à Secretaria da Administração, sem nomenclatura definida."
       ],
       "correta": 3,
@@ -1028,7 +1114,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.3",
       "topico": "Curso de formação dos aproveitados",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Nos termos da Lei estadual n.º 4.653/2025, o exercício integral das atribuições do cargo de oficial investigador de polícia pelos servidores aproveitados dos cargos extintos fica condicionado à realização de curso de formação, a ser ofertado pelo Estado",
       "alternativas": [
         "imediatamente, na data de publicação da lei.",
@@ -1051,7 +1139,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.3",
       "topico": "Conselho Superior da PC-TO",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Com a redação dada pela Lei estadual n.º 4.653/2025 à Lei n.º 1.650/2005, que dispõe sobre o Conselho Superior da Polícia Civil do Tocantins, os membros eleitos do Conselho, indicados por suas respectivas classes, têm mandato de",
       "alternativas": [
         "dois anos, permitida uma recondução, sendo dois delegados de polícia civil (um de 3ª Classe e um de Classe Especial), um oficial investigador de polícia, um papiloscopista, um perito oficial e um agente de necrotomia.",
@@ -1074,12 +1164,14 @@
       "materia": "legislacao",
       "editalRef": "legislacao.3",
       "topico": "Requisitos do oficial investigador (TO)",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Conforme o Anexo I da Lei n.º 1.545/2004, com a redação dada pela Lei estadual n.º 4.653/2025, são requisitos para provimento no cargo de oficial investigador de polícia da Polícia Civil do Tocantins",
       "alternativas": [
-        "curso de nível superior em Direito e três anos de atividade jurídica ou policial.",
+        "curso de nível superior em Direito, três anos de atividade jurídica ou policial e aprovação no Curso de Formação de Oficial Investigador de Polícia.",
         "ensino médio completo e Carteira Nacional de Habilitação.",
-        "curso de nível superior em qualquer área, dispensada a Carteira Nacional de Habilitação.",
+        "curso de nível superior em qualquer área e aprovação no Curso de Formação, dispensada a Carteira Nacional de Habilitação.",
         "curso de nível superior e aprovação em exame de proficiência em armamento e tiro.",
         "curso de nível superior, aprovação no Curso de Formação de Oficial Investigador de Polícia e Carteira Nacional de Habilitação."
       ],
@@ -1097,7 +1189,9 @@
       "materia": "legislacao",
       "editalRef": "legislacao.3",
       "topico": "Atribuições do oficial investigador (TO)",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Entre as atribuições do cargo de oficial investigador de polícia previstas no Anexo I da Lei n.º 1.545/2004, com a redação dada pela Lei estadual n.º 4.653/2025, inclui-se",
       "alternativas": [
         "presidir o inquérito policial e decidir sobre o indiciamento.",
@@ -1120,13 +1214,15 @@
       "materia": "legislacao",
       "editalRef": "legislacao.3",
       "topico": "Cargos de natureza policial civil",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Com a redação dada pela Lei estadual n.º 4.653/2025 ao art. 3º da Lei n.º 3.461/2019, o exercício de cargo de natureza policial civil é privativo",
       "alternativas": [
-        "de todos os servidores lotados na Polícia Civil, inclusive os ocupantes dos cargos da atividade de apoio administrativo policial.",
-        "apenas dos delegados de polícia e dos oficiais investigadores de polícia.",
+        "de todos os servidores lotados na Polícia Civil, inclusive os ocupantes dos cargos da atividade de apoio administrativo policial, desde que concursados e em efetivo exercício.",
+        "apenas dos delegados e dos oficiais investigadores de polícia, não abrangendo os cargos de papiloscopista, de perito oficial e de apoio administrativo policial.",
         "dos delegados de polícia e dos peritos oficiais, apenas.",
-        "dos ocupantes dos cargos de delegado de polícia, oficial investigador de polícia, agente de necrotomia, papiloscopista e perito oficial (incisos I a V do art. 2º), não abrangendo os cargos da atividade de apoio administrativo policial.",
+        "dos ocupantes dos cargos de delegado, oficial investigador, agente de necrotomia, papiloscopista e perito oficial, não abrangendo os de apoio administrativo policial.",
         "dos ocupantes de cargos em comissão da Secretaria da Segurança Pública."
       ],
       "correta": 3,

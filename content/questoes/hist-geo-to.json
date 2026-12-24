@@ -16,7 +16,7 @@
         "numero": 21,
         "gabarito": "definitivo"
       },
-      "enunciado": "A figura que segue mostra uma parte da praça dos girassóis, em Palmas, com destaque para o Palácio do Araguaia. O X na imagem marca o centro da rosa dos ventos que se encontra no chão da praça para demarcar, nesse local, a centralidade geodésica do Brasil. A praça também possui referências aos indígenas e aos contextos históricos e culturais do Tocantins.\n[figura não reproduzida]\nInternet: <conexaoto.com.br> (com adaptações).\n\nO local marcado pelo X mencionado no texto e mostrado na figura",
+      "enunciado": "A figura que segue mostra uma parte da praça dos girassóis, em Palmas, com destaque para o Palácio do Araguaia. O X na imagem marca o centro da rosa dos ventos que se encontra no chão da praça para demarcar, nesse local, a centralidade geodésica do Brasil. A praça também possui referências aos indígenas e aos contextos históricos e culturais do Tocantins.\n(A imagem da prova não faz falta para responder.)\nInternet: <conexaoto.com.br> (com adaptações).\n\nO local marcado pelo X mencionado no texto e mostrado na figura",
       "alternativas": [
         "marca as coordenadas geográficas existentes no Estado.",
         "marca o ponto altimétrico mais culminante do estado do Tocantins.",
@@ -173,7 +173,7 @@
         "numero": 26,
         "gabarito": "definitivo"
       },
-      "enunciado": "A região hidrográfica Tocantins-Araguaia, incluída entre outras regiões hidrográficas na figura a seguir, corresponde a 10,8% do território brasileiro, abrangendo os estados de Goiás, Tocantins, Pará, Maranhão, Mato Grosso e o Distrito Federal.\n[figura não reproduzida]\nInternet: <pt.wikipedia.org> (com adaptações).\n\nNo estado do Tocantins, a região hidrográfica Tocantins-Araguaia",
+      "enunciado": "A região hidrográfica Tocantins-Araguaia, incluída entre outras regiões hidrográficas na figura a seguir, corresponde a 10,8% do território brasileiro, abrangendo os estados de Goiás, Tocantins, Pará, Maranhão, Mato Grosso e o Distrito Federal.\n(A imagem da prova não faz falta para responder.)\nInternet: <pt.wikipedia.org> (com adaptações).\n\nNo estado do Tocantins, a região hidrográfica Tocantins-Araguaia",
       "alternativas": [
         "divide o estado em duas sub-bacias, a do rio Tocantins e a do rio Araguaia, os quais correm de sul para norte, sendo a bacia do rio Tocantins a maior do estado.",
         "está totalmente contida na bacia do Tocantins, que é a segunda maior bacia do Brasil em dimensão e vazão de água, atrás apenas da bacia amazônica.",
@@ -219,37 +219,6 @@
         "raciocinio": "Gado precisa de frigorífico, leilão, loja agropecuária, transporte: isso gera cidades. Araguaína virou a “capital do boi gordo” e hoje é a 2ª maior cidade do estado (171.301 hab., Censo 2022).",
         "pegadinha": "A C diz que a população vive no campo. Pecuária extensiva emprega pouca gente por hectare; por isso as pessoas se concentram nas cidades.",
         "base": "Prova PM-TO 2021 (Cebraspe), Q29; gabarito definitivo (A). IBGE, Censo 2022 (população de Araguaína)."
-      },
-      "dificuldade": 2
-    },
-    {
-      "id": "histgeo-pmto21-q30",
-      "materia": "hist_geo_to",
-      "editalRef": "hist_geo_to.9.2",
-      "topico": "Matopiba: arroz no Tocantins",
-      "fonte": {
-        "tipo": "oficial",
-        "banca": "Cebraspe",
-        "orgao": "PM-TO",
-        "ano": 2021,
-        "cargo": "Aluno-Soldado (QPPM, QPE e QPS)",
-        "numero": 30,
-        "gabarito": "definitivo"
-      },
-      "enunciado": "[mapa não reproduzido]\nInternet: <www.embrapa.br>.\n\nMatopiba é uma região formada pelo estado do Tocantins e partes dos estados do Maranhão, Piauí e Bahia, onde ocorreu forte expansão agrícola a partir da segunda metade dos anos 80 do século passado, especialmente no cultivo de grãos. O nome é um acrônimo formado pelas siglas dos quatro estados (MA + TO + PI + BA).\nInternet: <www.embrapa.br> (com adaptações).\n\nAs manchas no mapa do Matopiba referem-se à produção de um grão que ocorre em praticamente todos os municípios do Tocantins. Esse grão é o",
-      "alternativas": [
-        "trigo.",
-        "sorgo.",
-        "arroz.",
-        "amendoim.",
-        "girassol."
-      ],
-      "correta": 2,
-      "logica": {
-        "regra": "Além da soja, o arroz é grão tradicional do Tocantins, presente em quase todos os municípios — com destaque para o arroz irrigado das várzeas do sudoeste.",
-        "raciocinio": "O arroz acompanhou a ocupação do cerrado: era a primeira lavoura após abrir a terra. Hoje, nas várzeas do rio Formoso e do Javaés (Formoso do Araguaia, Lagoa da Confusão), o arroz irrigado faz do Tocantins um grande produtor do Norte.",
-        "pegadinha": "Trigo é lavoura de clima mais frio (Sul do país). Sorgo e girassol aparecem em safrinha, mas não em praticamente todos os municípios.",
-        "base": "Prova PM-TO 2021 (Cebraspe), Q30; gabarito definitivo (C). Embrapa – Matopiba."
       },
       "dificuldade": 2
     },
@@ -559,7 +528,7 @@
       "alternativas": [
         "O Tocantins é um estado caracterizado pelo êxodo rural e pela saída da população para outras unidades da Federação.",
         "Cerca de metade da população do Tocantins concentra-se em apenas dez cidades do estado.",
-        "A maior parte dos municípios tocantinenses é formada por municípios com até cinco mil habitantes.",
+        "A maior parte dos municípios tocantinenses tem mais de vinte mil habitantes.",
         "A maioria da população dos municípios tocantinenses vive em áreas rurais, o que torna o Tocantins o estado com o maior percentual de população rural do Brasil.",
         "Palmas, por ser a capital, concentra mais da metade da população do estado."
       ],
@@ -567,8 +536,8 @@
       "logica": {
         "regra": "Muitos municípios pequenos e poucas cidades grandes: as 10 maiores reúnem cerca de metade dos tocantinenses.",
         "raciocinio": "Pela estimativa de 2020 usada na prova, as 10 maiores cidades tinham ~52% da população. No Censo 2022: 53,5% (Palmas 302.692, Araguaína 171.301, Gurupi 85.125, Porto Nacional, Paraíso...).",
-        "pegadinha": "A C era falsa na data da prova (68 de 139 municípios tinham até 5 mil hab. em 2020). Atenção: no Censo 2022 já são 80 de 139 — hoje seria maioria.",
-        "maisDetalhes": "Cuidado com o número: a prova usou a estimativa 2020 (1.590.248). O Censo 2022 contou 1.511.460 habitantes. A A erra porque o Tocantins mais recebe do que perde migrantes; a E erra porque Palmas tem cerca de 20% da população. Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app.",
+        "pegadinha": "A C inverte o retrato: poucas cidades passam de 20 mil. No Censo 2022, 80 dos 139 municípios tinham até 5 mil habitantes.",
+        "maisDetalhes": "Cuidado com o número: a prova usou a estimativa 2020 (1.590.248). O Censo 2022 contou 1.511.460 habitantes. A A erra porque o Tocantins mais recebe do que perde migrantes; a E erra porque Palmas tem cerca de 20% da população. Adaptada: a questão original tinha 4 opções (A–D); a opção E foi acrescentada pelo app. A opção C também foi trocada: a original (maioria com até 5 mil) era falsa em 2020, mas virou verdadeira no Censo 2022.",
         "base": "Prova CBMTO 2021 (Cebraspe), Cargo 2, Q30; gabarito definitivo (B). IBGE/SIDRA: estimativa 2020 (tab. 6579) e Censo 2022 (tab. 4709)."
       },
       "dificuldade": 3
@@ -587,7 +556,7 @@
         "numero": 46,
         "gabarito": "definitivo"
       },
-      "enunciado": "A seguir, destaca-se em cinza-escuro a mesorregião do norte goiano.\n[mapa não reproduzido]\nInternet: <pt.m.wikipedia.org> (com adaptações).\n\nA economia do norte goiano inicialmente desenvolveu-se a partir",
+      "enunciado": "A seguir, destaca-se em cinza-escuro a mesorregião do norte goiano.\n(A imagem da prova não faz falta para responder.)\nInternet: <pt.m.wikipedia.org> (com adaptações).\n\nA economia do norte goiano inicialmente desenvolveu-se a partir",
       "alternativas": [
         "da pecuária e da consequente formação de cidades.",
         "da descoberta de minas de prata no Vale do Alto Tocantins.",
@@ -1095,10 +1064,10 @@
       },
       "enunciado": "O desejo de separação do norte de Goiás, que atravessou os séculos XIX e XX até a criação do Tocantins, é explicado principalmente",
       "alternativas": [
-        "pelas diferenças religiosas entre a população católica do norte e a protestante do sul.",
-        "pela ocupação estrangeira do norte goiano durante o período imperial.",
+        "pelas diferenças religiosas entre a população católica do norte e a protestante do sul, que geraram conflitos armados frequentes entre as duas comarcas.",
+        "pela ocupação estrangeira do norte goiano durante o período imperial, que levou colonos ingleses a reivindicar a autonomia daquela região.",
         "pela riqueza industrial do norte, que se recusava a sustentar o sul agrícola e pobre.",
-        "pelo isolamento em relação à capital goiana, pela falta de investimentos públicos e pela maior ligação econômica com o Pará e o Maranhão, via rios Tocantins e Araguaia.",
+        "pelo isolamento em relação à capital goiana, pela falta de investimentos e pela maior ligação econômica com o Pará e o Maranhão.",
         "pela imposição do governo federal, que decidiu dividir Goiás contra a vontade dos moradores do norte."
       ],
       "correta": 3,
@@ -1121,8 +1090,8 @@
       },
       "enunciado": "O estado do Tocantins foi criado pela Constituição Federal de 1988. De acordo com o art. 13 do Ato das Disposições Constitucionais Transitórias (ADCT),",
       "alternativas": [
-        "o Tocantins foi criado pelo desmembramento do Mato Grosso e integrado à região Centro-Oeste.",
-        "o estado de Goiás ficou obrigado a pagar as dívidas de empreendimentos situados no território do novo estado.",
+        "o Tocantins foi criado pelo desmembramento do Mato Grosso e integrado à região Centro-Oeste, com instalação imediata na data da promulgação da Constituição, em outubro de 1988.",
+        "o estado de Goiás ficou obrigado a pagar as dívidas de empreendimentos situados no território do novo estado e a manter, por dez anos, os servidores nele lotados.",
         "a capital definitiva do Tocantins foi fixada em Palmas pelo próprio texto constitucional.",
         "o governador do novo estado seria nomeado pelo presidente da República até as eleições de 1990.",
         "o Tocantins foi criado pelo desmembramento de Goiás, integra a região Norte e sua instalação não poderia ocorrer antes de 1º de janeiro de 1989."
@@ -1148,7 +1117,7 @@
       "enunciado": "Instalado o estado do Tocantins em 1º de janeiro de 1989, o governo funcionou durante aquele ano em uma capital provisória, até a transferência para Palmas. Essa capital provisória foi",
       "alternativas": [
         "Araguaína.",
-        "Miracema do Tocantins (então Miracema do Norte).",
+        "Miracema do Tocantins.",
         "Porto Nacional.",
         "Gurupi.",
         "Paraíso do Tocantins."
@@ -1174,9 +1143,9 @@
       "enunciado": "Assinale a opção que apresenta a sequência cronológica correta de eventos ligados à criação do estado do Tocantins.",
       "alternativas": [
         "Promulgação da CF/88 → eleição do primeiro governador → instalação do estado → promulgação da Constituição estadual → transferência da capital para Palmas.",
-        "Instalação do estado → promulgação da CF/88 → eleição do primeiro governador → transferência da capital para Palmas.",
+        "Instalação do estado → promulgação da CF/88 → eleição do primeiro governador → promulgação da Constituição estadual → transferência da capital para Palmas.",
         "Eleição do primeiro governador → promulgação da CF/88 → promulgação da Constituição estadual → instalação do estado.",
-        "Promulgação da CF/88 → instalação do estado → transferência da capital para Palmas → eleição do primeiro governador.",
+        "Promulgação da CF/88 → instalação do estado → transferência da capital para Palmas → eleição do primeiro governador → promulgação da Constituição estadual.",
         "Promulgação da Constituição estadual → promulgação da CF/88 → instalação do estado → eleição do primeiro governador."
       ],
       "correta": 0,
@@ -1199,11 +1168,11 @@
       },
       "enunciado": "Na divisão regional do IBGE vigente desde 2017, o estado do Tocantins, que possui 139 municípios, está organizado em",
       "alternativas": [
-        "2 mesorregiões e 8 microrregiões, que substituíram as regiões intermediárias.",
+        "2 mesorregiões (Ocidental e Oriental) e 8 microrregiões, que substituíram as regiões intermediárias e imediatas.",
         "139 regiões imediatas, uma para cada município.",
         "5 regiões intermediárias, uma para cada grande rio do estado.",
         "3 regiões geográficas intermediárias (Palmas, Araguaína e Gurupi) e 11 regiões geográficas imediatas.",
-        "4 regiões intermediárias: Norte, Sul, Leste e Oeste."
+        "4 regiões intermediárias (Palmas, Araguaína, Gurupi e Porto Nacional) e 15 regiões geográficas imediatas."
       ],
       "correta": 3,
       "logica": {
@@ -1278,8 +1247,8 @@
       "enunciado": "O artesanato de capim dourado, produzido sobretudo por comunidades do Jalapão, como a comunidade quilombola Mumbuca, em Mateiros, é um dos maiores símbolos culturais do Tocantins. Em 2011, esse artesanato recebeu",
       "alternativas": [
         "o registro de Indicação Geográfica (Indicação de Procedência “Região do Jalapão”) concedido pelo INPI.",
-        "o título de Patrimônio Mundial da UNESCO.",
-        "o tombamento federal como bem material pelo Iphan.",
+        "o título de Patrimônio Cultural Imaterial da Humanidade, concedido pela UNESCO às artesãs do Jalapão.",
+        "o tombamento federal como bem material pelo Iphan, inscrito no Livro do Tombo das Artes Aplicadas.",
         "a proibição de comercialização, por ser feito com planta ameaçada de extinção.",
         "a patente industrial em nome do governo do estado."
       ],
@@ -1303,8 +1272,8 @@
       },
       "enunciado": "A bandeira do Tocantins, instituída pela Lei estadual nº 94/1989, é formada por um triângulo azul, uma faixa diagonal branca com um sol dourado e um triângulo amarelo. Sobre o simbolismo das cores, é correto afirmar que",
       "alternativas": [
-        "o azul representa o céu do Cerrado, e o amarelo, as plantações de soja.",
-        "o sol representa a capital Palmas, e o amarelo, o capim dourado.",
+        "o azul representa o céu do Cerrado; o branco, as nuvens do período chuvoso; e o amarelo, as plantações de soja que movem a economia.",
+        "o azul representa o lago de Palmas; o branco, a paz entre os povos indígenas; e o amarelo, o capim dourado do Jalapão.",
         "o branco representa o algodão, principal produto do estado na época de sua criação.",
         "o azul representa os rios e as águas; o branco, a paz e a harmonia social; e o amarelo, o sol, a riqueza do solo e os minérios.",
         "o azul e o amarelo foram herdados da bandeira de Goiás, para lembrar a origem do estado."
@@ -1355,10 +1324,10 @@
       },
       "enunciado": "A Ilha do Bananal, no sudoeste do Tocantins, é considerada a maior ilha fluvial do mundo. Sobre ela, é correto afirmar que",
       "alternativas": [
-        "é formada pela bifurcação do rio Tocantins, próximo a Palmas.",
+        "é formada pela bifurcação do rio Tocantins, próximo a Palmas, e abriga o Parque Estadual do Cantão, além de terras indígenas do povo Xerente.",
         "é uma ilha oceânica incorporada ao Tocantins pela Constituição de 1988.",
         "é cercada pelos rios Araguaia e Javaés e abriga o Parque Nacional do Araguaia, criado em 1959, além de terras indígenas dos povos Karajá e Javaé.",
-        "está inteiramente coberta por floresta amazônica densa, sem áreas alagáveis.",
+        "está inteiramente coberta por floresta amazônica densa, sem áreas alagáveis, o que impede a presença de comunidades indígenas e de criação de gado em seu interior.",
         "é a principal área de plantio de soja do estado, por causa de seus solos férteis."
       ],
       "correta": 2,
@@ -1381,8 +1350,8 @@
       },
       "enunciado": "O Jalapão, no leste do Tocantins, é conhecido por dunas de areia alaranjada, fervedouros e serras de topo plano. Essas paisagens resultam principalmente",
       "alternativas": [
-        "de antigos vulcões ativos na região até o século XIX.",
-        "da construção de usinas hidrelétricas que alteraram o curso dos rios.",
+        "de antigos vulcões ativos na região até o século XIX, cujas cinzas, ricas em ferro, deram às dunas a cor alaranjada.",
+        "da construção de usinas hidrelétricas que alteraram o curso dos rios e depositaram areia do fundo dos lagos nas margens da região.",
         "da ação de geleiras durante a última glaciação.",
         "do avanço do mar sobre o interior do continente.",
         "da erosão de chapadas e serras de arenito, como a Serra do Espírito Santo, que fornece a areia das dunas."
@@ -1431,11 +1400,11 @@
       "fonte": {
         "tipo": "inedita"
       },
-      "enunciado": "Com base nos Censos do IBGE, assinale a opção correta sobre a dinâmica populacional do Tocantins.",
+      "enunciado": "Com base no Censo 2022 do IBGE, assinale a opção correta sobre a dinâmica populacional do Tocantins.",
       "alternativas": [
         "O estado perdeu população entre 2010 e 2022 por causa da emigração para o Sudeste.",
-        "A população tocantinense é majoritariamente rural, como era em 1988.",
-        "Todos os municípios do estado cresceram no mesmo ritmo, graças à interiorização do desenvolvimento.",
+        "A população tocantinense é majoritariamente rural, como era em 1988, e se concentra nos municípios da margem direita do rio Tocantins, ligados à soja.",
+        "Todos os municípios do estado cresceram no mesmo ritmo, graças à interiorização do desenvolvimento promovida pela construção da rodovia Belém-Brasília e pela criação do estado.",
         "A maioria dos 139 municípios tem menos de 5 mil habitantes, enquanto a capital, Palmas, cresceu bem acima da média estadual, alimentada por migrações.",
         "Palmas perdeu habitantes para cidades menores, num processo de desconcentração urbana."
       ],
@@ -1459,9 +1428,9 @@
       },
       "enunciado": "Assinale a opção que associa corretamente o povo indígena à sua principal área no Tocantins.",
       "alternativas": [
-        "Xerente — Ilha do Bananal.",
+        "Xerente — Ilha do Bananal; Karajá e Javaé — Tocantínia, à margem direita do rio Tocantins.",
         "Xerente — Tocantínia, à margem direita do rio Tocantins; Karajá e Javaé — Ilha do Bananal.",
-        "Apinajé — região do Jalapão, na divisa com a Bahia.",
+        "Apinajé — região do Jalapão, na divisa com a Bahia; Krahô — Ilha do Bananal, no rio Araguaia.",
         "Krahô — Bico do Papagaio, às margens do Araguaia.",
         "Javaé — Palmas, em área urbana demarcada."
       ],
@@ -1537,18 +1506,18 @@
       },
       "enunciado": "Acerca da questão ambiental no Tocantins, assinale a opção correta.",
       "alternativas": [
-        "A expansão da fronteira agrícola no Matopiba está associada ao desmatamento do Cerrado e às queimadas, sobretudo na estação seca.",
-        "O principal problema ambiental do estado é a desertificação provocada pelo clima semiárido.",
-        "O Tocantins não registra queimadas, pois o Cerrado é resistente ao fogo.",
-        "A poluição industrial é a principal causa de degradação ambiental do estado, devido ao grande parque fabril de Palmas.",
-        "As usinas hidrelétricas não causaram impactos ambientais ou sociais, por serem fontes de energia limpa."
+        "O avanço da agropecuária no Matopiba está associado ao desmatamento do Cerrado e às queimadas, sobretudo na estação seca.",
+        "O principal problema ambiental do estado é a desertificação do Jalapão, provocada pelo clima semiárido e pelo turismo.",
+        "As queimadas concentram-se na estação chuvosa, quando o crescimento do capim aumenta o material disponível para o fogo.",
+        "O desmatamento recente concentra-se na floresta amazônica do Bico do Papagaio, mantendo-se estável a área de Cerrado.",
+        "As hidrelétricas do rio Tocantins preservaram as comunidades ribeirinhas e os peixes, por operarem sem alterar o regime do rio."
       ],
       "correta": 0,
       "logica": {
         "regra": "Os grandes problemas ambientais do Tocantins são o desmatamento do Cerrado (puxado pela soja e pelo gado) e as queimadas na seca.",
         "raciocinio": "Lavoura e pasto avançam sobre a vegetação nativa; na seca (maio a setembro), o capim seco vira combustível e o fogo, muitas vezes usado para limpar áreas, foge do controle. O monitoramento PRODES Cerrado, do INPE, mostra o Matopiba como foco do desmatamento recente.",
-        "pegadinha": "A C distorce: o Cerrado é adaptado ao fogo natural, mas isso não impede as queimadas — que são frequentes e muitas vezes provocadas.",
-        "maisDetalhes": "Hidrelétrica é renovável, mas não sem impacto (E): alaga áreas, desloca ribeirinhos e altera peixes e o regime do rio. A indústria tocantinense é pequena, o que derruba a D.",
+        "pegadinha": "A C inverte a estação: o fogo se concentra na seca, quando o capim perde água e vira combustível.",
+        "maisDetalhes": "Hidrelétrica é renovável, mas não sem impacto (E): alaga áreas, desloca ribeirinhos e altera peixes e o regime do rio. O clima do estado é tropical, não semiárido (B). O Cerrado cobre a maior parte do território e é onde o desmate mais avança (D).",
         "base": "INPE – PRODES Cerrado e Programa Queimadas; Embrapa – Matopiba."
       },
       "dificuldade": 1

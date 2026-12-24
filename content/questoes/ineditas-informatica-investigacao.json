@@ -238,8 +238,8 @@
         "O cabeçalho completo só pode ser visualizado pelo provedor; o destinatário não tem acesso a ele.",
         "O campo \"From:\" é a informação mais confiável sobre a origem, pois não pode ser forjado pelo remetente.",
         "Cada servidor no caminho acrescenta um \"Received:\" no topo; lidos de baixo para cima, o mais inferior tende a ser o mais próximo da origem.",
-        "O primeiro \"Received:\" (o mais acima) sempre indica o computador do remetente.",
-        "O campo \"Message-ID\" revela o IP do remetente e dispensa a análise dos demais campos."
+        "O primeiro \"Received:\" (o mais acima) sempre indica o computador do remetente, pois os servidores acrescentam seus registros sempre no final do cabeçalho.",
+        "O campo \"Message-ID\" revela o IP do remetente e dispensa a análise dos demais campos, já que é gerado pela operadora de telefonia responsável."
       ],
       "correta": 2,
       "logica": {
@@ -358,8 +358,8 @@
       "enunciado": "Assinale a opção correta acerca de funções de hash criptográficas, como o SHA-256.",
       "alternativas": [
         "O MD5 é hoje recomendado como mais seguro que o SHA-256, por produzir resumo mais curto.",
-        "A partir do hash, é possível reconstruir o arquivo original, desde que se conheça a chave utilizada.",
-        "Arquivos de tamanhos diferentes geram hashes de tamanhos proporcionais ao volume de dados.",
+        "A partir do hash, é possível reconstruir o arquivo original, desde que se conheça a chave utilizada no cálculo, o que permite recuperar provas apagadas pelo investigado.",
+        "Arquivos de tamanhos diferentes geram hashes de tamanhos proporcionais ao volume de dados, de modo que um vídeo produz um resumo muito maior que um texto curto.",
         "A alteração de um único caractere no arquivo gera um hash completamente diferente, e o SHA-256 sempre produz um resumo de 256 bits.",
         "Hash é modalidade de criptografia simétrica, pois usa a mesma chave para cifrar e decifrar."
       ],
@@ -382,10 +382,10 @@
       },
       "enunciado": "Assinale a opção correta a respeito de criptografia simétrica e assimétrica.",
       "alternativas": [
-        "Na assimétrica, a chave privada deve ser enviada a todos os interlocutores para que possam cifrar mensagens.",
+        "Na assimétrica, a chave privada deve ser enviada a todos os interlocutores para que possam cifrar mensagens, enquanto a chave pública fica guardada em segredo com o titular.",
         "O AES é exemplo de algoritmo assimétrico, e o RSA, de algoritmo simétrico.",
-        "A criptografia simétrica utiliza um par de chaves matematicamente relacionadas, uma pública e outra privada.",
-        "Na simétrica, a mesma chave cifra e decifra, o que exige meio seguro de compartilhá-la; por isso, protocolos como o TLS usam técnicas assimétricas para estabelecer uma chave simétrica de sessão.",
+        "A criptografia simétrica utiliza um par de chaves matematicamente relacionadas, uma pública e outra privada, enquanto a assimétrica usa uma única chave, que deve ser compartilhada em segredo.",
+        "Na simétrica, a mesma chave cifra e decifra; por isso, protocolos como o TLS usam técnicas assimétricas para combinar uma chave simétrica de sessão.",
         "A assimétrica é mais rápida que a simétrica, motivo pelo qual é preferida para cifrar grandes volumes de dados."
       ],
       "correta": 3,
@@ -430,10 +430,10 @@
       },
       "enunciado": "Assinale a opção correta a respeito de códigos maliciosos.",
       "alternativas": [
-        "Botnet é um único computador infectado que cifra arquivos e exige resgate.",
+        "Botnet é um único computador infectado que cifra arquivos e exige resgate em criptoativos, sob ameaça de publicar os dados da vítima.",
         "Keylogger é o código malicioso que sequestra dados e exige pagamento em criptoativos.",
         "Ransomware é o programa que se limita a exibir propaganda indesejada.",
-        "Spyware é o nome dado ao conjunto de computadores zumbis controlados remotamente pelo atacante.",
+        "Spyware é o nome dado ao conjunto de computadores zumbis controlados remotamente pelo atacante, normalmente usados em ataques de negação de serviço.",
         "Trojan (cavalo de troia) é programa que aparenta ser legítimo ou útil, mas executa funções maliciosas sem o conhecimento do usuário."
       ],
       "correta": 4,
@@ -504,9 +504,9 @@
       "enunciado": "Uma vítima perde, de repente, o sinal da linha do celular. Horas depois, descobre que suas contas de aplicativo de mensagens e de banco foram acessadas com códigos de verificação enviados por SMS. Assinale a opção correta.",
       "alternativas": [
         "A melhor medida preventiva é usar o SMS como único segundo fator de autenticação.",
-        "O golpe é tecnicamente impossível em linhas que utilizam eSIM.",
+        "O golpe é tecnicamente impossível em linhas que utilizam eSIM, o que indica que a vítima usava chip físico e o teve furtado sem perceber.",
         "O quadro é típico de SIM swap: o criminoso obtém a transferência da linha da vítima para um chip sob seu controle e passa a receber os SMS de verificação.",
-        "Trata-se de clonagem de IMEI, que somente ocorre se o criminoso tiver acesso físico ao aparelho.",
+        "Trata-se de clonagem de IMEI, que somente ocorre se o criminoso tiver acesso físico ao aparelho; o invasor copia o número de identificação e passa a receber as mensagens da vítima.",
         "O quadro indica ransomware, que cifra o chip e exige resgate."
       ],
       "correta": 2,
@@ -555,9 +555,9 @@
       "alternativas": [
         "Só é possível produzir deepfake de alguém tendo acesso físico ao celular dessa pessoa.",
         "Deepfake de voz ainda é inviável com a tecnologia atual; só existem deepfakes de vídeo.",
-        "A ausência de falhas visuais perceptíveis comprova que o vídeo é autêntico.",
-        "Metadados e o contexto de publicação são inúteis na verificação de possíveis deepfakes.",
-        "São conteúdos sintéticos gerados ou manipulados por inteligência artificial que imitam rosto ou voz de pessoa real; falhas de sincronia labial, iluminação incoerente e contornos borrados do rosto são possíveis indícios."
+        "A ausência de falhas visuais perceptíveis comprova que o vídeo é autêntico, pois a inteligência artificial ainda não consegue reproduzir com perfeição rostos humanos.",
+        "Metadados e o contexto de publicação são inúteis na verificação de possíveis deepfakes, que só podem ser identificados pela análise de um programa específico.",
+        "São conteúdos sintéticos, feitos com inteligência artificial, que imitam rosto ou voz de pessoa real; falhas de sincronia labial e luz incoerente são possíveis indícios."
       ],
       "correta": 4,
       "logica": {
@@ -579,9 +579,9 @@
       "alternativas": [
         "enviar apenas parte dos dados, para testar se o pedido é legítimo.",
         "confirmar a solicitação por canal independente e previamente conhecido, como o ramal oficial do diretor, antes de qualquer providência.",
-        "perguntar, na própria chamada, se é realmente o diretor quem está falando.",
+        "perguntar, na própria chamada, se é realmente o diretor quem está falando e pedir que ele confirme o nome completo e a matrícula.",
         "remeter os dados por e-mail, em vez de pela chamada, pois o e-mail é sempre autêntico.",
-        "atender ao pedido, já que rosto e voz reconhecíveis comprovam a identidade do interlocutor."
+        "atender ao pedido, já que rosto e voz reconhecíveis comprovam a identidade do interlocutor, e o descumprimento poderia caracterizar insubordinação."
       ],
       "correta": 1,
       "logica": {
@@ -625,10 +625,10 @@
       },
       "enunciado": "Assinale a opção correta acerca da evidência digital.",
       "alternativas": [
-        "Abrir os arquivos do celular apreendido apenas para \"dar uma olhada\" não altera nenhum dado do aparelho.",
-        "Metadados não podem ser alterados e, por isso, constituem prova absoluta.",
+        "Abrir os arquivos do celular apreendido apenas para \"dar uma olhada\" não altera nenhum dado do aparelho, desde que nenhum arquivo seja apagado, copiado ou enviado, o que torna desnecessária a cópia.",
+        "Metadados não podem ser alterados e, por isso, constituem prova absoluta; por isso, basta o registro da data que aparece no arquivo para demonstrar a autoria do fato.",
         "Somente dados armazenados em computadores são evidências digitais; celulares e nuvem não se incluem.",
-        "É frágil e volátil, podendo ser alterada ou apagada com facilidade, inclusive remotamente; por isso, o exame deve ser feito, sempre que possível, em cópia fiel, preservando-se o original.",
+        "É frágil e volátil e pode ser alterada até remotamente; por isso, o exame deve ser feito, sempre que possível, em cópia fiel, preservando-se o original.",
         "Por ser imaterial, dispensa o registro da cadeia de custódia."
       ],
       "correta": 3,
@@ -649,11 +649,11 @@
       },
       "enunciado": "Durante prisão em flagrante, apreende-se smartphone ligado e desbloqueado. Assinale a conduta inicial mais adequada à preservação da evidência.",
       "alternativas": [
-        "Navegar nas conversas para identificar comparsas antes de encaminhar o aparelho à perícia.",
-        "Isolá-lo das redes (modo avião ou embalagem de bloqueio de sinal), mantê-lo energizado, documentar o estado em que foi encontrado e encaminhá-lo à perícia com registro na cadeia de custódia.",
+        "Navegar nas conversas para identificar comparsas antes de encaminhar o aparelho à perícia, registrando por capturas de tela as mensagens que tiverem relação com o crime.",
+        "Isolá-lo das redes, mantê-lo energizado, documentar o estado em que foi encontrado e encaminhá-lo à perícia com registro na cadeia de custódia.",
         "Restaurar as configurações de fábrica para remover eventual código malicioso.",
         "Devolvê-lo ao conduzido para que ele forneça a senha em outro momento.",
-        "Desligar o aparelho imediatamente, em qualquer caso, e retirar a bateria, se possível."
+        "Desligar o aparelho imediatamente, em qualquer caso, e retirar a bateria, se possível, para impedir que o conteúdo seja apagado a distância por terceiros."
       ],
       "correta": 1,
       "logica": {
@@ -674,11 +674,11 @@
       },
       "enunciado": "Ao cumprir mandado de busca, a equipe encontra computador ligado, com documento aberto e software de criptografia de disco ativo. Assinale a opção correta.",
       "alternativas": [
-        "Os dados da memória RAM permanecem após o desligamento e podem ser coletados depois, em laboratório.",
+        "Os dados da memória RAM permanecem após o desligamento e podem ser coletados depois, em laboratório, com o mesmo resultado, desde que o equipamento seja lacrado no local.",
         "O agente deve instalar programas no computador para copiar os arquivos, já que isso não altera evidências.",
         "A criptografia de disco não traz dificuldade, pois o cálculo de hash é capaz de decifrar qualquer conteúdo.",
-        "Desligá-lo puxando a tomada é sempre o procedimento mais adequado, pois \"congela\" o conteúdo do disco.",
-        "Antes do desligamento, pode ser essencial que perito capture dados voláteis, como o conteúdo da memória RAM e as conexões ativas, pois desligar pode fechar o volume cifrado e tornar os dados inacessíveis."
+        "Desligá-lo puxando a tomada é sempre o procedimento mais adequado, pois \"congela\" o conteúdo do disco e mantém aberto o volume cifrado até a chegada ao laboratório.",
+        "Antes de desligar, pode ser essencial que perito capture dados voláteis, como a memória RAM, pois o desligamento pode fechar o volume cifrado."
       ],
       "correta": 4,
       "logica": {
@@ -700,8 +700,8 @@
       "alternativas": [
         "Basta recalcular o hash da imagem: se coincidir com o valor registrado na coleta, demonstra-se que o conteúdo não foi alterado.",
         "O hash cifra a imagem forense, impedindo que a defesa a examine.",
-        "Se o novo hash for diferente, a divergência é normal, pois hashes mudam com o passar do tempo.",
-        "O registro do hash dispensa a documentação da cadeia de custódia.",
+        "Se o novo hash for diferente, a divergência é normal, pois hashes mudam com o passar do tempo e com as mudanças de equipamento usadas na leitura do arquivo.",
+        "O registro do hash dispensa a documentação da cadeia de custódia, já que ele comprova sozinho quem teve acesso ao material desde a coleta.",
         "O hash indica qual pessoa manipulou o arquivo e em que data."
       ],
       "correta": 0,
@@ -748,9 +748,9 @@
       },
       "enunciado": "Assinale a opção correta à luz dos arts. 158-A a 158-F do Código de Processo Penal.",
       "alternativas": [
-        "A cadeia de custódia inicia-se somente quando o vestígio chega ao instituto de criminalística.",
-        "O recipiente lacrado pode ser aberto por qualquer policial que participe da investigação, independentemente de justificativa.",
-        "A coleta dos vestígios deve ser feita preferencialmente por perito oficial, e é proibida a remoção de vestígios do local de crime antes da liberação pelo perito responsável, sob pena de configurar fraude processual.",
+        "A cadeia de custódia inicia-se somente quando o vestígio chega ao instituto de criminalística, sendo irrelevantes os atos de isolamento e de coleta praticados no local.",
+        "O recipiente lacrado pode ser aberto por qualquer policial que participe da investigação, independentemente de justificativa, desde que ele o lacre novamente ao final do manuseio.",
+        "A coleta deve ser feita preferencialmente por perito oficial, e é proibida a remoção de vestígios do local antes da liberação pelo perito responsável.",
         "Vestígio é apenas o material visível recolhido no local; o vestígio latente não integra o conceito legal.",
         "Após a perícia, o material deve ser devolvido ao investigado, salvo determinação em contrário."
       ],
@@ -774,9 +774,9 @@
       "enunciado": "Assinale a opção correta acerca de dispositivos móveis.",
       "alternativas": [
         "O IMEI identifica o aparelho celular, enquanto o chip (SIM) identifica a linha/assinante na operadora; trocar o chip não altera o IMEI do aparelho.",
-        "O IMEI fica gravado no chip e muda sempre que o usuário troca de operadora.",
+        "O IMEI fica gravado no chip e identifica a linha na operadora; por isso, muda sempre que o usuário troca de chip ou faz portabilidade.",
         "O eSIM é um chip físico removível, maior que o nano-SIM.",
-        "O IMEI identifica a Estação Rádio Base à qual o celular está conectado.",
+        "O IMEI identifica a Estação Rádio Base à qual o celular está conectado e, por isso, muda à medida que a pessoa se desloca pela cidade durante o dia.",
         "Aparelhos que aceitam dois chips nunca possuem mais de um IMEI."
       ],
       "correta": 0,
@@ -799,9 +799,9 @@
       "alternativas": [
         "ERB é o aplicativo de localização instalado no smartphone pelo fabricante.",
         "Os dados de ERB revelam o conteúdo das conversas mantidas pelo investigado.",
-        "Somente há registro de conexão a ERB quando o usuário ativa o GPS do aparelho.",
-        "Esse dado indica a localização exata do aparelho, com precisão de poucos metros, equivalente à do GPS.",
-        "Esse dado indica que o aparelho estava na área de cobertura daquela antena (ou setor), o que é uma localização aproximada que pode abranger de centenas de metros a quilômetros."
+        "Somente há registro de conexão a ERB quando o usuário ativa o GPS do aparelho, de modo que o investigado autorizou o registro de sua localização aproximada.",
+        "Esse dado indica a localização exata do aparelho, com precisão de poucos metros, equivalente à do GPS, o que basta para provar a presença do dono no local.",
+        "O dado indica que o aparelho estava na área de cobertura daquela antena, localização aproximada que pode ir de centenas de metros a quilômetros."
       ],
       "correta": 4,
       "logica": {
@@ -823,8 +823,8 @@
       "alternativas": [
         "Perdeu-se toda possibilidade de prova, pois dados de aplicativos de mensagens ficam armazenados exclusivamente no aparelho.",
         "Cópias de segurança em nuvem podem conter conversas, fotos e contatos, e o acesso a esse conteúdo armazenado depende, em regra, de ordem judicial dirigida ao provedor.",
-        "O backup em nuvem fica armazenado na operadora de telefonia, que deve entregá-lo mediante simples ofício da autoridade policial.",
-        "A criptografia de ponta a ponta das mensagens impede a existência de qualquer cópia de segurança.",
+        "O backup em nuvem fica armazenado na operadora de telefonia, que deve entregá-lo mediante simples ofício da autoridade policial, por se tratar de dado cadastral do assinante da linha.",
+        "A criptografia de ponta a ponta das mensagens impede a existência de qualquer cópia de segurança, inclusive das que o próprio usuário fizer em serviços de nuvem, que ficam vazias.",
         "A nuvem só guarda dados enquanto o aparelho estiver ligado, de modo que nada resta após sua destruição."
       ],
       "correta": 1,
@@ -846,10 +846,10 @@
       },
       "enunciado": "Assinale a opção correta a respeito da geolocalização de dispositivos móveis.",
       "alternativas": [
-        "Os dados de localização gerados por aplicativos ficam armazenados apenas na operadora de telefonia.",
-        "Desligar o GPS impede qualquer forma de localização, ainda que aproximada, do aparelho.",
+        "Os dados de localização gerados por aplicativos ficam armazenados apenas na operadora de telefonia, a quem deve ser dirigido todo pedido da autoridade policial.",
+        "Desligar o GPS impede qualquer forma de localização, ainda que aproximada, do aparelho, inclusive pela operadora, já que as antenas dependem das coordenadas enviadas pelo celular.",
         "O GPS depende da ERB para funcionar e não opera sem sinal da operadora.",
-        "A localização pode ser estimada por GPS, por ERB e por redes Wi-Fi próximas; registros de localização mantidos por contas de serviços on-line podem ser fonte de prova distinta dos dados da operadora.",
+        "A localização pode ser estimada por GPS, ERB e redes Wi-Fi próximas, e contas de serviços on-line podem guardar registros distintos dos da operadora.",
         "Fotografias tiradas com o GPS ativado nunca armazenam coordenadas no arquivo."
       ],
       "correta": 3,
@@ -897,8 +897,8 @@
       "alternativas": [
         "o comando ping, direcionado ao endereço do perfil.",
         "a busca reversa de imagem, enviando a foto a ferramentas como Google Lens, TinEye ou Yandex.",
-        "o operador filetype:jpg seguido do nome do perfil falso.",
-        "a consulta WHOIS ao domínio da rede social.",
+        "o operador filetype:jpg seguido do nome do perfil falso, digitado em um buscador comum como o Google ou o Bing.",
+        "a consulta WHOIS ao domínio da rede social, que informa o titular de cada perfil e a origem das fotos.",
         "o comando traceroute até o servidor da rede social."
       ],
       "correta": 1,
@@ -920,10 +920,10 @@
       "enunciado": "O investigador baixa, de uma rede social, foto publicada pelo investigado e verifica que o arquivo não contém metadados EXIF de data nem de localização. Assinale a opção correta.",
       "alternativas": [
         "Fotografias de celular nunca contêm metadados EXIF.",
-        "A falta de EXIF demonstra que a foto não foi tirada pelo investigado.",
+        "A falta de EXIF demonstra que a foto não foi tirada pelo investigado, e sim copiada de outro perfil, o que torna desnecessária qualquer outra verificação de autoria.",
         "Converter a imagem para PDF permite recuperar as coordenadas de GPS removidas.",
-        "A ausência de metadados prova que a imagem foi gerada por inteligência artificial.",
-        "Muitas redes sociais removem metadados EXIF ao processar o envio; a verificação deve recorrer a outros meios, como busca reversa e análise de elementos da cena (placas, fachadas, sombras, clima)."
+        "A ausência de metadados prova que a imagem foi gerada por inteligência artificial, já que toda câmera de celular grava data e localização de forma permanente no arquivo.",
+        "Muitas redes sociais removem os metadados EXIF no envio; a verificação deve recorrer a outros meios, como busca reversa e análise da cena."
       ],
       "correta": 4,
       "logica": {
@@ -943,11 +943,11 @@
       },
       "enunciado": "Uma publicação ofensiva em rede social pode ser apagada pelo autor a qualquer momento. Assinale a providência mais adequada à preservação desse conteúdo.",
       "alternativas": [
-        "Registrar o conteúdo com URL completa, data, hora e fuso, capturar a página (preferencialmente com ferramenta que gere hash) e requerer ao provedor a guarda dos registros de acesso, inclusive por prazo superior ao legal.",
+        "Registrar URL completa, data, hora e fuso, capturar a página (preferencialmente com hash) e requerer ao provedor a guarda dos registros de acesso.",
         "Comentar na publicação avisando que a polícia já está investigando o caso.",
         "Pedir ao autor da publicação que a mantenha no ar até o fim da investigação.",
-        "Aguardar ordem judicial antes de qualquer registro, pois capturar conteúdo público é ilegal.",
-        "Fazer apenas captura de tela do celular, sem anotar URL, data ou hora."
+        "Aguardar ordem judicial antes de qualquer registro, pois capturar conteúdo público é ilegal, de modo que a prova obtida seria ilícita mesmo que a publicação estivesse aberta a qualquer usuário.",
+        "Fazer apenas captura de tela do celular, sem anotar URL, data ou hora, pois a imagem é suficiente para demonstrar a autoria e o conteúdo."
       ],
       "correta": 0,
       "logica": {
@@ -993,9 +993,9 @@
       "enunciado": "Em um banco de dados relacional de inquéritos, a tabela Pessoas usa o CPF como chave primária, e a tabela Ocorrências possui um campo que referencia esse CPF. Assinale a opção correta.",
       "alternativas": [
         "SQL é um tipo de código malicioso que ataca bancos de dados.",
-        "A chave primária pode se repetir em várias linhas da mesma tabela.",
+        "A chave primária pode se repetir em várias linhas da mesma tabela, desde que o sistema registre a data de cada inclusão, para diferenciar os registros de uma mesma pessoa.",
         "O campo da tabela Ocorrências que referencia o CPF da tabela Pessoas é chave estrangeira, o que permite relacionar (cruzar) as duas tabelas.",
-        "Bancos de dados relacionais não permitem cruzar informações de tabelas diferentes.",
+        "Bancos de dados relacionais não permitem cruzar informações de tabelas diferentes, razão pela qual o cruzamento de pessoas e ocorrências precisa ser feito em planilha.",
         "Chave estrangeira é a senha de acesso ao banco de dados."
       ],
       "correta": 2,
@@ -1018,8 +1018,8 @@
       "alternativas": [
         "Representa pessoas, telefones, contas e endereços como entidades (nós) e as relações entre eles como ligações, o que ajuda a revelar estruturas, líderes e intermediários de um grupo.",
         "Dispensa a qualidade dos dados de entrada, pois o software corrige automaticamente informações erradas.",
-        "A existência de ligação entre dois nós no diagrama prova, por si só, a participação de ambos no crime.",
-        "Somente é possível quando todos os dados estão em uma única tabela de banco de dados.",
+        "A existência de ligação entre dois nós no diagrama prova, por si só, a participação de ambos no crime, o que dispensa a produção de outras provas sobre a natureza da relação entre as duas pessoas.",
+        "Somente é possível quando todos os dados estão em uma única tabela de banco de dados, o que impede o cruzamento de extratos bancários com registros telefônicos obtidos de fontes diferentes.",
         "É técnica de criptografia usada para proteger comunicações policiais."
       ],
       "correta": 0,
@@ -1040,11 +1040,11 @@
       },
       "enunciado": "Um servidor pretende colar trechos de inquérito sigiloso em ferramenta pública e gratuita de inteligência artificial generativa para obter um resumo. Assinale a opção correta.",
       "alternativas": [
-        "Os resumos produzidos por IA são sempre exatos, o que dispensa conferência humana.",
+        "Os resumos produzidos por IA são sempre exatos, o que dispensa conferência humana; o único cuidado necessário é citar no relatório o nome da ferramenta utilizada.",
         "A IA generativa só produz textos copiados literalmente de fontes oficiais verificadas.",
         "O uso de IA é proibido em qualquer hipótese na administração pública.",
-        "Não há risco algum, pois ferramentas de IA nunca armazenam o que é digitado.",
-        "Há risco de quebra de sigilo e de exposição de dados pessoais, pois o conteúdo pode ser armazenado pelo fornecedor e até usado para treinar o modelo; o adequado é usar ferramenta institucional autorizada ou não inserir dados sigilosos."
+        "Não há risco algum, pois ferramentas de IA nunca armazenam o que é digitado pelo usuário; os textos são descartados assim que a janela do navegador é fechada.",
+        "Há risco de quebra de sigilo, pois o conteúdo pode ser armazenado pelo fornecedor; o adequado é usar ferramenta institucional autorizada."
       ],
       "correta": 4,
       "logica": {
@@ -1065,10 +1065,10 @@
       "enunciado": "Assinale a opção correta a respeito dos modelos de linguagem usados em ferramentas de inteligência artificial generativa.",
       "alternativas": [
         "\"Alucinação\" é o termo técnico para a invasão do sistema de IA por terceiros.",
-        "Geram respostas prevendo sequências de palavras prováveis a partir de padrões aprendidos, podendo produzir informações falsas com aparência convincente, como citações de jurisprudência inexistente.",
-        "Consultam bancos de dados oficiais em tempo real antes de qualquer resposta, o que garante a exatidão do conteúdo.",
+        "Geram respostas prevendo palavras prováveis a partir de padrões aprendidos e podem produzir informações falsas com aparência convincente.",
+        "Consultam bancos de dados oficiais em tempo real antes de qualquer resposta, o que garante a exatidão do conteúdo, inclusive das citações de leis e de jurisprudência.",
         "Não reproduzem vieses, por se basearem exclusivamente em cálculos matemáticos.",
-        "Resposta escrita com segurança e boa redação é indicativo confiável de veracidade."
+        "Resposta escrita com segurança e boa redação é indicativo confiável de veracidade, pois o modelo sinaliza com hesitação os trechos de que não tem certeza."
       ],
       "correta": 1,
       "logica": {
@@ -1088,11 +1088,11 @@
       },
       "enunciado": "Assinale a opção correta acerca da blockchain utilizada pelo Bitcoin.",
       "alternativas": [
-        "As transações registradas podem ser apagadas pelo remetente a qualquer tempo.",
+        "As transações registradas podem ser apagadas pelo remetente a qualquer tempo, desde que ele use a mesma chave privada com que assinou o envio dos valores.",
         "Exibe, para cada endereço, o nome e o CPF do respectivo titular.",
         "Funciona apenas em computadores desconectados da internet.",
-        "É um registro distribuído e público de transações, encadeadas em blocos; alterar um registro antigo exigiria refazer todos os blocos seguintes, o que confere alta resistência a adulterações.",
-        "É um banco de dados sigiloso, mantido e controlado pelo Banco Central do Brasil."
+        "É um registro distribuído e público, encadeado em blocos; alterar um registro antigo exigiria refazer todos os blocos seguintes.",
+        "É um banco de dados sigiloso, mantido e controlado pelo Banco Central do Brasil, que autoriza ou recusa cada transação feita por brasileiros."
       ],
       "correta": 3,
       "logica": {
@@ -1112,11 +1112,11 @@
       },
       "enunciado": "Assinale a opção correta a respeito de carteiras (wallets) e chaves de criptoativos.",
       "alternativas": [
-        "Perdida a chave privada de uma carteira não custodial, o Banco Central pode gerar outra para o titular.",
+        "Perdida a chave privada de uma carteira não custodial, o Banco Central pode gerar outra para o titular, mediante apresentação de documento de identidade e ordem judicial.",
         "Cold wallet é a carteira mantida permanentemente conectada à internet.",
         "Seed phrase é o nome técnico do endereço público usado para receber valores.",
-        "Quem detém a chave privada, ou a frase de recuperação (seed) que a gera, controla os criptoativos; o endereço, derivado da chave pública, pode ser divulgado para recebimento de valores.",
-        "A chave pública deve ser mantida em segredo, pois é ela que autoriza o gasto dos fundos."
+        "Quem detém a chave privada, ou a frase de recuperação que a gera, controla os criptoativos; o endereço pode ser divulgado para receber valores.",
+        "A chave pública deve ser mantida em segredo, pois é ela que autoriza o gasto dos fundos, ao passo que a chave privada pode ser divulgada para recebimento."
       ],
       "correta": 3,
       "logica": {
@@ -1137,11 +1137,11 @@
       },
       "enunciado": "Assinale a opção correta acerca da rastreabilidade de transações com bitcoins.",
       "alternativas": [
-        "O Bitcoin é totalmente anônimo, sendo impossível acompanhar o caminho dos valores.",
-        "O Bitcoin é pseudônimo: as transações entre endereços são públicas e rastreáveis, e o desafio é ligar endereço a pessoa, o que pode ocorrer quando os valores passam por corretora que exige identificação do cliente.",
+        "O Bitcoin é totalmente anônimo, sendo impossível acompanhar o caminho dos valores entre endereços, ainda que eles passem por corretora que identifique os seus clientes.",
+        "O Bitcoin é pseudônimo: as transações são públicas e rastreáveis, e o desafio é ligar o endereço a uma pessoa, por exemplo, por meio de corretora.",
         "Os serviços de mistura (mixers) foram criados para facilitar a rastreabilidade pela polícia.",
         "As corretoras (exchanges) não mantêm dados cadastrais de seus clientes.",
-        "Somente autoridades policiais têm acesso ao conteúdo da blockchain do Bitcoin."
+        "Somente autoridades policiais têm acesso ao conteúdo da blockchain do Bitcoin, que é liberado às demais pessoas apenas mediante ordem judicial fundamentada."
       ],
       "correta": 1,
       "logica": {
@@ -1161,11 +1161,11 @@
       },
       "enunciado": "Vítima de extorsão pagou, em bitcoins, a endereço indicado pelo criminoso. A análise da blockchain mostra que os valores, após algumas transações, foram depositados em endereço pertencente a uma corretora (exchange) com atuação no Brasil. A providência mais útil para identificar o autor é",
       "alternativas": [
-        "concluir pela impossibilidade de identificação, pois toda transação em blockchain é anônima.",
-        "apreender os computadores dos mineradores que validaram os blocos das transações.",
+        "concluir pela impossibilidade de identificação, pois toda transação em blockchain é anônima e irrastreável, ainda que os valores tenham passado por corretora com atuação no país.",
+        "apreender os computadores dos mineradores que validaram os blocos das transações, pois neles ficam gravados os nomes e os documentos do remetente e do destinatário.",
         "requerer ao Banco Central o cancelamento da transação registrada na blockchain.",
         "solicitar à \"rede Bitcoin\", por correio eletrônico, o estorno da transação.",
-        "buscar, pelas vias legais e com ordem judicial quando exigida, que a corretora forneça dados cadastrais, registros de acesso (IP, data e hora) e movimentações da conta ligada ao endereço de depósito, além de eventual bloqueio dos ativos."
+        "buscar, pelas vias legais, que a corretora forneça dados cadastrais, registros de acesso (IP, data e hora) e movimentações da conta ligada ao endereço."
       ],
       "correta": 4,
       "logica": {
@@ -1211,10 +1211,10 @@
       "enunciado": "Acerca dos registros de conexão e de acesso a aplicações de internet, assinale a opção correta, de acordo com o Marco Civil da Internet.",
       "alternativas": [
         "O requerimento judicial de fornecimento de registros dispensa a indicação do período ao qual eles se referem.",
-        "A autoridade policial pode requisitar diretamente ao provedor, sem ordem judicial, os registros de conexão do investigado.",
-        "A autoridade policial pode requerer cautelarmente que os registros de conexão sejam guardados por prazo superior ao legal, devendo, em 60 dias contados do requerimento, ingressar com o pedido de autorização judicial de acesso a eles.",
+        "A autoridade policial pode requisitar diretamente ao provedor, sem ordem judicial, os registros de conexão do investigado, desde que comprove a instauração de inquérito e indique o período a que se referem.",
+        "A autoridade policial pode requerer que os registros de conexão sejam guardados por prazo superior ao legal, devendo pedir em 60 dias a autorização judicial de acesso.",
         "O provedor de conexão deve guardar, pelo prazo de 6 meses, os registros de acesso a aplicações de seus clientes.",
-        "Os dados cadastrais de qualificação pessoal, filiação e endereço só podem ser obtidos mediante ordem judicial."
+        "Os dados cadastrais de qualificação pessoal, filiação e endereço só podem ser obtidos mediante ordem judicial, tal como ocorre com o conteúdo das comunicações privadas armazenadas."
       ],
       "correta": 2,
       "logica": {
@@ -1236,10 +1236,10 @@
       "enunciado": "Com base no Decreto nº 8.771/2016, que regulamenta o Marco Civil da Internet, assinale a opção correta acerca do pedido de acesso a dados cadastrais por autoridades administrativas.",
       "alternativas": [
         "O decreto dispensa a motivação quando o pedido parte de autoridade policial.",
-        "A autoridade pode solicitar a lista de todos os clientes de um provedor em determinada cidade, sem individualizá-los.",
-        "O pedido deve indicar o fundamento legal de competência expressa para o acesso e a motivação, especificar os indivíduos cujos dados são requeridos e não pode ser coletivo genérico ou inespecífico.",
+        "A autoridade pode solicitar a lista de todos os clientes de um provedor em determinada cidade, sem individualizá-los, desde que indique o fundamento legal da sua competência.",
+        "O pedido deve indicar o fundamento legal de competência e a motivação, especificar os indivíduos e não pode ser coletivo, genérico ou inespecífico.",
         "Os dados cadastrais abrangem o conteúdo das comunicações privadas do usuário.",
-        "O provedor que não coleta dados cadastrais deve passar a coletá-los a partir do recebimento do pedido."
+        "O provedor que não coleta dados cadastrais deve passar a coletá-los a partir do recebimento do pedido, sob pena de responder pela falta de identificação do usuário investigado."
       ],
       "correta": 2,
       "logica": {
@@ -1260,8 +1260,8 @@
       },
       "enunciado": "Assinale a opção correta acerca da Lei Geral de Proteção de Dados Pessoais (LGPD) e da investigação criminal.",
       "alternativas": [
-        "A LGPD não se aplica ao tratamento de dados realizado para fins exclusivos de segurança pública e de investigação e repressão de infrações penais, que deve ser regido por legislação específica, com medidas proporcionais e estritamente necessárias ao interesse público.",
-        "Pessoa jurídica de direito privado pode tratar livremente dados para fins exclusivos de segurança pública, sem qualquer restrição.",
+        "A LGPD não se aplica ao tratamento de dados feito para fins exclusivos de segurança pública e de investigação de infrações penais, a ser regido por lei específica.",
+        "Pessoa jurídica de direito privado pode tratar livremente dados para fins exclusivos de segurança pública, sem qualquer restrição, desde que comunique a atividade à autoridade nacional de proteção de dados.",
         "A LGPD proíbe a utilização de dados pessoais em inquéritos policiais.",
         "Todo dado utilizado em investigação é considerado, por definição legal, dado anonimizado.",
         "A LGPD aplica-se integralmente ao tratamento de dados feito pela polícia civil em investigação criminal, exigindo-se o consentimento do investigado."
@@ -1287,8 +1287,8 @@
       "alternativas": [
         "o endereço IP de servidor de uma empresa.",
         "o número de inscrição de pessoa jurídica no CNPJ.",
-        "o nome completo e o endereço residencial do titular.",
-        "o número de telefone celular do titular.",
+        "o nome completo e o endereço residencial do titular, por permitirem localizar a pessoa em sua casa.",
+        "o número de telefone celular do titular, quando associado ao seu nome completo no cadastro da operadora.",
         "o dado biométrico, como a impressão digital, quando vinculado a uma pessoa natural."
       ],
       "correta": 4,
@@ -1310,10 +1310,10 @@
       },
       "enunciado": "Considerando a redação atual do art. 154-A do Código Penal, alterada pela Lei nº 14.155/2021, assinale a opção correta.",
       "alternativas": [
-        "O tipo penal exige, para sua configuração, a violação indevida de mecanismo de segurança, como a quebra de senha.",
-        "Pune-se quem invade dispositivo informático de uso alheio, conectado ou não à rede, para obter, adulterar ou destruir dados sem autorização expressa ou tácita do usuário, ou para instalar vulnerabilidades e obter vantagem ilícita, com pena de reclusão de 1 a 4 anos e multa.",
+        "O tipo penal exige, para sua configuração, a violação indevida de mecanismo de segurança, como a quebra de senha ou o uso de programa malicioso pelo invasor.",
+        "Pune-se quem invade dispositivo informático de uso alheio, conectado ou não à rede, para obter, adulterar ou destruir dados sem autorização do usuário.",
         "A pena prevista no caput é de detenção de 3 meses a 1 ano, e multa.",
-        "Só há crime se o dispositivo invadido estiver conectado à internet no momento da invasão.",
+        "Só há crime se o dispositivo invadido estiver conectado à internet no momento da invasão e se o agente efetivamente obtiver, adulterar ou destruir os dados.",
         "A ação penal é sempre pública incondicionada, inclusive quando a vítima é particular."
       ],
       "correta": 1,
@@ -1362,10 +1362,10 @@
       "enunciado": "Assinale a opção correta acerca da Convenção sobre o Crime Cibernético (Convenção de Budapeste) no ordenamento brasileiro.",
       "alternativas": [
         "Trata exclusivamente da proteção de direitos autorais na internet.",
-        "Revogou expressamente o Marco Civil da Internet e a Lei nº 12.737/2012.",
+        "Revogou expressamente o Marco Civil da Internet e a Lei nº 12.737/2012, passando a regular sozinha os crimes informáticos e a guarda de registros no país.",
         "Veda a cooperação internacional para obtenção de provas eletrônicas, em respeito à soberania dos países.",
-        "Foi promulgada pelo Decreto nº 11.491/2023 e prevê, entre outros instrumentos, a conservação expedita de dados informáticos armazenados e uma rede de pontos de contato disponível 24 horas por dia, 7 dias por semana, para cooperação internacional.",
-        "Vigora no Brasil desde 2001, ano em que foi assinada em Budapeste."
+        "Foi promulgada pelo Decreto nº 11.491/2023 e prevê a conservação expedita de dados armazenados e uma rede de contato 24 horas por dia, 7 dias por semana.",
+        "Vigora no Brasil desde 2001, ano em que foi assinada em Budapeste, e serviu de base para o Marco Civil da Internet, que reproduziu os seus prazos de guarda de registros."
       ],
       "correta": 3,
       "logica": {

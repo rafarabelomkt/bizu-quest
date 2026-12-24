@@ -87,8 +87,9 @@ export async function exportar(): Promise<string> {
   return JSON.stringify({ app: 'bizu-quest', versao: 2, em: new Date().toISOString(), tentativas, cartoes, contas, dias, kv, redacoes });
 }
 export async function importar(json: string): Promise<void> {
-  const d = JSON.parse(json);
-  if (d.app !== 'bizu-quest') throw new Error('Arquivo não é um backup do Bizu Quest.');
+  let d;
+  try { d = JSON.parse(json); } catch { throw new Error('Esse arquivo está incompleto ou não é um backup.'); }
+  if (d?.app !== 'bizu-quest') throw new Error('Arquivo não é um backup do Bizu Quest.');
   const revive = (c: CartaoFsrs) => ({ ...c, card: { ...c.card, due: new Date(c.card.due), last_review: c.card.last_review ? new Date(c.card.last_review) : undefined } });
   await db.transaction('rw', [db.tentativas, db.cartoes, db.contas, db.dias, db.kv, db.redacoes], async () => {
     await Promise.all([db.tentativas.clear(), db.cartoes.clear(), db.contas.clear(), db.dias.clear(), db.kv.clear(), db.redacoes.clear()]);

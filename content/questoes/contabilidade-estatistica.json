@@ -7,7 +7,9 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.1",
       "topico": "Objeto da contabilidade",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Assinale a opção que indica corretamente o objeto de estudo da contabilidade.",
       "alternativas": [
         "o fluxo de caixa das entidades, exclusivamente",
@@ -29,11 +31,13 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.1",
       "topico": "Finalidade da contabilidade",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Acerca dos objetivos e das finalidades da contabilidade, assinale a opção correta.",
       "alternativas": [
-        "A contabilidade destina-se exclusivamente aos usuários internos, como sócios e administradores.",
-        "A principal finalidade da contabilidade é calcular os tributos devidos pela entidade.",
+        "A contabilidade destina-se exclusivamente aos usuários internos, como sócios e administradores, já que os usuários externos, como bancos e fornecedores, não têm acesso às demonstrações.",
+        "A principal finalidade da contabilidade é calcular os tributos devidos pela entidade, razão pela qual as demonstrações devem seguir apenas os critérios definidos pela legislação fiscal.",
         "A contabilidade tem como finalidade fornecer informações sobre o patrimônio e suas variações, úteis à tomada de decisão de usuários internos e externos.",
         "A contabilidade registra apenas os fatos que envolvem entrada ou saída de dinheiro.",
         "As informações contábeis interessam apenas ao governo, para fins de fiscalização."
@@ -51,7 +55,15 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.2",
       "topico": "Equação fundamental do patrimônio",
-      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-MA", "ano": 2026, "cargo": "Oficial Investigador de Polícia", "numero": 29, "gabarito": "preliminar" },
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-MA",
+        "ano": 2026,
+        "cargo": "Oficial Investigador de Polícia",
+        "numero": 29,
+        "gabarito": "preliminar"
+      },
       "enunciado": "Assinale a opção em que a equação apresentada expressa corretamente, de acordo com a equação fundamental do patrimônio, o enunciado \"as aplicações de recursos pela entidade têm como contrapartida as fontes de recursos obtidas com capitais próprios e de terceiros\".",
       "alternativas": [
         "ativo = passivo = patrimônio líquido",
@@ -73,7 +85,9 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.2",
       "topico": "Situação líquida patrimonial",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Em 31/12, determinada empresa apresentava bens no valor de R$ 300.000, direitos no valor de R$ 100.000 e obrigações com terceiros no valor de R$ 450.000. Com base nessas informações, assinale a opção correta acerca da situação líquida dessa empresa.",
       "alternativas": [
         "A situação líquida é positiva, de R$ 50.000.",
@@ -95,7 +109,9 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.2",
       "topico": "Cálculo do patrimônio líquido",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Uma empresa apresentava os seguintes saldos, em reais: caixa, 20.000; estoques de mercadorias, 50.000; clientes (duplicatas a receber), 30.000; veículos, 80.000; fornecedores, 40.000; empréstimos bancários, 60.000; salários a pagar, 10.000. O patrimônio líquido dessa empresa é igual a",
       "alternativas": [
         "R$ 70.000.",
@@ -117,7 +133,15 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.3",
       "topico": "Ato x fato administrativo",
-      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-MA", "ano": 2026, "cargo": "Oficial Investigador de Polícia", "numero": 30, "gabarito": "preliminar" },
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-MA",
+        "ano": 2026,
+        "cargo": "Oficial Investigador de Polícia",
+        "numero": 30,
+        "gabarito": "preliminar"
+      },
       "enunciado": "A direção de uma entidade assinou contrato no qual são previstas receitas de milhões de reais para a entidade, com considerável margem de lucro, e cuja execução, prevista para o início do próximo exercício social, envolve prestação de serviços com potencial impacto negativo sobre o meio ambiente.\nNessa situação hipotética, o evento descrito expressa um",
       "alternativas": [
         "fato administrativo misto.",
@@ -139,7 +163,9 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.3",
       "topico": "Fato permutativo",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Assinale a opção que apresenta um fato administrativo permutativo.",
       "alternativas": [
         "pagamento do aluguel do mês da loja",
@@ -161,7 +187,9 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.3",
       "topico": "Fato misto aumentativo",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Uma empresa recebeu de um cliente, com atraso, uma duplicata de R$ 5.000, acrescida de R$ 200 de juros de mora. Esse evento constitui fato administrativo",
       "alternativas": [
         "permutativo.",
@@ -183,7 +211,15 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.4",
       "topico": "Conceito de conta",
-      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-MA", "ano": 2026, "cargo": "Oficial Investigador de Polícia", "numero": 31, "gabarito": "preliminar" },
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-MA",
+        "ano": 2026,
+        "cargo": "Oficial Investigador de Polícia",
+        "numero": 31,
+        "gabarito": "preliminar"
+      },
       "enunciado": "Assinale a opção em que é corretamente citada a denominação dada ao instrumento de registro contábil cuja função é reunir fatos contábeis da mesma natureza.",
       "alternativas": [
         "conta",
@@ -205,7 +241,9 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.4",
       "topico": "Natureza do saldo das contas",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Assinale a opção que apresenta uma conta cujo saldo normal é credor.",
       "alternativas": [
         "Caixa",
@@ -227,7 +265,9 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.4",
       "topico": "Débito e crédito em lançamento",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Uma empresa comprou um veículo para uso próprio por R$ 80.000, pagando 25% de entrada em dinheiro e financiando o restante. O lançamento contábil correto dessa operação é",
       "alternativas": [
         "D Caixa 20.000; D Financiamentos 60.000; C Veículos 80.000.",
@@ -249,7 +289,9 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.5",
       "topico": "Contas retificadoras",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "No plano de contas de uma empresa, a conta Depreciação Acumulada classifica-se como conta",
       "alternativas": [
         "de resultado, de natureza devedora.",
@@ -271,7 +313,15 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.6",
       "topico": "Fórmulas de lançamento",
-      "fonte": { "tipo": "adaptada", "banca": "Cebraspe", "orgao": "PC-MA", "ano": 2026, "cargo": "Oficial Investigador de Polícia", "numero": 32, "gabarito": "preliminar" },
+      "fonte": {
+        "tipo": "adaptada",
+        "banca": "Cebraspe",
+        "orgao": "PC-MA",
+        "ano": 2026,
+        "cargo": "Oficial Investigador de Polícia",
+        "numero": 32,
+        "gabarito": "preliminar"
+      },
       "enunciado": "Determinado ente contábil realizou a venda de um item de seu estoque por R$ 3 mil. O comprador pagou 50% no ato da compra e pagará o restante em 30 dias. Na operação, não foi embutido nenhum tipo de encargo financeiro, mas sobre ela incidiram tributos. Essa transação gerou dois lançamentos contábeis, um de baixa do estoque e outro de registro da venda.\nNessa situação hipotética, o lançamento de baixa do estoque e o de registro da venda são classificados, respectivamente, como",
       "alternativas": [
         "de primeira fórmula e de quarta fórmula.",
@@ -294,7 +344,9 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.6",
       "topico": "Regime de competência x caixa",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Em dezembro, uma empresa: prestou serviços de R$ 50.000, dos quais recebeu R$ 30.000 em dezembro e receberá o restante em janeiro; pagou R$ 6.000 de aluguel referente aos meses de janeiro a março do ano seguinte; incorreu em salários de dezembro de R$ 15.000, a serem pagos em 5 de janeiro; e recebeu R$ 8.000 de adiantamento de cliente por serviço a ser prestado em fevereiro. Pelo regime de competência, o resultado de dezembro foi de",
       "alternativas": [
         "R$ 35.000.",
@@ -316,7 +368,9 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.6",
       "topico": "Livros Diário e Razão",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "O livro de escrituração em que os lançamentos são agrupados por conta, permitindo acompanhar a movimentação e o saldo de cada conta individualmente, é o livro",
       "alternativas": [
         "Diário.",
@@ -339,7 +393,9 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.7",
       "topico": "Depreciação linear",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Em 1º/7/X1, uma empresa adquiriu uma máquina por R$ 120.000, com vida útil estimada de 10 anos e valor residual de R$ 20.000. Adotando-se o método linear, o valor contábil da máquina em 31/12/X1 é de",
       "alternativas": [
         "R$ 115.000.",
@@ -361,7 +417,9 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.7",
       "topico": "Pagamento com juros de mora",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Uma empresa pagou em dinheiro, com atraso, uma duplicata de R$ 10.000 devida a um fornecedor, acrescida de R$ 500 de juros de mora. O lançamento correto dessa operação é",
       "alternativas": [
         "D Fornecedores 10.500; C Caixa 10.500.",
@@ -383,7 +441,9 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.7",
       "topico": "ICMS recuperável na compra",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Uma empresa comercial, contribuinte do ICMS, comprou mercadorias para revenda por R$ 10.000, com ICMS de 18% incluso no preço, sendo o imposto recuperável. O valor a ser registrado em estoques é de",
       "alternativas": [
         "R$ 10.000.",
@@ -405,7 +465,9 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.7",
       "topico": "Variação cambial passiva",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Uma empresa obteve empréstimo de US$ 10.000 quando a taxa de câmbio era de R$ 5,00 por dólar. Na data do balanço, a taxa passou a R$ 5,40 por dólar. Acerca do ajuste a ser feito nessa data, assinale a opção correta.",
       "alternativas": [
         "Não há ajuste: o empréstimo permanece registrado por R$ 50.000 até a liquidação.",
@@ -427,7 +489,9 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.7",
       "topico": "Provisões e contingências",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Uma empresa responde a uma reclamação trabalhista. Os advogados avaliam que a perda é provável e estimam com confiabilidade o valor de R$ 40.000. De acordo com as normas contábeis, a empresa deve",
       "alternativas": [
         "apenas divulgar o fato em nota explicativa, sem reconhecimento contábil.",
@@ -450,11 +514,13 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.8",
       "topico": "Erros não detectados no balancete",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "O balancete de verificação NÃO é capaz de revelar o erro consistente em",
       "alternativas": [
-        "registrar um lançamento apenas a débito, sem o crédito correspondente.",
-        "lançar um débito de R$ 1.000 e o crédito correspondente de R$ 100.",
+        "registrar um lançamento apenas a débito, sem o crédito correspondente, por esquecimento do responsável pela escrituração do dia.",
+        "lançar um débito de R$ 1.000 e o crédito correspondente de R$ 100, por erro de digitação do responsável pela escrituração contábil.",
         "debitar a conta Móveis e Utensílios, pelo valor correto, quando deveria ter sido debitada a conta Veículos.",
         "transcrever para o balancete o saldo devedor de Caixa de R$ 5.000 como R$ 500.",
         "transcrever o saldo devedor de uma conta na coluna de saldos credores."
@@ -472,7 +538,9 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.8",
       "topico": "Fechamento do balancete",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "O balancete de verificação de uma empresa apresentava os seguintes saldos, em milhares de reais: caixa, 15; clientes, 25; estoques, 40; móveis e utensílios, 50; despesas gerais, 30; fornecedores, 35; empréstimos, 20; receitas de vendas, 45; e capital social, X. Para que o balancete esteja fechado, X deve ser igual a",
       "alternativas": [
         "60.",
@@ -494,7 +562,15 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.9",
       "topico": "Ativo circulante",
-      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-MA", "ano": 2026, "cargo": "Oficial Investigador de Polícia", "numero": 33, "gabarito": "preliminar" },
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-MA",
+        "ano": 2026,
+        "cargo": "Oficial Investigador de Polícia",
+        "numero": 33,
+        "gabarito": "preliminar"
+      },
       "enunciado": "No balanço patrimonial, direitos com realização prevista para até doze meses da data de encerramento desse balanço compõem o ativo",
       "alternativas": [
         "imobilizado.",
@@ -517,7 +593,9 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.9",
       "topico": "Patrimônio líquido no balanço",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Assinale a opção que apresenta conta integrante do patrimônio líquido no balanço patrimonial.",
       "alternativas": [
         "dividendos a pagar",
@@ -540,7 +618,15 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.10",
       "topico": "Composição da DRE",
-      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-MA", "ano": 2026, "cargo": "Oficial Investigador de Polícia", "numero": 34, "gabarito": "preliminar" },
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-MA",
+        "ano": 2026,
+        "cargo": "Oficial Investigador de Polícia",
+        "numero": 34,
+        "gabarito": "preliminar"
+      },
       "enunciado": "Na composição da demonstração do resultado do exercício, é possível encontrar",
       "alternativas": [
         "parcelas de reavaliação de ativos intangíveis.",
@@ -563,7 +649,9 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.10",
       "topico": "Lucro bruto na DRE",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Uma empresa apresentou, no exercício, os seguintes dados, em reais: receita bruta de vendas, 200.000; devoluções de vendas, 10.000; ICMS sobre vendas, 30.000; custo das mercadorias vendidas, 90.000; despesas administrativas e de vendas, 40.000. O lucro bruto dessa empresa foi de",
       "alternativas": [
         "R$ 70.000.",
@@ -586,7 +674,9 @@
       "materia": "contabilidade",
       "editalRef": "contabilidade.11",
       "topico": "Características qualitativas fundamentais",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "De acordo com a Estrutura Conceitual para Relatório Financeiro adotada pelas Normas Brasileiras de Contabilidade, são características qualitativas fundamentais da informação contábil útil",
       "alternativas": [
         "a comparabilidade e a verificabilidade.",
@@ -604,13 +694,14 @@
       },
       "dificuldade": 2
     },
-
     {
       "id": "est-01",
       "materia": "estatistica",
       "editalRef": "estatistica.1",
       "topico": "Média, mediana e moda",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "O número de ocorrências registradas em uma delegacia em nove dias foi: 2, 3, 3, 5, 7, 8, 8, 8, 10. A média, a mediana e a moda desses dados são, respectivamente,",
       "alternativas": [
         "6, 7 e 8.",
@@ -632,7 +723,9 @@
       "materia": "estatistica",
       "editalRef": "estatistica.1",
       "topico": "Variância amostral",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Uma amostra aleatória de cinco processos apresentou os seguintes tempos de tramitação, em meses: 4, 6, 8, 10 e 12. A variância amostral desses dados é igual a",
       "alternativas": [
         "10.",
@@ -654,7 +747,9 @@
       "materia": "estatistica",
       "editalRef": "estatistica.1",
       "topico": "Propriedades da média e do desvio",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Uma variável X tem média 10 e desvio padrão 4. Se Y = 2X + 3, então a média e o desvio padrão de Y são, respectivamente,",
       "alternativas": [
         "23 e 8.",
@@ -676,13 +771,15 @@
       "materia": "estatistica",
       "editalRef": "estatistica.1",
       "topico": "Coeficiente de variação",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Em um grupo A, a média de idade é 50 anos, com desvio padrão de 10 anos. Em um grupo B, a média de um índice é 200 pontos, com desvio padrão de 30 pontos. Com base no coeficiente de variação, assinale a opção correta.",
       "alternativas": [
-        "O grupo A é relativamente mais homogêneo, pois tem menor desvio padrão.",
+        "O grupo A é relativamente mais homogêneo, pois tem menor desvio padrão em valores absolutos (10 anos, contra 30 pontos).",
         "O grupo B é relativamente mais homogêneo, pois seu coeficiente de variação (15%) é menor que o de A (20%).",
         "Os dois grupos têm a mesma dispersão relativa.",
-        "Não é possível comparar os grupos, pois as unidades de medida são diferentes.",
+        "Não é possível comparar os grupos, pois as unidades de medida são diferentes, e o coeficiente de variação exige unidades iguais.",
         "O grupo B é relativamente mais disperso, pois seu coeficiente de variação é 6,67."
       ],
       "correta": 1,
@@ -698,7 +795,9 @@
       "materia": "estatistica",
       "editalRef": "estatistica.1",
       "topico": "Quartis e valores discrepantes",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Em um conjunto de dados, o primeiro quartil é 20 e o terceiro quartil é 40. Adotando-se o critério usual do diagrama de caixa (boxplot), segundo o qual são discrepantes os valores situados a mais de 1,5 amplitude interquartil abaixo de Q1 ou acima de Q3, assinale a opção que apresenta um valor discrepante.",
       "alternativas": [
         "−5",
@@ -720,13 +819,15 @@
       "materia": "estatistica",
       "editalRef": "estatistica.1",
       "topico": "Assimetria",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Em uma distribuição de salários, a moda é R$ 2.000, a mediana é R$ 2.500 e a média é R$ 3.400, com desvio padrão de R$ 1.000. Acerca dessa distribuição, assinale a opção correta.",
       "alternativas": [
         "A distribuição é simétrica.",
-        "A distribuição tem assimetria negativa, com cauda longa à esquerda.",
+        "A distribuição tem assimetria negativa, com cauda longa à esquerda, e o primeiro coeficiente de Pearson é −0,9.",
         "A distribuição tem assimetria positiva, com cauda longa à direita, e o primeiro coeficiente de Pearson é 1,4.",
-        "A distribuição tem assimetria positiva, e o primeiro coeficiente de Pearson é −1,4.",
+        "A distribuição tem assimetria positiva, com cauda longa à direita, e o primeiro coeficiente de Pearson é −1,4.",
         "Não é possível avaliar a assimetria sem conhecer os quartis."
       ],
       "correta": 2,
@@ -742,7 +843,9 @@
       "materia": "estatistica",
       "editalRef": "estatistica.1",
       "topico": "Curtose",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Em uma distribuição, Q1 = 30, Q3 = 50, P10 = 10 e P90 = 70. Usando o coeficiente percentílico de curtose K = (Q3 − Q1) / [2(P90 − P10)] e o valor de referência 0,263 da curva normal, essa distribuição é classificada como",
       "alternativas": [
         "mesocúrtica, pois K ≈ 0,263.",
@@ -764,7 +867,9 @@
       "materia": "estatistica",
       "editalRef": "estatistica.1",
       "topico": "Escolha do gráfico",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Para representar a distribuição das idades de 500 custodiados, agrupadas em classes de 5 anos (18 a 23, 23 a 28 etc.), o gráfico mais adequado é o",
       "alternativas": [
         "gráfico de setores.",
@@ -786,7 +891,9 @@
       "materia": "estatistica",
       "editalRef": "estatistica.1",
       "topico": "Média de dados agrupados",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "A tabela de frequências do tempo de atendimento (em minutos) de 20 ocorrências é: de 0 a 10, 4 ocorrências; de 10 a 20, 6; de 20 a 30, 8; de 30 a 40, 2. Usando os pontos médios das classes, o tempo médio estimado de atendimento é de",
       "alternativas": [
         "19 minutos.",
@@ -808,7 +915,9 @@
       "materia": "estatistica",
       "editalRef": "estatistica.1",
       "topico": "Tipos de variáveis",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Em um cadastro de investigados, foram registradas diversas variáveis. Assinale a opção em que a variável está corretamente classificada.",
       "alternativas": [
         "número de passagens pela polícia: quantitativa contínua",
@@ -830,7 +939,15 @@
       "materia": "estatistica",
       "editalRef": "estatistica.2",
       "topico": "Esperança de variável discreta",
-      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-MA", "ano": 2026, "cargo": "Oficial Investigador de Polícia", "numero": 35, "gabarito": "preliminar" },
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-MA",
+        "ano": 2026,
+        "cargo": "Oficial Investigador de Polícia",
+        "numero": 35,
+        "gabarito": "preliminar"
+      },
       "enunciado": "O tempo T, em horas, até o acionamento acidental de um alarme de segurança em determinada instalação segue uma distribuição exponencial com média de 20 horas. Por limitações práticas, no entanto, esse tempo é registrado pelo número de horas completas transcorridas até o acionamento do alarme, sendo representado por uma variável aleatória discreta Y, para y ∈ {0, 1, 2, …}, definida por\nP(Y = y) = P(y ≤ T < y + 1).\nNessa situação hipotética, o valor esperado da variável aleatória Y, em horas, é igual a",
       "alternativas": [
         "19.",
@@ -853,7 +970,9 @@
       "materia": "estatistica",
       "editalRef": "estatistica.2.1",
       "topico": "União e complemento de eventos",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Em um presídio, 50% dos detentos têm condenação por furto, 40% têm condenação por roubo e 20% têm condenação por ambos os crimes. Escolhendo-se um detento ao acaso, a probabilidade de que ele não tenha condenação nem por furto nem por roubo é de",
       "alternativas": [
         "30%.",
@@ -875,7 +994,9 @@
       "materia": "estatistica",
       "editalRef": "estatistica.2.1",
       "topico": "Probabilidade pelo complementar",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Lançando-se dois dados comuns, honestos, de seis faces, a probabilidade de se obter pelo menos um número 6 é igual a",
       "alternativas": [
         "1/3.",
@@ -897,7 +1018,9 @@
       "materia": "estatistica",
       "editalRef": "estatistica.2.1",
       "topico": "Axiomas da probabilidade",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Sejam A e B eventos de um mesmo espaço amostral. Assinale a opção que apresenta valores IMPOSSÍVEIS para P(A), P(B) e P(A ∩ B), respectivamente, à luz dos axiomas da probabilidade.",
       "alternativas": [
         "0,6; 0,5; 0,3",
@@ -919,7 +1042,9 @@
       "materia": "estatistica",
       "editalRef": "estatistica.2.2",
       "topico": "Probabilidade condicional",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "De 200 ocorrências registradas em um mês, 120 foram furtos (80 diurnos e 40 noturnos) e 80 foram roubos (30 diurnos e 50 noturnos). Sabendo-se que uma ocorrência escolhida ao acaso foi noturna, a probabilidade de ela ser um roubo é igual a",
       "alternativas": [
         "5/8.",
@@ -941,7 +1066,9 @@
       "materia": "estatistica",
       "editalRef": "estatistica.2.2",
       "topico": "Teorema de Bayes",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Em uma blitz, 10% dos motoristas abordados estão alcoolizados. O teste usado dá resultado positivo para 90% dos alcoolizados e para 5% dos não alcoolizados. Se o teste de um motorista deu positivo, a probabilidade de que ele esteja de fato alcoolizado é de, aproximadamente,",
       "alternativas": [
         "90%.",
@@ -963,7 +1090,9 @@
       "materia": "estatistica",
       "editalRef": "estatistica.2.2",
       "topico": "Eventos independentes",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Dois peritos analisam, de forma independente, um mesmo vestígio. A probabilidade de o primeiro identificar o autor é de 0,3, e a de o segundo identificá-lo é de 0,4. A probabilidade de pelo menos um deles identificar o autor é igual a",
       "alternativas": [
         "0,70.",
@@ -985,7 +1114,9 @@
       "materia": "estatistica",
       "editalRef": "estatistica.2.2",
       "topico": "Exclusivos x independentes",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Sejam A e B eventos com P(A) = 0,3 e P(B) = 0,5, mutuamente exclusivos. Acerca desses eventos, assinale a opção correta.",
       "alternativas": [
         "A e B são independentes, pois a ocorrência de um não tem relação com o outro.",
@@ -1007,7 +1138,15 @@
       "materia": "estatistica",
       "editalRef": "estatistica.3.1",
       "topico": "Amostragem estratificada ótima",
-      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-MA", "ano": 2026, "cargo": "Oficial Investigador de Polícia", "numero": 38, "gabarito": "preliminar" },
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-MA",
+        "ano": 2026,
+        "cargo": "Oficial Investigador de Polícia",
+        "numero": 38,
+        "gabarito": "preliminar"
+      },
       "enunciado": "Um órgão de segurança pública pretende realizar um levantamento para estimar a proporção de estabelecimentos comerciais que possuem sistemas de videomonitoramento em determinado município. Para isso, os estabelecimentos foram classificados em três grupos, conforme seu porte econômico. De cada grupo será selecionada uma amostra aleatória simples, cujo tamanho será definido considerando-se tanto a quantidade de estabelecimentos pertencentes ao grupo quanto a variabilidade da característica investigada, de modo a minimizar a variância do estimador, para um tamanho total de amostra fixado e supondo custos unitários de coleta iguais em todos os grupos.\nNessa situação hipotética, o plano amostral descrito corresponde à amostragem",
       "alternativas": [
         "sistemática.",
@@ -1029,7 +1168,9 @@
       "materia": "estatistica",
       "editalRef": "estatistica.3.1",
       "topico": "Amostragem sistemática",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "De uma lista numerada de 1.200 inquéritos policiais, deseja-se extrair uma amostra sistemática de 60 inquéritos. Se o ponto de partida sorteado for o inquérito de número 7, o quinto inquérito da amostra será o de número",
       "alternativas": [
         "27.",
@@ -1051,7 +1192,9 @@
       "materia": "estatistica",
       "editalRef": "estatistica.3.1",
       "topico": "Amostragem por conglomerados",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Para estimar a sensação de segurança em um bairro, um pesquisador sorteou aleatoriamente 15 quarteirões e entrevistou todos os moradores dos quarteirões sorteados. Esse procedimento caracteriza amostragem",
       "alternativas": [
         "aleatória simples.",
@@ -1073,7 +1216,9 @@
       "materia": "estatistica",
       "editalRef": "estatistica.3.1",
       "topico": "Estratificada proporcional",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Uma corregedoria pretende entrevistar 200 servidores lotados em três delegacias, com 600, 300 e 100 servidores, respectivamente, utilizando amostragem estratificada com alocação proporcional. O número de servidores a serem entrevistados em cada delegacia será, respectivamente,",
       "alternativas": [
         "67, 67 e 66.",
@@ -1095,7 +1240,15 @@
       "materia": "estatistica",
       "editalRef": "estatistica.3.2",
       "topico": "Erro padrão de proporção",
-      "fonte": { "tipo": "oficial", "banca": "Cebraspe", "orgao": "PC-MA", "ano": 2026, "cargo": "Oficial Investigador de Polícia", "numero": 36, "gabarito": "preliminar" },
+      "fonte": {
+        "tipo": "oficial",
+        "banca": "Cebraspe",
+        "orgao": "PC-MA",
+        "ano": 2026,
+        "cargo": "Oficial Investigador de Polícia",
+        "numero": 36,
+        "gabarito": "preliminar"
+      },
       "enunciado": "Uma pesquisa de opinião sobre o conhecimento da comunidade a respeito dos canais oficiais de atendimento de um órgão público investigou o acesso dos residentes às redes sociais, utilizadas para divulgar informações sobre os serviços prestados pelo órgão. Os resultados mostraram que 20% dos 400 residentes selecionados por amostragem aleatória simples não possuíam acesso a redes sociais.\nConsiderando uma população de tamanho infinito, assinale a opção que apresenta corretamente, em pontos percentuais, o erro padrão estimado do percentual de residentes que não possuíam acesso a redes sociais na situação hipotética apresentada.",
       "alternativas": [
         "2",
@@ -1117,7 +1270,9 @@
       "materia": "estatistica",
       "editalRef": "estatistica.3.2",
       "topico": "Tamanho amostral para proporção",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Deseja-se estimar a proporção de cidadãos que confiam na polícia, com margem de erro de 5 pontos percentuais e nível de confiança associado a z = 2, sem nenhuma informação prévia sobre a proporção. Considerando uma população muito grande e a fórmula n = z²·p(1 − p)/E², o tamanho mínimo da amostra é",
       "alternativas": [
         "100.",
@@ -1139,7 +1294,9 @@
       "materia": "estatistica",
       "editalRef": "estatistica.3.2",
       "topico": "Erro amostral e tamanho da amostra",
-      "fonte": { "tipo": "inedita" },
+      "fonte": {
+        "tipo": "inedita"
+      },
       "enunciado": "Em uma pesquisa por amostragem aleatória simples, mantidos o nível de confiança e a variabilidade da população (suposta muito grande), deseja-se reduzir à metade a margem de erro. Para isso, o tamanho da amostra deve ser",
       "alternativas": [
         "dobrado.",
