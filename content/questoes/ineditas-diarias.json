@@ -201,6 +201,204 @@
     "maisDetalhes": "Ordem que evita erro: 1) média; 2) desvios (a soma deles tem que dar zero: −5 + 0 + 1 + 1 + 3 = 0); 3) quadrados; 4) divide por n − 1 se for amostra, ou por n se for população; 5) raiz, só se pedirem o desvio padrão."
    },
    "dificuldade": 2
+  },
+  {
+   "id": "dia-20261225-01",
+   "materia": "matematica",
+   "editalRef": "matematica.3.2",
+   "topico": "Regra de três inversa com equipe reduzida",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Uma equipe de 8 peritos, todos no mesmo ritmo, examinaria um lote de celulares em 15 dias. Ao fim do 5.º dia, 3 peritos foram deslocados para outra cidade, e os demais concluíram o exame no mesmo ritmo. Do início ao fim, o exame durou",
+   "alternativas": [
+    "16 dias.",
+    "18 dias.",
+    "21 dias.",
+    "24 dias.",
+    "29 dias."
+   ],
+   "correta": 2,
+   "logica": {
+    "regra": "Peritos × dias = tamanho do serviço. Desconte o que já foi feito e divida o resto por quem ficou.",
+    "raciocinio": "Serviço todo: 8 × 15 = 120. Em 5 dias, fizeram 8 × 5 = 40. Faltam 80 para 5 peritos: 80 ÷ 5 = 16 dias. Total: 5 + 16 = 21.",
+    "pegadinha": "16 é só o tempo depois da saída dos três. A pergunta quer do início ao fim, então some os 5 dias já trabalhados."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dia-20261225-02",
+   "materia": "matematica",
+   "editalRef": "matematica.3.2",
+   "topico": "Velocidade e tempo: grandezas inversas",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Uma viatura fez o trajeto entre duas cidades em 2 horas e 30 minutos, à velocidade média de 72 km/h. Para fazer o mesmo trajeto em exatamente 2 horas, a velocidade média precisa aumentar em",
+   "alternativas": [
+    "15%.",
+    "18%.",
+    "20%.",
+    "25%.",
+    "30%."
+   ],
+   "correta": 3,
+   "logica": {
+    "regra": "Mesma distância: velocidade × tempo é constante. Menos tempo exige mais velocidade.",
+    "raciocinio": "Distância: 72 × 2,5 = 180 km. Em 2 horas: 180 ÷ 2 = 90 km/h. Subiu 18 km/h sobre 72, e 18 ÷ 72 = 0,25, ou seja, 25%.",
+    "pegadinha": "O tempo cai 20%, mas a velocidade não sobe 20%. E 18 é o aumento em km/h, não em porcentagem."
+   },
+   "dificuldade": 2
+  },
+  {
+   "id": "dia-20261225-03",
+   "materia": "processo_penal",
+   "editalRef": "processo_penal.1",
+   "topico": "Imunidade do cônsul",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Em um domingo de folga, um cônsul estrangeiro em serviço no Brasil agride um vizinho por causa de som alto e causa nele lesão corporal. Nenhum tratado especial entre os dois países trata do assunto. Quanto à lei processual penal brasileira, o cônsul",
+   "alternativas": [
+    "não pode ser processado aqui, pois tem a mesma imunidade penal do embaixador.",
+    "pode ser processado aqui, pois sua imunidade só cobre atos da função consular.",
+    "não pode ser processado aqui, salvo se o seu país deixar de puni-lo em um ano.",
+    "pode ser processado aqui, desde que o Itamaraty autorize a abertura da ação.",
+    "não pode ser processado aqui, salvo se o crime for hediondo ou equiparado."
+   ],
+   "correta": 1,
+   "logica": {
+    "regra": "Embaixador: imunidade penal ampla. Cônsul: imunidade só pelos atos praticados no exercício da função consular.",
+    "raciocinio": "A briga com o vizinho não tem nada a ver com emitir visto ou ajudar compatriotas. Fora da função, vale a regra do CPP: crime aqui, processo aqui.",
+    "pegadinha": "Não misture os dois cargos. O diplomata representa o Estado e tem proteção maior. O cônsul cuida de serviços e tem proteção menor.",
+    "base": "CPP, art. 1º, I; Convenção de Viena sobre Relações Consulares, art. 43 (Decreto 61.078/1967)."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dia-20261225-04",
+   "materia": "processo_penal",
+   "editalRef": "processo_penal.1",
+   "topico": "Renúncia à imunidade diplomática",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Investigado por homicídio cometido em Brasília, um embaixador estrangeiro declara por escrito ao delegado que abre mão da imunidade e quer ser julgado no Brasil. O país que ele representa não se manifestou. Nessa situação, a declaração do embaixador",
+   "alternativas": [
+    "basta, pois a imunidade é um direito pessoal de quem ocupa o cargo.",
+    "basta, pois a imunidade não alcança crimes dolosos contra a vida.",
+    "não basta, pois a renúncia depende de aprovação do Senado brasileiro.",
+    "não basta, pois a imunidade diplomática é irrenunciável em matéria penal.",
+    "não basta, pois só o país que ele representa pode renunciar à imunidade."
+   ],
+   "correta": 4,
+   "logica": {
+    "regra": "A imunidade pertence ao Estado que enviou o diplomata. Só ele pode renunciar, e a renúncia é sempre expressa.",
+    "raciocinio": "É como o carro da empresa: você usa, mas não pode vender. O embaixador usa a imunidade, mas o dono dela é o país representado.",
+    "pegadinha": "A imunidade não é absoluta a ponto de ser irrenunciável: o país pode abrir mão. E a gravidade do crime, sozinha, não a derruba.",
+    "base": "CPP, art. 1º, I; Convenção de Viena sobre Relações Diplomáticas, arts. 31 e 32 (Decreto 56.435/1965)."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dia-20261225-05",
+   "materia": "administrativo",
+   "editalRef": "administrativo.4.1",
+   "topico": "Decreto autônomo: o que cabe",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "O presidente da República pretende adotar três medidas: (I) extinguir cargos públicos que estão vagos; (II) extinguir um órgão público federal; (III) reorganizar o funcionamento da administração federal, sem aumentar despesa nem criar ou extinguir órgãos. Conforme a CF/1988, pode ser adotado por decreto, sem necessidade de lei, o que consta em",
+   "alternativas": [
+    "I e III, apenas.",
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "III, apenas.",
+    "I, II e III."
+   ],
+   "correta": 0,
+   "logica": {
+    "regra": "Decreto autônomo só serve para extinguir cargo ou função VAGOS e organizar a administração sem aumentar despesa nem criar ou extinguir órgão.",
+    "raciocinio": "O decreto arruma a casa: muda móveis de lugar e retira a cadeira vazia. Derrubar um cômodo (extinguir órgão) já exige lei.",
+    "pegadinha": "Cargo vago pode sair por decreto. Cargo ocupado e órgão público, não. A banca troca justamente essas palavras.",
+    "base": "CF/1988, art. 84, VI, a e b."
+   },
+   "dificuldade": 2
+  },
+  {
+   "id": "dia-20261225-06",
+   "materia": "administrativo",
+   "editalRef": "administrativo.4.1",
+   "topico": "Decreto que vai além da lei",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Uma lei estadual obriga os ferros-velhos a manter cadastro de quem lhes vende peças. Ao regulamentá-la, o governador editou decreto que detalhou os campos do cadastro e também obrigou as lojas a instalar câmeras, sob pena de multa. A lei nada diz sobre câmeras. Nesse caso, o decreto é",
+   "alternativas": [
+    "válido por inteiro, pois o poder regulamentar permite completar a lei com novos deveres.",
+    "válido por inteiro, pois a segurança pública dispensa previsão em lei para criar multa.",
+    "inválido por inteiro, pois só a assembleia legislativa pode detalhar o cadastro da lei.",
+    "inválido quanto às câmeras, pois criou dever e punição que a lei não previu.",
+    "inválido quanto ao cadastro, pois detalhar os campos já inova na ordem jurídica."
+   ],
+   "correta": 3,
+   "logica": {
+    "regra": "Decreto regulamentar explica COMO cumprir a lei. Não pode criar dever nem punição que ela não trouxe.",
+    "raciocinio": "O cadastro está na lei, então o decreto pode dizer quais campos preencher. As câmeras surgiram do nada: isso é inovar, e inovar é papel da lei.",
+    "pegadinha": "O decreto não cai inteiro. A parte que só detalha o cadastro continua dentro do poder regulamentar.",
+    "base": "CF/1988, art. 5º, II, e art. 84, IV."
+   },
+   "dificuldade": 2
+  },
+  {
+   "id": "dia-20261225-07",
+   "materia": "constitucional",
+   "editalRef": "constitucional.9.3",
+   "topico": "Defensoria, Procuradoria e Ministério Público",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Em uma comarca do Tocantins, três tarefas aguardam providência: (I) defender em juízo um acusado sem dinheiro para pagar advogado; (II) defender em juízo o estado do Tocantins em uma ação de indenização; (III) promover a ação penal pública por um roubo. Conforme a CF/1988, as tarefas I, II e III cabem, respectivamente,",
+   "alternativas": [
+    "ao Ministério Público, à Defensoria Pública e à Procuradoria do Estado.",
+    "à Defensoria Pública, ao Ministério Público e à Procuradoria do Estado.",
+    "à Defensoria Pública, à Procuradoria do Estado e ao Ministério Público.",
+    "à Procuradoria do Estado, à Defensoria Pública e ao Ministério Público.",
+    "ao Ministério Público, à Procuradoria do Estado e à Defensoria Pública."
+   ],
+   "correta": 2,
+   "logica": {
+    "regra": "Defensoria defende o necessitado. Procuradoria do Estado defende o estado. Ministério Público promove a ação penal pública.",
+    "raciocinio": "Pense em três camisas diferentes: a do pobre, a do estado e a da sociedade que acusa. São instituições separadas, e nenhuma faz parte da outra.",
+    "pegadinha": "A Defensoria não integra o Ministério Público. No processo penal, muitas vezes estão em lados opostos: um acusa, a outra defende.",
+    "base": "CF/1988, arts. 129, I, 132 e 134."
+   },
+   "dificuldade": 2
+  },
+  {
+   "id": "dia-20261225-08",
+   "materia": "constitucional",
+   "editalRef": "constitucional.9.3",
+   "topico": "Autonomia da Defensoria estadual",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Para cortar gastos, um estado aprovou lei que vincula a Defensoria Pública à Secretaria de Justiça, cabendo ao secretário rever os atos administrativos do defensor público-geral. Conforme a CF/1988 e a jurisprudência do STF, essa lei é",
+   "alternativas": [
+    "constitucional, pois a Defensoria estadual é órgão auxiliar do Poder Executivo.",
+    "inconstitucional, pois a Defensoria tem autonomia funcional e administrativa.",
+    "constitucional, pois a autonomia só foi garantida à Defensoria Pública da União.",
+    "inconstitucional, pois a Defensoria deve ser vinculada ao Ministério Público.",
+    "constitucional, desde que os defensores mantenham a garantia da inamovibilidade."
+   ],
+   "correta": 1,
+   "logica": {
+    "regra": "A Defensoria estadual tem autonomia funcional e administrativa e a iniciativa de sua proposta orçamentária. Não se subordina a secretaria.",
+    "raciocinio": "A Defensoria processa o próprio estado em favor de quem não pode pagar. Se o secretário mandasse nela, o réu escolheria a força do adversário.",
+    "pegadinha": "Sair da secretaria não significa ir para o Ministério Público. São instituições distintas, cada uma com a sua autonomia.",
+    "base": "CF/1988, art. 134, § 2º; STF, ADI 3.569."
+   },
+   "dificuldade": 2
   }
  ]
 }
