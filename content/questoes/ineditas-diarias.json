@@ -399,6 +399,200 @@
     "base": "CF/1988, art. 134, § 2º; STF, ADI 3.569."
    },
    "dificuldade": 2
+  },
+  {
+   "id": "dia-20261226-01",
+   "materia": "contabilidade",
+   "editalRef": "contabilidade.2",
+   "topico": "Compra financiada e a equação",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Uma empresa tinha ativo de R$ 200.000 e passivo de R$ 120.000. Em seguida, comprou um veículo por R$ 50.000: pagou R$ 20.000 em dinheiro e financiou o restante. Após a compra, o ativo, o passivo e o patrimônio líquido da empresa passaram a ser, respectivamente, de",
+   "alternativas": [
+    "R$ 250.000, R$ 150.000 e R$ 100.000.",
+    "R$ 230.000, R$ 120.000 e R$ 110.000.",
+    "R$ 250.000, R$ 170.000 e R$ 80.000.",
+    "R$ 230.000, R$ 150.000 e R$ 80.000.",
+    "R$ 200.000, R$ 120.000 e R$ 80.000."
+   ],
+   "correta": 3,
+   "logica": {
+    "regra": "Ativo = passivo + patrimônio líquido. Comprar um bem, à vista ou a prazo, não muda o patrimônio líquido.",
+    "raciocinio": "O ativo ganha o veículo (+50) e perde dinheiro (−20): 200 + 30 = 230. O passivo ganha a dívida: 120 + 30 = 150. Sobra 230 − 150 = 80, igual a antes.",
+    "pegadinha": "Chegar a 250 é somar o veículo e esquecer os 20 mil que saíram do caixa."
+   },
+   "dificuldade": 2
+  },
+  {
+   "id": "dia-20261226-02",
+   "materia": "contabilidade",
+   "editalRef": "contabilidade.2",
+   "topico": "Capital de terceiros e capital próprio",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "No balanço de uma empresa investigada, 60% do ativo é financiado por capital de terceiros, e o patrimônio líquido é de R$ 48.000. O passivo, formado pelas obrigações com terceiros, é de",
+   "alternativas": [
+    "R$ 28.800.",
+    "R$ 72.000.",
+    "R$ 76.800.",
+    "R$ 80.000.",
+    "R$ 120.000."
+   ],
+   "correta": 1,
+   "logica": {
+    "regra": "O ativo inteiro (100%) é a soma do capital de terceiros (passivo) com o capital próprio (patrimônio líquido).",
+    "raciocinio": "Se terceiros bancam 60%, o patrimônio líquido é 40% do ativo. Ativo = 48.000 ÷ 0,4 = 120.000. Passivo = 120.000 − 48.000 = 72.000.",
+    "pegadinha": "R$ 28.800 é 60% do patrimônio líquido, mas os 60% são do ativo. R$ 120.000 é o ativo, não o passivo."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dia-20261226-03",
+   "materia": "contabilidade",
+   "editalRef": "contabilidade.2",
+   "topico": "Isolar o passivo na equação",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Em uma busca, a equipe apreendeu um balanço rasgado: dá para ler o total do ativo e o do patrimônio líquido, mas não o do passivo (obrigações com terceiros). Pela equação fundamental do patrimônio, o passivo é igual",
+   "alternativas": [
+    "ao ativo menos o patrimônio líquido.",
+    "ao ativo mais o patrimônio líquido.",
+    "ao patrimônio líquido menos o ativo.",
+    "ao patrimônio líquido com sinal trocado.",
+    "ao ativo, sem considerar o patrimônio líquido."
+   ],
+   "correta": 0,
+   "logica": {
+    "regra": "Ativo = passivo + patrimônio líquido. Logo, passivo = ativo − patrimônio líquido.",
+    "raciocinio": "Pense em uma casa de 300 mil: se 100 mil são seus, os outros 200 mil são do banco. O que não é seu é de terceiros.",
+    "pegadinha": "Somar ativo e patrimônio líquido conta duas vezes a parte que é do dono: ela já está dentro do ativo."
+   },
+   "dificuldade": 2
+  },
+  {
+   "id": "dia-20261226-04",
+   "materia": "portugues",
+   "editalRef": "portugues.6.2",
+   "topico": "Substituição de conector concessivo",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "No período “Embora as câmeras estivessem ligadas, a gravação não registrou o rosto do suspeito”, a palavra “Embora” poderia ser substituída, sem prejuízo da correção gramatical e do sentido original, por",
+   "alternativas": [
+    "Entretanto.",
+    "Porquanto.",
+    "Contanto que.",
+    "Portanto.",
+    "Conquanto."
+   ],
+   "correta": 4,
+   "logica": {
+    "regra": "“Embora” e “conquanto” são concessivas: indicam um obstáculo que não impede o resultado e pedem verbo no subjuntivo.",
+    "raciocinio": "“Conquanto as câmeras estivessem ligadas” mantém o contraste e já combina com o verbo no subjuntivo. A troca encaixa sem mexer em mais nada.",
+    "pegadinha": "“Entretanto” também dá contraste, mas é adversativo: não introduz oração subordinada. “Porquanto” é parecido na forma, mas significa “porque”."
+   },
+   "dificuldade": 2
+  },
+  {
+   "id": "dia-20261226-05",
+   "materia": "portugues",
+   "editalRef": "portugues.6.3",
+   "topico": "Da adversativa para a concessiva",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Assinale a opção em que a reescrita do período “O suspeito negou o crime, mas as digitais dele estavam no cofre” é gramaticalmente correta e preserva o sentido original.",
+   "alternativas": [
+    "Conquanto o suspeito negou o crime, as digitais dele estavam no cofre.",
+    "Tendo em vista que o suspeito negou o crime, as digitais dele estavam no cofre.",
+    "Embora o suspeito tenha negado o crime, as digitais dele estavam no cofre.",
+    "O suspeito negou o crime, de modo que as digitais dele estavam no cofre.",
+    "O suspeito negou o crime, porquanto as digitais dele estavam no cofre."
+   ],
+   "correta": 2,
+   "logica": {
+    "regra": "Para trocar “mas” por “embora” ou “conquanto”, o conector muda de oração e o verbo dessa oração vai para o subjuntivo.",
+    "raciocinio": "O “mas” estava na parte das digitais. O “embora” vai para a parte da negativa, com “tenha negado”. O contraste continua o mesmo.",
+    "pegadinha": "“Conquanto” tem o sentido certo, mas pede subjuntivo: “conquanto tenha negado”, e não “conquanto negou”."
+   },
+   "dificuldade": 3
+  },
+  {
+   "id": "dia-20261226-06",
+   "materia": "portugues",
+   "editalRef": "portugues.6.2",
+   "topico": "“Sobretudo” e “no entanto”",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "No trecho “A quadrilha agia em todo o estado, sobretudo no norte; a polícia, no entanto, só mantinha equipes na capital”, os termos “sobretudo” e “no entanto” poderiam ser substituídos, sem alteração de sentido, respectivamente, por",
+   "alternativas": [
+    "contudo e principalmente.",
+    "inclusive e portanto.",
+    "principalmente e porquanto.",
+    "principalmente e contudo.",
+    "somente e todavia."
+   ],
+   "correta": 3,
+   "logica": {
+    "regra": "“Sobretudo” destaca (= principalmente). “No entanto” contrasta (= contudo, todavia, porém, entretanto).",
+    "raciocinio": "A quadrilha agia em todo lugar, com destaque para o norte. Já a polícia só estava na capital: aí vem o contraste.",
+    "pegadinha": "“Sobretudo” termina como “contudo”, mas não tem nada de contraste. E “somente no norte” negaria o “em todo o estado”."
+   },
+   "dificuldade": 2
+  },
+  {
+   "id": "dia-20261226-07",
+   "materia": "legislacao",
+   "editalRef": "legislacao.2",
+   "topico": "Identidade e porte fora do estado",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Um oficial investigador da Polícia Civil do Tocantins, em atividade, viaja à Bahia para uma diligência, com sua identidade funcional e sua arma registrada. Conforme a Lei n.º 14.735/2023, na Bahia, a identidade funcional e o porte de arma são",
+   "alternativas": [
+    "válidos, desde que a polícia baiana autorize antes a diligência.",
+    "válidos, pois ambos valem em todo o território nacional.",
+    "inválidos, até que o delegado-geral autorize o uso fora do estado.",
+    "válida só a identidade, pois o porte se limita ao estado de origem.",
+    "válido só o porte, pois a identidade se limita ao estado de origem."
+   ],
+   "correta": 1,
+   "logica": {
+    "regra": "A identidade funcional e o porte de arma do policial civil em atividade valem em todo o território nacional.",
+    "raciocinio": "A lei prevê diligências em todo o país. Não faria sentido o policial perder a identificação e o porte ao cruzar a divisa do estado.",
+    "pegadinha": "A polícia é estadual, e isso faz parecer que o documento também se limita ao estado. A lei nacional diz o contrário e não condiciona a autorização.",
+    "base": "Lei 14.735/2023, art. 1º, parágrafo único, e art. 30, I e II."
+   },
+   "dificuldade": 2
+  },
+  {
+   "id": "dia-20261226-08",
+   "materia": "legislacao",
+   "editalRef": "legislacao.2",
+   "topico": "Prisão de policial civil",
+   "fonte": {
+    "tipo": "inedita"
+   },
+   "enunciado": "Um oficial investigador de polícia, em atividade, teve a prisão preventiva decretada. Conforme as garantias da Lei n.º 14.735/2023, a prisão deve ser prontamente comunicada",
+   "alternativas": [
+    "ao chefe imediato, e ele ficará em unidade prisional da própria instituição.",
+    "ao delegado-geral, e ele ficará em unidade prisional da própria instituição.",
+    "ao chefe imediato, e ele ficará em unidade prisional comum, em cela separada.",
+    "ao sindicato da categoria, e ele ficará em unidade prisional da polícia militar.",
+    "ao delegado-geral, e ele ficará em unidade prisional comum até a condenação."
+   ],
+   "correta": 0,
+   "logica": {
+    "regra": "Policial civil em atividade preso: comunica-se logo ao chefe imediato, e o recolhimento é em unidade prisional da própria instituição.",
+    "raciocinio": "O chefe imediato é quem sente a falta dele na equipe no mesmo dia. E a unidade própria evita que ele divida espaço com quem ajudou a prender.",
+    "pegadinha": "O delegado-geral parece natural por ser a autoridade máxima, mas a lei fala em chefe imediato. A unidade própria vale na prisão provisória e na condenação definitiva.",
+    "base": "Lei 14.735/2023, art. 30, IV e V."
+   },
+   "dificuldade": 2
   }
  ]
 }
